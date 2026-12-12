@@ -9,7 +9,6 @@ import {
   CF,
   HUES,
   KEYS,
-  ORDER,
   SLIDE,
   STILL,
   TILES,
@@ -32,7 +31,7 @@ type Source = { label: string; chip: string };
 const GLYPH: Record<Key, string> = { meet: "receipt", asana: "store", calendar: "doc", gmail: "bank", slot: "people", slack: "box", outlook: "shield" };
 const SOURCE: Record<Key, number> = Object.fromEntries(KEYS.map((k, i) => [k, i])) as Record<Key, number>;
 
-/* Loop timing (Symmetry e1): one source every 2.77 s. */
+/* Loop timing: every source connects to the centre at the same time, then the whole set repeats. */
 const L = { first: 1.7, draw: 0.6, arrive: 0.45, slide: 0.5, distance: 10, hold: 1.4, out: 0.3, gap: 0.12 };
 const STEP = L.arrive + L.slide + L.hold + L.out + L.gap;
 const FADE_AT = L.arrive + L.slide + L.hold;
@@ -40,12 +39,11 @@ const house = bezier(0.16, 1, 0.3, 1);
 const easeIn = bezier(0.42, 0, 1, 1);
 const ENTER = { grid: 0.2, sym: 0.35, symGlow: 0.72, leaves: 0.66, tiles: 0.6, tileStep: 0.1, glowAfter: 0.36 };
 
-function stateAt(k: Key, T: number) {
-  const idx = ORDER.indexOf(k);
-  const s0 = L.first + idx * STEP;
+function stateAt(_k: Key, T: number) {
+  const s0 = L.first; // all sources start together
   if (T < s0) return { draw: 0, wire: 1, op: 0, off: 0 };
-  const n = Math.floor((T - s0) / (ORDER.length * STEP));
-  const u = T - (s0 + n * ORDER.length * STEP);
+  const CYCLE = STEP + 0.5;
+  const u = (T - s0) % CYCLE;
   const draw = house(clamp01(u / L.draw));
   const fade = u < FADE_AT ? 1 : 1 - easeIn(clamp01((u - FADE_AT) / L.out));
   if (u < L.arrive) return { draw, wire: fade, op: 0, off: 0 };
@@ -330,16 +328,11 @@ function Phone({ sources }: { sources: Source[] }) {
     return () => window.clearInterval(id);
   }, [run]);
 
-  const h = GROUPS.length;
-  const d = a % h;
-  const c = Math.floor(a / h);
+  /* every group connects at once; each turn the grouped tiles swap to their next source */
   const tool = (e: number) => {
     const t = GROUPS[e].tools;
-    return t[(e < d ? c + 1 : c) % t.length];
+    return t[a % t.length];
   };
-  const m = GROUPS[d];
-  const p = tool(d);
-  const f: [number, number] = [m.at[0] + 25, m.at[1] + 25];
   const plane = { left: 147, top: 172, transform: matCss(0, 0) };
 
   return (
@@ -362,7 +355,9 @@ function Phone({ sources }: { sources: Source[] }) {
             {GROUPS.map((g, i) => (
               <path key={i} className="sy-every-ph-wire" data-hue={HUE_OF(tool(i))} d={`M ${g.wire.map((w) => w.join(" ")).join(" L ")}`} />
             ))}
-            <path key={`w${a}`} className="sy-every-ph-live" data-hue={HUE_OF(p)} d={`M ${m.wire.map((w) => w.join(" ")).join(" L ")}`} pathLength={1} />
+            {GROUPS.map((g, i) => (
+              <path key={`w${a}-${i}`} className="sy-every-ph-live" data-hue={HUE_OF(tool(i))} d={`M ${g.wire.map((w) => w.join(" ")).join(" L ")}`} pathLength={1} />
+            ))}
           </svg>
         </div>
         {GROUPS.map((g, i) => {
@@ -371,7 +366,7 @@ function Phone({ sources }: { sources: Source[] }) {
           const [l, t] = phoneAt(g.at[0], g.at[1]);
           const hh = HUES[hue];
           return (
-            <div key={i} className="sy-every-ph-tile" data-on={i === d ? "" : undefined} style={{ left: l, top: t }}>
+            <div key={i} className="sy-every-ph-tile" data-on="" style={{ left: l, top: t }}>
               <span key={hue} className="sy-every-ph-art">
                 <svg className="sy-every-ph-glow" width="1" height="1">
                   <path transform={`scale(${TU}) ${mat(0, 0)}`} fillRule="evenodd" fill={hh.glow} fillOpacity="0.3" d={rr(-5, -5, 82, 82, 13) + rr(-2, -2, 76, 76, 10)} />
@@ -399,14 +394,16 @@ function Phone({ sources }: { sources: Source[] }) {
           </svg>
         </div>
         <div className="sy-every-ph-plane" style={plane}>
-          <div
-            key={`p${a}`}
-            className="sy-every-ph-travel"
-            style={{ "--x0": `${f[0]}px`, "--y0": `${f[1]}px`, "--x1": `${m.hold[0]}px`, "--y1": `${m.hold[1]}px`, "--x2": "50px", "--y2": "50px" } as CSSProperties}
-          >
-            <span className="sy-every-ph-shadow" />
-            <span className="sy-every-ph-pill">{sources[p]?.chip}</span>
-          </div>
+          {GROUPS.map((g, i) => (
+            <div
+              key={`p${a}-${i}`}
+              className="sy-every-ph-travel"
+              style={{ "--x0": `${g.at[0] + 25}px`, "--y0": `${g.at[1] + 25}px`, "--x1": `${g.hold[0]}px`, "--y1": `${g.hold[1]}px`, "--x2": "50px", "--y2": "50px" } as CSSProperties}
+            >
+              <span className="sy-every-ph-shadow" />
+              <span className="sy-every-ph-pill">{sources[tool(i)]?.chip}</span>
+            </div>
+          ))}
         </div>
       </div>
     </div>

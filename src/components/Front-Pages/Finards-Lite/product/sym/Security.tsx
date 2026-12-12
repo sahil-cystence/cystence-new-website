@@ -81,8 +81,26 @@ export default function Security({ t }: { t: T }) {
                       <stop offset="1" stopColor="#F5F3F2" stopOpacity="0" />
                     </linearGradient>
                   ))}
+                  {/* lit state: same runs, brighter toward the shield */}
+                  {paths.map((p) => (
+                    <linearGradient key={`b${p.k}`} id={`sy-security-b${p.k}`} {...p.g} gradientUnits="userSpaceOnUse">
+                      <stop stopColor="#cfe6f5" stopOpacity="0.08" />
+                      <stop offset="0.55" stopColor="#cfe6f5" stopOpacity="0.4" />
+                      <stop offset="1" stopColor="#e9f4fb" stopOpacity="0.75" />
+                    </linearGradient>
+                  ))}
                 </defs>
                 <path className="sy-security-draw" d={`M${CX} 485.8V341.3`} stroke="url(#sy-security-spine)" strokeWidth="1.57" pathLength={1} style={css({ "--delay": "0.1s", "--dur": "1.1s", "--i": 0 })} />
+                {/* on reveal the wires light up and pulses run into the shield */}
+                <path className="sy-security-lit" d={`M${CX} 485.8V341.3`} stroke="#cfe6f5" strokeOpacity="0.45" strokeWidth="1.57" />
+                {paths.map((p) => (
+                  <path key={`b${p.k}`} className="sy-security-lit" d={p.d} stroke={`url(#sy-security-b${p.k})`} strokeWidth="1.57" style={css({ "--i": p.i })} />
+                ))}
+                <g className="sy-security-pulses">
+                  {paths.map((p) => (
+                    <path key={`p${p.k}`} className="sy-security-pulse" d={p.d} pathLength={1} style={css({ "--i": p.i })} />
+                  ))}
+                </g>
                 {paths.map((p) => (
                   <path key={p.k} className="sy-security-draw" d={p.d} stroke={`url(#sy-security-g${p.k})`} strokeWidth="1.57" pathLength={1} style={css({ "--i": p.i })} />
                 ))}
@@ -129,7 +147,7 @@ export default function Security({ t }: { t: T }) {
               <div className="sy-security-float" style={css({ "--amp": "5px" })}>
                 <div className="sy-security-fill sy-security-f4">
                   <span className="sy-security-mark">
-                    <Mark color="#6f6965" size={84} />
+                    <Mark size={84} />
                   </span>
                 </div>
               </div>

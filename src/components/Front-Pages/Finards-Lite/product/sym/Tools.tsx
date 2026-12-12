@@ -2,30 +2,30 @@
 
 import { useEffect, useRef, type CSSProperties } from "react";
 import type { Dictionary } from "@/utils/getDictionary";
-import { Glyph, Mark } from "../icons";
+import { Mark } from "../icons";
 import "./tools.css";
 
 type T = Dictionary["finardsLite"]["product"]["tools"];
 
 const v = (o: Record<string, string | number>) => o as CSSProperties;
 
-/* glyph + tint per tile label (same order as dict tiles) */
-const LOOK: [string, string, string][] = [
-  ["bank", "#2f95c6", "#e2f2f9"],
-  ["sheet", "#40aa4a", "#e2f9e9"],
-  ["shield", "#205525", "#e6f3e7"],
-  ["doc", "#2f95c6", "#e2f2f9"],
-  ["doc", "#b4821a", "#f9f2e2"],
-  ["barcode", "#2e2926", "#edecea"],
-  ["printer", "#2e2926", "#edecea"],
-  ["mail", "#e2574c", "#fbe7e5"],
-  ["chat", "#40aa4a", "#e2f9e9"],
-  ["code", "#2e2926", "#edecea"],
-  ["upload", "#2f95c6", "#e2f2f9"],
-  ["cloud", "#2f95c6", "#e2f2f9"],
-  ["card", "#b4821a", "#f9f2e2"],
-  ["truck", "#e2574c", "#fbe7e5"],
-  ["chip", "#8a6a00", "#fcf1d8"],
+/* tool logo per dict tile (same order as dict tiles), same set as Symmetry's integrations */
+const LOGO = [
+  "google-sheets.webp",
+  "gmail.svg",
+  "slack.svg",
+  "outlook.webp",
+  "microsoft-teams.webp",
+  "google-drive.webp",
+  "notion.webp",
+  "hubspot.webp",
+  "airtable.webp",
+  "google-docs.webp",
+  "google-calendar.webp",
+  "asana.webp",
+  "chatgpt.webp",
+  "claude.webp",
+  "activecampaign.webp",
 ];
 
 /* Symmetry's tile anchors: [x, y, z-index, delay, extra(off-card)] */
@@ -64,7 +64,6 @@ const MAP2 = [13, 11, 9, 7, 5, 3, 1, 14, 9, 7, 5, 3];
 
 function Tile({ p, i, name, soon }: { p: Pos; i: number; name: string; soon: boolean }) {
   const [x, y, z, d, extra] = p;
-  const [g, color, tint] = LOOK[i];
   return (
     <div className={`sy-tools-tile${soon ? " soon" : ""}`} data-extra={extra ? "" : undefined} style={v({ transform: `translate(${x}px, ${y}px)`, zIndex: z, "--d": `${d}s` })}>
       <div className="sy-tools-shade">
@@ -75,10 +74,8 @@ function Tile({ p, i, name, soon }: { p: Pos; i: number; name: string; soon: boo
       <div className="sy-tools-land">
         <div className="sy-tools-lift">
           <div className="sy-tools-plane sy-tools-face">
-            <i className="sy-tools-mark" style={v({ "--tint": tint })}>
-              <Glyph name={g} color={color} size={20} />
-            </i>
-            <span>{name}</span>
+            {/* eslint-disable-next-line @next/next/no-img-element -- tiny static logo inside a transformed plane */}
+            <img className="sy-tools-logo" src={`/icons/tools/${LOGO[i]}`} alt={name} draggable={false} />
           </div>
         </div>
       </div>
@@ -88,7 +85,6 @@ function Tile({ p, i, name, soon }: { p: Pos; i: number; name: string; soon: boo
 
 export default function Tools({ t }: { t: T }) {
   const root = useRef<HTMLElement>(null);
-  const last = t.tiles.length - 1;
 
   useEffect(() => {
     const el = root.current;
@@ -158,12 +154,12 @@ export default function Tools({ t }: { t: T }) {
             </div>
             <div className="sy-tools-band">
               {BAND1.map((p, k) => (
-                <Tile key={k} p={p} i={MAP1[k]} name={t.tiles[MAP1[k]]} soon={MAP1[k] === last} />
+                <Tile key={k} p={p} i={MAP1[k]} name={t.tiles[MAP1[k]]} soon={false} />
               ))}
             </div>
             <div className="sy-tools-band">
               {BAND2.map((p, k) => (
-                <Tile key={k} p={p} i={MAP2[k]} name={t.tiles[MAP2[k]]} soon={MAP2[k] === last} />
+                <Tile key={k} p={p} i={MAP2[k]} name={t.tiles[MAP2[k]]} soon={false} />
               ))}
             </div>
           </div>

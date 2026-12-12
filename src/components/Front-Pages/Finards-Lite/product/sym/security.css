@@ -128,6 +128,39 @@
 .sy-security.in .sy-security-colbody { opacity: 1; transform: none; }
 .sy-security.in .sy-security-draw { stroke-dashoffset: 0; }
 
+/* power-up: once the wires are drawn they light up, pulses run into the shield, the mark glows */
+.sy-security-lit { opacity: 0; transition: opacity 1.2s var(--ease) calc(1.5s + var(--i, 0) * 0.07s); }
+.sy-security-pulses { filter: drop-shadow(0 0 3px rgba(150, 205, 240, 0.9)); }
+.sy-security-pulse {
+  fill: none;
+  stroke: #eef7fd;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 0.12 1.2;
+  stroke-dashoffset: 0.12;
+  opacity: 0;
+}
+.sy-security.in .sy-security-lit { opacity: 1; }
+.sy-security.in .sy-security-pulse { animation: sy-security-pulse 2.8s cubic-bezier(0.45, 0, 0.3, 1) calc(1.1s + var(--i, 0) * 0.13s) infinite; }
+@keyframes sy-security-pulse {
+  0% { stroke-dashoffset: 0.12; opacity: 0; }
+  8% { opacity: 1; }
+  62% { stroke-dashoffset: -1; opacity: 1; }
+  63%, 100% { stroke-dashoffset: -1; opacity: 0; }
+}
+.sy-security-mark { color: #6f6965; transition: color 0.9s var(--ease) 1.9s, filter 0.9s var(--ease) 1.9s; }
+.sy-security.in .sy-security-mark {
+  color: #f5f3f2;
+  filter: drop-shadow(0 0 10px rgba(150, 205, 240, 0.55)) drop-shadow(0 0 26px rgba(106, 169, 207, 0.35));
+  animation: sy-security-beat 2.8s ease-in-out 2.8s infinite;
+}
+@keyframes sy-security-beat {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(150, 205, 240, 0.55)) drop-shadow(0 0 26px rgba(106, 169, 207, 0.35)); }
+  50% { filter: drop-shadow(0 0 14px rgba(170, 215, 245, 0.8)) drop-shadow(0 0 36px rgba(106, 169, 207, 0.5)); }
+}
+.sy-security-f2 svg { transition: filter 1s var(--ease) 2s; }
+.sy-security.in .sy-security-f2 svg { filter: drop-shadow(0 0 18px rgba(150, 205, 240, 0.18)); }
+
 /* dark site theme: lift the panel slightly off the page */
 .cy-dark .fp .sy-security { --dark: #24201e; }
 .cy-dark .sy-security-panel { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
@@ -160,4 +193,6 @@
   .sy-security-frame, .sy-security-panel, .sy-security-lines, .sy-security-stage, .sy-security-fill, .sy-security-ln > span, .sy-security-sub, .sy-security-colbody { opacity: 1 !important; transform: none !important; transition: none !important; }
   .sy-security-draw { stroke-dasharray: none; stroke-dashoffset: 0; transition: none; }
   .sy-security-float { animation: none; }
+  .sy-security-pulse { display: none; }
+  .sy-security-lit, .sy-security-mark, .sy-security-f2 svg { transition: none !important; animation: none !important; }
 }

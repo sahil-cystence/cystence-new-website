@@ -85,6 +85,9 @@
   margin-bottom: 56px;
 }
 .sy-work-hold { height: var(--hold); }
+/* short desktop screens: heading is not sticky, so the 500px card fits under the nav */
+.sy-work[data-compact] .sy-work-head { position: relative; top: auto; margin-bottom: 0; }
+.sy-work[data-compact] .sy-work-stack { margin-top: 32px; }
 .sy-work-card {
   position: relative;
   height: 100%;
