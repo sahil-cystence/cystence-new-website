@@ -1,0 +1,217 @@
+/* 1. Meet card — geometry, type and motion copied from Symmetry's MeetSym. */
+.sy-meet {
+  --sy-ink: #2e2926;
+  --sy-muted: rgba(46, 41, 38, 0.66);
+  --sy-surface: #f5f3f2;
+  --sy-chip: #fff;
+  --sy-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --sy-display: "General Sans", "General Sans Placeholder", "Helvetica Neue", Arial, sans-serif;
+  position: relative;
+  width: 100%;
+  height: 360px;
+  color: var(--sy-ink);
+}
+
+.sy-meet-card {
+  position: absolute;
+  left: 110px;
+  top: 0;
+  width: 1080px;
+  height: 360px;
+  border-radius: 24px 24px 64px 24px;
+  background: var(--sy-surface);
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s var(--sy-ease), transform 1.1s var(--sy-ease);
+}
+.sy-meet-card[data-in] { opacity: 1; transform: none; }
+
+.sy-meet-copy {
+  position: absolute;
+  left: 50px;
+  top: 50%;
+  width: 600px;
+  translate: 0 -50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sy-meet .sy-meet-title {
+  margin: 0;
+  font-family: var(--sy-display);
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--sy-ink);
+}
+.sy-meet-first { display: flex; align-items: flex-start; column-gap: 16px; font-size: 48px; zoom: calc(40 / 48); }
+.sy-meet-word {
+  display: block;
+  flex: none;
+  line-height: 48px;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: clip;
+  overflow-clip-margin: 0.2em;
+}
+.sy-meet-word > span {
+  display: block;
+  position: relative;
+  top: 0.08em;
+  transform: translateY(108%);
+  transition: transform 1s var(--sy-ease);
+}
+.sy-meet-chip {
+  position: relative;
+  display: block;
+  flex: none;
+  margin-top: 2px;
+  height: 52px;
+  padding: 0 calc(0.03em + 12px) 0 50px;
+  border-radius: 16px;
+  background: var(--sy-chip);
+  overflow: clip;
+  opacity: 0;
+  transform: scale(0.82);
+  transition: opacity 0.8s var(--sy-ease), transform 0.8s var(--sy-ease);
+}
+.sy-meet-chip .sy-meet-name { margin: -5px 0 0; line-height: 52px; overflow-clip-margin: 0.12em; }
+.sy-meet-chip .sy-meet-name > span { transition-delay: 0.08s; }
+.sy-meet-leaf {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translate(calc(var(--dx) * 7px), calc(var(--dy) * 7px));
+  transition: opacity 0.9s var(--sy-ease), transform 0.9s var(--sy-ease);
+  transition-delay: calc(0.12s + var(--i) * 0.05s);
+}
+.sy-meet-leaf svg { position: absolute; left: 8px; top: 6px; width: 40px; height: 40px; }
+.sy-meet-title[data-in] .sy-meet-word > span,
+.sy-meet-title[data-in] .sy-meet-leaf { opacity: 1; transform: none; }
+.sy-meet-title[data-in] .sy-meet-chip { opacity: 1; transform: none; }
+
+.sy-meet .sy-meet-headline {
+  width: 100%;
+  margin: 6px 0 0;
+  font-family: var(--sy-display);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--sy-ink);
+}
+.sy-meet-headline > span { display: block; overflow: clip; overflow-clip-margin: 0.12em; }
+.sy-meet-headline > span > span { display: block; transform: translateY(108%); transition: transform 1s var(--sy-ease) 0.2s; }
+.sy-meet-headline[data-in] > span > span { transform: none; }
+
+.sy-meet .sy-meet-body {
+  width: 500px;
+  margin: 24px 0 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--sy-muted);
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.8s var(--sy-ease) 0.32s, transform 0.8s var(--sy-ease) 0.32s;
+}
+.sy-meet-body[data-in] { opacity: 1; transform: none; }
+
+/* Shapes */
+.sy-meet-stage { position: absolute; left: 672px; top: -32px; width: 440px; height: 440px; }
+@media (min-width: 1200px) {
+  .sy-meet-stage { transform: scale(calc(392 / 440)); transform-origin: 100% 0; }
+}
+.sy-meet-mark { position: absolute; inset: 0; }
+.sy-meet-piece { position: absolute; transition: translate 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
+.sy-meet-stage[data-parted] .sy-meet-piece { translate: calc(var(--dx) * 8px) calc(var(--dy) * 8px); }
+.sy-meet-fill { position: absolute; inset: 0; }
+.sy-meet-stage[data-breathe] .sy-meet-breath {
+  animation: sy-meet-breath 4.51s cubic-bezier(0.37, 0, 0.63, 1) calc(var(--i) * 0.2s) infinite;
+}
+@keyframes sy-meet-breath {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(calc(var(--dx) * 4.5px), calc(var(--dy) * 4.5px)); }
+}
+.sy-meet-shape { position: absolute; overflow: hidden; }
+.sy-meet-shape::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  opacity: 0.22;
+}
+/* Cystence palette and shapes (arch, leaf, rounded square, circle), not Symmetry's mark. */
+.sy-meet-leaf-l { left: 12px; top: 12px; width: 220px; height: 220px; border-radius: 110px 110px 0 0; background: #002233; }
+.sy-meet-leaf-r { left: 12px; top: 12px; width: 220px; height: 220px; border-radius: 0 110px 110px 110px; background: #004d77; }
+.sy-meet-dot-g { left: 12.72px; top: 12px; width: 204.28px; height: 204.28px; border-radius: 48px; background: #6aa9cf; }
+.sy-meet-dot-y { left: 12px; top: 12.72px; width: 204.28px; height: 204.28px; border-radius: 50%; background: #f5b800; }
+
+/* Tablet: card flows, shapes drop below the copy (Symmetry <1200). */
+@media (max-width: 1199.98px) {
+  .sy-meet { height: auto; }
+  .sy-meet-card {
+    --z: 1;
+    --o: 20;
+    --pad: 64px;
+    position: relative;
+    left: auto;
+    top: auto;
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 72px var(--pad) 0;
+    border-radius: 24px 24px calc((110 * var(--z) - var(--o)) * 1px) 24px;
+  }
+  .sy-meet-copy { position: relative; left: auto; top: auto; width: 100%; max-width: 600px; translate: none; }
+  .sy-meet .sy-meet-title, .sy-meet .sy-meet-headline { font-size: calc(40px * 40 / 48); }
+  .sy-meet-first { zoom: calc(40 * 40 / 48 / 48); }
+  .sy-meet .sy-meet-body { width: auto; max-width: 520px; font-size: 17px; }
+  .sy-meet-stage {
+    position: relative;
+    left: auto;
+    top: auto;
+    flex: none;
+    align-self: flex-end;
+    width: calc(440px * var(--z));
+    height: calc(440px * var(--z));
+    margin: 56px calc((var(--pad) + var(--o) * 1px) * -1) 0 0;
+  }
+  .sy-meet-mark { inset: 0 auto auto 0; width: 440px; height: 440px; zoom: var(--z); }
+}
+@media (min-width: 1024px) and (max-width: 1199.98px) {
+  .sy-meet-card { --o: 32; height: 408px; justify-content: center; padding: 0 var(--pad); border-radius: 24px 24px 72px 24px; }
+  .sy-meet-copy { max-width: min(600px, calc((var(--sy-vw, 1024) - 80 - 408 - 16) * 1px - var(--pad))); }
+  .sy-meet-stage { position: absolute; right: -32px; top: -32px; margin: 0; }
+}
+@media (max-width: 767.98px) {
+  .sy-meet-card { --pad: 24px; --o: 10; --z: calc((var(--sy-vw, 390) - 40) * 0.56 / 440); padding: 40px var(--pad) 0; }
+  .sy-meet .sy-meet-title, .sy-meet .sy-meet-headline { font-size: calc(40px * 32 / 48); }
+  .sy-meet-first { zoom: calc(40 * 32 / 48 / 48); }
+  .sy-meet-headline > span { text-wrap: pretty; }
+  .sy-meet .sy-meet-body { font-size: 16px; }
+  .sy-meet-stage { margin-top: 28px; }
+}
+@media (max-width: 359.98px) {
+  .sy-meet-card { --pad: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sy-meet-card, .sy-meet-word > span, .sy-meet-chip, .sy-meet-leaf, .sy-meet-headline > span > span, .sy-meet-body, .sy-meet-piece, .sy-meet-fill {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Dark mode (site toggles .cy-dark on <html>). */
+html.cy-dark .sy-meet {
+  --sy-ink: #e9eef1;
+  --sy-muted: rgba(233, 238, 241, 0.62);
+  --sy-surface: #131b21;
+  --sy-chip: #1d2830;
+}

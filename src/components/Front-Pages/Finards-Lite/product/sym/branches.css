@@ -1,0 +1,255 @@
+/* Multi-branch block (sym/Branches.tsx). Matches the reference "multiplayer" band at 1440px. */
+
+.fp .sy-branches {
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ink: #2e2926;
+  --surface: #f5f3f2;
+  position: relative;
+  height: 700px;
+  color: var(--ink);
+  font-family: Inter, "Inter Placeholder", sans-serif;
+}
+.fp .fp-sec + .sy-branches { margin-top: 120px; }
+
+/* badge */
+.sy-branches-soon {
+  position: absolute;
+  left: 160.5px;
+  top: 0;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+}
+.sy-branches-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 28px;
+  padding: 0 12px 0 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(47, 149, 198, 0.28);
+  background: #eaf5fb;
+  color: #164f6b;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1;
+  white-space: nowrap;
+}
+.sy-branches-tag i { position: relative; width: 7px; height: 7px; border-radius: 50%; background: #2f95c6; }
+.sy-branches-tag i::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #2f95c6; animation: sy-branches-soon 2.4s ease-out infinite; }
+@keyframes sy-branches-soon { 0% { opacity: 0.5; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(2.6); } }
+
+/* header */
+.sy-branches-title {
+  position: absolute;
+  left: 160.5px;
+  top: 44px;
+  width: 440px;
+  margin: 0;
+  font-family: "General Sans", "General Sans Placeholder", sans-serif;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.sy-branches-ln { display: block; overflow: clip; overflow-clip-margin: 0.12em; }
+.sy-branches-ln > span { display: block; transform: translateY(108%); transition: transform 1.1s var(--ease) var(--d, 0s); }
+.sy-branches-lede {
+  position: absolute;
+  left: 639.5px;
+  top: 56.5px;
+  width: 500px;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 1.1s var(--ease) 0.22s, transform 1.1s var(--ease) 0.22s;
+}
+.sy-branches-body { margin: 0; font-size: 18px; font-weight: 400; line-height: 1.5; color: var(--ink); opacity: 0.66; }
+
+/* card */
+.sy-branches-card {
+  position: absolute;
+  left: 0;
+  top: 186px;
+  width: 1300px;
+  height: 514px;
+  border-radius: 24px;
+  background: var(--surface);
+  overflow: clip;
+}
+.sy-branches-view { position: absolute; inset: 0; pointer-events: none; }
+.sy-branches-origin { position: absolute; left: 314.3px; top: 256px; width: 0; height: 0; transform: scale(var(--s, 1)); transform-origin: 0 0; }
+.sy-branches-plane {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 1.1s var(--ease) 0.07s, transform 1.1s var(--ease) 0.07s;
+}
+.sy-branches-move {
+  position: absolute;
+  inset: 0;
+  transform: translate(var(--mx), var(--my));
+  transition: transform 1.35s var(--ease) var(--td);
+}
+.sy-branches-iso {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  transform: matrix(0.83205, -0.5547, 0.830139, 0.557556, 0, 0);
+  transform-origin: 0 0;
+}
+
+/* tiles (flat on the floor, coloured rim below) */
+.sy-branches-tile {
+  position: absolute;
+  width: 172px;
+  height: 172px;
+  margin: -86px 0 0 -86px;
+  border-radius: 50%;
+  background: var(--fill);
+  box-shadow: inset 0 0 0 1.5px var(--rim-soft), -5px 5px 0 var(--rim), -44px 48px 64px -4px rgba(46, 41, 38, 0.16);
+}
+.sy-branches-leaf-a { --fill: #eef7fc; --rim: #6cbee4; --rim-soft: #b6dcef; border-radius: 50% 0 50% 50%; }
+.sy-branches-leaf-b { --fill: #eef7fc; --rim: #6cbee4; --rim-soft: #b6dcef; border-radius: 50% 50% 50% 0; }
+.sy-branches-disc-g { --fill: #d7eeda; --rim: #40aa4a; --rim-soft: #8fcd96; width: 160px; height: 160px; margin: -80px 0 0 -80px; }
+.sy-branches-disc-y { --fill: #fdf5e1; --rim: #fac344; --rim-soft: #f3d58c; width: 160px; height: 160px; margin: -80px 0 0 -80px; }
+
+/* name pills */
+.sy-branches-pillpos { position: absolute; width: 0; height: 0; }
+.sy-branches-pill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1.3px solid rgba(46, 41, 38, 0.72);
+  background: #fff;
+  box-shadow: -3px 3px 0 #f0eeec, -4px 4px 0 rgba(46, 41, 38, 0.72), -16px 18px 22px -6px rgba(46, 41, 38, 0.18);
+  color: var(--ink);
+  font-size: 10.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  animation: sy-branches-float 9.02s ease-in-out var(--phase, 0s) infinite;
+}
+@keyframes sy-branches-float { 0%, 100% { translate: 0 0; } 50% { translate: 1.4px -1.4px; } }
+
+/* centre chip */
+.sy-branches-centre {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateY(-14px);
+  transition: opacity 0.9s var(--ease) 0.93s, transform 0.9s var(--ease) 0.93s;
+}
+.sy-branches-chip {
+  position: absolute;
+  left: -97px;
+  top: -26px;
+  width: 194px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px 0 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(46, 41, 38, 0.12);
+  background: #fff;
+  box-shadow: -7px 7px 0 #e6e4e2, -8px 8px 0 rgba(46, 41, 38, 0.1), -30px 32px 40px -8px rgba(46, 41, 38, 0.2);
+}
+.sy-branches-chiptext { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.sy-branches-chiptext b { font-size: 11.5px; font-weight: 600; line-height: 1.25; white-space: nowrap; }
+.sy-branches-chiptext span { font-size: 10.5px; font-weight: 500; line-height: 1.25; color: rgba(46, 41, 38, 0.8); white-space: nowrap; }
+.sy-branches-dots { display: flex; gap: 2px; flex: none; }
+.sy-branches-dots i { display: block; width: 9.6px; height: 9.6px; border-radius: 50%; background: var(--hue); animation: sy-branches-pulse 1.8s ease-in-out var(--at, 0s) infinite; }
+@keyframes sy-branches-pulse { 0%, 100% { scale: 1; } 30% { scale: 1.28; } 70% { scale: 0.78; } }
+
+/* points */
+.sy-branches-points {
+  position: absolute;
+  left: 652px;
+  top: 50%;
+  translate: 0 -50%;
+  display: grid;
+  grid-template-columns: repeat(2, 252px);
+  gap: 48px 48px;
+}
+.sy-branches-point { opacity: 0; transform: translateY(24px); transition: opacity 1.1s var(--ease) var(--d), transform 1.1s var(--ease) var(--d); }
+.sy-branches-icon { display: block; width: 24px; height: 24px; margin-bottom: 20px; }
+.sy-branches-leafL { border-radius: 12px 0 0 12px; background: #6cbee4; }
+.sy-branches-yellow { border-radius: 50%; background: #fac344; }
+.sy-branches-green { border-radius: 50%; background: #40aa4a; }
+.sy-branches-leafR { border-radius: 0 12px 12px 0; background: #6cbee4; }
+.fp .sy-branches-pointtitle { margin: 0 0 8px; font-weight: 500; font-size: 18px; line-height: 1.4; color: var(--ink); }
+.sy-branches-pointbody { max-width: 260px; margin: 0; font-weight: 400; font-size: 16px; line-height: 1.4; color: var(--ink); opacity: 0.66; }
+
+/* reveal */
+.sy-branches.in .sy-branches-soon,
+.sy-branches.in .sy-branches-lede,
+.sy-branches.in .sy-branches-point,
+.sy-branches.in .sy-branches-plane,
+.sy-branches.in .sy-branches-centre { opacity: 1; transform: none; }
+.sy-branches.in .sy-branches-ln > span,
+.sy-branches.in .sy-branches-move { transform: none; }
+
+/* dark */
+.cy-dark .fp .sy-branches { --ink: #ece8e5; --surface: #1c1a18; }
+.cy-dark .sy-branches-tag { background: rgba(47, 149, 198, 0.14); color: #9fd3ee; border-color: rgba(47, 149, 198, 0.35); }
+.cy-dark .sy-branches-leaf-a, .cy-dark .sy-branches-leaf-b { --fill: #1b2a33; --rim-soft: #2f5568; }
+.cy-dark .sy-branches-disc-g { --fill: #1a2c1d; --rim-soft: #2e6234; }
+.cy-dark .sy-branches-disc-y { --fill: #2f2817; --rim-soft: #6b5524; }
+.cy-dark .sy-branches-tile { box-shadow: inset 0 0 0 1.5px var(--rim-soft), -5px 5px 0 var(--rim), -34px 36px 50px -6px rgba(0, 0, 0, 0.45); }
+.cy-dark .sy-branches-pill, .cy-dark .sy-branches-chip { background: #2a2623; color: #ece8e5; border-color: rgba(255, 255, 255, 0.5); }
+.cy-dark .sy-branches-pill { box-shadow: -3px 3px 0 #1f1c1a, -4px 4px 0 rgba(255, 255, 255, 0.5), -16px 18px 22px -6px rgba(0, 0, 0, 0.4); }
+.cy-dark .sy-branches-chip { border-color: rgba(255, 255, 255, 0.14); box-shadow: -7px 7px 0 #161412, -30px 32px 40px -8px rgba(0, 0, 0, 0.5); }
+.cy-dark .sy-branches-chiptext span { color: rgba(236, 232, 229, 0.75); }
+
+/* responsive */
+@media (max-width: 1199.98px) {
+  .fp .sy-branches { height: auto; display: flex; flex-direction: column; align-items: flex-start; }
+  .sy-branches-soon, .sy-branches-title, .sy-branches-lede, .sy-branches-points { position: relative; left: auto; top: auto; }
+  .sy-branches-title { width: auto; margin: 16px 0 0; font-size: 40px; }
+  .sy-branches-title > span { display: inline-block; vertical-align: top; }
+  .sy-branches-lede { width: auto; max-width: 520px; margin: 16px 0 0; }
+  .sy-branches-body { font-size: 17px; text-wrap: pretty; }
+  .sy-branches-card {
+    --pad: 40px;
+    position: relative;
+    left: auto;
+    top: auto;
+    align-self: stretch;
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    padding: 24px 0 48px;
+    container-type: inline-size;
+  }
+  .sy-branches-view { position: relative; inset: auto; height: min(490px, calc((50cqw - var(--pad)) * 490 / 302)); }
+  .sy-branches-origin { left: 50%; top: var(--oy, 257px); }
+  .sy-branches-points { translate: none; align-self: stretch; width: auto; margin: 40px var(--pad) 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 48px; }
+  .sy-branches-pointbody { max-width: none; }
+}
+@media (max-width: 767.98px) {
+  .fp .fp-sec + .sy-branches { margin-top: 88px; }
+  .sy-branches-card { --pad: 24px; margin-top: 32px; padding: 16px 0 32px; }
+  .sy-branches-title { font-size: 32px; line-height: 1.12; }
+  .sy-branches-body { font-size: 16px; }
+  .sy-branches-points { margin-top: 32px; }
+}
+@media (max-width: 639.98px) {
+  .sy-branches-points { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .sy-branches-icon { margin-bottom: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sy-branches-soon, .sy-branches-lede, .sy-branches-point, .sy-branches-plane, .sy-branches-centre, .sy-branches-move, .sy-branches-ln > span { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .sy-branches-tag i::after { animation: none; opacity: 0; }
+  .sy-branches-pill, .sy-branches-dots i { animation: none; }
+}

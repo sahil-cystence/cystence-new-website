@@ -1,0 +1,62 @@
+/* Small runtime behaviours Framer drove from JS, rebuilt in CSS. */
+
+/* nav links: hover / open state of the Framer "Default -> hover" variant */
+.framer-yixjca a.framer-4meJI { transition: background-color 0.2s ease; }
+.framer-yixjca a.framer-4meJI:hover,
+.framer-yixjca [data-open] a.framer-4meJI { background-color: rgba(239, 238, 237, 0.8) !important; }
+.framer-yixjca a.framer-4meJI:hover .framer-qshkh p,
+.framer-yixjca [data-open] a.framer-4meJI .framer-qshkh p {
+  --framer-text-color: var(--token-050929c3-ce35-45eb-80ae-67c2808bd84c, rgb(28, 25, 23)) !important;
+}
+
+/* floating "Ask" assistant button (was the GitBook widget) */
+.cy-ask {
+  position: fixed; right: 16px; bottom: 16px; z-index: 9999; display: flex; align-items: center; gap: 8px;
+  height: 46px; padding: 12px 16px; border-radius: 100px; cursor: pointer;
+  background: rgba(255, 255, 255, 0.9); border: 1px solid rgb(229, 229, 229);
+  box-shadow: rgba(0, 0, 0, 0.05) 0 1px 3px 0, rgba(0, 0, 0, 0.05) 0 1px 2px -1px;
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  color: rgb(101, 105, 115); font: 400 16px/normal sans-serif;
+  transition: 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.cy-ask:hover { color: rgb(28, 25, 23); }
+.cy-ask__label { order: 1; }
+.cy-ask__icon {
+  order: 2; width: 20px; height: 20px; display: block; background-color: currentColor;
+  -webkit-mask: url("/icons/assistant.svg") center / contain no-repeat; mask: url("/icons/assistant.svg") center / contain no-repeat;
+}
+
+/* footer language switcher, styled like the footer legal links */
+.cy-lang { display: inline-flex; align-items: center; gap: 6px; color: rgb(115, 115, 115); font: 400 13px/1 Inter, sans-serif; cursor: pointer; }
+.cy-lang select { appearance: none; -webkit-appearance: none; background: transparent; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+.cy-lang:hover { color: rgb(28, 25, 23); }
+/* navbar variant: same pill as the old "Start free trial" button */
+.cy-lang-nav { height: 100%; min-height: 36px; padding: 0 14px; gap: 8px; border-radius: 99px; background: rgba(239, 238, 237, 0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: rgb(28, 25, 23); font: 500 14px/1 Inter, sans-serif; transition: background-color .2s ease; }
+.cy-lang-nav:hover { background: rgb(239, 238, 237); }
+.cy-lang-nav select { padding-right: 14px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%231c1917' stroke-width='1.4'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E") no-repeat right center; }
+.cy-lang-full { width: 100%; justify-content: center; }
+
+/* Framer hover variants, rebuilt in CSS */
+/* primary buttons */
+a[data-framer-name="Primary"] { transition: background-color 0.2s ease; }
+a[data-framer-name="Primary"]:hover { background-color: rgba(28, 25, 23, 0.8) !important; }
+
+/* AI prompt agent tabs */
+a[data-framer-name="Icon + text"] { transition: background-color 0.2s ease; }
+a[data-framer-name="Icon + text"]:hover { background-color: rgb(28, 25, 23) !important; }
+a[data-framer-name="Icon + text"] .framer-130lhjx { transition: filter 0.2s ease; }
+a[data-framer-name="Icon + text"]:hover .framer-130lhjx { filter: brightness(0) invert(1) !important; -webkit-filter: brightness(0) invert(1) !important; }
+a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 255) !important; }
+
+/* copy prompt button */
+[data-framer-name="Copy prompt button"] button { transition: background-color 0.2s ease, transform 0.2s ease; }
+[data-framer-name="Copy prompt button"] button:hover { background-color: rgb(239, 238, 237) !important; transform: translateY(-0.5px); }
+
+/* customer story cards: dark cover fades in, button grows into a "Read story" pill */
+.framer-eXeis .framer-40igpe { transition: opacity 0.3s ease; }
+.framer-eXeis:hover .framer-40igpe { opacity: 1 !important; }
+.framer-eXeis .framer-1787pev { transition: background-color 0.3s ease; }
+.framer-eXeis:hover .framer-1787pev { width: min-content !important; z-index: 2; background-color: rgb(0, 34, 51) !important; }
+.framer-eXeis .cy-hv { display: none; }
+.framer-eXeis:hover .cy-hv { display: block; }
+.framer-eXeis:hover .framer-97ghmz { display: none; }

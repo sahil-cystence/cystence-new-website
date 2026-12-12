@@ -1,0 +1,25 @@
+/* Finards Lite product page wrapper (below the hero).
+   Each section styles itself from its own CSS file in
+   src/components/Front-Pages/Finards-Lite/product/sym/. */
+
+.fp {
+  position: relative;
+  z-index: 1;
+  width: min(1300px, calc(100% - 140px));
+  margin: 120px auto 120px;
+  color: #1c1917;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+.fp *, .fp *::before, .fp *::after { box-sizing: border-box; }
+.fp h2, .fp h3, .fp p { margin: 0; }
+.fp section { scroll-margin-top: 96px; }
+.fp-sec + .fp-sec { margin-top: 120px; }
+.cy-dark .fp { color: #e9eef1; }
+
+@media (max-width: 1199.98px) { .fp { width: calc(100% - 80px); } }
+@media (max-width: 809.98px) {
+  .fp { width: calc(100% - 40px); margin-top: 72px; }
+  .fp-sec + .fp-sec { margin-top: 80px; }
+}

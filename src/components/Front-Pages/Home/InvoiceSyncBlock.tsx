@@ -1,0 +1,11 @@
+/* eslint-disable */
+// @ts-nocheck
+/* Generated from the Framer page; markup kept 1:1 for pixel parity. Strings live in the dictionaries. */
+import HeroDriftCaught from "@/components/framer/HeroDriftCaught";
+import PercentageTicker from "@/components/framer/PercentageTicker";
+type Props = { dict: any; lang: string };
+
+export default function InvoiceSyncBlock({ dict, lang }: Props) {
+  const t = dict.home.invoiceSyncBlock;
+  return (<><div className="framer-te0vw" data-framer-name="Cards/Feat block"><div className="framer-lcs0dl" data-framer-name="Heading and tag"><div className="framer-ng82a2" data-framer-name="Inline Banner"><div className="framer-1r5qw8e" data-border="true" data-framer-name="Banner"><div className="framer-148x47" data-framer-name="Badge"><div className="framer-ilb28t" data-framer-component-type="RichTextContainer" style={{transform:"none"}}><p className="framer-text framer-styles-preset-1j08zu0" data-styles-preset="Q_I573PPV" dir="auto" style={{"--framer-text-color":"rgb(255, 255, 255)"}}>{t.liveInvoiceTracker}</p></div></div><div className="framer-8pjljz" data-framer-name="Text"><PercentageTicker value={56.002} /></div></div></div><div className="framer-umlb2e" data-framer-name="Header"><div className="framer-kht0fs" data-framer-name="A connected, personalized AI Assistant" data-framer-component-type="RichTextContainer" style={{transform:"none"}}><h3 className="framer-text framer-styles-preset-iim6rc" data-styles-preset="rtBOIB1n2" dir="auto">{t.smallInvoiceErrorsTurnInto}</h3></div></div><div className="framer-1jbyk84" data-framer-name="Deliver personalized answers to users, right inside your product — powered by your documentation, and any other sources you connect via MCP." data-framer-component-type="RichTextContainer" style={{justifyContent:"center",transform:"none"}}><p className="framer-text framer-styles-preset-1df5nos" data-styles-preset="TCB69hCbk" dir="auto">{t.whenASaleChangesYour}</p></div></div><div className="framer-17wx6ys-container"><HeroDriftCaught background="rgb(245, 244, 242)" distance={1} dotGrid={true} easing="Smooth" hold={0} layout="Auto" playing={true} radius={24} showTitle={true} speed={1} success="Bright" title={t.invoicesThatStayInSync} style={{height:"100%",width:"100%"}} /></div></div></>);
+}

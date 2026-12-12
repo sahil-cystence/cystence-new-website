@@ -1,0 +1,33 @@
+/* Cystence dark mode (colours are remapped by darkmode.js). */
+html.cy-dark, html.cy-dark body { background: #0b1217 !important; color-scheme: dark; }
+/* until the first remap pass has run, hide the light page (CSS fallback shows it after 3s) */
+html.cy-dark:not(.cy-ready) body { opacity: 0; animation: cy-show 0s 3s forwards; }
+@keyframes cy-show { to { opacity: 1; } }
+/* footer logo is a navy SVG drawn as a background image */
+html.cy-dark .framer-r10ou5, html.cy-dark .framer-1c9876t { filter: invert(1) hue-rotate(180deg) brightness(1.15); }
+/* dark monochrome logos and icons drawn as images: flip to light */
+html.cy-dark img[src*=".svg"]:not([src*="scale-down"]),
+html.cy-dark .framer-lz92bp, html.cy-dark .framer-ibhlgg, html.cy-dark .framer-b8kq0g, html.cy-dark .framer-o04aso {
+  filter: invert(1) hue-rotate(180deg) brightness(1.1);
+}
+
+.cy-theme-toggle {
+  position: fixed; z-index: 2147483646; top: 8px; left: -100px; width: 34px; height: 34px;
+  display: grid; place-items: center; padding: 0; border-radius: 999px; cursor: pointer;
+  color: #1c1917; background: rgba(255,255,255,.7); border: 1px solid rgba(28,25,23,.12);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  transition: background .2s, border-color .2s, color .2s, transform .2s;
+}
+.cy-theme-toggle:hover { background: #efeeed; transform: scale(1.06); }
+.cy-theme-toggle:focus-visible { outline: 2px solid #004d77; outline-offset: 2px; }
+.cy-theme-toggle .cy-ic { display: grid; transition: transform .5s cubic-bezier(.6,.05,.2,1); }
+.cy-theme-toggle.cy-spin .cy-ic { transform: rotate(180deg) scale(.85); }
+html.cy-dark .cy-theme-toggle { color: #f5c518; background: rgba(12,20,28,.75); border-color: rgba(255,255,255,.16); }
+html.cy-dark .cy-theme-toggle:hover { background: rgba(0,77,119,.55); }
+
+.cy-flash {
+  position: fixed; inset: 0; z-index: 2147483647; pointer-events: none;
+  background: radial-gradient(circle at var(--x) var(--y), #fff 0%, #fff 55%, #f3f9fd 100%);
+  box-shadow: inset 0 0 120px rgba(245,197,24,.18);
+}
+@media (prefers-reduced-motion: reduce) { .cy-theme-toggle, .cy-theme-toggle .cy-ic { transition: none; } }

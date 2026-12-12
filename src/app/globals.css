@@ -1,0 +1,20 @@
+/* Tailwind without preflight: the Framer stylesheet ships its own reset and the
+   markup depends on browser defaults elsewhere, so preflight would shift pixels. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Framer page styles (fonts, components, breakpoint visibility) */
+@import "../styles/framer/fonts.css";
+@import "../styles/framer/components.css";
+@import "../styles/framer/runtime.css";
+@import "../styles/framer/mobile-menu.css";
+@import "../styles/framer/breakpoints.css";
+@import "../styles/framer/trusted-logos.css";
+@import "../styles/framer/misc.css";
+
+/* Cystence additions */
+@import "../styles/hero.css";
+@import "../styles/darkmode.css";
+@import "../styles/site.css";
+@import "../styles/finards-product.css";

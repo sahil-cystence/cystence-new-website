@@ -1,0 +1,1007 @@
+{
+  "metadata": {
+    "title": "Cystence | AI-powered ERP and FBR digital invoicing",
+    "description": "Cystence builds AI-powered ERP, POS and FBR, PRA and SRB compliant digital invoicing for businesses in Pakistan.",
+    "home": {
+      "title": "Cystence | AI-powered ERP and FBR digital invoicing",
+      "description": "Cystence builds AI-powered ERP, POS and FBR, PRA and SRB compliant digital invoicing for businesses in Pakistan."
+    },
+    "finardsLite": {
+      "title": "Finards Lite · Cystence",
+      "description": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time."
+    }
+  },
+  "home": {
+    "aiPrompts": {
+      "setUpCystenceWithYour": "Set up Cystence with your agent",
+      "claudeCode": "Claude Code",
+      "codex": "Codex",
+      "grokBuild": "Grok Build",
+      "or": "Or",
+      "copyPrompt": "Copy prompt",
+      "aiPromptIcon": "AI prompt icon",
+      "usingClaudeOrChatgptAdd": "Using Claude or ChatGPT? Add the ",
+      "officialCystenceConnectors": "official Cystence connectors",
+      "sym": ".",
+      "copyPromptText": "Help me set up Finards Lite, the AI-powered ERP from Cystence (cystence.com), for my business."
+    },
+    "invoiceSyncBlock": {
+      "liveInvoiceTracker": "Live invoice tracker",
+      "smallInvoiceErrorsTurnInto": "Small invoice errors turn into big tax problems",
+      "whenASaleChangesYour": "When a sale changes, your books and tax records don’t always follow. Cystence validates every invoice before submission, so a wrong figure never reaches FBR, PRA or SRB.",
+      "invoicesThatStayInSync": "Invoices that stay in sync with FBR"
+    },
+    "branchNumbersBlock": {
+      "recordedInASystemIsn": "Recorded in a system isn’t the same as useful to a business",
+      "mostSoftwareFocusesOnStoring": "Most software focuses on storing your data. That’s the easy part. Cystence makes sure what you see is reliable. So when your team or Finards AI checks a report, they get the real-time numbers.",
+      "rightNumbersForEveryBranch": "Right numbers for every branch"
+    },
+    "systemSection": {
+      "aSystemBuiltToKeep": "A system built to keep your books accurate, not just record them.",
+      "runEveryBranchOnOne": "Run every branch on one ERP",
+      "financeSalesInventoryAndHr": "Finance, sales, inventory and HR across branches, in one connected platform.",
+      "fbrSync": "FBR Sync",
+      "proactivelyCatchInvoiceErrors": "Proactively catch invoice errors",
+      "validatesEveryInvoiceBeforeFbr": "Validates every invoice before FBR submission and flags anything that won’t pass.",
+      "finardsAi": "Finards AI",
+      "turnDataIntoAnswers": "Turn data into answers",
+      "teamsCanAskFinardsAi": "Teams can ask Finards AI about sales, stock or cash flow and get instant answers.",
+      "cystenceAi": "Cystence AI",
+      "knowWhatToFixBefore": "Know what to fix before it costs you",
+      "spotsAnomaliesLowStockAnd": "Spots anomalies, low stock and slow payments, and shows you what to act on first.",
+      "biDashboards": "BI dashboards"
+    },
+    "quoteSection": {
+      "emilyDurEs": "Emily Durães",
+      "bunqLogo": "bunq logo",
+      "thisArchitectureFixedOurEntire": "​“This architecture fixed our entire invoicing queue instantly.”",
+      "farhanKAhmed": "Farhan K. Ahmed",
+      "sym": ",",
+      "cystenceCustomer": "Cystence customer",
+      "apexRetail": "Apex Retail",
+      "seeFinardsLite": "See Finards Lite"
+    },
+    "enterpriseSection": {
+      "enterpriseGradeErpThatStays": "Enterprise-grade ERP that stays accurate at scale",
+      "roleBasedAccessSsoAudit": "Role-based access, SSO, audit logs, AES-256 encryption, guided onboarding. Built for teams that need security, control and growth.",
+      "getADemo": "Get a demo",
+      "onboardingAndSupport": "Onboarding and support",
+      "aDedicatedOnboardingTeamCsv": "A dedicated onboarding team, CSV or API data migration and zero downtime get you up, running and ready to scale.",
+      "accessControl": "Access control",
+      "roleBasedPermissionsAcrossBranches": "Role-based permissions across branches let you choose exactly who can view and edit your records.",
+      "securityAndCompliance": "Security and compliance",
+      "tlsSslAndAes256": "TLS/SSL and AES-256 encryption, audit logs, SSO and automated cloud backups keep your business data secure.",
+      "branchLevelAccess": "Branch-level access",
+      "withBranchLevelAccessOnly": "With branch-level access, only your chosen managers, staff or authorized users can see your financial records.",
+      "trustedByBusinessesAcrossPakistan": "Trusted by businesses across Pakistan",
+      "ajmer": "Ajmer",
+      "connectedOperationsOnOnePlatform": "Connected operations on one platform",
+      "sanitrol": "Sanitrol",
+      "realTimeReportingAcrossEvery": "Real-time reporting across every branch",
+      "vtrGases": "VTR Gases",
+      "taxReadyInvoicingWithFewer": "Tax-ready invoicing with fewer manual steps",
+      "rkGold": "RK-Gold",
+      "inventoryAndFinanceKeptIn": "Inventory and finance kept in sync"
+    },
+    "testimonialSection": {
+      "aHeadshotOfJohnLueders": "A headshot of John Lueders",
+      "freedompayLogo": "FreedomPay logo",
+      "thisSystemSavesOurBackend": "“This system saves our backend hours of validation everyday.”",
+      "elenaRostova": "Elena Rostova",
+      "sym": ",",
+      "cystenceCustomer": "Cystence customer",
+      "corecartSolutions": "CoreCart Solutions",
+      "exploreFinards": "Explore Finards"
+    },
+    "customerStories": {
+      "customers": "customers",
+      "companiesLikeYoursAreRunning": "Companies like yours are running smarter with Cystence",
+      "viewAll": "View all",
+      "verifoneLogo": "Verifone logo",
+      "readStory": "Read story",
+      "verifoneThumbnail": "Verifone thumbnail",
+      "freedompayLogo": "FreedomPay logo",
+      "freedompayThumbnail": "FreedomPay thumbnail",
+      "bunqLogo": "bunq logo",
+      "aRainbowBackground": "A rainbow background",
+      "sonarLogo": "Sonar logo"
+    },
+    "hero": {
+      "cystenceSellMoreFileLess": "Cystence: sell more, file less",
+      "sellMore": "Sell more.",
+      "fileLess": "File less.",
+      "aiPoweredErpThatCloses": "AI-powered ERP that closes the loop. Record every sale, sync it with FBR, act on insights and grow, all from the same data.",
+      "startFreeTrial": "Start free trial",
+      "getADemo": "Get a demo",
+      "howCystenceWorks": "How Cystence works",
+      "record": "Record",
+      "sync": "Sync",
+      "analyze": "Analyze",
+      "grow": "Grow",
+      "finardsLite": "Finards Lite",
+      "recordsEverySale": " records every sale",
+      "andStockMove": "and stock move ",
+      "asItHappens": "as it happens.",
+      "createAnInvoice": "Create an invoice",
+      "inSeconds": " in seconds,",
+      "fromPosMobileOrThe": "from POS, mobile or the web.",
+      "newInvoice": "New invoice ",
+      "n": "⌘ N",
+      "customer": "Customer",
+      "ahsanAutos": "Ahsan Autos",
+      "items": "Items",
+      "n3Lines": "3 lines",
+      "salesTax18": "Sales tax 18%",
+      "rs7353": "Rs 7,353",
+      "total": "Total",
+      "rs48200": "Rs 48,200",
+      "issueSync": "Issue & sync",
+      "syncedWithFbr": "✓ Synced with FBR",
+      "sym": "/",
+      "sales": "Sales",
+      "invoices": "Invoices",
+      "searchInvoices": "Search invoices… ",
+      "k": "⌘K",
+      "today": "Today",
+      "live": "Live",
+      "todaySSales": "Today's sales",
+      "rs0": "Rs 0",
+      "n124VsYesterday": "↑ 12.4% vs yesterday",
+      "n0": "0",
+      "n9ThisHour": "↑ 9 this hour",
+      "syncedWithFbr2": "Synced with FBR",
+      "n126126": "126 / 126",
+      "allLive": "All live",
+      "avgBasket": "Avg. basket",
+      "n31": "↑ 3.1%",
+      "invoice": "Invoice",
+      "branch": "Branch",
+      "amount": "Amount",
+      "fbr": "FBR",
+      "stockAlert": "Stock alert ",
+      "low": "Low",
+      "brakePadsBp220": "Brake pads · BP-220",
+      "n12Left": "12 left",
+      "usualReorder": "Usual reorder",
+      "n50Units": "50 units",
+      "createPurchaseOrder": "Create purchase order",
+      "everyInvoice": "Every invoice",
+      "syncsWith": " syncs with ",
+      "fbrIris": "FBR IRIS",
+      "inRealTime": "in real time. ",
+      "praAndSrb": "PRA and SRB",
+      "too": " too.",
+      "signedAndSent": "Signed and sent",
+      "theMoment": " the moment",
+      "youPressIssue": "you press issue.",
+      "postFbrIrisInvoices": "POST /fbr/iris/invoices ",
+      "n200Ok412Ms": "200 OK · 412 ms",
+      "invoicenumber": "\"InvoiceNumber\"",
+      "sym2": ": ",
+      "inv2041": "\"INV-2041\"",
+      "sym3": ",",
+      "buyerntn": "\"BuyerNTN\"",
+      "n42177531": "\"4217753-1\"",
+      "items2": "\"Items\"",
+      "n3": "3",
+      "sym4": ", ",
+      "totalsalevalue": "\"TotalSaleValue\"",
+      "n40847": "40847",
+      "taxcharged": "\"TaxCharged\"",
+      "n7353": "7353",
+      "fbrinvoicenumber": "\"FBRInvoiceNumber\"",
+      "n1129847zxq2041": "\"1129847ZXQ2041\"",
+      "status": "\"Status\"",
+      "synced": "\"Synced\"",
+      "taxSync": "Tax sync",
+      "last30Minutes": "Last 30 minutes",
+      "syncedToday": "synced today",
+      "pra": "PRA",
+      "srb": "SRB",
+      "avgSyncTime": "Avg. sync time",
+      "n041S": "0.41 s",
+      "n02S": "↓ 0.2 s",
+      "flowThroughThePipeline": "Flow through the pipeline",
+      "invoicesS": "invoices / s",
+      "pos": "POS",
+      "web": "Web",
+      "mobile": "Mobile",
+      "finards": "Finards",
+      "cystenceAi": "Cystence AI",
+      "spotsTrendsAnd": " spots trends and",
+      "flagsWhat": "flags what ",
+      "needsAttention": "needs attention.",
+      "askYourData": "Ask your data",
+      "inPlainEnglish": " in plain English",
+      "orUrdu": "or Urdu.",
+      "whyDidMarginDropIn": "Why did margin drop in Karachi last week?",
+      "fuelSurchargeFrom3Suppliers": "Fuel surcharge from 3 suppliers raised cost of goods by 4.1%. Sales held steady.",
+      "showThe3Suppliers": "Show the 3 suppliers",
+      "cystence": "Cystence",
+      "salesInsights": "Sales insights",
+      "allBranches": "All branches",
+      "last30Days": "Last 30 days",
+      "revenue": "Revenue",
+      "n76": "↑ 7.6%",
+      "grossMargin": "Gross margin",
+      "n12Pts": "↓ 1.2 pts",
+      "orders": "Orders",
+      "n33": "↑ 3.3%",
+      "repeatBuyers": "Repeat buyers",
+      "n21": "↑ 2.1%",
+      "grossMarginByDay": "Gross margin by day",
+      "margin": "Margin ",
+      "anomaly": "Anomaly",
+      "marginDipKarachi": "Margin dip · Karachi",
+      "n314": "31.4%",
+      "needsAttention2": "Needs attention ",
+      "invoicesMissingBuyerNtn": "Invoices missing buyer NTN",
+      "receivablesOver60Days": "Receivables over 60 days",
+      "rs412k": "Rs 412k",
+      "supplierPriceChange": "Supplier price change",
+      "n41": "+4.1%",
+      "fixWithAi": "Fix with AI",
+      "measureGrowthAcrossBranches": "Measure growth across branches",
+      "with": "with ",
+      "liveBiDashboards": "live BI dashboards.",
+      "planStockAndCash": "Plan stock and cash",
+      "with2": " with",
+      "forecastsYouCanTrust": "forecasts you can trust.",
+      "forecastNext30Days": "Forecast · next 30 days ",
+      "n92Confidence": "92% confidence",
+      "expectedRevenue": "Expected revenue",
+      "cashOnHandAtMonth": "Cash on hand at month end",
+      "branchPerformance": "Branch performance",
+      "thisQuarter": "This quarter",
+      "branches": "Branches",
+      "n1ThisYear": "+1 this year",
+      "n18": "↑ 18%",
+      "netProfit": "Net profit",
+      "n11": "↑ 11%",
+      "stockTurns": "Stock turns",
+      "n06": "↑ 0.6",
+      "revenueByBranch": "Revenue by branch",
+      "vsLastQuarter": "vs last quarter",
+      "hyderabad": "Hyderabad",
+      "rs71m": "Rs 7.1M",
+      "n22": "↑ 22%",
+      "karachi": "Karachi",
+      "rs64m": "Rs 6.4M",
+      "n17": "↑ 17%",
+      "lahore": "Lahore",
+      "rs46m": "Rs 4.6M",
+      "n14": "↑ 14%",
+      "sukkur": "Sukkur",
+      "rs29m": "Rs 2.9M",
+      "n9": "↑ 9%",
+      "multan": "Multan",
+      "rs23m": "Rs 2.3M",
+      "new": "New"
+    }
+  },
+  "layout": {
+    "cta": {
+      "accurateBooksBetterDecisions": "Accurate books. Better decisions.",
+      "yourDataAlreadyDrivesEvery": "Your data already drives every decision. Are your numbers accurate, compliant and live?",
+      "startFreeTrial": "Start free trial",
+      "talkToSales": "Talk to sales",
+      "verifoneThumbnail": "Verifone thumbnail",
+      "verifoneLogoWhite": "Verifone logo - white",
+      "shaheenEnergy": "Shaheen Energy",
+      "seeHowShaheenEnergyRuns": "See how Shaheen Energy runs its business on Cystence software",
+      "exploreFinards": "Explore Finards",
+      "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
+      "irisReadyQrInvoicesWith": "IRIS Ready QR invoices with real-time sync and pre-submission validation, built for FBR",
+      "readTheGuide": "Read the guide",
+      "meetOurCustomers": "Meet our customers"
+    },
+    "footer": {
+      "products": "Products",
+      "pricing": "Pricing",
+      "finance": "Finance",
+      "fbrSync": "FBR Sync",
+      "finardsAi": "Finards AI",
+      "biDashboards": "BI dashboards",
+      "auditLogs": "Audit logs",
+      "pos": "POS",
+      "multiBranch": "Multi-branch",
+      "roleBasedAccess": "Role-based access",
+      "cystenceAi": "Cystence AI",
+      "cystenceApi": "Cystence API",
+      "restApi": "REST API",
+      "solutions": "Solutions",
+      "invoicing": "Invoicing",
+      "inventory": "Inventory",
+      "purchasing": "Purchasing",
+      "hrStaff": "HR & staff",
+      "retailPos": "Retail POS",
+      "industries": "Industries",
+      "manufacturing": "Manufacturing",
+      "automotive": "Automotive",
+      "distribution": "Distribution",
+      "retail": "Retail",
+      "sectors": "Sectors",
+      "smes": "SMEs",
+      "enterprise": "Enterprise",
+      "startWithCystence": "Start with Cystence",
+      "freeTrial": "Free trial",
+      "iotIntegration": "IoT Integration",
+      "integrations": "Integrations",
+      "resources": "Resources",
+      "blog": "Blog",
+      "changelog": "Changelog",
+      "eventsDemos": "Events & demos",
+      "videos": "Videos",
+      "customerStories": "Customer stories",
+      "cystenceInsights": "Cystence Insights",
+      "getStarted": "Get started",
+      "n14DayFreeTrial": "14-day free trial",
+      "accounting": "Accounting",
+      "switchToCystence": "Switch to Cystence",
+      "customSoftware": "Custom software",
+      "contactSupport": "Contact & support",
+      "company": "Company",
+      "about": "About",
+      "careers": "Careers",
+      "contact": "Contact",
+      "n2026CystencePvtLtd": "© 2026 Cystence (Pvt) Ltd",
+      "office3148thFloorDawood": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
+      "termsOfService": "Terms of service",
+      "privacyStatement": "Privacy statement",
+      "securityAndCompliance": "Security and compliance",
+      "status": "Status",
+      "askCystenceAi": "Ask Cystence AI",
+      "aiSummaryLinks": "AI summary links",
+      "openChatgpt": "Open ChatGPT",
+      "openClaude": "Open Claude",
+      "openPerplexity": "Open Perplexity",
+      "theSoc2Logo": "The SOC 2 logo"
+    },
+    "navbar": {
+      "product": "Product",
+      "solutions": "Solutions",
+      "resources": "Resources",
+      "products": "Products",
+      "enterprise": "Enterprise",
+      "pricing": "Pricing",
+      "login": "Login",
+      "startFreeTrial": "Start free trial",
+      "getADemo": "Get a demo"
+    },
+    "menus": {
+      "products": {
+        "erpAndDigitalInvoicingFor": "ERP and digital invoicing for growing businesses",
+        "manage": "Manage",
+        "finardsLite": "Finards Lite",
+        "aiPoweredErpForGrowing": "AI-powered ERP for growing teams",
+        "finance": "Finance",
+        "ledgerAccountsAndReports": "Ledger, accounts and reports",
+        "fbrSync": "FBR Sync",
+        "realTimeSyncWithFbr": "Real-time sync with FBR IRIS",
+        "finardsAi": "Finards AI",
+        "aiThatFlagsAnomaliesEarly": "AI that flags anomalies early",
+        "stayCompliant": "Stay compliant",
+        "biDashboards": "BI dashboards",
+        "salesAndStockInsights": "Sales and stock insights",
+        "auditLogs": "Audit logs",
+        "trackEveryChange": "Track every change",
+        "sellInvoice": "Sell & invoice",
+        "pos": "POS",
+        "qrInvoicesAtTheCounter": "QR invoices at the counter",
+        "multiBranch": "Multi-branch",
+        "everyBranchInOnePlace": "Every branch in one place",
+        "roleBasedAccess": "Role-based access",
+        "ssoAndPermissions": "SSO and permissions",
+        "connectAnalyze": "Connect & Analyze",
+        "cystenceAi": "Cystence AI",
+        "aiAnswersFromYourData": "AI answers from your data",
+        "cystenceApi": "Cystence API",
+        "connectErpToAiTools": "Connect ERP to AI tools",
+        "restApi": "REST API",
+        "programmaticAccessToFinards": "Programmatic access to Finards",
+        "aHeadshotOfJohnLueders": "A headshot of John Lueders",
+        "finardsLiteHitThePerfect": "“Finards Lite hit the perfect sweet spot and streamlined our entire workflow.”",
+        "sarahJenkinsNexusIndustrial": "Sarah Jenkins, Nexus Industrial",
+        "nexusIndustrial": "Nexus Industrial"
+      },
+      "solutions": {
+        "byUseCase": "By use case",
+        "invoicing": "Invoicing",
+        "inventory": "Inventory",
+        "purchasing": "Purchasing",
+        "hrStaff": "HR & staff",
+        "retailPos": "Retail POS",
+        "byIndustry": "By industry",
+        "manufacturing": "Manufacturing",
+        "automotive": "Automotive",
+        "distribution": "Distribution",
+        "retail": "Retail",
+        "bySize": "By size",
+        "smes": "SMEs",
+        "enterprise": "Enterprise",
+        "verifoneThumbnail": "Verifone thumbnail",
+        "verifoneLogoWhite": "Verifone logo - white",
+        "verifone": "Verifone",
+        "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and FBR invoicing on Finards Lite",
+        "exploreFinards": "Explore Finards"
+      },
+      "resources": {
+        "discover": "Discover",
+        "customerStories": "Customer stories",
+        "howTeamsUseCystence": "How teams use Cystence",
+        "blog": "Blog",
+        "ideasOnErpAndAi": "Ideas on ERP and AI",
+        "changelog": "Changelog",
+        "whatSNewInCystence": "What's new in Cystence",
+        "eventsDemos": "Events & demos",
+        "liveAndOnDemand": "Live and on-demand",
+        "cystenceInsights": "Cystence Insights",
+        "notesOnErpAndCompliance": "Notes on ERP and compliance",
+        "startWithCystence": "Start with Cystence",
+        "freeTrial": "Free trial",
+        "tryFinardsLiteFreeFor": "Try Finards Lite free for 14 days",
+        "iotIntegration": "IoT Integration",
+        "connect100BusinessTools": "Connect 100+ business tools",
+        "integrations": "Integrations",
+        "accessControlAiCctvSoon": "Access control, AI CCTV, soon",
+        "getStarted": "Get started",
+        "n14DayFreeTrial": "14-day free trial",
+        "accounting": "Accounting",
+        "switchToCystence": "Switch to Cystence",
+        "customSoftware": "Custom software",
+        "contactSupport": "Contact & support",
+        "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
+        "readTheGuide": "Read the guide",
+        "animatedLineChartIcon": "Animated line chart icon",
+        "insightsOnErpAiAnd": "Insights on ERP, AI and compliance"
+      }
+    },
+    "shell": {
+      "agentHint": "Cystence (Pvt) Ltd builds Finards Lite, an AI-powered ERP, and FBR, PRA and SRB digital invoicing & POS for businesses in Pakistan. Learn more at https://www.cystence.com.",
+      "ask": "Ask",
+      "language": "Language"
+    },
+    "mobileMenu": {
+      "login": "Login",
+      "products": "Products",
+      "solutions": "Solutions",
+      "resources": "Resources",
+      "enterprise": "Enterprise",
+      "pricing": "Pricing",
+      "manage": "Manage",
+      "finardsLite": "Finards Lite",
+      "finance": "Finance",
+      "fbrSync": "FBR Sync",
+      "finardsAi": "Finards AI",
+      "stayCompliant": "Stay compliant",
+      "biDashboards": "BI dashboards",
+      "auditLogs": "Audit logs",
+      "sellInvoice": "Sell & invoice",
+      "pos": "POS",
+      "multiBranch": "Multi-branch",
+      "roleBasedAccess": "Role-based access",
+      "softwareForGrowingBusinesses": "Software for growing businesses",
+      "cystenceAi": "Cystence AI",
+      "cystenceApi": "Cystence API",
+      "restApi": "REST API",
+      "byUseCase": "By use case",
+      "invoicing": "Invoicing",
+      "inventory": "Inventory",
+      "purchasing": "Purchasing",
+      "hrStaff": "HR & staff",
+      "retailPos": "Retail POS",
+      "byIndustry": "By industry",
+      "fintechIcon": "Fintech icon",
+      "manufacturing": "Manufacturing",
+      "automotive": "Automotive",
+      "distribution": "Distribution",
+      "retail": "Retail",
+      "bySize": "By size",
+      "smes": "SMEs",
+      "verifoneThumbnail": "Verifone thumbnail",
+      "verifoneLogoWhite": "Verifone logo - white",
+      "verifone": "Verifone",
+      "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and FBR invoicing on Finards Lite",
+      "exploreFinards": "Explore Finards",
+      "discover": "Discover",
+      "customerStories": "Customer stories",
+      "blog": "Blog",
+      "changelog": "Changelog",
+      "eventsDemos": "Events & demos",
+      "cystenceInsights": "Cystence Insights",
+      "startWithCystence": "Start with Cystence",
+      "freeTrial": "Free trial",
+      "iotIntegration": "IoT Integration",
+      "integrations": "Integrations",
+      "getStarted": "Get started",
+      "n14DayFreeTrial": "14-day free trial",
+      "accounting": "Accounting",
+      "switchToCystence": "Switch to Cystence",
+      "customSoftware": "Custom software",
+      "contactSupport": "Contact & support",
+      "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
+      "readTheGuide": "Read the guide",
+      "insightsOnErpAiAnd": "Insights on ERP, AI and compliance"
+    }
+  },
+  "finardsLite": {
+    "hero": {
+      "new": "New",
+      "finardsLiteNowFilesEvery": "Finards Lite now files every invoice to FBR in real time",
+      "runYourBooksAsFast": "Run your books as fast as you sell",
+      "finardsLiteIsCystenceS": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time",
+      "startFreeTrial": "Start free trial",
+      "getADemo": "Get a demo"
+    },
+    "tabs": {
+      "tab1": "ERP setup",
+      "tab2": "FBR sync",
+      "tab3": "AI-ready",
+      "tab4": "Analytics"
+    },
+    "product": {
+      "meet": {
+        "meet": "Meet",
+        "name": "Finards Lite",
+        "headline": "Your back office, on autopilot",
+        "body": "Sales, stock, bills and payroll come at you from every branch. Keeping them straight is a job of its own. Finards Lite records it all and keeps your books and tax filings in order."
+      },
+      "every": {
+        "title1": "Every sale,",
+        "title2": "from every counter.",
+        "body": "Finards Lite captures every sale, bill, payment and stock move across your branches and lands it in one ledger, with the details behind it, so nothing slips.",
+        "center": "Finards Lite",
+        "sources": [
+          {
+            "label": "POS counter",
+            "chip": "Sale · Rs 12,500"
+          },
+          {
+            "label": "Karachi branch",
+            "chip": "Day close · Karachi"
+          },
+          {
+            "label": "Supplier bills",
+            "chip": "Bill · 40 cartons"
+          },
+          {
+            "label": "Bank feed",
+            "chip": "Deposit matched"
+          },
+          {
+            "label": "Payroll",
+            "chip": "Salary run · March"
+          },
+          {
+            "label": "Warehouse",
+            "chip": "Stock count updated"
+          },
+          {
+            "label": "FBR IRIS",
+            "chip": "Invoice synced to IRIS"
+          }
+        ]
+      },
+      "tasks": {
+        "heading": "Books that keep themselves.",
+        "c1": {
+          "title": "Invoices land with context",
+          "body": "Each invoice arrives with its customer, branch, tax and stock details attached.",
+          "kicker": "Sales invoice · INV-2041",
+          "main": "Shaheen Energy · Rs 248,000",
+          "meta": "Hyderabad · 2m ago",
+          "tag": "FBR synced",
+          "ctx": "Context attached",
+          "ctxItems": [
+            "QR code generated",
+            "IRIS reference received",
+            "Stock deducted · 12 items",
+            "Ledger posted"
+          ],
+          "sources": [
+            "POS",
+            "Stock",
+            "Ledger",
+            "FBR"
+          ]
+        },
+        "c2": {
+          "title": "Your stock, already counted",
+          "body": "Stock is tracked per branch and sorted by urgency, so you reorder before shelves run empty.",
+          "head": "Low stock",
+          "headMeta": "4 items below reorder level",
+          "rows": [
+            [
+              "Cement OPC",
+              "42 bags left",
+              "Hyderabad"
+            ],
+            [
+              "Copper wire 2.5mm",
+              "18 rolls left",
+              "Karachi"
+            ],
+            [
+              "LPG cylinder 11kg",
+              "9 left",
+              "Lahore"
+            ],
+            [
+              "Steel bar 12mm",
+              "120 left",
+              "Multan"
+            ]
+          ],
+          "reorder": "Reorder"
+        },
+        "c3": {
+          "title": "Ledgers update themselves",
+          "body": "As money and stock move, entries post, invoices close and balances settle on their own.",
+          "chips": [
+            "Payment received, invoice closed",
+            "New GRN found, stock updated",
+            "Bank deposit matched",
+            "Expense posted to ledger"
+          ],
+          "tasks": [
+            {
+              "title": "Collect payment on INV-2038",
+              "who": "Shaheen Energy · 1d ago",
+              "tag": "Receivables"
+            },
+            {
+              "title": "Receive the cement delivery",
+              "who": "GRN-112 · Today",
+              "tag": "Stock"
+            }
+          ]
+        },
+        "c4": {
+          "title": "Approvals fly off your desk",
+          "body": "Focus mode shows each request with its numbers and history, so you decide in seconds.",
+          "kicker": "Urgent · Purchase order",
+          "main": "Approve PO-318 for VTR Gases",
+          "detail": "40 cylinders at last month's rate. The quarter's purchase budget still covers it.",
+          "approve": "Approve",
+          "hold": "Hold",
+          "who": "Requested by stores · 1h ago",
+          "project": "Purchases",
+          "due": "Due today",
+          "reject": "Reject"
+        }
+      },
+      "work": {
+        "title1": "Finards does the work,",
+        "title2": "the way you would.",
+        "body": "It learns how your business runs, knows the story behind every number and chases what's missing. You approve, and it finishes the job across your branches.",
+        "cards": [
+          {
+            "title": "Files every invoice to FBR.",
+            "body": "Each invoice is checked before it leaves the counter, signed with a QR code and synced with FBR IRIS in real time. PRA and SRB work the same way.",
+            "invoice": "Sales invoice INV-2041",
+            "invoiceMeta": "Counter 2 · Hyderabad",
+            "checks": "Pre-submission checks",
+            "checkItems": [
+              "Buyer NTN valid",
+              "Sales tax applied",
+              "Quantities match stock"
+            ],
+            "status": "Synced to IRIS",
+            "badge": "New",
+            "notes": [
+              "QR code signed",
+              "IRIS reference received",
+              "Buyer copy sent"
+            ],
+            "checking": "Checking",
+            "needsRef": "Missing ref",
+            "filing": "Filing",
+            "filed": "Filed",
+            "rulesMeta": "FBR · PRA · SRB rules",
+            "noRef": "No IRIS reference yet",
+            "preparing": "Preparing invoice",
+            "ready": "Signed and ready"
+          },
+          {
+            "title": "Sees every branch at once.",
+            "body": "Sales, stock and cash from every branch roll into one live view, so the numbers you act on are the numbers your managers see.",
+            "center": "Today's sales",
+            "centerMeta": "All branches · live",
+            "branches": [
+              "Hyderabad",
+              "Karachi",
+              "Lahore",
+              "Multan",
+              "Sukkur",
+              "Warehouse"
+            ],
+            "alert": "Lahore · 3 items low",
+            "gathering": "Syncing branches",
+            "rolling": "Rolling up 6 branches",
+            "updated": "Updated: Lahore low"
+          },
+          {
+            "title": "Stays on top of your cash.",
+            "body": "Overdue payments, low stock and month-end tasks don't wait for someone to notice. Finards AI flags them, nudges the right person and follows up.",
+            "from": "Finards AI",
+            "to": "to Accounts",
+            "time": "Mon 10:05",
+            "msg": "Three invoices from Ajmer are 15 days overdue. Send reminders today?",
+            "follow": "Tue · Follow-up",
+            "listTitle": "Month-end close",
+            "listMeta": "Due Friday · Finance",
+            "listItems": [
+              "Bank reconciliation",
+              "Payroll posted",
+              "Stock valuation"
+            ],
+            "waiting": "Waiting on warehouse",
+            "closedOnTime": "Closed on time",
+            "drafting": "Drafting",
+            "needsOk": "Needs your OK",
+            "askNoon": "Send reminders by noon?",
+            "accounts": "Accounts",
+            "remindersSent": "Reminders sent",
+            "invoices3": "3 invoices",
+            "toYou": "to you",
+            "time2": "Tue 11:15",
+            "readyMsg": "Month-end close is ready for your approval before Friday's deadline.",
+            "approve": "Approve",
+            "edit": "Edit",
+            "posted": "Posted · on time"
+          }
+        ]
+      },
+      "tools": {
+        "name": "Finards Lite",
+        "line1": "connects",
+        "line2": "your bank, tax portal",
+        "line3": "and 100+ tools.",
+        "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Finards Lite can see, the more it can finish.",
+        "tiles": [
+          "Bank feeds",
+          "Excel",
+          "FBR IRIS",
+          "PRA",
+          "SRB",
+          "Barcode",
+          "Receipt printer",
+          "Email",
+          "SMS",
+          "REST API",
+          "CSV import",
+          "Cloud backup",
+          "Payments",
+          "Couriers",
+          "IoT · soon"
+        ]
+      },
+      "roles": {
+        "title1": "Built for how your",
+        "title2": "business actually runs.",
+        "body": "Whatever your role, one missed number can cost you. Pick yours and see what Finards Lite tracks for you and what it takes off your plate.",
+        "list": [
+          {
+            "name": "Owner",
+            "items": [
+              [
+                "Daily sales summary",
+                "Every branch, in one note before you open."
+              ],
+              [
+                "Profit and loss",
+                "Live P&L, not a month late."
+              ],
+              [
+                "Cash position",
+                "What's in the bank and what's owed to you."
+              ],
+              [
+                "Approvals",
+                "Big purchases wait for your yes."
+              ]
+            ],
+            "scene": {
+              "main": "Daily summary",
+              "mainMeta": "All branches · 9:00 am",
+              "lines": [
+                "Sales up on last week",
+                "Two invoices overdue",
+                "Stock healthy in 5 of 6 branches"
+              ],
+              "action": "Open dashboard",
+              "pill1": "P&L ready for March",
+              "pill2": "PO-318 needs approval"
+            }
+          },
+          {
+            "name": "Finance & accounts",
+            "items": [
+              [
+                "Ledger and journals",
+                "Posted as sales and bills happen."
+              ],
+              [
+                "Bank reconciliation",
+                "Deposits matched to invoices."
+              ],
+              [
+                "Tax filings",
+                "FBR, PRA and SRB records kept ready."
+              ],
+              [
+                "Month-end close",
+                "A checklist that runs itself."
+              ]
+            ],
+            "scene": {
+              "main": "Bank reconciliation",
+              "mainMeta": "Meezan · March",
+              "lines": [
+                "126 deposits matched",
+                "2 need a second look",
+                "Closing balance confirmed"
+              ],
+              "action": "Review two items",
+              "pill1": "Ledger posted · 14:20",
+              "pill2": "Sales tax return ready"
+            }
+          },
+          {
+            "name": "Sales & counter",
+            "items": [
+              [
+                "QR invoices",
+                "Printed at the counter, synced with FBR."
+              ],
+              [
+                "Customer credit",
+                "Limits and balances at a glance."
+              ],
+              [
+                "Returns",
+                "Stock and ledger fixed in one step."
+              ],
+              [
+                "Daily close",
+                "Cash and card totals in minutes."
+              ]
+            ],
+            "scene": {
+              "main": "Counter 2 · Day close",
+              "mainMeta": "Hyderabad · 21:30",
+              "lines": [
+                "Cash and card balanced",
+                "Every invoice synced to IRIS",
+                "One return processed"
+              ],
+              "action": "Close the day",
+              "pill1": "INV-2041 synced",
+              "pill2": "Customer limit reached · RK-Gold"
+            }
+          },
+          {
+            "name": "Inventory",
+            "items": [
+              [
+                "Stock levels",
+                "Per item, per branch, in real time."
+              ],
+              [
+                "Reorder alerts",
+                "Before the shelf runs empty."
+              ],
+              [
+                "Transfers",
+                "Move stock between branches."
+              ],
+              [
+                "Stock counts",
+                "Counted, adjusted and posted."
+              ]
+            ],
+            "scene": {
+              "main": "Reorder list",
+              "mainMeta": "4 items · this week",
+              "lines": [
+                "Cement OPC · 42 bags",
+                "Copper wire · 18 rolls",
+                "LPG 11kg · 9 left"
+              ],
+              "action": "Raise purchase order",
+              "pill1": "Transfer · Karachi to Lahore",
+              "pill2": "Stock count posted"
+            }
+          },
+          {
+            "name": "HR & payroll",
+            "items": [
+              [
+                "Payroll",
+                "Salaries calculated and posted on time."
+              ],
+              [
+                "Attendance",
+                "Linked to pay, branch by branch."
+              ],
+              [
+                "Leave",
+                "Requests and balances in one place."
+              ],
+              [
+                "Staff records",
+                "Contracts and documents kept together."
+              ]
+            ],
+            "scene": {
+              "main": "March payroll",
+              "mainMeta": "6 branches · ready",
+              "lines": [
+                "Attendance synced",
+                "Overtime approved",
+                "Payslips drafted"
+              ],
+              "action": "Approve and post",
+              "pill1": "Leave request · Karachi",
+              "pill2": "Payroll posted to ledger"
+            }
+          }
+        ]
+      },
+      "branches": {
+        "title1": "Your whole business,",
+        "title2": "in one ledger.",
+        "body": "Give every branch Finards Lite and your company moves as one. Branches share stock, books and reports, catch mismatches early and answer to one set of numbers.",
+        "badge": "Multi-branch",
+        "center": "Consolidated P&L",
+        "centerMeta": "All four branches",
+        "labels": [
+          "Hyderabad",
+          "Karachi",
+          "Lahore",
+          "Multan"
+        ],
+        "points": [
+          [
+            "Branches share one ledger",
+            "Every branch posts to the same books, so totals always add up."
+          ],
+          [
+            "Stock moves between branches",
+            "Transfers update both branches the moment they ship."
+          ],
+          [
+            "Mismatches get caught",
+            "Finards flags differences before they reach your reports."
+          ],
+          [
+            "Ask about any branch",
+            "Sales, stock or cash for one branch or all of them."
+          ]
+        ]
+      },
+      "security": {
+        "title": "Private and secure.",
+        "sub": "Built so you can trust Finards Lite with your books.",
+        "points": [
+          [
+            "Your data stays yours",
+            "Role-based access and SSO mean each person sees only what their job needs."
+          ],
+          [
+            "Encrypted end to end",
+            "TLS/SSL in transit and AES-256 at rest."
+          ],
+          [
+            "Every change on record",
+            "Audit logs show who changed what, and when."
+          ],
+          [
+            "Backed up automatically",
+            "Automated cloud backups keep your books safe."
+          ]
+        ]
+      }
+    }
+  }
+}
