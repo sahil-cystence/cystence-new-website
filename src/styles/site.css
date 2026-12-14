@@ -60,3 +60,23 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
 .framer-eXeis .cy-hv { display: none; }
 .framer-eXeis:hover .cy-hv { display: block; }
 .framer-eXeis:hover .framer-97ghmz { display: none; }
+
+/* Navbar wordmark: "CYSTENCE" folds to "CY" on scroll (see Header/CyLogo.tsx) */
+.cy-logo text { transform-box: fill-box; transform-origin: 0 50%; }
+.cy-logo-fold {
+  transition: opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1) calc((5 - var(--k)) * 35ms),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) calc((5 - var(--k)) * 35ms),
+    filter 0.38s ease calc((5 - var(--k)) * 35ms);
+}
+.cy-logo[data-collapsed] .cy-logo-fold {
+  opacity: 0;
+  transform: translateX(-7px) scaleX(0.6);
+  filter: blur(1.5px);
+  transition-delay: calc(var(--k) * 35ms);
+}
+.cy-logo-mark { transform-box: view-box; transform-origin: 10px 11.3px; transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1); }
+.cy-logo[data-collapsed] .cy-logo-mark { transform: rotate(360deg); }
+@media (prefers-reduced-motion: reduce) {
+  .cy-logo-fold, .cy-logo-mark { transition: opacity 0.2s linear !important; }
+  .cy-logo[data-collapsed] .cy-logo-mark { transform: none; }
+}

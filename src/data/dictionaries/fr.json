@@ -9,6 +9,14 @@
     "finardsLite": {
       "title": "Finards Lite · Cystence",
       "description": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time."
+    },
+    "products": {
+      "title": "Products · Cystence",
+      "description": "Finards Lite and the Cystence platform: AI-powered ERP, FBR/PRA/SRB digital invoicing, POS, multi-branch, BI dashboards, Cystence AI and APIs."
+    },
+    "enterprise": {
+      "title": "NOVA Enterprise ERP · Cystence",
+      "description": "NOVA is Cystence’s complete enterprise ERP: finance, controlling, sales, procurement, warehouse, production, quality, maintenance, projects and HR on one ledger."
     }
   },
   "home": {
@@ -1002,6 +1010,715 @@
           ]
         ]
       }
+    }
+  },
+  "productsPage": {
+    "hero": {
+      "eyebrow": "Products",
+      "title1": "Software that runs",
+      "title2": "the whole business.",
+      "sub": "From Finards Lite at the counter to Nova Enterprise across the company, with IoT and hotel management in the works.",
+      "primary": "See our products",
+      "secondary": "Get a demo",
+      "jump": "Jump to"
+    },
+    "flagship": {
+      "badge": "Flagship",
+      "name": "Finards Lite",
+      "tagline": "AI-powered ERP for growing teams",
+      "body": "Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time.",
+      "points": [
+        [
+          "FBR, PRA and SRB invoicing",
+          "Each invoice is checked, signed with a QR code and synced with FBR IRIS in real time."
+        ],
+        [
+          "POS at the counter",
+          "QR invoices printed at the counter, with cash and card totals in minutes."
+        ],
+        [
+          "Every branch, one ledger",
+          "Branches share stock, books and reports and answer to one set of numbers."
+        ],
+        [
+          "Finards AI",
+          "Flags overdue payments, low stock and month-end tasks, and follows up."
+        ]
+      ],
+      "primary": "Explore Finards Lite",
+      "secondary": "Start free trial",
+      "trial": "Try Finards Lite free for 14 days",
+      "mock": {
+        "app": "Finards Lite",
+        "nav": [
+          "Sales",
+          "Stock",
+          "Ledger",
+          "FBR",
+          "Branches"
+        ],
+        "salesTitle": "Today's sales",
+        "salesMeta": "All branches · live",
+        "invoice": "Sales invoice INV-2041",
+        "customer": "Shaheen Energy · Rs 248,000",
+        "checks": [
+          "Buyer NTN valid",
+          "Sales tax applied",
+          "Quantities match stock"
+        ],
+        "status": "Synced to IRIS",
+        "branches": [
+          "Hyderabad",
+          "Karachi",
+          "Lahore",
+          "Multan"
+        ],
+        "alert": "Lahore · 3 items low",
+        "aiFrom": "Finards AI",
+        "aiMsg": "Three invoices from Ajmer are 15 days overdue. Send reminders today?"
+      }
+    },
+    "modules": {
+      "eyebrow": "Inside Finards Lite",
+      "title1": "Pick what you need,",
+      "title2": "it all shares one ledger.",
+      "body": "Every module in Finards Lite and the Cystence platform, grouped the way you work.",
+      "more": "Learn more",
+      "soon": "Soon"
+    },
+    "groups": [
+      {
+        "id": "manage",
+        "name": "Manage",
+        "blurb": "Finance, FBR sync and AI on the same books.",
+        "items": [
+          {
+            "id": "fbr",
+            "name": "FBR Sync",
+            "line": "Real-time sync with FBR IRIS",
+            "body": "Each invoice is checked before it leaves the counter, signed with a QR code and synced with FBR IRIS in real time. PRA and SRB work the same way.",
+            "icon": "receipt",
+            "href": "/finards-lite#fbr-sync",
+            "size": "wide",
+            "tag": ""
+          },
+          {
+            "id": "finance",
+            "name": "Finance",
+            "line": "Ledger, accounts and reports",
+            "body": "Ledger and journals post as sales and bills happen, and deposits are matched to invoices.",
+            "icon": "bank",
+            "href": "/finards-lite#modules",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "ai",
+            "name": "Finards AI",
+            "line": "AI that flags anomalies early",
+            "body": "Overdue payments, low stock and month-end tasks get flagged, sent to the right person and followed up.",
+            "icon": "chip",
+            "href": "/finards-lite#modules",
+            "size": "",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "id": "comply",
+        "name": "Stay compliant",
+        "blurb": "Live numbers, and a record of every change.",
+        "items": [
+          {
+            "id": "bi",
+            "name": "BI dashboards",
+            "line": "Sales and stock insights",
+            "body": "Sales, stock and cash from every branch roll into one live view, so the numbers you act on are the numbers your managers see.",
+            "icon": "chart",
+            "href": "/finards-lite#modules",
+            "size": "wide",
+            "tag": ""
+          },
+          {
+            "id": "audit",
+            "name": "Audit logs",
+            "line": "Track every change",
+            "body": "Audit logs show who changed what, and when.",
+            "icon": "doc",
+            "href": "/finards-lite#security",
+            "size": "wide",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "id": "sell",
+        "name": "Sell & invoice",
+        "blurb": "From the counter to every branch.",
+        "items": [
+          {
+            "id": "branches",
+            "name": "Multi-branch",
+            "line": "Every branch in one place",
+            "body": "Every branch posts to the same books, and stock transfers update both branches the moment they ship.",
+            "icon": "store",
+            "href": "/finards-lite#multi-branch",
+            "size": "wide",
+            "tag": ""
+          },
+          {
+            "id": "pos",
+            "name": "POS",
+            "line": "QR invoices at the counter",
+            "body": "QR invoices printed at the counter and synced with FBR. Daily close in minutes.",
+            "icon": "barcode",
+            "href": "/finards-lite#fbr-sync",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "roles",
+            "name": "Role-based access",
+            "line": "SSO and permissions",
+            "body": "Role-based access and SSO mean each person sees only what their job needs.",
+            "icon": "shield",
+            "href": "/finards-lite#security",
+            "size": "",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "id": "connect",
+        "name": "Connect & Analyze",
+        "blurb": "Put your data to work with AI and APIs.",
+        "items": [
+          {
+            "id": "cai",
+            "name": "Cystence AI",
+            "line": "AI answers from your data",
+            "body": "Ask about sales, stock or cash for one branch or all of them.",
+            "icon": "chat",
+            "href": "/finards-lite#multi-branch",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "capi",
+            "name": "Cystence API",
+            "line": "Connect ERP to AI tools",
+            "body": "Link your ERP data to the AI tools your teams already use.",
+            "icon": "cloud",
+            "href": "/finards-lite#integrations",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "rest",
+            "name": "REST API",
+            "line": "Programmatic access to Finards",
+            "body": "Read and write Finards data from your own systems.",
+            "icon": "code",
+            "href": "/finards-lite#integrations",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "iot",
+            "name": "IoT integration",
+            "line": "Access control, AI CCTV",
+            "body": "Access control and AI CCTV, connected to your business.",
+            "icon": "card",
+            "href": "",
+            "size": "",
+            "tag": "Soon"
+          }
+        ]
+      }
+    ],
+    "viz": {
+      "fbrSteps": [
+        "Checking",
+        "Filing",
+        "Filed"
+      ],
+      "fbrRules": "FBR · PRA · SRB rules",
+      "fbrRef": "IRIS reference received",
+      "biTitle": "Today's sales",
+      "biMeta": "All branches · live",
+      "biBranches": [
+        "Hyderabad",
+        "Karachi",
+        "Lahore",
+        "Multan",
+        "Sukkur"
+      ],
+      "audit": [
+        [
+          "Ledger posted",
+          "14:20"
+        ],
+        [
+          "Stock count posted",
+          "Inventory"
+        ],
+        [
+          "PO-318 approved",
+          "Owner"
+        ]
+      ],
+      "branchCenter": "Consolidated P&L",
+      "branchMeta": "All four branches",
+      "branchLabels": [
+        "Hyderabad",
+        "Karachi",
+        "Lahore",
+        "Multan"
+      ]
+    },
+    "integrations": {
+      "eyebrow": "Integrations & API",
+      "title1": "Finards Lite connects your bank,",
+      "title2": "tax portal and 100+ tools.",
+      "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Finards Lite can see, the more it can finish.",
+      "hub": "Finards Lite",
+      "nodes": [
+        "Bank feeds",
+        "FBR IRIS",
+        "POS hardware",
+        "Spreadsheets",
+        "AI tools",
+        "Cystence API"
+      ],
+      "tiles": [
+        "Google Sheets",
+        "Gmail",
+        "Slack",
+        "Outlook",
+        "Microsoft Teams",
+        "Google Drive",
+        "Notion",
+        "HubSpot",
+        "Airtable",
+        "Google Docs",
+        "Google Calendar",
+        "Asana",
+        "ChatGPT",
+        "Claude",
+        "ActiveCampaign"
+      ],
+      "cta": "See integrations"
+    },
+    "closing": {
+      "eyebrow": "Start with Cystence",
+      "title": "Run your books as fast as you sell.",
+      "body": "Try Finards Lite free for 14 days.",
+      "primary": "Start free trial",
+      "secondary": "Get a demo"
+    },
+    "lineup": {
+      "eyebrow": "Our products",
+      "title1": "One company,",
+      "title2": "software for every part of the business.",
+      "body": "Finards Lite is live today. Nova Enterprise runs the whole organisation. Our IoT and hotel teams are building what comes next.",
+      "status": {
+        "live": "Live",
+        "enterprise": "Enterprise suite",
+        "building": "In development"
+      },
+      "items": [
+        {
+          "id": "finards-lite-card",
+          "kind": "finards",
+          "status": "live",
+          "name": "Finards Lite",
+          "tagline": "Our running product.",
+          "body": "AI-powered ERP and digital invoicing for growing businesses. It tracks stock, sales and taxes and files every invoice with FBR, PRA and SRB in real time.",
+          "chips": [
+            "ERP",
+            "FBR · PRA · SRB invoicing",
+            "POS",
+            "Multi-branch"
+          ],
+          "cta": "Explore Finards Lite",
+          "href": "/finards-lite"
+        },
+        {
+          "id": "nova-enterprise",
+          "kind": "nova",
+          "status": "enterprise",
+          "name": "Nova Enterprise",
+          "tagline": "A complete enterprise suite.",
+          "body": "Nova Enterprise brings the whole organisation onto one platform, with HRM and the other modules a large business runs on, working from the same data.",
+          "chips": [
+            "HRM",
+            "Enterprise modules",
+            "One platform"
+          ],
+          "hrm": "HRM",
+          "more": "More modules",
+          "cta": "Talk to us",
+          "href": "/demo"
+        },
+        {
+          "id": "iot",
+          "kind": "iot",
+          "status": "building",
+          "name": "Cystence IoT",
+          "tagline": "A digital lock for PSO.",
+          "body": "We are building a digital lock for PSO under the Asaan Safar scheme, taking Cystence software from the screen to physical devices.",
+          "chips": [
+            "Digital lock",
+            "PSO",
+            "Asaan Safar"
+          ],
+          "lockLabel": "Digital lock",
+          "lockState": "Locked",
+          "cta": "",
+          "href": ""
+        },
+        {
+          "id": "hotel",
+          "kind": "hotel",
+          "status": "building",
+          "name": "Hotel management",
+          "tagline": "Our next product.",
+          "body": "We are working on hotel management software, built with the same care as Finards Lite.",
+          "chips": [
+            "Hotel management"
+          ],
+          "cta": "",
+          "href": ""
+        }
+      ]
+    }
+  },
+  "enterprisePage": {
+    "hero": {
+      "badge": "NOVA",
+      "badgeText": "Enterprise ERP from Cystence",
+      "title": "One system for the whole enterprise",
+      "sub": "NOVA is Cystence’s complete enterprise ERP: finance, supply chain, operations and people on one ledger, with audit built in.",
+      "primary": "Talk to us",
+      "secondary": "All products",
+      "flow": {
+        "sources": [
+          "Purchase order",
+          "Vendor invoice",
+          "Goods receipt"
+        ],
+        "checks": [
+          "3-way match",
+          "Budget check"
+        ],
+        "review": "Approval",
+        "reviewMeta": [
+          "Rules",
+          "and",
+          "Approver"
+        ],
+        "risks": [
+          "over budget",
+          "price variance",
+          "within tolerance"
+        ],
+        "approver": "approver",
+        "approverName": "@controller",
+        "approverRole": "finance",
+        "posted": "Posted",
+        "lines": [
+          "Dr Inventory  Cr GR/IR clearing",
+          "Dr GR/IR clearing  Cr Payables",
+          "Dr Payables  Cr Bank"
+        ],
+        "more": "+ more"
+      },
+      "strip": [
+        "General ledger",
+        "Payables & receivables",
+        "Cost centres",
+        "Sales orders",
+        "Procurement",
+        "Inventory",
+        "Warehouse",
+        "MRP",
+        "Quality",
+        "Maintenance",
+        "Projects",
+        "Payroll"
+      ]
+    },
+    "platform": {
+      "title": "NOVA is the ERP for enterprises that run finance, supply chain, operations and people on one set of books, every transaction traceable to its source.",
+      "tabs": [
+        {
+          "id": "finance",
+          "name": "Finance & Reporting",
+          "eyebrow": "Finance & reporting",
+          "title": "Close the books with confidence.",
+          "body": "General ledger, controlling, project accounting and reporting share one chart of accounts, so every figure can be traced to the document that created it.",
+          "link": "Talk to us",
+          "modules": [
+            {
+              "name": "Financial Accounting",
+              "features": [
+                "General ledger with parallel ledgers",
+                "Accounts payable and receivable",
+                "Asset accounting and depreciation",
+                "Bank accounting and reconciliation",
+                "Period-end and year-end close",
+                "Tax determination and returns"
+              ]
+            },
+            {
+              "name": "Controlling",
+              "features": [
+                "Cost centre accounting",
+                "Profit centre accounting",
+                "Internal orders",
+                "Product costing",
+                "Profitability analysis"
+              ]
+            },
+            {
+              "name": "Project System",
+              "features": [
+                "Work breakdown structures",
+                "Networks and milestones",
+                "Project budgets and commitments",
+                "Results analysis and settlement"
+              ]
+            },
+            {
+              "name": "Business Intelligence",
+              "features": [
+                "Real-time financial statements",
+                "Drill-down from report to document",
+                "Role-based dashboards",
+                "Scheduled and ad-hoc reports",
+                "Export to spreadsheet"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "supply",
+          "name": "Supply Chain",
+          "eyebrow": "Supply chain",
+          "title": "From quotation to cash, from requisition to payment.",
+          "body": "Sales, purchasing, inventory and warehouse run on shared master data, so stock, commitments and revenue stay in step with finance.",
+          "link": "Talk to us",
+          "modules": [
+            {
+              "name": "Sales & Distribution",
+              "features": [
+                "Quotations and sales orders",
+                "Pricing conditions and discounts",
+                "Delivery and shipping",
+                "Billing and credit memos",
+                "Credit management"
+              ]
+            },
+            {
+              "name": "Materials Management",
+              "features": [
+                "Purchase requisitions and orders",
+                "Vendor master and evaluation",
+                "Inventory management",
+                "Invoice verification",
+                "Contracts and scheduling agreements"
+              ]
+            },
+            {
+              "name": "Warehouse Management",
+              "features": [
+                "Storage bins and locations",
+                "Putaway and picking strategies",
+                "Transfer orders",
+                "Physical inventory and cycle counts"
+              ]
+            },
+            {
+              "name": "Supply Chain Planning",
+              "features": [
+                "Demand planning",
+                "Supply and distribution planning",
+                "Safety stock and reorder points",
+                "Available-to-promise checks"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "name": "Operations & People",
+          "eyebrow": "Operations & people",
+          "title": "Plan the plant. Pay the people.",
+          "body": "Production, quality and maintenance share work centres and materials with logistics, and human capital ties every hour worked back to cost.",
+          "link": "Talk to us",
+          "modules": [
+            {
+              "name": "Production Planning",
+              "features": [
+                "Material requirements planning",
+                "Bills of materials",
+                "Routings and work centres",
+                "Production orders and confirmations",
+                "Capacity planning"
+              ]
+            },
+            {
+              "name": "Quality Management",
+              "features": [
+                "Inspection plans",
+                "Inspection lots and results",
+                "Quality notifications",
+                "Certificates and usage decisions"
+              ]
+            },
+            {
+              "name": "Plant Maintenance",
+              "features": [
+                "Equipment and functional locations",
+                "Preventive maintenance plans",
+                "Maintenance orders",
+                "Breakdown notifications",
+                "Maintenance cost tracking"
+              ]
+            },
+            {
+              "name": "Human Capital",
+              "features": [
+                "Organisational management",
+                "Personnel administration",
+                "Payroll",
+                "Time management",
+                "Recruitment",
+                "Performance management"
+              ]
+            }
+          ]
+        }
+      ],
+      "cardFeatures": "Features",
+      "learnMore": "Learn more"
+    },
+    "compare": {
+      "before": "Before NOVA",
+      "after": "After NOVA",
+      "handle": "Drag to compare",
+      "people": [
+        "Finance",
+        "Operations"
+      ],
+      "tools": [
+        "Excel",
+        "Gmail",
+        "Slack",
+        "Separate apps",
+        "Google Drive",
+        "Paper forms",
+        "Google Sheets",
+        "Re-keyed invoices"
+      ],
+      "warn": "Numbers do not match",
+      "hub": "NOVA",
+      "steps": [
+        "Request",
+        "Approve",
+        "Post",
+        "Report"
+      ],
+      "ledger": "One ledger"
+    },
+    "hub": {
+      "eyebrow": "Platform",
+      "title": "Controls built into every transaction",
+      "body": "Role-based access, multi-level approvals and a full audit trail apply to every module, every company code and every currency.",
+      "cta": "Talk to us",
+      "left": [
+        "Role-based access",
+        "Workflow & approvals",
+        "Audit trail",
+        "Multi-company"
+      ],
+      "right": [
+        "Finance",
+        "Sales",
+        "Purchasing",
+        "Inventory",
+        "Production",
+        "Quality",
+        "Maintenance",
+        "People"
+      ],
+      "center": "NOVA"
+    },
+    "connect": {
+      "eyebrow": "Integrations",
+      "title": "Connected to the systems around it",
+      "body": "APIs and integrations for banks, tax authorities, e-commerce, point of sale and your existing tools, with multi-currency and multi-company support throughout.",
+      "cta": "See all products",
+      "tiles": [
+        "Google Docs",
+        "Excel",
+        "Google Sheets",
+        "Gmail",
+        "Outlook",
+        "Slack",
+        "Microsoft Teams",
+        "Google Drive"
+      ]
+    },
+    "processes": {
+      "eyebrow": "End-to-end processes",
+      "title": "Every process runs from first document to final posting",
+      "items": [
+        {
+          "id": "p2p",
+          "tab": "Procure to pay",
+          "big": "P2P",
+          "caption": "Requisition, order, receipt, invoice, payment",
+          "text": "A purchase requisition becomes an order, the goods receipt updates stock, invoice verification matches all three, and payment clears the vendor, each step posted to the ledger as it happens.",
+          "modules": [
+            "Materials Management",
+            "Financial Accounting"
+          ]
+        },
+        {
+          "id": "o2c",
+          "tab": "Order to cash",
+          "big": "O2C",
+          "caption": "Quotation, order, delivery, billing, receipt",
+          "text": "Quotations turn into sales orders with pricing and credit checks, deliveries pick from the warehouse, and billing creates the receivable that cash receipts clear.",
+          "modules": [
+            "Sales & Distribution",
+            "Warehouse Management"
+          ]
+        },
+        {
+          "id": "r2r",
+          "tab": "Record to report",
+          "big": "R2R",
+          "caption": "Post, reconcile, allocate, close, report",
+          "text": "Postings from every module land in one general ledger, controlling allocates costs to centres and products, and period close produces statements you can drill back to source.",
+          "modules": [
+            "Financial Accounting",
+            "Controlling"
+          ]
+        }
+      ],
+      "cta": "Talk to us"
+    },
+    "final": {
+      "title": "Explore NOVA, the enterprise ERP from Cystence",
+      "primary": "Talk to us",
+      "secondary": "All products"
+    },
+    "ask": {
+      "title": "Looking for something lighter?",
+      "body": "Finards Lite and the rest of the Cystence lineup cover growing businesses.",
+      "cta": "See all products"
     }
   }
 }

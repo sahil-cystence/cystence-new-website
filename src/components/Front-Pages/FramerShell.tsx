@@ -3,7 +3,6 @@ import type { Dictionary } from "@/utils/getDictionary";
 import CtaSection from "./Footer/CtaSection";
 import Footer from "./Footer/Footer";
 import Navbar from "./Header/Navbar";
-import NavAutoHide from "./Header/NavAutoHide";
 import MobileNav from "./Header/MobileNav";
 import SvgTemplates from "./SvgTemplates";
 
@@ -37,7 +36,6 @@ export default function FramerShell({ dict, lang, hero, children }: Props) {
       </div>
       <div id="overlay" />
       <SvgTemplates />
-      <NavAutoHide />
       <MobileNav dict={{ layout: { mobileMenu: dict.layout.mobileMenu, shell: { language: dict.layout.shell.language } } }} lang={lang} />
     </div>
   );

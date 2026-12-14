@@ -46,7 +46,7 @@ export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: 
       el.classList.add(to[0]);
       el.dataset.framerName = to[1];
       el.style.borderRadius = open ? "8px 8px 16px 16px" : "8px";
-      el.toggleAttribute("data-open", open); // keeps NavAutoHide from hiding the nav
+      el.toggleAttribute("data-open", open);
     });
   }, [open, hosts]);
 
