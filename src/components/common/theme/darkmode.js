@@ -147,6 +147,9 @@ export function initDarkMode() {
     unmapIn(svg);
   }
   function keepArt() {
+    /* homepage "system" diagram: themed by its own dark CSS (darkmode.css), not remapped */
+    var ds = document.querySelectorAll(".ds-desk, .ds-mob");
+    for (var d = 0; d < ds.length; d++) keep(ds[d]);
     var uses = document.querySelectorAll("svg use.tx");
     for (var i = 0; i < uses.length; i++) {
       var s = uses[i].ownerSVGElement;
@@ -209,6 +212,15 @@ export function initDarkMode() {
     paint();
   }
 
+  /* ---------- yellow-blue sweep (matches the hero's first-load .h0-sweep) ---------- */
+  function sweep() {
+    var w = document.createElement("div"); w.className = "cy-sweep cy-ui";
+    document.body.appendChild(w);
+    if (!w.animate) { w.remove(); return; }
+    w.animate([{ transform: "translateX(-100%)" }, { transform: "translateX(100%)" }],
+      { duration: 1300, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" }).onfinish = function () { w.remove(); };
+  }
+
   /* ---------- white flash ---------- */
   var busy = false;
   btn.addEventListener("click", function () {
@@ -232,6 +244,7 @@ export function initDarkMode() {
       { duration: 420, easing: "cubic-bezier(.6,.05,.2,1)", fill: "forwards" }
     ).onfinish = function () {
       setTheme(next); // swap happens under full white
+      sweep(); // same yellow-blue sweep as the landing hero intro
       f.animate([{ opacity: 1, filter: "brightness(1.15)" }, { opacity: 0, filter: "brightness(1)" }],
         { duration: 520, easing: "ease-out", fill: "forwards" }).onfinish = end;
     };

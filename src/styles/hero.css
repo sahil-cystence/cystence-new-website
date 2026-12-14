@@ -231,3 +231,11 @@ html.cy-h0-intro #cy-h0 .h0-drop { animation: h0-dropin .6s cubic-bezier(.65, 0,
 @media (prefers-reduced-motion: reduce) {
   #cy-h0 *, #cy-h0 *::before, #cy-h0 *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important; }
 }
+
+/* blend into the next section: the hero clips the app panel's shadow at its bottom edge,
+   so fade the last 160px into the page background instead of a hard line */
+#cy-h0::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 160px; z-index: 5; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), var(--bg) 85%); }
+html.cy-dark #cy-h0::after { bottom: -40px; height: 200px; background: linear-gradient(to bottom, rgba(8, 12, 15, 0), #080c0f 80%); }
+/* dark mode: the 40px gap under the hero showed the body's lighter grey; fill it with the hero colour */
+html.cy-dark #cy-h0 { margin-bottom: 0; border-bottom: 40px solid #080c0f; }
