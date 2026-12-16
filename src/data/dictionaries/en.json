@@ -12,11 +12,27 @@
     },
     "products": {
       "title": "Products · Cystence",
-      "description": "Finards Lite and the Cystence platform: AI-powered ERP, FBR/PRA/SRB digital invoicing, POS, multi-branch, BI dashboards, Cystence AI and APIs."
+      "description": "Cystence products: Finards Lite (AI-powered ERP with FBR, PRA and SRB digital invoicing and POS), NOVA Enterprise ERP, Cystence IoT and hotel management software."
     },
     "enterprise": {
       "title": "NOVA Enterprise ERP · Cystence",
       "description": "NOVA is Cystence’s complete enterprise ERP: finance, controlling, sales, procurement, warehouse, production, quality, maintenance, projects and HR on one ledger."
+    },
+    "about": {
+      "title": "About · Cystence",
+      "description": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: Finards Lite, NOVA Enterprise ERP, Cystence IoT and hotel management, from our office in Hyderabad."
+    },
+    "careers": {
+      "title": "Careers · Cystence",
+      "description": "Work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan. See open roles at Cystence in Hyderabad."
+    },
+    "contact": {
+      "title": "Contact · Cystence",
+      "description": "Get a demo, ask about Finards Lite or NOVA Enterprise, or send the Cystence team a message. Office: Dawood Centre, Auto Bahn, Hyderabad, Pakistan."
+    },
+    "blog": {
+      "title": "Blog · Cystence",
+      "description": "Notes from the Cystence team on FBR digital invoicing, Finards Lite, NOVA Enterprise ERP, multi-branch businesses and IoT."
     }
   },
   "home": {
@@ -284,7 +300,93 @@
       "n9": "↑ 9%",
       "multan": "Multan",
       "rs23m": "Rs 2.3M",
-      "new": "New"
+      "new": "New",
+      "st": {
+        "lastHour": "Last 60 min",
+        "viewReport": "View report",
+        "viewAll": "View all",
+        "export": "Export",
+        "overview": "Overview",
+        "items": "Items",
+        "fbrTab": "FBR",
+        "activity": "Activity",
+        "sales": "Sales",
+        "target": "Target",
+        "now": "Now",
+        "salesToday": "Sales today",
+        "invoicesTitle": "Invoices",
+        "showing": "Showing 126 of 126",
+        "newChip": "New",
+        "subtotal": "Subtotal",
+        "fbrSync": "FBR sync",
+        "created": "Created",
+        "signed": "Signed",
+        "sentIris": "Sent to IRIS",
+        "acknowledged": "Acknowledged",
+        "fbrNo": "FBR invoice no.",
+        "branchPos": "Hyderabad · POS-02",
+        "stockCap1": "Stock alerts",
+        "stockCap2": " reach you on WhatsApp before you run out.",
+        "waTitle": "WhatsApp",
+        "waChan": "Finards alerts",
+        "waApp": "Finards",
+        "appTag": "APP",
+        "waTime": "2:28 PM",
+        "waMsg": "Stock low: Brake pads · BP-220",
+        "waSub": "8 left · usual reorder 50 units",
+        "createPo": "Create PO",
+        "snooze": "Snooze",
+        "openFinards": "Open in Finards",
+        "latency": "Sync latency · p95",
+        "irisSlow": "IRIS slow · auto-retried",
+        "lanes": "Invoices by authority",
+        "ok": "OK",
+        "retried": "Retried",
+        "syncLog": "Sync log",
+        "live": "Live",
+        "authority": "Authority",
+        "buyerNtn": "Buyer NTN",
+        "latencyF": "Latency",
+        "attempts": "Attempts",
+        "request": "Request",
+        "menuHead": "INV-2046",
+        "viewReceipt": "View FBR receipt",
+        "resend": "Resend to buyer",
+        "retry": "Retry sync",
+        "grossMargin": "Gross margin",
+        "marginDip": "Margin dip · Karachi",
+        "byMargin": "Invoices by margin",
+        "flagged": "Low margin",
+        "normal": "Normal",
+        "cogs": "Cost of goods",
+        "goods": "Goods",
+        "freight": "Freight & surcharge",
+        "anomaly": "Anomaly",
+        "high": "High",
+        "drivers": "Drivers",
+        "anomalyDesc": "Margin fell from 33.2% to 29.1% between 13 and 15 Nov. Cost of goods rose 4.1% across 3 suppliers.",
+        "branch": "Branch",
+        "detected": "Detected",
+        "impact": "Impact",
+        "confidence": "Confidence",
+        "aiCap1": "Ask Cystence AI",
+        "aiCap2": " why any number moved.",
+        "aboutAnomaly": "About this anomaly",
+        "whyDrop": "Why did margin drop here?",
+        "showSuppliers": "Show the 3 suppliers",
+        "seasonal": "Is this seasonal?",
+        "revVsLast": "Revenue vs last quarter",
+        "thisQ": "This quarter",
+        "lastQ": "Last quarter",
+        "forecast": "Forecast",
+        "topBranch": "Top branch",
+        "margin": "Margin",
+        "topProducts": "Top products",
+        "p1": "Brake pads · BP-220",
+        "p2": "Engine oil 5W-30",
+        "p3": "Air filter · AF-12",
+        "trend": "Trend"
+      }
     }
   },
   "layout": {
@@ -1719,6 +1821,256 @@
       "title": "Looking for something lighter?",
       "body": "Finards Lite and the rest of the Cystence lineup cover growing businesses.",
       "cta": "See all products"
+    }
+  },
+  "companyPages": {
+    "common": {
+      "status": {
+        "live": "Live",
+        "enterprise": "Enterprise suite",
+        "building": "In development"
+      },
+      "office": {
+        "eyebrow": "Visit us",
+        "title1": "Built in Hyderabad,",
+        "title2": "for businesses in Pakistan.",
+        "label": "Head office",
+        "company": "Cystence (Pvt) Ltd",
+        "address": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
+        "maps": "Open in Google Maps",
+        "mapRoad": "Auto Bahn",
+        "mapPin": "Dawood Centre",
+        "mapCity": "Hyderabad",
+        "mapNote": "Stylised map, not to scale"
+      },
+      "social": {
+        "eyebrow": "Follow along",
+        "title": "Find Cystence on social.",
+        "linkedin": "LinkedIn",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "x": "X"
+      }
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "About Cystence",
+        "title1": "Software that runs",
+        "title2": "businesses in Pakistan.",
+        "sub": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: AI-powered ERP and digital invoicing today, an enterprise suite, and IoT and hotel software on the way.",
+        "primary": "See what we build",
+        "secondary": "Get a demo"
+      },
+      "build": {
+        "eyebrow": "What we build",
+        "title1": "Four products,",
+        "title2": "one way of building.",
+        "body": "One product is live, one runs whole organisations, and two are being built right now.",
+        "items": [
+          {
+            "id": "finards-lite",
+            "kind": "finards",
+            "status": "live",
+            "name": "Finards Lite",
+            "body": "AI-powered ERP with FBR, PRA and SRB digital invoicing and POS.",
+            "cta": "Explore Finards Lite",
+            "href": "/finards-lite"
+          },
+          {
+            "id": "nova-enterprise",
+            "kind": "nova",
+            "status": "enterprise",
+            "name": "NOVA Enterprise",
+            "body": "A complete enterprise ERP that brings the whole organisation onto one platform, HRM included.",
+            "cta": "See NOVA Enterprise",
+            "href": "/enterprise"
+          },
+          {
+            "id": "iot",
+            "kind": "iot",
+            "status": "building",
+            "name": "Cystence IoT",
+            "body": "A digital lock for PSO under the Asaan Safar scheme, taking our software onto physical devices.",
+            "cta": "",
+            "href": ""
+          },
+          {
+            "id": "hotel",
+            "kind": "hotel",
+            "status": "building",
+            "name": "Hotel management",
+            "body": "Software for running a hotel, built with the same care as Finards Lite.",
+            "cta": "",
+            "href": ""
+          }
+        ]
+      },
+      "values": {
+        "eyebrow": "How we work",
+        "title1": "Software should fit the business,",
+        "title2": "not the other way round.",
+        "items": [
+          {
+            "title": "Built for local rules",
+            "body": "Tax authorities, invoicing formats and the way businesses here actually operate come first, not as an afterthought."
+          },
+          {
+            "title": "Plain to use",
+            "body": "Screens a shop owner or an accountant can understand on day one, with the depth there when they need it."
+          },
+          {
+            "title": "Ship, listen, improve",
+            "body": "We put work in front of the people who use it, learn from them and keep making it better."
+          },
+          {
+            "title": "Own the details",
+            "body": "From an invoice line to a lock on a fuel station, we care how every part behaves in the real world."
+          }
+        ]
+      },
+      "closing": {
+        "title": "See how Cystence can run your business.",
+        "body": "Book a walkthrough with our team, or try Finards Lite yourself.",
+        "primary": "Get a demo",
+        "secondary": "Start free trial"
+      }
+    },
+    "careers": {
+      "hero": {
+        "eyebrow": "Careers at Cystence",
+        "title1": "Build the software",
+        "title2": "businesses here run on.",
+        "sub": "We work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan, from our office in Hyderabad.",
+        "primary": "See open roles",
+        "secondary": "What we work on"
+      },
+      "why": {
+        "eyebrow": "Why work here",
+        "title1": "Real problems,",
+        "title2": "real products in use.",
+        "body": "The work here ships. Finards Lite is live and filing invoices with tax authorities, NOVA Enterprise runs whole organisations, and new products are taking shape.",
+        "points": [
+          {
+            "title": "Software people depend on",
+            "body": "Invoicing, stock and accounts that businesses use every day."
+          },
+          {
+            "title": "Rules that matter",
+            "body": "FBR, PRA and SRB digital invoicing means getting the details right."
+          },
+          {
+            "title": "Screen to device",
+            "body": "Our IoT work takes Cystence software onto physical hardware."
+          }
+        ]
+      },
+      "areas": {
+        "eyebrow": "Areas we build in",
+        "title1": "Pick a problem",
+        "title2": "you want to own.",
+        "items": [
+          {
+            "icon": "sheet",
+            "title": "ERP and accounting",
+            "body": "Stock, sales, purchases and accounts in Finards Lite and NOVA Enterprise."
+          },
+          {
+            "icon": "shield",
+            "title": "Tax compliance",
+            "body": "Real-time FBR, PRA and SRB digital invoicing built into the product."
+          },
+          {
+            "icon": "chat",
+            "title": "AI",
+            "body": "The AI features that make Finards Lite an AI-powered ERP."
+          },
+          {
+            "icon": "people",
+            "title": "Enterprise suite",
+            "body": "HRM and the other modules a large organisation runs on, in NOVA Enterprise."
+          },
+          {
+            "icon": "chip",
+            "title": "IoT",
+            "body": "A digital lock for PSO under the Asaan Safar scheme."
+          },
+          {
+            "icon": "store",
+            "title": "Hotel software",
+            "body": "Hotel management software, in development now."
+          }
+        ]
+      },
+      "roles": {
+        "eyebrow": "Open roles",
+        "title": "No roles are listed right now.",
+        "body": "When we are hiring, open roles are posted on this page. If you would like to work on what we build, get in touch through our Contact page or on LinkedIn.",
+        "contact": "Contact us",
+        "linkedin": "Cystence on LinkedIn",
+        "placeholder": "Roles will appear here"
+      },
+      "closing": {
+        "title": "Curious about what we are building?",
+        "body": "Take a look at our products, or read what the team is writing about.",
+        "primary": "See our products",
+        "secondary": "Read the blog"
+      }
+    },
+    "contact": {
+      "hero": {
+        "eyebrow": "Contact",
+        "title1": "Let's talk about",
+        "title2": "your business.",
+        "sub": "Book a demo, get help with a product you already use, ask about careers, or visit our office in Hyderabad."
+      },
+      "options": {
+        "eyebrow": "How can we help?",
+        "title1": "Pick the right door",
+        "title2": "and we'll take it from there.",
+        "sales": {
+          "title": "Sales and demos",
+          "body": "See Finards Lite or NOVA Enterprise with our team and find the right fit for your business.",
+          "cta": "Get a demo"
+        },
+        "support": {
+          "title": "Existing customers",
+          "body": "Already using Finards Lite? Find product details on its page, or visit our office for help.",
+          "cta": "Finards Lite",
+          "cta2": "Office details"
+        },
+        "careers": {
+          "title": "Careers",
+          "body": "Interested in working on ERP, compliance, AI, IoT or hotel software with us?",
+          "cta": "See careers"
+        }
+      },
+      "form": {
+        "eyebrow": "Send a message",
+        "title1": "Tell us what you need.",
+        "title2": "We'll get back to you.",
+        "body": "Questions about Finards Lite, NOVA Enterprise or working with us? Leave a message and the Cystence team will reply.",
+        "name": "Your name",
+        "email": "Email",
+        "phone": "Phone",
+        "company": "Company",
+        "topic": "What is it about?",
+        "topics": {
+          "sales": "Sales & demo",
+          "support": "Support",
+          "careers": "Careers",
+          "other": "Something else"
+        },
+        "message": "Message",
+        "placeholder": "How can we help?",
+        "optional": "(optional)",
+        "send": "Send message",
+        "sending": "Sending…",
+        "sent": "Message sent",
+        "sentBody": "Thank you. Your message has reached the Cystence team.",
+        "again": "Send another message",
+        "error": "Something went wrong. Please try again.",
+        "invalid": "Please add your name, a valid email and a short message."
+      }
     }
   }
 }

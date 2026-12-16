@@ -18,9 +18,10 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     metadataBase: new URL(SITE_URL),
     title: d.metadata.title,
     description: d.metadata.description,
-    icons: { icon: "/framer/images/93a6peqhbHQaWP67zttmrKDazq4.png", apple: "/framer/images/RixubGcwFjRRIx4k36fKy7kV8Y.png" },
-    openGraph: { type: "website", title: d.metadata.title, description: d.metadata.description, images: ["/framer/assets/og.png"] },
-    twitter: { card: "summary_large_image", title: d.metadata.title, description: d.metadata.description, images: ["/framer/assets/og.png"] },
+    applicationName: "Cystence",
+    // favicon.ico, icon.svg and apple-icon.png live in src/app (Next file conventions)
+    openGraph: { type: "website", siteName: "Cystence", locale: lang, title: d.metadata.title, description: d.metadata.description, images: ["/og.png"] },
+    twitter: { card: "summary_large_image", site: "@Cystence", title: d.metadata.title, description: d.metadata.description, images: ["/og.png"] },
   };
 }
 

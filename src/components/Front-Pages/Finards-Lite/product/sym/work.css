@@ -542,3 +542,9 @@
   .cy-dark .sy-work-head, .cy-dark .sy-work .sy-work-heading { background: var(--sw-white); }
 }
 .cy-dark .sy-work-tile svg, .cy-dark .sy-work-symtile svg { stroke: #8cc0de; }
+
+/* heading centred (the intro copy beside it was removed) */
+.sy-work .sy-work-heading { left: 50%; transform: translateX(-50%); text-align: center; }
+@media (max-width: 1199.98px) {
+  .sy-work .sy-work-heading { left: auto; transform: none; margin: 0 auto; }
+}

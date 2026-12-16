@@ -81,7 +81,6 @@
 .pp .pp-btn:hover { transform: translateY(-1px); }
 .pp .pp-btn:focus-visible,
 .pp .pp-card-in:focus-visible,
-.pp .pp-jump-link:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; }
 .pp .pp-btn-dark { background: var(--navy); color: #fff; }
 .pp .pp-btn-dark:hover { background: var(--blue); }
 .pp .pp-btn-light { background: var(--card); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
@@ -102,53 +101,6 @@
 .pp-shapes:hover .pp-sh-leaf { translate: 3px -3px; }
 .pp-shapes:hover .pp-sh-sq { translate: -3px 3px; }
 .pp-shapes:hover .pp-sh-dot { translate: 3px 3px; }
-
-/* ---------- hero ---------- */
-.pp-hero { padding: 184px 0 24px; text-align: center; }
-.pp-hero::before {
-  content: "";
-  position: absolute;
-  inset: 40px -70px -40px;
-  z-index: -1;
-  background-image: radial-gradient(rgba(46, 41, 38, 0.13) 1px, transparent 1.4px);
-  background-size: 22px 22px;
-  -webkit-mask-image: radial-gradient(ellipse 60% 58% at 50% 46%, #000 10%, transparent 72%);
-  mask-image: radial-gradient(ellipse 60% 58% at 50% 46%, #000 10%, transparent 72%);
-  pointer-events: none;
-}
-.pp-hero-in { display: flex; flex-direction: column; align-items: center; }
-.pp-hero-shapes { margin-bottom: 28px; }
-.pp .pp-hero-title {
-  margin-top: 20px;
-  font-family: var(--display);
-  font-weight: 500;
-  font-size: 76px;
-  line-height: 1.02;
-  letter-spacing: -0.045em;
-  color: var(--ink);
-}
-.pp-line { display: block; }
-.pp-line + .pp-line > span { color: var(--faint); }
-.pp .pp-hero-sub { max-width: 620px; margin-top: 26px; font-size: 19px; line-height: 1.55; color: var(--mute); text-wrap: pretty; }
-.pp-hero .pp-ctas { margin-top: 36px; }
-.pp-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 56px; }
-.pp .pp-jump-link {
-  padding: 8px 16px;
-  border-radius: 999px;
-  background: var(--surface);
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--mute);
-  transition: background-color 0.25s, color 0.25s;
-}
-.pp .pp-jump-link:hover { background: var(--navy); color: #fff; }
-
-/* hero plays on load; the body reveals on scroll */
-.pp-hero [data-rv] { animation: pp-up 1s var(--ease) var(--d, 0s) both; }
-@keyframes pp-up {
-  from { opacity: 0; transform: translateY(22px); }
-  to { opacity: 1; transform: none; }
-}
 
 /* ---------- body + reveal ---------- */
 .pp-body { margin: 96px auto 140px; }
@@ -505,7 +457,6 @@ a.pp-card-in:hover .pp-viz { background: color-mix(in srgb, var(--surface) 55%, 
 /* ---------- responsive ---------- */
 @media (max-width: 1199.98px) {
   .pp { width: calc(100% - 80px); }
-  .pp .pp-hero-title { font-size: 64px; }
   .pp-flag { grid-template-columns: minmax(0, 1fr); gap: 48px; padding: 56px; }
   .pp-flag-art { padding: 0 0 60px 24px; max-width: 680px; }
   .pp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -514,12 +465,6 @@ a.pp-card-in:hover .pp-viz { background: color-mix(in srgb, var(--surface) 55%, 
 }
 @media (max-width: 809.98px) {
   .pp { width: calc(100% - 40px); }
-  .pp-hero { padding: 132px 0 8px; }
-  .pp-hero-shapes { margin-bottom: 20px; }
-  .pp .pp-hero-title { font-size: 42px; letter-spacing: -0.04em; }
-  .pp .pp-hero-sub { font-size: 17px; margin-top: 20px; }
-  .pp-hero .pp-ctas { margin-top: 28px; }
-  .pp-jump { margin-top: 40px; }
   .pp .pp-h2 { font-size: 34px; }
   .pp .pp-lead { font-size: 16px; }
   .pp-body { margin: 64px auto 96px; }
@@ -576,7 +521,6 @@ html.cy-dark .pp {
 /* "navy" flips to near-white in dark, so things that sit on it get dark text */
 html.cy-dark .pp .pp-btn-dark,
 html.cy-dark .pp .pp-badge,
-html.cy-dark .pp .pp-jump-link:hover,
 html.cy-dark .pp-viz-brcenter,
 html.cy-dark .pp a.pp-card-in:hover .pp-ic,
 html.cy-dark .pp-viz-fbr li i { color: #0b1216; }
@@ -590,7 +534,6 @@ html.cy-dark .pp-mock-logo,
 html.cy-dark .pp-mock-ai-av { background: #004d77; }
 html.cy-dark .pp-mock-bars i:last-child { background: linear-gradient(180deg, #8cc0e0, #004d77); }
 html.cy-dark .pp-viz-bi li i { background: linear-gradient(90deg, #004d77, #8cc0e0); }
-html.cy-dark .pp-hero::before { background-image: radial-gradient(rgba(233, 238, 241, 0.12) 1px, transparent 1.4px); }
 html.cy-dark .pp-soon { color: #f5b800; }
 html.cy-dark .pp-int { box-shadow: inset 0 0 0 1px rgba(106, 169, 207, 0.16); }
 html.cy-dark .pp-hub-node { background: #123349; }

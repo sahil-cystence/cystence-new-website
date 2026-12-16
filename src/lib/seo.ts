@@ -21,8 +21,13 @@ export async function getPageSeo(lang: string, key: string, fallback: { title: s
     metadata?: Record<string, { title?: string; description?: string } | undefined>;
   };
   const entry = dictionary?.metadata?.[key];
+  const title = entry?.title || fallback.title;
+  const description = entry?.description || fallback.description;
+  // page-level OG/Twitter so shared links show this page's title, not the site default
   return {
-    title: entry?.title || fallback.title,
-    description: entry?.description || fallback.description,
+    title,
+    description,
+    openGraph: { type: "website" as const, siteName: "Cystence", locale: lang, title, description, images: ["/og.png"] },
+    twitter: { card: "summary_large_image" as const, site: "@Cystence", title, description, images: ["/og.png"] },
   };
 }

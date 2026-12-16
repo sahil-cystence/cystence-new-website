@@ -548,14 +548,28 @@ export default function Work({ t }: { t: W }) {
             s.setAttribute("data-live", "");
           } else s.removeAttribute("data-live");
         }),
-      { threshold: 0.25 },
+      /* start each scene once its card has scrolled up into the upper half of the screen */
+      { threshold: 0, rootMargin: "-20% 0px -50% 0px" },
     );
     stages.forEach((s) => io.observe(s));
+    /* once a card leaves the screen completely, rewind it so scrolling back replays the scene */
+    const resetIo = new IntersectionObserver(
+      (es) =>
+        es.forEach((e) => {
+          if (e.isIntersecting) return;
+          const s = e.target as HTMLElement;
+          s.removeAttribute("data-on");
+          s.removeAttribute("data-live");
+        }),
+      { threshold: 0 },
+    );
+    stages.forEach((s) => resetIo.observe(s));
     return () => {
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       cancelAnimationFrame(raf);
       io.disconnect();
+      resetIo.disconnect();
       headIo.disconnect();
     };
   }, []);
@@ -577,9 +591,6 @@ export default function Work({ t }: { t: W }) {
             <span style={v({ "--d": "0.08s" })}>{t.title2}</span>
           </span>
         </h2>
-        <div className="sy-work-body">
-          <p className="sy-work-copy">{t.body}</p>
-        </div>
       </div>
       <div className="sy-work-stack">
         {items.map(({ c: card, scene }, k) => (
