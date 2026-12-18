@@ -11,15 +11,17 @@
   --sy-pill-base: #f5f3f2;
   position: relative;
   width: 100%;
-  height: 709px;
+  height: 819px;
   color: var(--sy-ink);
 }
 
 .sy-every .sy-every-title {
   position: absolute;
-  left: 160px;
+  left: 0;
+  right: 0;
   top: 0;
   width: auto;
+  text-align: center;
   margin: 0;
   font-family: var(--sy-display);
   font-weight: 500;
@@ -40,11 +42,13 @@
 .sy-every-title > span + span > span { transition-delay: 0.085s; }
 .sy-every-title[data-in] > span > span { transform: none; }
 
+/* description sits under the heading; the scene below is pushed down 110px to make room */
 .sy-every-copy {
   position: absolute;
-  left: 640px;
-  top: 13px;
-  width: 500px;
+  left: 370px;
+  top: 122px;
+  width: 560px;
+  text-align: center;
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.8s var(--sy-ease) 0.12s, transform 0.8s var(--sy-ease) 0.12s;
@@ -53,7 +57,7 @@
 .sy-every .sy-every-body { margin: 0; font-size: 18px; font-weight: 400; line-height: 1.5; letter-spacing: 0.0007em; color: var(--sy-ink); opacity: 0.66; }
 
 /* ---------- Scene ---------- */
-.sy-every-dia { position: absolute; inset: 0; pointer-events: none; }
+.sy-every-dia { position: absolute; inset: 110px 0 -110px; pointer-events: none; }
 .sy-every-stage { position: absolute; inset: 0; }
 .sy-every-cue { position: absolute; left: 515px; top: 312px; width: 270px; height: 183px; visibility: hidden; }
 .sy-every-grid {
@@ -237,3 +241,8 @@ html.cy-dark .sy-every {
 }
 html.cy-dark .sy-every-ph-pill { box-shadow: -3.6px 3.6px 0 0 #0e171d; }
 .sy-every-svg svg path, .sy-every-ph-logo svg path { stroke-width: 2.2; }
+
+/* centred header: heading and description centred at every width */
+@media (max-width: 1199.98px) {
+  .sy-every-copy { margin-left: auto; margin-right: auto; text-align: center; }
+}

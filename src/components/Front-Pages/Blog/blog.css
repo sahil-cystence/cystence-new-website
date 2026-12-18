@@ -108,9 +108,10 @@
 /* ---------- index hero ---------- */
 .bl-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
-  align-items: end;
-  gap: 48px;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: 20px;
+  text-align: center;
   padding: 150px 48px 0;
 }
 .bl .bl-hero-title {
@@ -121,7 +122,7 @@
   letter-spacing: -0.035em;
   color: var(--head);
 }
-.bl .bl-hero-sub { font-size: 17px; line-height: 1.55; color: var(--mute); text-wrap: pretty; padding-bottom: 6px; }
+.bl .bl-hero-sub { max-width: 560px; font-size: 17px; line-height: 1.55; color: var(--mute); text-wrap: pretty; }
 
 /* load-in for the top of each page */
 .bl [data-hero] { animation: bl-up 1s var(--ease) var(--d, 0s) both; }

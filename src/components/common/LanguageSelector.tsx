@@ -1,34 +1,90 @@
 "use client";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { createPortal } from "react-dom";
 import { useParams, usePathname, useRouter } from "next/navigation";
 import { i18n, type Locale } from "@/config/i18n";
 
-const names: Record<Locale, string> = { en: "English", fr: "Français", ar: "العربية" };
+const languages: Record<Locale, { name: string; flag: string }> = {
+  en: { name: "English", flag: "/flags/gb.svg" },
+  fr: { name: "Français", flag: "/flags/fr.svg" },
+  ar: { name: "العربية", flag: "/flags/sa.svg" },
+  ur: { name: "اردو", flag: "/flags/pk.svg" },
+};
 
-/** Language switcher (footer and navbar): sets the locale cookie, swaps the first path segment. */
+/**
+ * Language switcher (navbar and phone menu): sets the locale cookie, swaps the first path segment.
+ * Flags sit in a column on the right; LTR names align left, RTL names (Arabic, Urdu) align right.
+ * The menu renders in a portal with fixed positioning: the Framer navbar wrappers clip overflow,
+ * so an absolutely positioned menu inside them would be cut off.
+ */
 export default function LanguageSelector({ label, className = "" }: { label: string; className?: string }) {
   const params = useParams();
   const pathname = usePathname();
   const router = useRouter();
   const currentLang = (params.lang as Locale) || i18n.defaultLocale;
+  const [pos, setPos] = useState<CSSProperties | null>(null);
+  const btnRef = useRef<HTMLButtonElement>(null);
+  const menuRef = useRef<HTMLUListElement>(null);
+  const open = pos !== null;
+
+  const toggle = () => {
+    if (open) return setPos(null);
+    const r = btnRef.current!.getBoundingClientRect();
+    setPos({ top: r.bottom + 8, right: Math.max(8, window.innerWidth - r.right), minWidth: Math.max(170, r.width) });
+  };
+
+  useEffect(() => {
+    if (!open) return;
+    const close = () => setPos(null);
+    const onDown = (e: PointerEvent) => {
+      const t = e.target as Node;
+      if (!btnRef.current?.contains(t) && !menuRef.current?.contains(t)) close();
+    };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") close(); };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    window.addEventListener("resize", close);
+    window.addEventListener("scroll", close, { passive: true });
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+      window.removeEventListener("resize", close);
+      window.removeEventListener("scroll", close);
+    };
+  }, [open]);
 
   const handleLanguageChange = (lang: Locale) => {
+    setPos(null);
     if (lang === currentLang) return;
     document.cookie = `locale=${lang}; path=/; max-age=${365 * 24 * 60 * 60}; SameSite=Lax`;
     const newPathname = pathname.replace(`/${currentLang}`, `/${lang}`) || `/${lang}`;
     router.push(newPathname);
   };
 
+  const current = languages[currentLang];
+
   return (
-    <label className={`cy-lang ${className}`.trim()}>
-      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true">
-        <circle cx="8" cy="8" r="6.5" /><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" />
-      </svg>
-      <span className="sr-only">{label}</span>
-      <select value={currentLang} onChange={(e) => handleLanguageChange(e.target.value as Locale)} aria-label={label}>
-        {i18n.locales.map((l) => (
-          <option key={l} value={l}>{names[l]}</option>
-        ))}
-      </select>
-    </label>
+    <div dir="ltr" className={`cy-lang ${className}`.trim()}>
+      <button ref={btnRef} type="button" className="cy-lang-btn" aria-haspopup="listbox" aria-expanded={open} aria-label={label} onClick={toggle}>
+        <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true">
+          <circle cx="8" cy="8" r="6.5" /><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" />
+        </svg>
+        <span lang={currentLang}>{current.name}</span>
+        <img className="cy-lang-flag" src={current.flag} alt="" width={20} height={14} />
+      </button>
+      {open && createPortal(
+        <ul ref={menuRef} dir="ltr" className="cy-lang-menu" role="listbox" aria-label={label} style={pos}>
+          {i18n.locales.map((l) => (
+            <li key={l} role="option" aria-selected={l === currentLang}>
+              <button type="button" onClick={() => handleLanguageChange(l)}>
+                <span lang={l} dir={i18n.langDirection[l]} className="cy-lang-name">{languages[l].name}</span>
+                <img className="cy-lang-flag" src={languages[l].flag} alt="" width={20} height={14} />
+              </button>
+            </li>
+          ))}
+        </ul>,
+        document.body,
+      )}
+    </div>
   );
 }

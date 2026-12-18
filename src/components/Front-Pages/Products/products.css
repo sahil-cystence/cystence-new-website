@@ -237,16 +237,16 @@
 .pp-group { margin-top: 72px; scroll-margin-top: 96px; }
 .pp-group-head {
   display: grid;
-  grid-template-columns: 56px auto minmax(0, 1fr);
+  grid-template-columns: 56px minmax(0, 1fr);
   align-items: baseline;
-  gap: 16px;
+  gap: 6px 16px;
   padding-top: 22px;
   margin-bottom: 22px;
   border-top: 1px solid var(--line);
 }
 .pp-group-num { font-family: var(--display); font-size: 14px; font-weight: 500; color: var(--faint); font-variant-numeric: tabular-nums; }
 .pp .pp-group-name { font-family: var(--display); font-weight: 500; font-size: 28px; letter-spacing: -0.03em; }
-.pp .pp-group-blurb { justify-self: end; color: var(--mute); text-align: right; }
+.pp .pp-group-blurb { grid-column: 2; max-width: 560px; color: var(--mute); }
 .pp-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .pp-card { display: flex; }
 .pp-card-wide { grid-column: span 2; }

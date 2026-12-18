@@ -1,0 +1,186 @@
+/* Legal and trust pages (/legal/terms, /legal/privacy, /security, /status). Built on the company
+   page system (../Company/company.css): same .co palette, type, cards and dark-mode tokens. */
+
+/* ---------- document layout (terms, privacy) ---------- */
+.lg-doc { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 80px; align-items: start; }
+.lg-side { position: sticky; top: 112px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.lg-updated i { background: var(--ok); }
+.lg-toc { width: 100%; padding: 18px; border-radius: 20px; background: var(--surface); }
+.lg .lg-toc-cap { margin: 0 0 10px; padding: 0 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint); }
+.lg-toc ol { display: grid; gap: 2px; }
+.lg-toc a {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 14.5px;
+  line-height: 1.35;
+  color: var(--mute);
+  transition: background-color 0.25s, color 0.25s, box-shadow 0.25s;
+}
+.lg-toc a:hover { color: var(--ink); }
+.lg-toc a.on { background: var(--card); color: var(--ink); box-shadow: 0 0 0 1px var(--line), 0 6px 14px -10px rgba(0, 34, 51, 0.35); }
+.lg-toc-num { flex: none; font-size: 12px; font-weight: 600; color: var(--faint); font-variant-numeric: tabular-nums; }
+.lg-toc a.on .lg-toc-num { color: var(--blue); }
+
+.lg-article { min-width: 0; }
+.lg-sec { padding: 40px 0; border-top: 1px solid var(--line); scroll-margin-top: 104px; }
+.lg-sec:first-child { padding-top: 0; border-top: 0; }
+.lg .lg-h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.lg-num { flex: none; font-size: 15px; font-weight: 500; letter-spacing: 0; color: var(--blue); font-variant-numeric: tabular-nums; }
+.lg .lg-p { max-width: 740px; margin-top: 16px; font-size: 16.5px; line-height: 1.72; color: var(--mute); text-wrap: pretty; }
+.lg .lg-list { display: grid; gap: 10px; max-width: 740px; margin-top: 18px; }
+.lg-list li { position: relative; padding-inline-start: 26px; font-size: 16.5px; line-height: 1.6; color: var(--mute); }
+.lg-list li::before { content: ""; position: absolute; inset-inline-start: 4px; top: 0.62em; width: 8px; height: 8px; border-radius: 50%; background: var(--sun); }
+.lg-list li:nth-child(4n + 2)::before { border-radius: 999px 999px 0 0; background: var(--navy); }
+.lg-list li:nth-child(4n + 3)::before { border-radius: 30%; background: var(--sky); }
+.lg-list li:nth-child(4n + 4)::before { border-radius: 0 999px 999px 999px; background: var(--blue); }
+
+/* questions card + related links */
+.lg-ask {
+  margin-top: 120px; /* .lg-doc is not a .co-sec, so the shared section spacing does not apply */
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 48px;
+  align-items: center;
+  padding: 56px;
+  border-radius: 24px 24px 64px 24px;
+  background: var(--surface);
+}
+.lg-ask-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.lg-ask-copy .co-btn { margin-top: 6px; }
+.lg-ask-links { display: grid; gap: 8px; padding: 18px; border-radius: 20px; background: var(--card); box-shadow: var(--shadow), 0 0 0 1px var(--line); }
+.lg .lg-ask-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 12px;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: background-color 0.25s;
+}
+.lg .lg-ask-link:hover { background: var(--surface); }
+.lg-ask-link .co-arrow { color: var(--faint); }
+
+/* ---------- security ---------- */
+.co .sc-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sc-band { align-items: center; }
+.co .sc-band-body { max-width: 460px; font-size: 17px; color: rgba(255, 255, 255, 0.74); text-wrap: pretty; }
+.sc-auth { display: grid; gap: 12px; }
+.sc-auth-item {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  transition: background-color 0.3s, transform 0.6s var(--ease);
+}
+.sc-auth-item:hover { background: rgba(255, 255, 255, 0.1); transform: translateX(6px); }
+[dir="rtl"] .sc-auth-item:hover { transform: translateX(-6px); }
+.sc-auth-code { font-family: var(--display); font-weight: 500; font-size: 26px; letter-spacing: -0.02em; color: #f5b800; }
+.sc-auth-body { color: rgba(255, 255, 255, 0.8); font-size: 15.5px; }
+.sc-auth-tick { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(64, 170, 74, 0.2); color: #8fdc97; }
+.sc-check { display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 14px; border: 1.5px dashed var(--line); font-size: 15px; font-weight: 500; }
+.sc-check-num { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--surface); color: var(--blue); font-size: 13px; font-weight: 600; }
+
+/* ---------- status ---------- */
+.st-banner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 30px 34px;
+  border-radius: 24px 24px 24px 64px;
+  background: linear-gradient(160deg, #002233 0%, #003a57 100%);
+  color: #fff;
+}
+.st-pulse { flex: none; width: 14px; height: 14px; border-radius: 50%; background: #40aa4a; animation: co-live 2s ease-out infinite; }
+.st-banner.st-degraded .st-pulse, .st-banner.st-maintenance .st-pulse { background: #f5b800; animation: none; }
+.st-banner.st-outage .st-pulse { background: #e5534b; animation: none; }
+.co .st-banner-text { font-family: var(--display); font-weight: 500; font-size: 30px; letter-spacing: -0.03em; }
+.st-banner-date { margin-inline-start: auto; font-size: 14px; color: rgba(255, 255, 255, 0.6); }
+.st-head { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: 72px; }
+.st-incidents .st-head { margin-top: 0; }
+.co .st-list { margin-top: 32px; padding: 8px; border-radius: 24px; background: var(--surface); }
+.st-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px; padding: 20px 24px; border-radius: 16px; transition: background-color 0.25s, box-shadow 0.25s; }
+.st-row + .st-row { box-shadow: 0 -1px 0 var(--line); }
+.st-row:hover { background: var(--card); box-shadow: 0 0 0 1px var(--line); }
+.co .st-name { font-family: var(--display); font-weight: 500; font-size: 19px; letter-spacing: -0.015em; }
+.co .st-desc { margin-top: 2px; font-size: 14.5px; color: var(--mute); }
+.st-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; background: rgba(64, 170, 74, 0.12); color: #2a7a33; }
+.st-pill i { width: 7px; height: 7px; border-radius: 50%; background: #40aa4a; }
+.st-pill.st-degraded, .st-pill.st-maintenance { background: rgba(245, 184, 0, 0.16); color: #8a6400; }
+.st-pill.st-degraded i, .st-pill.st-maintenance i { background: #f5b800; }
+.st-pill.st-maintenance { background: rgba(0, 77, 119, 0.1); color: #004d77; }
+.st-pill.st-maintenance i { background: #004d77; }
+.st-pill.st-outage { background: rgba(229, 83, 75, 0.12); color: #b23a33; }
+.st-pill.st-outage i { background: #e5534b; }
+.co .st-inc-list { display: grid; gap: 12px; margin-top: 32px; }
+.st-inc { display: grid; justify-items: start; gap: 8px; padding: 24px; border-radius: 20px; background: var(--surface); }
+.st-inc-date { font-size: 13px; color: var(--faint); }
+.st-empty {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+  padding: 28px;
+  border-radius: 24px;
+  box-shadow: inset 0 0 0 1.5px var(--line);
+  background-image: radial-gradient(var(--line) 1px, transparent 1.4px);
+  background-size: 18px 18px;
+  font-size: 16px;
+  color: var(--mute);
+}
+.st-empty-ic { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 14px; background: rgba(64, 170, 74, 0.12); color: #2a7a33; }
+.co .st-note { max-width: 720px; margin-top: 20px; font-size: 14.5px; color: var(--faint); text-wrap: pretty; }
+.co .st-help-title { font-size: 44px; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1199.98px) {
+  .lg-doc { grid-template-columns: 240px minmax(0, 1fr); gap: 48px; }
+  .co .sc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lg-ask { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 899.98px) {
+  .lg-doc { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .lg-side { position: static; }
+}
+@media (max-width: 809.98px) {
+  .lg .lg-h2 { font-size: 24px; gap: 12px; }
+  .lg .lg-p, .lg-list li { font-size: 16px; }
+  .lg-sec { padding: 32px 0; }
+  .lg-ask { margin-top: 72px; padding: 32px 20px 20px; border-radius: 24px 24px 40px 24px; }
+  .co .sc-grid { grid-template-columns: minmax(0, 1fr); }
+  .sc-auth-item { grid-template-columns: 60px minmax(0, 1fr) auto; padding: 16px; gap: 12px; }
+  .st-banner { flex-wrap: wrap; padding: 24px; border-radius: 24px 24px 24px 40px; }
+  .co .st-banner-text { font-size: 22px; }
+  .st-banner-date { margin-inline-start: 32px; width: 100%; }
+  .st-row { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 18px; justify-items: start; }
+  .st-head { margin-top: 56px; }
+  .co .st-help-title { font-size: 32px; }
+}
+
+/* ---------- dark mode ---------- */
+html.cy-dark .st-banner { background: linear-gradient(160deg, #0f2a3a 0%, #123349 100%); box-shadow: inset 0 0 0 1px rgba(106, 169, 207, 0.16); }
+html.cy-dark .st-pill { background: rgba(76, 195, 138, 0.14); color: #7fd6a6; }
+html.cy-dark .st-pill.st-degraded { background: rgba(245, 184, 0, 0.14); color: #f5cf5c; }
+html.cy-dark .st-pill.st-maintenance { background: rgba(140, 192, 224, 0.14); color: #8cc0e0; }
+html.cy-dark .st-pill.st-maintenance i { background: #8cc0e0; }
+html.cy-dark .st-pill.st-outage { background: rgba(229, 83, 75, 0.16); color: #f19893; }
+html.cy-dark .st-empty-ic { background: rgba(76, 195, 138, 0.14); color: #7fd6a6; }
+html.cy-dark .sc-check-num { color: #8cc0e0; }
+html.cy-dark .lg-list li:nth-child(4n + 2)::before { background: #6aa9cf; }

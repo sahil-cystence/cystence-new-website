@@ -1,4 +1,5 @@
 import type { Dictionary } from "@/utils/getDictionary";
+import { i18n, type Locale } from "@/config/i18n";
 import FramerShell from "@/components/Front-Pages/FramerShell";
 import HeroSection from "@/components/Front-Pages/Home/HeroSection";
 import AiPrompts from "@/components/Front-Pages/Home/AiPrompts";
@@ -18,7 +19,7 @@ export default function LandingPageView({ dictionary, lang }: Props) {
   const p = { dict: dictionary, lang };
   return (
     <>
-      <div dir="ltr">
+      <div dir={i18n.langDirection[lang as Locale] ?? "ltr"}>
         <HeroSection {...p} />
       </div>
       <FramerShell {...p}>

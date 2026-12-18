@@ -1,203 +1,219 @@
 {
   "metadata": {
-    "title": "Cystence | AI-powered ERP and FBR digital invoicing",
-    "description": "Cystence builds AI-powered ERP, POS and FBR, PRA and SRB compliant digital invoicing for businesses in Pakistan.",
+    "title": "Cystence | نظام ERP مدعوم بالذكاء الاصطناعي وفوترة رقمية متوافقة مع FBR",
+    "description": "تطوّر Cystence نظام ERP ونظام POS مدعومَين بالذكاء الاصطناعي، وفوترة رقمية متوافقة مع FBR وPRA وSRB للشركات في باكستان.",
     "home": {
-      "title": "Cystence | AI-powered ERP and FBR digital invoicing",
-      "description": "Cystence builds AI-powered ERP, POS and FBR, PRA and SRB compliant digital invoicing for businesses in Pakistan."
+      "title": "Cystence | نظام ERP مدعوم بالذكاء الاصطناعي وفوترة رقمية متوافقة مع FBR",
+      "description": "تطوّر Cystence نظام ERP ونظام POS مدعومَين بالذكاء الاصطناعي، وفوترة رقمية متوافقة مع FBR وPRA وSRB للشركات في باكستان."
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
-      "description": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time."
+      "description": "Finards Lite هو تطبيق Cystence للمالية والفوترة الرقمية المدعوم بالذكاء الاصطناعي، يتتبّع المخزون والمبيعات والضرائب ويتزامن مع FBR لحظيًا."
     },
     "products": {
-      "title": "Products · Cystence",
-      "description": "Cystence products: Finards Lite (AI-powered ERP with FBR, PRA and SRB digital invoicing and POS), NOVA Enterprise ERP, Cystence IoT and hotel management software."
+      "title": "المنتجات · Cystence",
+      "description": "منتجات Cystence: ‏Finards Lite (نظام ERP مدعوم بالذكاء الاصطناعي مع فوترة رقمية متوافقة مع FBR وPRA وSRB ونظام POS)، وNOVA Enterprise ERP، وCystence IoT، وبرنامج إدارة الفنادق."
     },
     "enterprise": {
       "title": "NOVA Enterprise ERP · Cystence",
-      "description": "NOVA is Cystence’s complete enterprise ERP: finance, controlling, sales, procurement, warehouse, production, quality, maintenance, projects and HR on one ledger."
+      "description": "NOVA هو نظام ERP المؤسسي المتكامل من Cystence: المالية والرقابة والمبيعات والمشتريات والمستودعات والإنتاج والجودة والصيانة والمشاريع والموارد البشرية في دفتر أستاذ واحد."
     },
     "about": {
-      "title": "About · Cystence",
-      "description": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: Finards Lite, NOVA Enterprise ERP, Cystence IoT and hotel management, from our office in Hyderabad."
+      "title": "من نحن · Cystence",
+      "description": "تطوّر Cystence (Pvt) Ltd برمجيات للشركات في باكستان: ‏Finards Lite وNOVA Enterprise ERP وCystence IoT وإدارة الفنادق، من مكتبنا في حيدر آباد."
     },
     "careers": {
-      "title": "Careers · Cystence",
-      "description": "Work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan. See open roles at Cystence in Hyderabad."
+      "title": "الوظائف · Cystence",
+      "description": "اعمل على أنظمة ERP والامتثال الضريبي والذكاء الاصطناعي وأجهزة IoT وبرمجيات الفنادق للشركات في باكستان. اطّلع على الوظائف المتاحة لدى Cystence في حيدر آباد."
     },
     "contact": {
-      "title": "Contact · Cystence",
-      "description": "Get a demo, ask about Finards Lite or NOVA Enterprise, or send the Cystence team a message. Office: Dawood Centre, Auto Bahn, Hyderabad, Pakistan."
+      "title": "اتصل بنا · Cystence",
+      "description": "احصل على عرض توضيحي، أو استفسر عن Finards Lite أو NOVA Enterprise، أو أرسل رسالة إلى فريق Cystence. المكتب: Dawood Centre، ‏Auto Bahn، حيدر آباد، باكستان."
     },
     "blog": {
-      "title": "Blog · Cystence",
-      "description": "Notes from the Cystence team on FBR digital invoicing, Finards Lite, NOVA Enterprise ERP, multi-branch businesses and IoT."
+      "title": "المدونة · Cystence",
+      "description": "ملاحظات من فريق Cystence حول الفوترة الرقمية لدى FBR، وFinards Lite، وNOVA Enterprise ERP، والشركات متعددة الفروع، وإنترنت الأشياء IoT."
+    },
+    "terms": {
+      "title": "شروط الخدمة · Cystence",
+      "description": "الشروط التي تنطبق عند استخدامك cystence.com ومنتجات Cystence، بما في ذلك Finards Lite وNOVA Enterprise."
+    },
+    "privacy": {
+      "title": "بيان الخصوصية · Cystence",
+      "description": "ما المعلومات التي تجمعها Cystence، ولماذا نجمعها، ومع من نشاركها، والخيارات المتاحة لك."
+    },
+    "security": {
+      "title": "الأمان والامتثال · Cystence",
+      "description": "كيف تحمي Cystence بيانات عملك: الوصول حسب الأدوار، والتشفير، وسجلات التدقيق، والنسخ الاحتياطي التلقائي، والفوترة الإلكترونية لدى FBR وPRA وSRB."
+    },
+    "status": {
+      "title": "حالة الخدمات · Cystence",
+      "description": "الحالة الراهنة لموقع Cystence الإلكتروني وFinards Lite وNOVA Enterprise ومزامنة الفواتير مع الجهات الضريبية."
     }
   },
   "home": {
     "aiPrompts": {
-      "setUpCystenceWithYour": "Set up Cystence with your agent",
+      "setUpCystenceWithYour": "أعدّ Cystence باستخدام وكيلك الذكي",
       "claudeCode": "Claude Code",
       "codex": "Codex",
       "grokBuild": "Grok Build",
-      "or": "Or",
-      "copyPrompt": "Copy prompt",
-      "aiPromptIcon": "AI prompt icon",
-      "usingClaudeOrChatgptAdd": "Using Claude or ChatGPT? Add the ",
-      "officialCystenceConnectors": "official Cystence connectors",
+      "or": "أو",
+      "copyPrompt": "نسخ الموجّه",
+      "aiPromptIcon": "أيقونة موجّه الذكاء الاصطناعي",
+      "usingClaudeOrChatgptAdd": "هل تستخدم Claude أو ChatGPT؟ أضف ",
+      "officialCystenceConnectors": "موصلات Cystence الرسمية",
       "sym": ".",
-      "copyPromptText": "Help me set up Finards Lite, the AI-powered ERP from Cystence (cystence.com), for my business."
+      "copyPromptText": "ساعدني في إعداد Finards Lite، نظام ERP المدعوم بالذكاء الاصطناعي من Cystence ‏(cystence.com)، لشركتي."
     },
     "invoiceSyncBlock": {
-      "liveInvoiceTracker": "Live invoice tracker",
-      "smallInvoiceErrorsTurnInto": "Small invoice errors turn into big tax problems",
-      "whenASaleChangesYour": "When a sale changes, your books and tax records don’t always follow. Cystence validates every invoice before submission, so a wrong figure never reaches FBR, PRA or SRB.",
-      "invoicesThatStayInSync": "Invoices that stay in sync with FBR"
+      "liveInvoiceTracker": "متتبّع الفواتير المباشر",
+      "smallInvoiceErrorsTurnInto": "أخطاء الفواتير الصغيرة تتحوّل إلى مشكلات ضريبية كبيرة",
+      "whenASaleChangesYour": "عندما تتغيّر عملية بيع، لا تواكبها دفاترك وسجلاتك الضريبية دائمًا. تتحقّق Cystence من كل فاتورة قبل إرسالها، فلا يصل أي رقم خاطئ إلى FBR أو PRA أو SRB.",
+      "invoicesThatStayInSync": "فواتير تبقى متزامنة مع FBR"
     },
     "branchNumbersBlock": {
-      "recordedInASystemIsn": "Recorded in a system isn’t the same as useful to a business",
-      "mostSoftwareFocusesOnStoring": "Most software focuses on storing your data. That’s the easy part. Cystence makes sure what you see is reliable. So when your team or Finards AI checks a report, they get the real-time numbers.",
-      "rightNumbersForEveryBranch": "Right numbers for every branch"
+      "recordedInASystemIsn": "تسجيل البيانات في نظام لا يعني أنها مفيدة لعملك",
+      "mostSoftwareFocusesOnStoring": "تركّز معظم البرمجيات على تخزين بياناتك، وهذا هو الجزء السهل. أما Cystence فتضمن أن ما تراه موثوق. لذلك عندما يراجع فريقك أو Finards AI تقريرًا، يحصلون على الأرقام الفعلية لحظيًا.",
+      "rightNumbersForEveryBranch": "أرقام صحيحة لكل فرع"
     },
     "systemSection": {
-      "aSystemBuiltToKeep": "A system built to keep your books accurate, not just record them.",
-      "runEveryBranchOnOne": "Run every branch on one ERP",
-      "financeSalesInventoryAndHr": "Finance, sales, inventory and HR across branches, in one connected platform.",
-      "fbrSync": "FBR Sync",
-      "proactivelyCatchInvoiceErrors": "Proactively catch invoice errors",
-      "validatesEveryInvoiceBeforeFbr": "Validates every invoice before FBR submission and flags anything that won’t pass.",
+      "aSystemBuiltToKeep": "نظام صُمّم للحفاظ على دقة دفاترك، لا لمجرد تسجيلها.",
+      "runEveryBranchOnOne": "أدِر جميع فروعك على نظام ERP واحد",
+      "financeSalesInventoryAndHr": "المالية والمبيعات والمخزون والموارد البشرية عبر الفروع، في منصة واحدة مترابطة.",
+      "fbrSync": "مزامنة FBR",
+      "proactivelyCatchInvoiceErrors": "اكتشف أخطاء الفواتير مسبقًا",
+      "validatesEveryInvoiceBeforeFbr": "يتحقّق من كل فاتورة قبل إرسالها إلى FBR وينبّهك إلى أي شيء لن يجتاز التحقق.",
       "finardsAi": "Finards AI",
-      "turnDataIntoAnswers": "Turn data into answers",
-      "teamsCanAskFinardsAi": "Teams can ask Finards AI about sales, stock or cash flow and get instant answers.",
+      "turnDataIntoAnswers": "حوّل البيانات إلى إجابات",
+      "teamsCanAskFinardsAi": "يمكن للفرق سؤال Finards AI عن المبيعات أو المخزون أو التدفق النقدي والحصول على إجابات فورية.",
       "cystenceAi": "Cystence AI",
-      "knowWhatToFixBefore": "Know what to fix before it costs you",
-      "spotsAnomaliesLowStockAnd": "Spots anomalies, low stock and slow payments, and shows you what to act on first.",
-      "biDashboards": "BI dashboards"
+      "knowWhatToFixBefore": "اعرف ما يجب إصلاحه قبل أن يكلّفك",
+      "spotsAnomaliesLowStockAnd": "يرصد الحالات الشاذة وانخفاض المخزون وتأخّر المدفوعات، ويُريك ما يجب التعامل معه أولًا.",
+      "biDashboards": "لوحات BI"
     },
     "quoteSection": {
       "emilyDurEs": "Emily Durães",
-      "bunqLogo": "bunq logo",
-      "thisArchitectureFixedOurEntire": "​“This architecture fixed our entire invoicing queue instantly.”",
+      "bunqLogo": "شعار bunq",
+      "thisArchitectureFixedOurEntire": "​“أصلحت هذه البنية قائمة انتظار الفواتير لدينا بالكامل على الفور.”",
       "farhanKAhmed": "Farhan K. Ahmed",
-      "sym": ",",
-      "cystenceCustomer": "Cystence customer",
+      "sym": "،",
+      "cystenceCustomer": "عميل Cystence",
       "apexRetail": "Apex Retail",
-      "seeFinardsLite": "See Finards Lite"
+      "seeFinardsLite": "شاهد Finards Lite"
     },
     "enterpriseSection": {
-      "enterpriseGradeErpThatStays": "Enterprise-grade ERP that stays accurate at scale",
-      "roleBasedAccessSsoAudit": "Role-based access, SSO, audit logs, AES-256 encryption, guided onboarding. Built for teams that need security, control and growth.",
-      "getADemo": "Get a demo",
-      "onboardingAndSupport": "Onboarding and support",
-      "aDedicatedOnboardingTeamCsv": "A dedicated onboarding team, CSV or API data migration and zero downtime get you up, running and ready to scale.",
-      "accessControl": "Access control",
-      "roleBasedPermissionsAcrossBranches": "Role-based permissions across branches let you choose exactly who can view and edit your records.",
-      "securityAndCompliance": "Security and compliance",
-      "tlsSslAndAes256": "TLS/SSL and AES-256 encryption, audit logs, SSO and automated cloud backups keep your business data secure.",
-      "branchLevelAccess": "Branch-level access",
-      "withBranchLevelAccessOnly": "With branch-level access, only your chosen managers, staff or authorized users can see your financial records.",
-      "trustedByBusinessesAcrossPakistan": "Trusted by businesses across Pakistan",
+      "enterpriseGradeErpThatStays": "نظام ERP بمستوى المؤسسات يحافظ على دقته مع التوسّع",
+      "roleBasedAccessSsoAudit": "صلاحيات وصول حسب الأدوار، وتسجيل دخول موحّد SSO، وسجلات تدقيق، وتشفير AES-256، وإعداد موجَّه. مصمّم للفرق التي تحتاج إلى الأمان والتحكم والنمو.",
+      "getADemo": "احصل على عرض توضيحي",
+      "onboardingAndSupport": "الإعداد والدعم",
+      "aDedicatedOnboardingTeamCsv": "فريق إعداد مخصّص، وترحيل البيانات عبر CSV أو API، ودون أي توقف للخدمة، لتنطلق وتعمل وتستعد للتوسّع.",
+      "accessControl": "التحكم في الوصول",
+      "roleBasedPermissionsAcrossBranches": "تتيح لك الصلاحيات حسب الأدوار عبر الفروع اختيار من يمكنه عرض سجلاتك وتعديلها بدقة.",
+      "securityAndCompliance": "الأمان والامتثال",
+      "tlsSslAndAes256": "تشفير TLS/SSL وAES-256، وسجلات التدقيق، وتسجيل الدخول الموحّد SSO، والنسخ الاحتياطي السحابي التلقائي تحافظ على أمان بيانات عملك.",
+      "branchLevelAccess": "الوصول على مستوى الفرع",
+      "withBranchLevelAccessOnly": "مع الوصول على مستوى الفرع، لا يرى سجلاتك المالية إلا المديرون أو الموظفون أو المستخدمون المصرّح لهم الذين تختارهم.",
+      "trustedByBusinessesAcrossPakistan": "موثوق به من قِبل الشركات في جميع أنحاء باكستان",
       "ajmer": "Ajmer",
-      "connectedOperationsOnOnePlatform": "Connected operations on one platform",
+      "connectedOperationsOnOnePlatform": "عمليات مترابطة على منصة واحدة",
       "sanitrol": "Sanitrol",
-      "realTimeReportingAcrossEvery": "Real-time reporting across every branch",
+      "realTimeReportingAcrossEvery": "تقارير لحظية عبر كل فرع",
       "vtrGases": "VTR Gases",
-      "taxReadyInvoicingWithFewer": "Tax-ready invoicing with fewer manual steps",
+      "taxReadyInvoicingWithFewer": "فوترة جاهزة ضريبيًا بخطوات يدوية أقل",
       "rkGold": "RK-Gold",
-      "inventoryAndFinanceKeptIn": "Inventory and finance kept in sync"
+      "inventoryAndFinanceKeptIn": "مخزون ومالية متزامنان دائمًا"
     },
     "testimonialSection": {
-      "aHeadshotOfJohnLueders": "A headshot of John Lueders",
-      "freedompayLogo": "FreedomPay logo",
-      "thisSystemSavesOurBackend": "“This system saves our backend hours of validation everyday.”",
+      "aHeadshotOfJohnLueders": "صورة شخصية لـ John Lueders",
+      "freedompayLogo": "شعار FreedomPay",
+      "thisSystemSavesOurBackend": "“يوفّر هذا النظام على فريقنا الخلفي ساعات من التحقق يوميًا.”",
       "elenaRostova": "Elena Rostova",
-      "sym": ",",
-      "cystenceCustomer": "Cystence customer",
+      "sym": "،",
+      "cystenceCustomer": "عميل Cystence",
       "corecartSolutions": "CoreCart Solutions",
-      "exploreFinards": "Explore Finards"
+      "exploreFinards": "استكشف Finards"
     },
     "customerStories": {
-      "customers": "customers",
-      "companiesLikeYoursAreRunning": "Companies like yours are running smarter with Cystence",
-      "viewAll": "View all",
-      "verifoneLogo": "Verifone logo",
-      "readStory": "Read story",
-      "verifoneThumbnail": "Verifone thumbnail",
-      "freedompayLogo": "FreedomPay logo",
-      "freedompayThumbnail": "FreedomPay thumbnail",
-      "bunqLogo": "bunq logo",
-      "aRainbowBackground": "A rainbow background",
-      "sonarLogo": "Sonar logo"
+      "customers": "العملاء",
+      "companiesLikeYoursAreRunning": "شركات مثل شركتك تعمل بذكاء أكبر مع Cystence",
+      "viewAll": "عرض الكل",
+      "verifoneLogo": "شعار Verifone",
+      "readStory": "اقرأ القصة",
+      "verifoneThumbnail": "صورة مصغّرة لـ Verifone",
+      "freedompayLogo": "شعار FreedomPay",
+      "freedompayThumbnail": "صورة مصغّرة لـ FreedomPay",
+      "bunqLogo": "شعار bunq",
+      "aRainbowBackground": "خلفية بألوان قوس قزح",
+      "sonarLogo": "شعار Sonar"
     },
     "hero": {
-      "cystenceSellMoreFileLess": "Cystence: sell more, file less",
-      "sellMore": "Sell more.",
-      "fileLess": "File less.",
-      "aiPoweredErpThatCloses": "AI-powered ERP that closes the loop. Record every sale, sync it with FBR, act on insights and grow, all from the same data.",
-      "startFreeTrial": "Start free trial",
-      "getADemo": "Get a demo",
-      "howCystenceWorks": "How Cystence works",
-      "record": "Record",
-      "sync": "Sync",
-      "analyze": "Analyze",
-      "grow": "Grow",
+      "cystenceSellMoreFileLess": "Cystence: بِع أكثر، وأنجز أوراقًا أقل",
+      "sellMore": "بِع أكثر.",
+      "fileLess": "أوراق أقل.",
+      "aiPoweredErpThatCloses": "نظام ERP مدعوم بالذكاء الاصطناعي يُكمل الدائرة. سجّل كل عملية بيع، وزامنها مع FBR، واتخذ إجراءات بناءً على الرؤى، وانمُ، وكل ذلك من البيانات نفسها.",
+      "startFreeTrial": "ابدأ تجربة مجانية",
+      "getADemo": "احصل على عرض توضيحي",
+      "howCystenceWorks": "كيف تعمل Cystence",
+      "record": "سجّل",
+      "sync": "زامن",
+      "analyze": "حلّل",
+      "grow": "انمُ",
       "finardsLite": "Finards Lite",
-      "recordsEverySale": " records every sale",
-      "andStockMove": "and stock move ",
-      "asItHappens": "as it happens.",
-      "createAnInvoice": "Create an invoice",
-      "inSeconds": " in seconds,",
-      "fromPosMobileOrThe": "from POS, mobile or the web.",
-      "newInvoice": "New invoice ",
+      "recordsEverySale": " يسجّل كل عملية بيع",
+      "andStockMove": "وكل حركة مخزون ",
+      "asItHappens": "لحظة حدوثها.",
+      "createAnInvoice": "أنشئ فاتورة",
+      "inSeconds": " في ثوانٍ،",
+      "fromPosMobileOrThe": "من نقطة البيع POS أو الجوال أو الويب.",
+      "newInvoice": "فاتورة جديدة ",
       "n": "⌘ N",
-      "customer": "Customer",
+      "customer": "العميل",
       "ahsanAutos": "Ahsan Autos",
-      "items": "Items",
-      "n3Lines": "3 lines",
-      "salesTax18": "Sales tax 18%",
+      "items": "الأصناف",
+      "n3Lines": "3 بنود",
+      "salesTax18": "ضريبة المبيعات 18%",
       "rs7353": "Rs 7,353",
-      "total": "Total",
+      "total": "الإجمالي",
       "rs48200": "Rs 48,200",
-      "issueSync": "Issue & sync",
-      "syncedWithFbr": "✓ Synced with FBR",
+      "issueSync": "إصدار ومزامنة",
+      "syncedWithFbr": "✓ تمت المزامنة مع FBR",
       "sym": "/",
-      "sales": "Sales",
-      "invoices": "Invoices",
-      "searchInvoices": "Search invoices… ",
+      "sales": "المبيعات",
+      "invoices": "الفواتير",
+      "searchInvoices": "ابحث في الفواتير… ",
       "k": "⌘K",
-      "today": "Today",
-      "live": "Live",
-      "todaySSales": "Today's sales",
+      "today": "اليوم",
+      "live": "مباشر",
+      "todaySSales": "مبيعات اليوم",
       "rs0": "Rs 0",
-      "n124VsYesterday": "↑ 12.4% vs yesterday",
+      "n124VsYesterday": "↑ 12.4% مقارنة بالأمس",
       "n0": "0",
-      "n9ThisHour": "↑ 9 this hour",
-      "syncedWithFbr2": "Synced with FBR",
+      "n9ThisHour": "↑ 9 هذه الساعة",
+      "syncedWithFbr2": "تمت المزامنة مع FBR",
       "n126126": "126 / 126",
-      "allLive": "All live",
-      "avgBasket": "Avg. basket",
+      "allLive": "الكل مباشر",
+      "avgBasket": "متوسط السلة",
       "n31": "↑ 3.1%",
-      "invoice": "Invoice",
-      "branch": "Branch",
-      "amount": "Amount",
+      "invoice": "الفاتورة",
+      "branch": "الفرع",
+      "amount": "المبلغ",
       "fbr": "FBR",
-      "stockAlert": "Stock alert ",
-      "low": "Low",
-      "brakePadsBp220": "Brake pads · BP-220",
-      "n12Left": "12 left",
-      "usualReorder": "Usual reorder",
-      "n50Units": "50 units",
-      "createPurchaseOrder": "Create purchase order",
-      "everyInvoice": "Every invoice",
-      "syncsWith": " syncs with ",
+      "stockAlert": "تنبيه مخزون ",
+      "low": "منخفض",
+      "brakePadsBp220": "تيل الفرامل · BP-220",
+      "n12Left": "متبقٍّ 12",
+      "usualReorder": "إعادة الطلب المعتادة",
+      "n50Units": "50 وحدة",
+      "createPurchaseOrder": "إنشاء أمر شراء",
+      "everyInvoice": "كل فاتورة",
+      "syncsWith": " تتزامن مع ",
       "fbrIris": "FBR IRIS",
-      "inRealTime": "in real time. ",
-      "praAndSrb": "PRA and SRB",
-      "too": " too.",
-      "signedAndSent": "Signed and sent",
-      "theMoment": " the moment",
-      "youPressIssue": "you press issue.",
+      "inRealTime": "لحظيًا. ",
+      "praAndSrb": "PRA وSRB",
+      "too": " أيضًا.",
+      "signedAndSent": "موقّعة ومُرسلة",
+      "theMoment": " في اللحظة",
+      "youPressIssue": "التي تضغط فيها على إصدار.",
       "postFbrIrisInvoices": "POST /fbr/iris/invoices ",
       "n200Ok412Ms": "200 OK · 412 ms",
       "invoicenumber": "\"InvoiceNumber\"",
@@ -217,657 +233,657 @@
       "n1129847zxq2041": "\"1129847ZXQ2041\"",
       "status": "\"Status\"",
       "synced": "\"Synced\"",
-      "taxSync": "Tax sync",
-      "last30Minutes": "Last 30 minutes",
-      "syncedToday": "synced today",
+      "taxSync": "المزامنة الضريبية",
+      "last30Minutes": "آخر 30 دقيقة",
+      "syncedToday": "تمت مزامنتها اليوم",
       "pra": "PRA",
       "srb": "SRB",
-      "avgSyncTime": "Avg. sync time",
-      "n041S": "0.41 s",
-      "n02S": "↓ 0.2 s",
-      "flowThroughThePipeline": "Flow through the pipeline",
-      "invoicesS": "invoices / s",
+      "avgSyncTime": "متوسط وقت المزامنة",
+      "n041S": "0.41 ث",
+      "n02S": "↓ 0.2 ث",
+      "flowThroughThePipeline": "التدفق عبر خط المعالجة",
+      "invoicesS": "فاتورة / ث",
       "pos": "POS",
-      "web": "Web",
-      "mobile": "Mobile",
+      "web": "الويب",
+      "mobile": "الجوال",
       "finards": "Finards",
       "cystenceAi": "Cystence AI",
-      "spotsTrendsAnd": " spots trends and",
-      "flagsWhat": "flags what ",
-      "needsAttention": "needs attention.",
-      "askYourData": "Ask your data",
-      "inPlainEnglish": " in plain English",
-      "orUrdu": "or Urdu.",
-      "whyDidMarginDropIn": "Why did margin drop in Karachi last week?",
-      "fuelSurchargeFrom3Suppliers": "Fuel surcharge from 3 suppliers raised cost of goods by 4.1%. Sales held steady.",
-      "showThe3Suppliers": "Show the 3 suppliers",
+      "spotsTrendsAnd": " يرصد الاتجاهات و",
+      "flagsWhat": "ينبّه إلى ما ",
+      "needsAttention": "يحتاج إلى اهتمام.",
+      "askYourData": "اسأل بياناتك",
+      "inPlainEnglish": " بالإنجليزية البسيطة",
+      "orUrdu": "أو بالأردية.",
+      "whyDidMarginDropIn": "لماذا انخفض هامش الربح في كراتشي الأسبوع الماضي؟",
+      "fuelSurchargeFrom3Suppliers": "رفعت رسوم الوقود الإضافية من 3 موردين تكلفة البضائع بنسبة 4.1%. وظلت المبيعات مستقرة.",
+      "showThe3Suppliers": "اعرض الموردين الثلاثة",
       "cystence": "Cystence",
-      "salesInsights": "Sales insights",
-      "allBranches": "All branches",
-      "last30Days": "Last 30 days",
-      "revenue": "Revenue",
+      "salesInsights": "رؤى المبيعات",
+      "allBranches": "جميع الفروع",
+      "last30Days": "آخر 30 يومًا",
+      "revenue": "الإيرادات",
       "n76": "↑ 7.6%",
-      "grossMargin": "Gross margin",
-      "n12Pts": "↓ 1.2 pts",
-      "orders": "Orders",
+      "grossMargin": "هامش الربح الإجمالي",
+      "n12Pts": "↓ 1.2 نقطة",
+      "orders": "الطلبات",
       "n33": "↑ 3.3%",
-      "repeatBuyers": "Repeat buyers",
+      "repeatBuyers": "المشترون المتكرّرون",
       "n21": "↑ 2.1%",
-      "grossMarginByDay": "Gross margin by day",
-      "margin": "Margin ",
-      "anomaly": "Anomaly",
-      "marginDipKarachi": "Margin dip · Karachi",
+      "grossMarginByDay": "هامش الربح الإجمالي حسب اليوم",
+      "margin": "الهامش ",
+      "anomaly": "حالة شاذة",
+      "marginDipKarachi": "انخفاض الهامش · كراتشي",
       "n314": "31.4%",
-      "needsAttention2": "Needs attention ",
-      "invoicesMissingBuyerNtn": "Invoices missing buyer NTN",
-      "receivablesOver60Days": "Receivables over 60 days",
+      "needsAttention2": "يحتاج إلى اهتمام ",
+      "invoicesMissingBuyerNtn": "فواتير ينقصها NTN المشتري",
+      "receivablesOver60Days": "مستحقات تجاوزت 60 يومًا",
       "rs412k": "Rs 412k",
-      "supplierPriceChange": "Supplier price change",
+      "supplierPriceChange": "تغيّر سعر المورد",
       "n41": "+4.1%",
-      "fixWithAi": "Fix with AI",
-      "measureGrowthAcrossBranches": "Measure growth across branches",
-      "with": "with ",
-      "liveBiDashboards": "live BI dashboards.",
-      "planStockAndCash": "Plan stock and cash",
-      "with2": " with",
-      "forecastsYouCanTrust": "forecasts you can trust.",
-      "forecastNext30Days": "Forecast · next 30 days ",
-      "n92Confidence": "92% confidence",
-      "expectedRevenue": "Expected revenue",
-      "cashOnHandAtMonth": "Cash on hand at month end",
-      "branchPerformance": "Branch performance",
-      "thisQuarter": "This quarter",
-      "branches": "Branches",
-      "n1ThisYear": "+1 this year",
+      "fixWithAi": "أصلح بالذكاء الاصطناعي",
+      "measureGrowthAcrossBranches": "قِس النمو عبر الفروع",
+      "with": "باستخدام ",
+      "liveBiDashboards": "لوحات BI مباشرة.",
+      "planStockAndCash": "خطّط للمخزون والنقد",
+      "with2": " باستخدام",
+      "forecastsYouCanTrust": "توقعات يمكنك الوثوق بها.",
+      "forecastNext30Days": "التوقعات · الأيام الـ 30 القادمة ",
+      "n92Confidence": "ثقة 92%",
+      "expectedRevenue": "الإيرادات المتوقعة",
+      "cashOnHandAtMonth": "النقد المتوفر في نهاية الشهر",
+      "branchPerformance": "أداء الفروع",
+      "thisQuarter": "هذا الربع",
+      "branches": "الفروع",
+      "n1ThisYear": "+1 هذا العام",
       "n18": "↑ 18%",
-      "netProfit": "Net profit",
+      "netProfit": "صافي الربح",
       "n11": "↑ 11%",
-      "stockTurns": "Stock turns",
+      "stockTurns": "دوران المخزون",
       "n06": "↑ 0.6",
-      "revenueByBranch": "Revenue by branch",
-      "vsLastQuarter": "vs last quarter",
-      "hyderabad": "Hyderabad",
+      "revenueByBranch": "الإيرادات حسب الفرع",
+      "vsLastQuarter": "مقارنة بالربع الماضي",
+      "hyderabad": "حيدر آباد",
       "rs71m": "Rs 7.1M",
       "n22": "↑ 22%",
-      "karachi": "Karachi",
+      "karachi": "كراتشي",
       "rs64m": "Rs 6.4M",
       "n17": "↑ 17%",
-      "lahore": "Lahore",
+      "lahore": "لاهور",
       "rs46m": "Rs 4.6M",
       "n14": "↑ 14%",
-      "sukkur": "Sukkur",
+      "sukkur": "سكهر",
       "rs29m": "Rs 2.9M",
       "n9": "↑ 9%",
-      "multan": "Multan",
+      "multan": "ملتان",
       "rs23m": "Rs 2.3M",
-      "new": "New",
+      "new": "جديد",
       "st": {
-        "lastHour": "Last 60 min",
-        "viewReport": "View report",
-        "viewAll": "View all",
-        "export": "Export",
-        "overview": "Overview",
-        "items": "Items",
+        "lastHour": "آخر 60 دقيقة",
+        "viewReport": "عرض التقرير",
+        "viewAll": "عرض الكل",
+        "export": "تصدير",
+        "overview": "نظرة عامة",
+        "items": "الأصناف",
         "fbrTab": "FBR",
-        "activity": "Activity",
-        "sales": "Sales",
-        "target": "Target",
-        "now": "Now",
-        "salesToday": "Sales today",
-        "invoicesTitle": "Invoices",
-        "showing": "Showing 126 of 126",
-        "newChip": "New",
-        "subtotal": "Subtotal",
-        "fbrSync": "FBR sync",
-        "created": "Created",
-        "signed": "Signed",
-        "sentIris": "Sent to IRIS",
-        "acknowledged": "Acknowledged",
-        "fbrNo": "FBR invoice no.",
-        "branchPos": "Hyderabad · POS-02",
-        "stockCap1": "Stock alerts",
-        "stockCap2": " reach you on WhatsApp before you run out.",
+        "activity": "النشاط",
+        "sales": "المبيعات",
+        "target": "الهدف",
+        "now": "الآن",
+        "salesToday": "مبيعات اليوم",
+        "invoicesTitle": "الفواتير",
+        "showing": "عرض 126 من 126",
+        "newChip": "جديد",
+        "subtotal": "المجموع الفرعي",
+        "fbrSync": "مزامنة FBR",
+        "created": "تم الإنشاء",
+        "signed": "تم التوقيع",
+        "sentIris": "أُرسلت إلى IRIS",
+        "acknowledged": "تم الاستلام",
+        "fbrNo": "رقم فاتورة FBR",
+        "branchPos": "حيدر آباد · POS-02",
+        "stockCap1": "تنبيهات المخزون",
+        "stockCap2": " تصلك عبر WhatsApp قبل نفاد البضاعة.",
         "waTitle": "WhatsApp",
-        "waChan": "Finards alerts",
+        "waChan": "تنبيهات Finards",
         "waApp": "Finards",
         "appTag": "APP",
-        "waTime": "2:28 PM",
-        "waMsg": "Stock low: Brake pads · BP-220",
-        "waSub": "8 left · usual reorder 50 units",
-        "createPo": "Create PO",
-        "snooze": "Snooze",
-        "openFinards": "Open in Finards",
-        "latency": "Sync latency · p95",
-        "irisSlow": "IRIS slow · auto-retried",
-        "lanes": "Invoices by authority",
+        "waTime": "2:28 م",
+        "waMsg": "مخزون منخفض: تيل الفرامل · BP-220",
+        "waSub": "متبقٍّ 8 · إعادة الطلب المعتادة 50 وحدة",
+        "createPo": "إنشاء أمر شراء",
+        "snooze": "تأجيل",
+        "openFinards": "افتح في Finards",
+        "latency": "زمن المزامنة · p95",
+        "irisSlow": "IRIS بطيء · أُعيدت المحاولة تلقائيًا",
+        "lanes": "الفواتير حسب الجهة",
         "ok": "OK",
-        "retried": "Retried",
-        "syncLog": "Sync log",
-        "live": "Live",
-        "authority": "Authority",
-        "buyerNtn": "Buyer NTN",
-        "latencyF": "Latency",
-        "attempts": "Attempts",
-        "request": "Request",
+        "retried": "أُعيدت المحاولة",
+        "syncLog": "سجل المزامنة",
+        "live": "مباشر",
+        "authority": "الجهة",
+        "buyerNtn": "NTN المشتري",
+        "latencyF": "زمن الاستجابة",
+        "attempts": "المحاولات",
+        "request": "الطلب",
         "menuHead": "INV-2046",
-        "viewReceipt": "View FBR receipt",
-        "resend": "Resend to buyer",
-        "retry": "Retry sync",
-        "grossMargin": "Gross margin",
-        "marginDip": "Margin dip · Karachi",
-        "byMargin": "Invoices by margin",
-        "flagged": "Low margin",
-        "normal": "Normal",
-        "cogs": "Cost of goods",
-        "goods": "Goods",
-        "freight": "Freight & surcharge",
-        "anomaly": "Anomaly",
-        "high": "High",
-        "drivers": "Drivers",
-        "anomalyDesc": "Margin fell from 33.2% to 29.1% between 13 and 15 Nov. Cost of goods rose 4.1% across 3 suppliers.",
-        "branch": "Branch",
-        "detected": "Detected",
-        "impact": "Impact",
-        "confidence": "Confidence",
-        "aiCap1": "Ask Cystence AI",
-        "aiCap2": " why any number moved.",
-        "aboutAnomaly": "About this anomaly",
-        "whyDrop": "Why did margin drop here?",
-        "showSuppliers": "Show the 3 suppliers",
-        "seasonal": "Is this seasonal?",
-        "revVsLast": "Revenue vs last quarter",
-        "thisQ": "This quarter",
-        "lastQ": "Last quarter",
-        "forecast": "Forecast",
-        "topBranch": "Top branch",
-        "margin": "Margin",
-        "topProducts": "Top products",
-        "p1": "Brake pads · BP-220",
-        "p2": "Engine oil 5W-30",
-        "p3": "Air filter · AF-12",
-        "trend": "Trend"
+        "viewReceipt": "عرض إيصال FBR",
+        "resend": "إعادة الإرسال إلى المشتري",
+        "retry": "إعادة محاولة المزامنة",
+        "grossMargin": "هامش الربح الإجمالي",
+        "marginDip": "انخفاض الهامش · كراتشي",
+        "byMargin": "الفواتير حسب الهامش",
+        "flagged": "هامش منخفض",
+        "normal": "طبيعي",
+        "cogs": "تكلفة البضائع",
+        "goods": "البضائع",
+        "freight": "الشحن والرسوم الإضافية",
+        "anomaly": "حالة شاذة",
+        "high": "مرتفع",
+        "drivers": "العوامل المؤثرة",
+        "anomalyDesc": "انخفض الهامش من 33.2% إلى 29.1% بين 13 و15 نوفمبر. وارتفعت تكلفة البضائع بنسبة 4.1% لدى 3 موردين.",
+        "branch": "الفرع",
+        "detected": "تاريخ الرصد",
+        "impact": "التأثير",
+        "confidence": "مستوى الثقة",
+        "aiCap1": "اسأل Cystence AI",
+        "aiCap2": " عن سبب تغيّر أي رقم.",
+        "aboutAnomaly": "حول هذه الحالة الشاذة",
+        "whyDrop": "لماذا انخفض الهامش هنا؟",
+        "showSuppliers": "اعرض الموردين الثلاثة",
+        "seasonal": "هل هذا موسمي؟",
+        "revVsLast": "الإيرادات مقارنة بالربع الماضي",
+        "thisQ": "هذا الربع",
+        "lastQ": "الربع الماضي",
+        "forecast": "التوقعات",
+        "topBranch": "الفرع الأفضل",
+        "margin": "الهامش",
+        "topProducts": "المنتجات الأكثر مبيعًا",
+        "p1": "تيل الفرامل · BP-220",
+        "p2": "زيت محرك 5W-30",
+        "p3": "فلتر هواء · AF-12",
+        "trend": "الاتجاه"
       }
     }
   },
   "layout": {
     "cta": {
-      "accurateBooksBetterDecisions": "Accurate books. Better decisions.",
-      "yourDataAlreadyDrivesEvery": "Your data already drives every decision. Are your numbers accurate, compliant and live?",
-      "startFreeTrial": "Start free trial",
-      "talkToSales": "Talk to sales",
-      "verifoneThumbnail": "Verifone thumbnail",
-      "verifoneLogoWhite": "Verifone logo - white",
+      "accurateBooksBetterDecisions": "دفاتر دقيقة. قرارات أفضل.",
+      "yourDataAlreadyDrivesEvery": "بياناتك تقود كل قرار بالفعل. فهل أرقامك دقيقة ومتوافقة ومحدّثة لحظيًا؟",
+      "startFreeTrial": "ابدأ تجربة مجانية",
+      "talkToSales": "تحدّث إلى المبيعات",
+      "verifoneThumbnail": "صورة مصغّرة لـ Verifone",
+      "verifoneLogoWhite": "شعار Verifone - أبيض",
       "shaheenEnergy": "Shaheen Energy",
-      "seeHowShaheenEnergyRuns": "See how Shaheen Energy runs its business on Cystence software",
-      "exploreFinards": "Explore Finards",
-      "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
-      "irisReadyQrInvoicesWith": "IRIS Ready QR invoices with real-time sync and pre-submission validation, built for FBR",
-      "readTheGuide": "Read the guide",
-      "meetOurCustomers": "Meet our customers"
+      "seeHowShaheenEnergyRuns": "اكتشف كيف تدير Shaheen Energy أعمالها باستخدام برمجيات Cystence",
+      "exploreFinards": "استكشف Finards",
+      "fbrDigitalInvoicingExplained": "الفوترة الرقمية لدى FBR، بشرح مبسّط",
+      "irisReadyQrInvoicesWith": "فواتير QR جاهزة لـ IRIS مع مزامنة لحظية وتحقق قبل الإرسال، مصمّمة لـ FBR",
+      "readTheGuide": "اقرأ الدليل",
+      "meetOurCustomers": "تعرّف على عملائنا"
     },
     "footer": {
-      "products": "Products",
-      "pricing": "Pricing",
-      "finance": "Finance",
-      "fbrSync": "FBR Sync",
+      "products": "المنتجات",
+      "pricing": "الأسعار",
+      "finance": "المالية",
+      "fbrSync": "مزامنة FBR",
       "finardsAi": "Finards AI",
-      "biDashboards": "BI dashboards",
-      "auditLogs": "Audit logs",
+      "biDashboards": "لوحات BI",
+      "auditLogs": "سجلات التدقيق",
       "pos": "POS",
-      "multiBranch": "Multi-branch",
-      "roleBasedAccess": "Role-based access",
+      "multiBranch": "تعدد الفروع",
+      "roleBasedAccess": "الوصول حسب الأدوار",
       "cystenceAi": "Cystence AI",
       "cystenceApi": "Cystence API",
       "restApi": "REST API",
-      "solutions": "Solutions",
-      "invoicing": "Invoicing",
-      "inventory": "Inventory",
-      "purchasing": "Purchasing",
-      "hrStaff": "HR & staff",
-      "retailPos": "Retail POS",
-      "industries": "Industries",
-      "manufacturing": "Manufacturing",
-      "automotive": "Automotive",
-      "distribution": "Distribution",
-      "retail": "Retail",
-      "sectors": "Sectors",
-      "smes": "SMEs",
-      "enterprise": "Enterprise",
-      "startWithCystence": "Start with Cystence",
-      "freeTrial": "Free trial",
-      "iotIntegration": "IoT Integration",
-      "integrations": "Integrations",
-      "resources": "Resources",
-      "blog": "Blog",
-      "changelog": "Changelog",
-      "eventsDemos": "Events & demos",
-      "videos": "Videos",
-      "customerStories": "Customer stories",
+      "solutions": "الحلول",
+      "invoicing": "الفوترة",
+      "inventory": "المخزون",
+      "purchasing": "المشتريات",
+      "hrStaff": "الموارد البشرية والموظفون",
+      "retailPos": "نقاط البيع POS للتجزئة",
+      "industries": "القطاعات",
+      "manufacturing": "التصنيع",
+      "automotive": "السيارات",
+      "distribution": "التوزيع",
+      "retail": "التجزئة",
+      "sectors": "الفئات",
+      "smes": "الشركات الصغيرة والمتوسطة",
+      "enterprise": "المؤسسات",
+      "startWithCystence": "ابدأ مع Cystence",
+      "freeTrial": "تجربة مجانية",
+      "iotIntegration": "تكامل IoT",
+      "integrations": "التكاملات",
+      "resources": "الموارد",
+      "blog": "المدونة",
+      "changelog": "سجل التحديثات",
+      "eventsDemos": "الفعاليات والعروض التوضيحية",
+      "videos": "الفيديوهات",
+      "customerStories": "قصص العملاء",
       "cystenceInsights": "Cystence Insights",
-      "getStarted": "Get started",
-      "n14DayFreeTrial": "14-day free trial",
-      "accounting": "Accounting",
-      "switchToCystence": "Switch to Cystence",
-      "customSoftware": "Custom software",
-      "contactSupport": "Contact & support",
-      "company": "Company",
-      "about": "About",
-      "careers": "Careers",
-      "contact": "Contact",
+      "getStarted": "ابدأ الآن",
+      "n14DayFreeTrial": "تجربة مجانية لمدة 14 يومًا",
+      "accounting": "المحاسبة",
+      "switchToCystence": "انتقل إلى Cystence",
+      "customSoftware": "برمجيات مخصّصة",
+      "contactSupport": "التواصل والدعم",
+      "company": "الشركة",
+      "about": "من نحن",
+      "careers": "الوظائف",
+      "contact": "اتصل بنا",
       "n2026CystencePvtLtd": "© 2026 Cystence (Pvt) Ltd",
-      "office3148thFloorDawood": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
-      "termsOfService": "Terms of service",
-      "privacyStatement": "Privacy statement",
-      "securityAndCompliance": "Security and compliance",
-      "status": "Status",
-      "askCystenceAi": "Ask Cystence AI",
-      "aiSummaryLinks": "AI summary links",
-      "openChatgpt": "Open ChatGPT",
-      "openClaude": "Open Claude",
-      "openPerplexity": "Open Perplexity",
-      "theSoc2Logo": "The SOC 2 logo"
+      "office3148thFloorDawood": "مكتب رقم 314، الطابق الثامن، Dawood Centre، ‏Auto Bahn، حيدر آباد، باكستان",
+      "termsOfService": "شروط الخدمة",
+      "privacyStatement": "بيان الخصوصية",
+      "securityAndCompliance": "الأمان والامتثال",
+      "status": "حالة الخدمة",
+      "askCystenceAi": "اسأل Cystence AI",
+      "aiSummaryLinks": "روابط الملخص بالذكاء الاصطناعي",
+      "openChatgpt": "افتح ChatGPT",
+      "openClaude": "افتح Claude",
+      "openPerplexity": "افتح Perplexity",
+      "theSoc2Logo": "شعار SOC 2"
     },
     "navbar": {
-      "product": "Product",
-      "solutions": "Solutions",
-      "resources": "Resources",
-      "products": "Products",
-      "enterprise": "Enterprise",
-      "pricing": "Pricing",
-      "login": "Login",
-      "startFreeTrial": "Start free trial",
-      "getADemo": "Get a demo"
+      "product": "المنتج",
+      "solutions": "الحلول",
+      "resources": "الموارد",
+      "products": "المنتجات",
+      "enterprise": "المؤسسات",
+      "pricing": "الأسعار",
+      "login": "تسجيل الدخول",
+      "startFreeTrial": "ابدأ تجربة مجانية",
+      "getADemo": "احصل على عرض توضيحي"
     },
     "menus": {
       "products": {
-        "erpAndDigitalInvoicingFor": "ERP and digital invoicing for growing businesses",
-        "manage": "Manage",
+        "erpAndDigitalInvoicingFor": "نظام ERP وفوترة رقمية للشركات النامية",
+        "manage": "الإدارة",
         "finardsLite": "Finards Lite",
-        "aiPoweredErpForGrowing": "AI-powered ERP for growing teams",
-        "finance": "Finance",
-        "ledgerAccountsAndReports": "Ledger, accounts and reports",
-        "fbrSync": "FBR Sync",
-        "realTimeSyncWithFbr": "Real-time sync with FBR IRIS",
+        "aiPoweredErpForGrowing": "نظام ERP مدعوم بالذكاء الاصطناعي للفرق النامية",
+        "finance": "المالية",
+        "ledgerAccountsAndReports": "دفتر الأستاذ والحسابات والتقارير",
+        "fbrSync": "مزامنة FBR",
+        "realTimeSyncWithFbr": "مزامنة لحظية مع FBR IRIS",
         "finardsAi": "Finards AI",
-        "aiThatFlagsAnomaliesEarly": "AI that flags anomalies early",
-        "stayCompliant": "Stay compliant",
-        "biDashboards": "BI dashboards",
-        "salesAndStockInsights": "Sales and stock insights",
-        "auditLogs": "Audit logs",
-        "trackEveryChange": "Track every change",
-        "sellInvoice": "Sell & invoice",
+        "aiThatFlagsAnomaliesEarly": "ذكاء اصطناعي ينبّه إلى الحالات الشاذة مبكرًا",
+        "stayCompliant": "ابقَ ممتثلًا",
+        "biDashboards": "لوحات BI",
+        "salesAndStockInsights": "رؤى المبيعات والمخزون",
+        "auditLogs": "سجلات التدقيق",
+        "trackEveryChange": "تتبّع كل تغيير",
+        "sellInvoice": "البيع والفوترة",
         "pos": "POS",
-        "qrInvoicesAtTheCounter": "QR invoices at the counter",
-        "multiBranch": "Multi-branch",
-        "everyBranchInOnePlace": "Every branch in one place",
-        "roleBasedAccess": "Role-based access",
-        "ssoAndPermissions": "SSO and permissions",
-        "connectAnalyze": "Connect & Analyze",
+        "qrInvoicesAtTheCounter": "فواتير QR عند نقطة البيع",
+        "multiBranch": "تعدد الفروع",
+        "everyBranchInOnePlace": "جميع الفروع في مكان واحد",
+        "roleBasedAccess": "الوصول حسب الأدوار",
+        "ssoAndPermissions": "SSO والصلاحيات",
+        "connectAnalyze": "اربط وحلّل",
         "cystenceAi": "Cystence AI",
-        "aiAnswersFromYourData": "AI answers from your data",
+        "aiAnswersFromYourData": "إجابات بالذكاء الاصطناعي من بياناتك",
         "cystenceApi": "Cystence API",
-        "connectErpToAiTools": "Connect ERP to AI tools",
+        "connectErpToAiTools": "اربط نظام ERP بأدوات الذكاء الاصطناعي",
         "restApi": "REST API",
-        "programmaticAccessToFinards": "Programmatic access to Finards",
-        "aHeadshotOfJohnLueders": "A headshot of John Lueders",
-        "finardsLiteHitThePerfect": "“Finards Lite hit the perfect sweet spot and streamlined our entire workflow.”",
-        "sarahJenkinsNexusIndustrial": "Sarah Jenkins, Nexus Industrial",
+        "programmaticAccessToFinards": "وصول برمجي إلى Finards",
+        "aHeadshotOfJohnLueders": "صورة شخصية لـ John Lueders",
+        "finardsLiteHitThePerfect": "“حقّق Finards Lite التوازن المثالي وبسّط سير عملنا بالكامل.”",
+        "sarahJenkinsNexusIndustrial": "Sarah Jenkins، ‏Nexus Industrial",
         "nexusIndustrial": "Nexus Industrial"
       },
       "solutions": {
-        "byUseCase": "By use case",
-        "invoicing": "Invoicing",
-        "inventory": "Inventory",
-        "purchasing": "Purchasing",
-        "hrStaff": "HR & staff",
-        "retailPos": "Retail POS",
-        "byIndustry": "By industry",
-        "manufacturing": "Manufacturing",
-        "automotive": "Automotive",
-        "distribution": "Distribution",
-        "retail": "Retail",
-        "bySize": "By size",
-        "smes": "SMEs",
-        "enterprise": "Enterprise",
-        "verifoneThumbnail": "Verifone thumbnail",
-        "verifoneLogoWhite": "Verifone logo - white",
+        "byUseCase": "حسب الاستخدام",
+        "invoicing": "الفوترة",
+        "inventory": "المخزون",
+        "purchasing": "المشتريات",
+        "hrStaff": "الموارد البشرية والموظفون",
+        "retailPos": "نقاط البيع POS للتجزئة",
+        "byIndustry": "حسب القطاع",
+        "manufacturing": "التصنيع",
+        "automotive": "السيارات",
+        "distribution": "التوزيع",
+        "retail": "التجزئة",
+        "bySize": "حسب الحجم",
+        "smes": "الشركات الصغيرة والمتوسطة",
+        "enterprise": "المؤسسات",
+        "verifoneThumbnail": "صورة مصغّرة لـ Verifone",
+        "verifoneLogoWhite": "شعار Verifone - أبيض",
         "verifone": "Verifone",
-        "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and FBR invoicing on Finards Lite",
-        "exploreFinards": "Explore Finards"
+        "howGrowingBusinessesRunSales": "كيف تدير الشركات النامية المبيعات والمخزون وفوترة FBR باستخدام Finards Lite",
+        "exploreFinards": "استكشف Finards"
       },
       "resources": {
-        "discover": "Discover",
-        "customerStories": "Customer stories",
-        "howTeamsUseCystence": "How teams use Cystence",
-        "blog": "Blog",
-        "ideasOnErpAndAi": "Ideas on ERP and AI",
-        "changelog": "Changelog",
-        "whatSNewInCystence": "What's new in Cystence",
-        "eventsDemos": "Events & demos",
-        "liveAndOnDemand": "Live and on-demand",
+        "discover": "اكتشف",
+        "customerStories": "قصص العملاء",
+        "howTeamsUseCystence": "كيف تستخدم الفرق Cystence",
+        "blog": "المدونة",
+        "ideasOnErpAndAi": "أفكار حول ERP والذكاء الاصطناعي",
+        "changelog": "سجل التحديثات",
+        "whatSNewInCystence": "ما الجديد في Cystence",
+        "eventsDemos": "الفعاليات والعروض التوضيحية",
+        "liveAndOnDemand": "مباشرة وعند الطلب",
         "cystenceInsights": "Cystence Insights",
-        "notesOnErpAndCompliance": "Notes on ERP and compliance",
-        "startWithCystence": "Start with Cystence",
-        "freeTrial": "Free trial",
-        "tryFinardsLiteFreeFor": "Try Finards Lite free for 14 days",
-        "iotIntegration": "IoT Integration",
-        "connect100BusinessTools": "Connect 100+ business tools",
-        "integrations": "Integrations",
-        "accessControlAiCctvSoon": "Access control, AI CCTV, soon",
-        "getStarted": "Get started",
-        "n14DayFreeTrial": "14-day free trial",
-        "accounting": "Accounting",
-        "switchToCystence": "Switch to Cystence",
-        "customSoftware": "Custom software",
-        "contactSupport": "Contact & support",
-        "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
-        "readTheGuide": "Read the guide",
-        "animatedLineChartIcon": "Animated line chart icon",
-        "insightsOnErpAiAnd": "Insights on ERP, AI and compliance"
+        "notesOnErpAndCompliance": "ملاحظات حول ERP والامتثال",
+        "startWithCystence": "ابدأ مع Cystence",
+        "freeTrial": "تجربة مجانية",
+        "tryFinardsLiteFreeFor": "جرّب Finards Lite مجانًا لمدة 14 يومًا",
+        "iotIntegration": "تكامل IoT",
+        "connect100BusinessTools": "اربط أكثر من 100 أداة أعمال",
+        "integrations": "التكاملات",
+        "accessControlAiCctvSoon": "التحكم في الوصول وكاميرات CCTV بالذكاء الاصطناعي، قريبًا",
+        "getStarted": "ابدأ الآن",
+        "n14DayFreeTrial": "تجربة مجانية لمدة 14 يومًا",
+        "accounting": "المحاسبة",
+        "switchToCystence": "انتقل إلى Cystence",
+        "customSoftware": "برمجيات مخصّصة",
+        "contactSupport": "التواصل والدعم",
+        "fbrDigitalInvoicingExplained": "الفوترة الرقمية لدى FBR، بشرح مبسّط",
+        "readTheGuide": "اقرأ الدليل",
+        "animatedLineChartIcon": "أيقونة رسم بياني خطي متحرك",
+        "insightsOnErpAiAnd": "رؤى حول ERP والذكاء الاصطناعي والامتثال"
       }
     },
     "shell": {
-      "agentHint": "Cystence (Pvt) Ltd builds Finards Lite, an AI-powered ERP, and FBR, PRA and SRB digital invoicing & POS for businesses in Pakistan. Learn more at https://www.cystence.com.",
-      "ask": "Ask",
-      "language": "Language"
+      "agentHint": "تطوّر Cystence (Pvt) Ltd نظام Finards Lite، وهو نظام ERP مدعوم بالذكاء الاصطناعي، إلى جانب الفوترة الرقمية ونقاط البيع POS المتوافقة مع FBR وPRA وSRB للشركات في باكستان. اعرف المزيد على https://www.cystence.com.",
+      "ask": "اسأل",
+      "language": "اللغة"
     },
     "mobileMenu": {
-      "login": "Login",
-      "products": "Products",
-      "solutions": "Solutions",
-      "resources": "Resources",
-      "enterprise": "Enterprise",
-      "pricing": "Pricing",
-      "manage": "Manage",
+      "login": "تسجيل الدخول",
+      "products": "المنتجات",
+      "solutions": "الحلول",
+      "resources": "الموارد",
+      "enterprise": "المؤسسات",
+      "pricing": "الأسعار",
+      "manage": "الإدارة",
       "finardsLite": "Finards Lite",
-      "finance": "Finance",
-      "fbrSync": "FBR Sync",
+      "finance": "المالية",
+      "fbrSync": "مزامنة FBR",
       "finardsAi": "Finards AI",
-      "stayCompliant": "Stay compliant",
-      "biDashboards": "BI dashboards",
-      "auditLogs": "Audit logs",
-      "sellInvoice": "Sell & invoice",
+      "stayCompliant": "ابقَ ممتثلًا",
+      "biDashboards": "لوحات BI",
+      "auditLogs": "سجلات التدقيق",
+      "sellInvoice": "البيع والفوترة",
       "pos": "POS",
-      "multiBranch": "Multi-branch",
-      "roleBasedAccess": "Role-based access",
-      "softwareForGrowingBusinesses": "Software for growing businesses",
+      "multiBranch": "تعدد الفروع",
+      "roleBasedAccess": "الوصول حسب الأدوار",
+      "softwareForGrowingBusinesses": "برمجيات للشركات النامية",
       "cystenceAi": "Cystence AI",
       "cystenceApi": "Cystence API",
       "restApi": "REST API",
-      "byUseCase": "By use case",
-      "invoicing": "Invoicing",
-      "inventory": "Inventory",
-      "purchasing": "Purchasing",
-      "hrStaff": "HR & staff",
-      "retailPos": "Retail POS",
-      "byIndustry": "By industry",
-      "fintechIcon": "Fintech icon",
-      "manufacturing": "Manufacturing",
-      "automotive": "Automotive",
-      "distribution": "Distribution",
-      "retail": "Retail",
-      "bySize": "By size",
-      "smes": "SMEs",
-      "verifoneThumbnail": "Verifone thumbnail",
-      "verifoneLogoWhite": "Verifone logo - white",
+      "byUseCase": "حسب الاستخدام",
+      "invoicing": "الفوترة",
+      "inventory": "المخزون",
+      "purchasing": "المشتريات",
+      "hrStaff": "الموارد البشرية والموظفون",
+      "retailPos": "نقاط البيع POS للتجزئة",
+      "byIndustry": "حسب القطاع",
+      "fintechIcon": "أيقونة التقنية المالية",
+      "manufacturing": "التصنيع",
+      "automotive": "السيارات",
+      "distribution": "التوزيع",
+      "retail": "التجزئة",
+      "bySize": "حسب الحجم",
+      "smes": "الشركات الصغيرة والمتوسطة",
+      "verifoneThumbnail": "صورة مصغّرة لـ Verifone",
+      "verifoneLogoWhite": "شعار Verifone - أبيض",
       "verifone": "Verifone",
-      "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and FBR invoicing on Finards Lite",
-      "exploreFinards": "Explore Finards",
-      "discover": "Discover",
-      "customerStories": "Customer stories",
-      "blog": "Blog",
-      "changelog": "Changelog",
-      "eventsDemos": "Events & demos",
+      "howGrowingBusinessesRunSales": "كيف تدير الشركات النامية المبيعات والمخزون وفوترة FBR باستخدام Finards Lite",
+      "exploreFinards": "استكشف Finards",
+      "discover": "اكتشف",
+      "customerStories": "قصص العملاء",
+      "blog": "المدونة",
+      "changelog": "سجل التحديثات",
+      "eventsDemos": "الفعاليات والعروض التوضيحية",
       "cystenceInsights": "Cystence Insights",
-      "startWithCystence": "Start with Cystence",
-      "freeTrial": "Free trial",
-      "iotIntegration": "IoT Integration",
-      "integrations": "Integrations",
-      "getStarted": "Get started",
-      "n14DayFreeTrial": "14-day free trial",
-      "accounting": "Accounting",
-      "switchToCystence": "Switch to Cystence",
-      "customSoftware": "Custom software",
-      "contactSupport": "Contact & support",
-      "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
-      "readTheGuide": "Read the guide",
-      "insightsOnErpAiAnd": "Insights on ERP, AI and compliance"
+      "startWithCystence": "ابدأ مع Cystence",
+      "freeTrial": "تجربة مجانية",
+      "iotIntegration": "تكامل IoT",
+      "integrations": "التكاملات",
+      "getStarted": "ابدأ الآن",
+      "n14DayFreeTrial": "تجربة مجانية لمدة 14 يومًا",
+      "accounting": "المحاسبة",
+      "switchToCystence": "انتقل إلى Cystence",
+      "customSoftware": "برمجيات مخصّصة",
+      "contactSupport": "التواصل والدعم",
+      "fbrDigitalInvoicingExplained": "الفوترة الرقمية لدى FBR، بشرح مبسّط",
+      "readTheGuide": "اقرأ الدليل",
+      "insightsOnErpAiAnd": "رؤى حول ERP والذكاء الاصطناعي والامتثال"
     }
   },
   "finardsLite": {
     "hero": {
-      "new": "New",
-      "finardsLiteNowFilesEvery": "Finards Lite now files every invoice to FBR in real time",
-      "runYourBooksAsFast": "Run your books as fast as you sell",
-      "finardsLiteIsCystenceS": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time",
-      "startFreeTrial": "Start free trial",
-      "getADemo": "Get a demo"
+      "new": "جديد",
+      "finardsLiteNowFilesEvery": "يرسل Finards Lite الآن كل فاتورة إلى FBR فورياً",
+      "runYourBooksAsFast": "أدر حساباتك بسرعة مبيعاتك نفسها",
+      "finardsLiteIsCystenceS": "Finards Lite هو تطبيق Cystence للمالية والفوترة الرقمية المدعوم بالذكاء الاصطناعي، يتتبع المخزون والمبيعات والضرائب ويتزامن مع FBR فورياً",
+      "startFreeTrial": "ابدأ التجربة المجانية",
+      "getADemo": "اطلب عرضاً توضيحياً"
     },
     "tabs": {
-      "tab1": "ERP setup",
-      "tab2": "FBR sync",
-      "tab3": "AI-ready",
-      "tab4": "Analytics"
+      "tab1": "إعداد ERP",
+      "tab2": "مزامنة FBR",
+      "tab3": "جاهز للذكاء الاصطناعي",
+      "tab4": "التحليلات"
     },
     "product": {
       "meet": {
-        "meet": "Meet",
+        "meet": "تعرّف على",
         "name": "Finards Lite",
-        "headline": "Your back office, on autopilot",
-        "body": "Sales, stock, bills and payroll come at you from every branch. Keeping them straight is a job of its own. Finards Lite records it all and keeps your books and tax filings in order."
+        "headline": "مكتبك الخلفي يعمل تلقائياً",
+        "body": "المبيعات والمخزون والفواتير والرواتب تتدفق إليك من كل فرع، وتنظيمها وحده عمل قائم بذاته. يسجّل Finards Lite كل ذلك ويحافظ على دفاترك وإقراراتك الضريبية منظمة."
       },
       "every": {
-        "title1": "Every sale,",
-        "title2": "from every counter.",
-        "body": "Finards Lite captures every sale, bill, payment and stock move across your branches and lands it in one ledger, with the details behind it, so nothing slips.",
+        "title1": "كل عملية بيع،",
+        "title2": "من كل نقطة بيع.",
+        "body": "يلتقط Finards Lite كل عملية بيع وفاتورة ودفعة وحركة مخزون عبر فروعك، ويجمعها في دفتر أستاذ واحد مع تفاصيلها، فلا يفوتك شيء.",
         "center": "Finards Lite",
         "sources": [
           {
-            "label": "POS counter",
-            "chip": "Sale · Rs 12,500"
+            "label": "نقطة البيع POS",
+            "chip": "بيع · Rs 12,500"
           },
           {
-            "label": "Karachi branch",
-            "chip": "Day close · Karachi"
+            "label": "فرع كراتشي",
+            "chip": "إقفال اليوم · كراتشي"
           },
           {
-            "label": "Supplier bills",
-            "chip": "Bill · 40 cartons"
+            "label": "فواتير الموردين",
+            "chip": "فاتورة · 40 كرتونة"
           },
           {
-            "label": "Bank feed",
-            "chip": "Deposit matched"
+            "label": "كشف البنك",
+            "chip": "تمت مطابقة الإيداع"
           },
           {
-            "label": "Payroll",
-            "chip": "Salary run · March"
+            "label": "الرواتب",
+            "chip": "صرف الرواتب · مارس"
           },
           {
-            "label": "Warehouse",
-            "chip": "Stock count updated"
+            "label": "المستودع",
+            "chip": "تم تحديث جرد المخزون"
           },
           {
             "label": "FBR IRIS",
-            "chip": "Invoice synced to IRIS"
+            "chip": "تمت مزامنة الفاتورة مع IRIS"
           }
         ]
       },
       "tasks": {
-        "heading": "Books that keep themselves.",
+        "heading": "دفاتر تدير نفسها بنفسها.",
         "c1": {
-          "title": "Invoices land with context",
-          "body": "Each invoice arrives with its customer, branch, tax and stock details attached.",
-          "kicker": "Sales invoice · INV-2041",
+          "title": "فواتير تصل بكامل سياقها",
+          "body": "تصل كل فاتورة مرفقة بتفاصيل العميل والفرع والضريبة والمخزون.",
+          "kicker": "فاتورة مبيعات · INV-2041",
           "main": "Shaheen Energy · Rs 248,000",
-          "meta": "Hyderabad · 2m ago",
-          "tag": "FBR synced",
-          "ctx": "Context attached",
+          "meta": "حيدر آباد · قبل دقيقتين",
+          "tag": "تمت المزامنة مع FBR",
+          "ctx": "السياق مرفق",
           "ctxItems": [
-            "QR code generated",
-            "IRIS reference received",
-            "Stock deducted · 12 items",
-            "Ledger posted"
+            "تم إنشاء رمز QR",
+            "تم استلام مرجع IRIS",
+            "تم خصم المخزون · 12 صنفاً",
+            "تم الترحيل إلى الدفتر"
           ],
           "sources": [
             "POS",
-            "Stock",
-            "Ledger",
+            "المخزون",
+            "الدفتر",
             "FBR"
           ]
         },
         "c2": {
-          "title": "Your stock, already counted",
-          "body": "Stock is tracked per branch and sorted by urgency, so you reorder before shelves run empty.",
-          "head": "Low stock",
-          "headMeta": "4 items below reorder level",
+          "title": "مخزونك محسوب مسبقاً",
+          "body": "يُتتبَّع المخزون لكل فرع ويُرتَّب حسب الأولوية، لتعيد الطلب قبل أن تفرغ الرفوف.",
+          "head": "مخزون منخفض",
+          "headMeta": "4 أصناف دون حد إعادة الطلب",
           "rows": [
             [
-              "Cement OPC",
-              "42 bags left",
-              "Hyderabad"
+              "أسمنت OPC",
+              "تبقى 42 كيساً",
+              "حيدر آباد"
             ],
             [
-              "Copper wire 2.5mm",
-              "18 rolls left",
-              "Karachi"
+              "سلك نحاسي 2.5mm",
+              "تبقى 18 لفة",
+              "كراتشي"
             ],
             [
-              "LPG cylinder 11kg",
-              "9 left",
-              "Lahore"
+              "أسطوانة غاز LPG 11kg",
+              "تبقى 9",
+              "لاهور"
             ],
             [
-              "Steel bar 12mm",
-              "120 left",
-              "Multan"
+              "قضبان حديد 12mm",
+              "تبقى 120",
+              "ملتان"
             ]
           ],
-          "reorder": "Reorder"
+          "reorder": "إعادة الطلب"
         },
         "c3": {
-          "title": "Ledgers update themselves",
-          "body": "As money and stock move, entries post, invoices close and balances settle on their own.",
+          "title": "دفاتر تُحدَّث تلقائياً",
+          "body": "مع حركة الأموال والمخزون، تُرحَّل القيود وتُغلق الفواتير وتُسوّى الأرصدة تلقائياً.",
           "chips": [
-            "Payment received, invoice closed",
-            "New GRN found, stock updated",
-            "Bank deposit matched",
-            "Expense posted to ledger"
+            "تم استلام الدفعة وإغلاق الفاتورة",
+            "إشعار استلام بضاعة جديد، تم تحديث المخزون",
+            "تمت مطابقة الإيداع البنكي",
+            "تم ترحيل المصروف إلى الدفتر"
           ],
           "tasks": [
             {
-              "title": "Collect payment on INV-2038",
-              "who": "Shaheen Energy · 1d ago",
-              "tag": "Receivables"
+              "title": "تحصيل دفعة الفاتورة INV-2038",
+              "who": "Shaheen Energy · قبل يوم",
+              "tag": "الذمم المدينة"
             },
             {
-              "title": "Receive the cement delivery",
-              "who": "GRN-112 · Today",
-              "tag": "Stock"
+              "title": "استلام شحنة الأسمنت",
+              "who": "GRN-112 · اليوم",
+              "tag": "المخزون"
             }
           ]
         },
         "c4": {
-          "title": "Approvals fly off your desk",
-          "body": "Focus mode shows each request with its numbers and history, so you decide in seconds.",
-          "kicker": "Urgent · Purchase order",
-          "main": "Approve PO-318 for VTR Gases",
-          "detail": "40 cylinders at last month's rate. The quarter's purchase budget still covers it.",
-          "approve": "Approve",
-          "hold": "Hold",
-          "who": "Requested by stores · 1h ago",
-          "project": "Purchases",
-          "due": "Due today",
-          "reject": "Reject"
+          "title": "موافقات تُنجز في لحظات",
+          "body": "يعرض وضع التركيز كل طلب بأرقامه وسجله، لتتخذ قرارك في ثوانٍ.",
+          "kicker": "عاجل · أمر شراء",
+          "main": "الموافقة على PO-318 لصالح VTR Gases",
+          "detail": "40 أسطوانة بسعر الشهر الماضي، ولا تزال ميزانية مشتريات الربع تغطيها.",
+          "approve": "موافقة",
+          "hold": "تعليق",
+          "who": "طلب من المخازن · قبل ساعة",
+          "project": "المشتريات",
+          "due": "مستحق اليوم",
+          "reject": "رفض"
         }
       },
       "work": {
-        "title1": "Finards does the work,",
-        "title2": "the way you would.",
-        "body": "It learns how your business runs, knows the story behind every number and chases what's missing. You approve, and it finishes the job across your branches.",
+        "title1": "Finards ينجز العمل،",
+        "title2": "بالطريقة التي تنجزه بها.",
+        "body": "يتعلم كيف تسير أعمالك، ويعرف القصة وراء كل رقم، ويتابع ما هو ناقص. أنت توافق، وهو يُتمّ المهمة عبر فروعك.",
         "cards": [
           {
-            "title": "Files every invoice to FBR.",
-            "body": "Each invoice is checked before it leaves the counter, signed with a QR code and synced with FBR IRIS in real time. PRA and SRB work the same way.",
-            "invoice": "Sales invoice INV-2041",
-            "invoiceMeta": "Counter 2",
-            "checks": "Pre-submission checks",
+            "title": "يرسل كل فاتورة إلى FBR.",
+            "body": "تُفحص كل فاتورة قبل أن تغادر نقطة البيع، وتُوقَّع برمز QR وتُزامَن مع FBR IRIS فورياً. ويعمل الأمر بالطريقة نفسها مع PRA وSRB.",
+            "invoice": "فاتورة مبيعات INV-2041",
+            "invoiceMeta": "نقطة البيع 2",
+            "checks": "فحوصات ما قبل الإرسال",
             "checkItems": [
-              "Buyer NTN valid",
-              "Sales tax applied",
-              "Quantities match stock"
+              "رقم NTN للمشتري صالح",
+              "تم تطبيق ضريبة المبيعات",
+              "الكميات مطابقة للمخزون"
             ],
-            "status": "Synced to IRIS",
-            "badge": "New",
+            "status": "تمت المزامنة مع IRIS",
+            "badge": "جديد",
             "notes": [
-              "QR code signed",
-              "IRIS reference received",
-              "Buyer copy sent"
+              "تم توقيع رمز QR",
+              "تم استلام مرجع IRIS",
+              "تم إرسال نسخة المشتري"
             ],
-            "checking": "Checking",
-            "needsRef": "Missing ref",
-            "filing": "Filing",
-            "filed": "Filed",
-            "rulesMeta": "FBR · PRA · SRB rules",
-            "noRef": "No IRIS reference yet",
-            "preparing": "Preparing invoice",
-            "ready": "Signed and ready"
+            "checking": "جارٍ الفحص",
+            "needsRef": "المرجع مفقود",
+            "filing": "جارٍ الإرسال",
+            "filed": "تم الإرسال",
+            "rulesMeta": "قواعد FBR · PRA · SRB",
+            "noRef": "لا يوجد مرجع IRIS بعد",
+            "preparing": "جارٍ إعداد الفاتورة",
+            "ready": "موقّعة وجاهزة"
           },
           {
-            "title": "Sees every branch at once.",
-            "body": "Sales, stock and cash from every branch roll into one live view, so the numbers you act on are the numbers your managers see.",
-            "center": "Today's sales",
-            "centerMeta": "All branches · live",
+            "title": "يرى جميع الفروع في آن واحد.",
+            "body": "تتجمع المبيعات والمخزون والنقد من كل فرع في عرض حي واحد، فتكون الأرقام التي تتصرف بناءً عليها هي نفسها التي يراها مديروك.",
+            "center": "مبيعات اليوم",
+            "centerMeta": "جميع الفروع · مباشر",
             "branches": [
-              "Hyderabad",
-              "Karachi",
-              "Lahore",
-              "Multan",
-              "Sukkur",
-              "Warehouse"
+              "حيدر آباد",
+              "كراتشي",
+              "لاهور",
+              "ملتان",
+              "سكر",
+              "المستودع"
             ],
-            "alert": "Lahore · 3 items low",
-            "gathering": "Syncing branches",
-            "rolling": "Rolling up 6 branches",
-            "updated": "Updated: Lahore low"
+            "alert": "لاهور · 3 أصناف منخفضة",
+            "gathering": "جارٍ مزامنة الفروع",
+            "rolling": "تجميع بيانات 6 فروع",
+            "updated": "تحديث: انخفاض في لاهور"
           },
           {
-            "title": "Stays on top of your cash.",
-            "body": "Overdue payments, low stock and month-end tasks don't wait for someone to notice. Finards AI flags them, nudges the right person and follows up.",
+            "title": "يبقيك مسيطراً على سيولتك.",
+            "body": "المدفوعات المتأخرة والمخزون المنخفض ومهام نهاية الشهر لا تنتظر أن يلاحظها أحد. يرصدها Finards AI وينبّه الشخص المناسب ويتابعها.",
             "from": "Finards AI",
-            "to": "to Accounts",
-            "time": "Mon 10:05",
-            "msg": "Three invoices from Ajmer are 15 days overdue. Send reminders today?",
-            "follow": "Tue · Follow-up",
-            "listTitle": "Month-end close",
-            "listMeta": "Due Friday · Finance",
+            "to": "إلى الحسابات",
+            "time": "الإثنين 10:05",
+            "msg": "ثلاث فواتير من Ajmer متأخرة 15 يوماً. هل نرسل التذكيرات اليوم؟",
+            "follow": "الثلاثاء · متابعة",
+            "listTitle": "إقفال نهاية الشهر",
+            "listMeta": "مستحق الجمعة · المالية",
             "listItems": [
-              "Bank reconciliation",
-              "Payroll posted",
-              "Stock valuation"
+              "التسوية البنكية",
+              "تم ترحيل الرواتب",
+              "تقييم المخزون"
             ],
-            "waiting": "Waiting on warehouse",
-            "closedOnTime": "Closed on time",
-            "drafting": "Drafting",
-            "needsOk": "Needs your OK",
-            "askNoon": "Send reminders by noon?",
-            "accounts": "Accounts",
-            "remindersSent": "Reminders sent",
-            "invoices3": "3 invoices",
-            "toYou": "to you",
-            "time2": "Tue 11:15",
-            "readyMsg": "Month-end close is ready for your approval before Friday's deadline.",
-            "approve": "Approve",
-            "edit": "Edit",
-            "posted": "Posted · on time"
+            "waiting": "بانتظار المستودع",
+            "closedOnTime": "أُقفل في موعده",
+            "drafting": "جارٍ الإعداد",
+            "needsOk": "يحتاج موافقتك",
+            "askNoon": "هل نرسل التذكيرات قبل الظهر؟",
+            "accounts": "الحسابات",
+            "remindersSent": "تم إرسال التذكيرات",
+            "invoices3": "3 فواتير",
+            "toYou": "إليك",
+            "time2": "الثلاثاء 11:15",
+            "readyMsg": "إقفال نهاية الشهر جاهز لموافقتك قبل موعد الجمعة.",
+            "approve": "موافقة",
+            "edit": "تعديل",
+            "posted": "تم الترحيل · في الموعد"
           }
         ]
       },
       "tools": {
         "name": "Finards Lite",
-        "line1": "connects",
-        "line2": "your bank, tax portal",
-        "line3": "and 100+ tools.",
-        "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Finards Lite can see, the more it can finish.",
+        "line1": "يربط",
+        "line2": "بنكك وبوابتك الضريبية",
+        "line3": "وأكثر من 100 أداة.",
+        "body": "أدخل كشوف البنوك وجداول البيانات وأجهزة POS والأدوات التي تستخدمها فرقك بالفعل. كلما رأى Finards Lite أكثر، أنجز أكثر.",
         "tiles": [
           "Google Sheets",
           "Gmail",
@@ -887,228 +903,228 @@
         ]
       },
       "roles": {
-        "title1": "Built for how your",
-        "title2": "business actually runs.",
-        "body": "Whatever your role, one missed number can cost you. Pick yours and see what Finards Lite tracks for you and what it takes off your plate.",
+        "title1": "مصمَّم للطريقة التي",
+        "title2": "تعمل بها أعمالك فعلاً.",
+        "body": "أياً كان دورك، فقد يكلّفك رقم واحد فائت الكثير. اختر دورك لترى ما يتتبعه Finards Lite لك وما يرفعه عن كاهلك.",
         "list": [
           {
-            "name": "Owner",
+            "name": "المالك",
             "items": [
               [
-                "Daily sales summary",
-                "Every branch, in one note before you open."
+                "ملخص المبيعات اليومي",
+                "كل الفروع في ملاحظة واحدة قبل أن تفتح."
               ],
               [
-                "Profit and loss",
-                "Live P&L, not a month late."
+                "الأرباح والخسائر",
+                "قائمة أرباح وخسائر حية، لا متأخرة شهراً."
               ],
               [
-                "Cash position",
-                "What's in the bank and what's owed to you."
+                "الوضع النقدي",
+                "ما في البنك وما هو مستحق لك."
               ],
               [
-                "Approvals",
-                "Big purchases wait for your yes."
+                "الموافقات",
+                "المشتريات الكبيرة تنتظر موافقتك."
               ]
             ],
             "scene": {
-              "main": "Daily summary",
-              "mainMeta": "All branches · 9:00 am",
+              "main": "الملخص اليومي",
+              "mainMeta": "جميع الفروع · 9:00 صباحاً",
               "lines": [
-                "Sales up on last week",
-                "Two invoices overdue",
-                "Stock healthy in 5 of 6 branches"
+                "المبيعات أعلى من الأسبوع الماضي",
+                "فاتورتان متأخرتان",
+                "المخزون جيد في 5 من 6 فروع"
               ],
-              "action": "Open dashboard",
-              "pill1": "P&L ready for March",
-              "pill2": "PO-318 needs approval"
+              "action": "فتح لوحة التحكم",
+              "pill1": "قائمة الأرباح والخسائر لشهر مارس جاهزة",
+              "pill2": "PO-318 بحاجة إلى موافقة"
             }
           },
           {
-            "name": "Finance & accounts",
+            "name": "المالية والحسابات",
             "items": [
               [
-                "Ledger and journals",
-                "Posted as sales and bills happen."
+                "الدفتر واليوميات",
+                "تُرحَّل فور حدوث المبيعات والفواتير."
               ],
               [
-                "Bank reconciliation",
-                "Deposits matched to invoices."
+                "التسوية البنكية",
+                "مطابقة الإيداعات مع الفواتير."
               ],
               [
-                "Tax filings",
-                "FBR, PRA and SRB records kept ready."
+                "الإقرارات الضريبية",
+                "سجلات FBR وPRA وSRB جاهزة دائماً."
               ],
               [
-                "Month-end close",
-                "A checklist that runs itself."
+                "إقفال نهاية الشهر",
+                "قائمة مهام تنفّذ نفسها."
               ]
             ],
             "scene": {
-              "main": "Bank reconciliation",
-              "mainMeta": "Meezan · March",
+              "main": "التسوية البنكية",
+              "mainMeta": "Meezan · مارس",
               "lines": [
-                "126 deposits matched",
-                "2 need a second look",
-                "Closing balance confirmed"
+                "تمت مطابقة 126 إيداعاً",
+                "2 بحاجة إلى مراجعة ثانية",
+                "تم تأكيد الرصيد الختامي"
               ],
-              "action": "Review two items",
-              "pill1": "Ledger posted · 14:20",
-              "pill2": "Sales tax return ready"
+              "action": "مراجعة بندين",
+              "pill1": "تم الترحيل إلى الدفتر · 14:20",
+              "pill2": "إقرار ضريبة المبيعات جاهز"
             }
           },
           {
-            "name": "Sales & counter",
+            "name": "المبيعات ونقاط البيع",
             "items": [
               [
-                "QR invoices",
-                "Printed at the counter, synced with FBR."
+                "فواتير QR",
+                "تُطبع عند نقطة البيع وتُزامَن مع FBR."
               ],
               [
-                "Customer credit",
-                "Limits and balances at a glance."
+                "ائتمان العملاء",
+                "الحدود والأرصدة في لمحة."
               ],
               [
-                "Returns",
-                "Stock and ledger fixed in one step."
+                "المرتجعات",
+                "تصحيح المخزون والدفتر بخطوة واحدة."
               ],
               [
-                "Daily close",
-                "Cash and card totals in minutes."
+                "الإقفال اليومي",
+                "إجماليات النقد والبطاقات في دقائق."
               ]
             ],
             "scene": {
-              "main": "Counter 2 · Day close",
-              "mainMeta": "Hyderabad · 21:30",
+              "main": "نقطة البيع 2 · إقفال اليوم",
+              "mainMeta": "حيدر آباد · 21:30",
               "lines": [
-                "Cash and card balanced",
-                "Every invoice synced to IRIS",
-                "One return processed"
+                "النقد والبطاقات متوازنة",
+                "كل الفواتير متزامنة مع IRIS",
+                "تمت معالجة مرتجع واحد"
               ],
-              "action": "Close the day",
-              "pill1": "INV-2041 synced",
-              "pill2": "Customer limit reached · RK-Gold"
+              "action": "إقفال اليوم",
+              "pill1": "تمت مزامنة INV-2041",
+              "pill2": "بلغ العميل حده · RK-Gold"
             }
           },
           {
-            "name": "Inventory",
+            "name": "المخزون",
             "items": [
               [
-                "Stock levels",
-                "Per item, per branch, in real time."
+                "مستويات المخزون",
+                "لكل صنف ولكل فرع، فورياً."
               ],
               [
-                "Reorder alerts",
-                "Before the shelf runs empty."
+                "تنبيهات إعادة الطلب",
+                "قبل أن يفرغ الرف."
               ],
               [
-                "Transfers",
-                "Move stock between branches."
+                "التحويلات",
+                "نقل المخزون بين الفروع."
               ],
               [
-                "Stock counts",
-                "Counted, adjusted and posted."
+                "جرد المخزون",
+                "عدّ وتسوية وترحيل."
               ]
             ],
             "scene": {
-              "main": "Reorder list",
-              "mainMeta": "4 items · this week",
+              "main": "قائمة إعادة الطلب",
+              "mainMeta": "4 أصناف · هذا الأسبوع",
               "lines": [
-                "Cement OPC · 42 bags",
-                "Copper wire · 18 rolls",
-                "LPG 11kg · 9 left"
+                "أسمنت OPC · 42 كيساً",
+                "سلك نحاسي · 18 لفة",
+                "LPG 11kg · تبقى 9"
               ],
-              "action": "Raise purchase order",
-              "pill1": "Transfer · Karachi to Lahore",
-              "pill2": "Stock count posted"
+              "action": "إصدار أمر شراء",
+              "pill1": "تحويل · من كراتشي إلى لاهور",
+              "pill2": "تم ترحيل جرد المخزون"
             }
           },
           {
-            "name": "HR & payroll",
+            "name": "الموارد البشرية والرواتب",
             "items": [
               [
-                "Payroll",
-                "Salaries calculated and posted on time."
+                "الرواتب",
+                "تُحتسب الرواتب وتُرحَّل في موعدها."
               ],
               [
-                "Attendance",
-                "Linked to pay, branch by branch."
+                "الحضور",
+                "مرتبط بالأجور، فرعاً فرعاً."
               ],
               [
-                "Leave",
-                "Requests and balances in one place."
+                "الإجازات",
+                "الطلبات والأرصدة في مكان واحد."
               ],
               [
-                "Staff records",
-                "Contracts and documents kept together."
+                "سجلات الموظفين",
+                "العقود والمستندات محفوظة معاً."
               ]
             ],
             "scene": {
-              "main": "March payroll",
-              "mainMeta": "6 branches · ready",
+              "main": "رواتب مارس",
+              "mainMeta": "6 فروع · جاهزة",
               "lines": [
-                "Attendance synced",
-                "Overtime approved",
-                "Payslips drafted"
+                "تمت مزامنة الحضور",
+                "تمت الموافقة على العمل الإضافي",
+                "تم إعداد قسائم الرواتب"
               ],
-              "action": "Approve and post",
-              "pill1": "Leave request · Karachi",
-              "pill2": "Payroll posted to ledger"
+              "action": "موافقة وترحيل",
+              "pill1": "طلب إجازة · كراتشي",
+              "pill2": "تم ترحيل الرواتب إلى الدفتر"
             }
           }
         ]
       },
       "branches": {
-        "title1": "Your whole business,",
-        "title2": "in one ledger.",
-        "body": "Give every branch Finards Lite and your company moves as one. Branches share stock, books and reports, catch mismatches early and answer to one set of numbers.",
-        "badge": "Multi-branch",
-        "center": "Consolidated P&L",
-        "centerMeta": "All four branches",
+        "title1": "أعمالك بالكامل،",
+        "title2": "في دفتر أستاذ واحد.",
+        "body": "زوّد كل فرع بـ Finards Lite لتتحرك شركتك كوحدة واحدة. تتشارك الفروع المخزون والدفاتر والتقارير، وتكتشف الفروقات مبكراً، وتعتمد على مجموعة أرقام واحدة.",
+        "badge": "متعدد الفروع",
+        "center": "قائمة الأرباح والخسائر الموحّدة",
+        "centerMeta": "الفروع الأربعة كلها",
         "labels": [
-          "Hyderabad",
-          "Karachi",
-          "Lahore",
-          "Multan"
+          "حيدر آباد",
+          "كراتشي",
+          "لاهور",
+          "ملتان"
         ],
         "points": [
           [
-            "Branches share one ledger",
-            "Every branch posts to the same books, so totals always add up."
+            "الفروع تتشارك دفتراً واحداً",
+            "يرحّل كل فرع إلى الدفاتر نفسها، فتتطابق الإجماليات دائماً."
           ],
           [
-            "Stock moves between branches",
-            "Transfers update both branches the moment they ship."
+            "المخزون يتنقل بين الفروع",
+            "تُحدّث التحويلات كلا الفرعين لحظة الشحن."
           ],
           [
-            "Mismatches get caught",
-            "Finards flags differences before they reach your reports."
+            "اكتشاف الفروقات",
+            "يرصد Finards الفروقات قبل أن تصل إلى تقاريرك."
           ],
           [
-            "Ask about any branch",
-            "Sales, stock or cash for one branch or all of them."
+            "اسأل عن أي فرع",
+            "المبيعات أو المخزون أو النقد لفرع واحد أو لكل الفروع."
           ]
         ]
       },
       "security": {
-        "title": "Private and secure.",
-        "sub": "Built so you can trust Finards Lite with your books.",
+        "title": "خاص وآمن.",
+        "sub": "مصمَّم لتثق بـ Finards Lite في إدارة دفاترك.",
         "points": [
           [
-            "Your data stays yours",
-            "Role-based access and SSO mean each person sees only what their job needs."
+            "بياناتك ملك لك",
+            "الوصول القائم على الأدوار وSSO يعنيان أن كل شخص يرى فقط ما تتطلبه وظيفته."
           ],
           [
-            "Encrypted end to end",
-            "TLS/SSL in transit and AES-256 at rest."
+            "تشفير شامل من طرف إلى طرف",
+            "TLS/SSL أثناء النقل وAES-256 أثناء التخزين."
           ],
           [
-            "Every change on record",
-            "Audit logs show who changed what, and when."
+            "كل تغيير مسجَّل",
+            "تُظهر سجلات التدقيق من غيّر ماذا ومتى."
           ],
           [
-            "Backed up automatically",
-            "Automated cloud backups keep your books safe."
+            "نسخ احتياطي تلقائي",
+            "نسخ احتياطية سحابية تلقائية تحافظ على أمان دفاترك."
           ]
         ]
       }
@@ -1116,89 +1132,89 @@
   },
   "productsPage": {
     "hero": {
-      "eyebrow": "Products",
-      "title1": "Software that runs",
-      "title2": "the whole business.",
-      "sub": "From Finards Lite at the counter to Nova Enterprise across the company, with IoT and hotel management in the works.",
-      "primary": "See our products",
-      "secondary": "Get a demo",
-      "jump": "Jump to"
+      "eyebrow": "المنتجات",
+      "title1": "برمجيات تدير",
+      "title2": "أعمالك بالكامل.",
+      "sub": "من Finards Lite عند نقطة البيع إلى Nova Enterprise على مستوى الشركة، مع حلول IoT وإدارة الفنادق قيد التطوير.",
+      "primary": "اطّلع على منتجاتنا",
+      "secondary": "اطلب عرضاً توضيحياً",
+      "jump": "انتقل إلى"
     },
     "flagship": {
-      "badge": "Flagship",
+      "badge": "المنتج الرئيسي",
       "name": "Finards Lite",
-      "tagline": "AI-powered ERP for growing teams",
-      "body": "Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time.",
+      "tagline": "ERP مدعوم بالذكاء الاصطناعي للفرق النامية",
+      "body": "تطبيق Cystence للمالية والفوترة الرقمية المدعوم بالذكاء الاصطناعي، يتتبع المخزون والمبيعات والضرائب ويتزامن مع FBR فورياً.",
       "points": [
         [
-          "FBR, PRA and SRB invoicing",
-          "Each invoice is checked, signed with a QR code and synced with FBR IRIS in real time."
+          "فوترة FBR وPRA وSRB",
+          "تُفحص كل فاتورة وتُوقَّع برمز QR وتُزامَن مع FBR IRIS فورياً."
         ],
         [
-          "POS at the counter",
-          "QR invoices printed at the counter, with cash and card totals in minutes."
+          "POS عند نقطة البيع",
+          "فواتير QR تُطبع عند نقطة البيع، مع إجماليات النقد والبطاقات في دقائق."
         ],
         [
-          "Every branch, one ledger",
-          "Branches share stock, books and reports and answer to one set of numbers."
+          "كل الفروع، دفتر واحد",
+          "تتشارك الفروع المخزون والدفاتر والتقارير وتعتمد على مجموعة أرقام واحدة."
         ],
         [
           "Finards AI",
-          "Flags overdue payments, low stock and month-end tasks, and follows up."
+          "يرصد المدفوعات المتأخرة والمخزون المنخفض ومهام نهاية الشهر ويتابعها."
         ]
       ],
-      "primary": "Explore Finards Lite",
-      "secondary": "Start free trial",
-      "trial": "Try Finards Lite free for 14 days",
+      "primary": "استكشف Finards Lite",
+      "secondary": "ابدأ التجربة المجانية",
+      "trial": "جرّب Finards Lite مجاناً لمدة 14 يوماً",
       "mock": {
         "app": "Finards Lite",
         "nav": [
-          "Sales",
-          "Stock",
-          "Ledger",
+          "المبيعات",
+          "المخزون",
+          "الدفتر",
           "FBR",
-          "Branches"
+          "الفروع"
         ],
-        "salesTitle": "Today's sales",
-        "salesMeta": "All branches · live",
-        "invoice": "Sales invoice INV-2041",
+        "salesTitle": "مبيعات اليوم",
+        "salesMeta": "جميع الفروع · مباشر",
+        "invoice": "فاتورة مبيعات INV-2041",
         "customer": "Shaheen Energy · Rs 248,000",
         "checks": [
-          "Buyer NTN valid",
-          "Sales tax applied",
-          "Quantities match stock"
+          "رقم NTN للمشتري صالح",
+          "تم تطبيق ضريبة المبيعات",
+          "الكميات مطابقة للمخزون"
         ],
-        "status": "Synced to IRIS",
+        "status": "تمت المزامنة مع IRIS",
         "branches": [
-          "Hyderabad",
-          "Karachi",
-          "Lahore",
-          "Multan"
+          "حيدر آباد",
+          "كراتشي",
+          "لاهور",
+          "ملتان"
         ],
-        "alert": "Lahore · 3 items low",
+        "alert": "لاهور · 3 أصناف منخفضة",
         "aiFrom": "Finards AI",
-        "aiMsg": "Three invoices from Ajmer are 15 days overdue. Send reminders today?"
+        "aiMsg": "ثلاث فواتير من Ajmer متأخرة 15 يوماً. هل نرسل التذكيرات اليوم؟"
       }
     },
     "modules": {
-      "eyebrow": "Inside Finards Lite",
-      "title1": "Pick what you need,",
-      "title2": "it all shares one ledger.",
-      "body": "Every module in Finards Lite and the Cystence platform, grouped the way you work.",
-      "more": "Learn more",
-      "soon": "Soon"
+      "eyebrow": "داخل Finards Lite",
+      "title1": "اختر ما تحتاجه،",
+      "title2": "فكل شيء يتشارك دفتراً واحداً.",
+      "body": "كل وحدة في Finards Lite ومنصة Cystence، مجمّعة بالطريقة التي تعمل بها.",
+      "more": "اعرف المزيد",
+      "soon": "قريباً"
     },
     "groups": [
       {
         "id": "manage",
-        "name": "Manage",
-        "blurb": "Finance, FBR sync and AI on the same books.",
+        "name": "الإدارة",
+        "blurb": "المالية ومزامنة FBR والذكاء الاصطناعي على الدفاتر نفسها.",
         "items": [
           {
             "id": "fbr",
-            "name": "FBR Sync",
-            "line": "Real-time sync with FBR IRIS",
-            "body": "Each invoice is checked before it leaves the counter, signed with a QR code and synced with FBR IRIS in real time. PRA and SRB work the same way.",
+            "name": "مزامنة FBR",
+            "line": "مزامنة فورية مع FBR IRIS",
+            "body": "تُفحص كل فاتورة قبل أن تغادر نقطة البيع، وتُوقَّع برمز QR وتُزامَن مع FBR IRIS فورياً. ويعمل الأمر بالطريقة نفسها مع PRA وSRB.",
             "icon": "receipt",
             "href": "/finards-lite#fbr-sync",
             "size": "wide",
@@ -1206,9 +1222,9 @@
           },
           {
             "id": "finance",
-            "name": "Finance",
-            "line": "Ledger, accounts and reports",
-            "body": "Ledger and journals post as sales and bills happen, and deposits are matched to invoices.",
+            "name": "المالية",
+            "line": "الدفتر والحسابات والتقارير",
+            "body": "تُرحَّل قيود الدفتر واليوميات فور حدوث المبيعات والفواتير، وتُطابَق الإيداعات مع الفواتير.",
             "icon": "bank",
             "href": "/finards-lite#modules",
             "size": "",
@@ -1217,8 +1233,8 @@
           {
             "id": "ai",
             "name": "Finards AI",
-            "line": "AI that flags anomalies early",
-            "body": "Overdue payments, low stock and month-end tasks get flagged, sent to the right person and followed up.",
+            "line": "ذكاء اصطناعي يرصد الحالات الشاذة مبكراً",
+            "body": "تُرصد المدفوعات المتأخرة والمخزون المنخفض ومهام نهاية الشهر، وتُرسل إلى الشخص المناسب وتُتابَع.",
             "icon": "chip",
             "href": "/finards-lite#modules",
             "size": "",
@@ -1228,14 +1244,14 @@
       },
       {
         "id": "comply",
-        "name": "Stay compliant",
-        "blurb": "Live numbers, and a record of every change.",
+        "name": "ابقَ ملتزماً",
+        "blurb": "أرقام حية، وسجل لكل تغيير.",
         "items": [
           {
             "id": "bi",
-            "name": "BI dashboards",
-            "line": "Sales and stock insights",
-            "body": "Sales, stock and cash from every branch roll into one live view, so the numbers you act on are the numbers your managers see.",
+            "name": "لوحات BI",
+            "line": "رؤى المبيعات والمخزون",
+            "body": "تتجمع المبيعات والمخزون والنقد من كل فرع في عرض حي واحد، فتكون الأرقام التي تتصرف بناءً عليها هي نفسها التي يراها مديروك.",
             "icon": "chart",
             "href": "/finards-lite#modules",
             "size": "wide",
@@ -1243,9 +1259,9 @@
           },
           {
             "id": "audit",
-            "name": "Audit logs",
-            "line": "Track every change",
-            "body": "Audit logs show who changed what, and when.",
+            "name": "سجلات التدقيق",
+            "line": "تتبّع كل تغيير",
+            "body": "تُظهر سجلات التدقيق من غيّر ماذا ومتى.",
             "icon": "doc",
             "href": "/finards-lite#security",
             "size": "wide",
@@ -1255,14 +1271,14 @@
       },
       {
         "id": "sell",
-        "name": "Sell & invoice",
-        "blurb": "From the counter to every branch.",
+        "name": "البيع والفوترة",
+        "blurb": "من نقطة البيع إلى كل فرع.",
         "items": [
           {
             "id": "branches",
-            "name": "Multi-branch",
-            "line": "Every branch in one place",
-            "body": "Every branch posts to the same books, and stock transfers update both branches the moment they ship.",
+            "name": "متعدد الفروع",
+            "line": "كل الفروع في مكان واحد",
+            "body": "يرحّل كل فرع إلى الدفاتر نفسها، وتُحدّث تحويلات المخزون كلا الفرعين لحظة الشحن.",
             "icon": "store",
             "href": "/finards-lite#multi-branch",
             "size": "wide",
@@ -1271,8 +1287,8 @@
           {
             "id": "pos",
             "name": "POS",
-            "line": "QR invoices at the counter",
-            "body": "QR invoices printed at the counter and synced with FBR. Daily close in minutes.",
+            "line": "فواتير QR عند نقطة البيع",
+            "body": "فواتير QR تُطبع عند نقطة البيع وتُزامَن مع FBR. إقفال يومي في دقائق.",
             "icon": "barcode",
             "href": "/finards-lite#fbr-sync",
             "size": "",
@@ -1280,9 +1296,9 @@
           },
           {
             "id": "roles",
-            "name": "Role-based access",
-            "line": "SSO and permissions",
-            "body": "Role-based access and SSO mean each person sees only what their job needs.",
+            "name": "الوصول القائم على الأدوار",
+            "line": "SSO والصلاحيات",
+            "body": "الوصول القائم على الأدوار وSSO يعنيان أن كل شخص يرى فقط ما تتطلبه وظيفته.",
             "icon": "shield",
             "href": "/finards-lite#security",
             "size": "",
@@ -1292,14 +1308,14 @@
       },
       {
         "id": "connect",
-        "name": "Connect & Analyze",
-        "blurb": "Put your data to work with AI and APIs.",
+        "name": "الربط والتحليل",
+        "blurb": "وظّف بياناتك بالذكاء الاصطناعي وواجهات API.",
         "items": [
           {
             "id": "cai",
             "name": "Cystence AI",
-            "line": "AI answers from your data",
-            "body": "Ask about sales, stock or cash for one branch or all of them.",
+            "line": "إجابات ذكية من بياناتك",
+            "body": "اسأل عن المبيعات أو المخزون أو النقد لفرع واحد أو لكل الفروع.",
             "icon": "chat",
             "href": "/finards-lite#multi-branch",
             "size": "",
@@ -1308,8 +1324,8 @@
           {
             "id": "capi",
             "name": "Cystence API",
-            "line": "Connect ERP to AI tools",
-            "body": "Link your ERP data to the AI tools your teams already use.",
+            "line": "اربط ERP بأدوات الذكاء الاصطناعي",
+            "body": "اربط بيانات ERP بأدوات الذكاء الاصطناعي التي تستخدمها فرقك بالفعل.",
             "icon": "cloud",
             "href": "/finards-lite#integrations",
             "size": "",
@@ -1318,8 +1334,8 @@
           {
             "id": "rest",
             "name": "REST API",
-            "line": "Programmatic access to Finards",
-            "body": "Read and write Finards data from your own systems.",
+            "line": "وصول برمجي إلى Finards",
+            "body": "اقرأ بيانات Finards واكتبها من أنظمتك الخاصة.",
             "icon": "code",
             "href": "/finards-lite#integrations",
             "size": "",
@@ -1327,69 +1343,69 @@
           },
           {
             "id": "iot",
-            "name": "IoT integration",
-            "line": "Access control, AI CCTV",
-            "body": "Access control and AI CCTV, connected to your business.",
+            "name": "تكامل IoT",
+            "line": "التحكم في الدخول، كاميرات CCTV بالذكاء الاصطناعي",
+            "body": "التحكم في الدخول وكاميرات CCTV بالذكاء الاصطناعي، متصلة بأعمالك.",
             "icon": "card",
             "href": "",
             "size": "",
-            "tag": "Soon"
+            "tag": "قريباً"
           }
         ]
       }
     ],
     "viz": {
       "fbrSteps": [
-        "Checking",
-        "Filing",
-        "Filed"
+        "جارٍ الفحص",
+        "جارٍ الإرسال",
+        "تم الإرسال"
       ],
-      "fbrRules": "FBR · PRA · SRB rules",
-      "fbrRef": "IRIS reference received",
-      "biTitle": "Today's sales",
-      "biMeta": "All branches · live",
+      "fbrRules": "قواعد FBR · PRA · SRB",
+      "fbrRef": "تم استلام مرجع IRIS",
+      "biTitle": "مبيعات اليوم",
+      "biMeta": "جميع الفروع · مباشر",
       "biBranches": [
-        "Hyderabad",
-        "Karachi",
-        "Lahore",
-        "Multan",
-        "Sukkur"
+        "حيدر آباد",
+        "كراتشي",
+        "لاهور",
+        "ملتان",
+        "سكر"
       ],
       "audit": [
         [
-          "Ledger posted",
+          "تم الترحيل إلى الدفتر",
           "14:20"
         ],
         [
-          "Stock count posted",
-          "Inventory"
+          "تم ترحيل جرد المخزون",
+          "المخزون"
         ],
         [
-          "PO-318 approved",
-          "Owner"
+          "تمت الموافقة على PO-318",
+          "المالك"
         ]
       ],
-      "branchCenter": "Consolidated P&L",
-      "branchMeta": "All four branches",
+      "branchCenter": "قائمة الأرباح والخسائر الموحّدة",
+      "branchMeta": "الفروع الأربعة كلها",
       "branchLabels": [
-        "Hyderabad",
-        "Karachi",
-        "Lahore",
-        "Multan"
+        "حيدر آباد",
+        "كراتشي",
+        "لاهور",
+        "ملتان"
       ]
     },
     "integrations": {
-      "eyebrow": "Integrations & API",
-      "title1": "Finards Lite connects your bank,",
-      "title2": "tax portal and 100+ tools.",
-      "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Finards Lite can see, the more it can finish.",
+      "eyebrow": "التكاملات وواجهات API",
+      "title1": "يربط Finards Lite بنكك،",
+      "title2": "وبوابتك الضريبية وأكثر من 100 أداة.",
+      "body": "أدخل كشوف البنوك وجداول البيانات وأجهزة POS والأدوات التي تستخدمها فرقك بالفعل. كلما رأى Finards Lite أكثر، أنجز أكثر.",
       "hub": "Finards Lite",
       "nodes": [
-        "Bank feeds",
+        "كشوف البنوك",
         "FBR IRIS",
-        "POS hardware",
-        "Spreadsheets",
-        "AI tools",
+        "أجهزة POS",
+        "جداول البيانات",
+        "أدوات الذكاء الاصطناعي",
         "Cystence API"
       ],
       "tiles": [
@@ -1409,24 +1425,24 @@
         "Claude",
         "ActiveCampaign"
       ],
-      "cta": "See integrations"
+      "cta": "اطّلع على التكاملات"
     },
     "closing": {
-      "eyebrow": "Start with Cystence",
-      "title": "Run your books as fast as you sell.",
-      "body": "Try Finards Lite free for 14 days.",
-      "primary": "Start free trial",
-      "secondary": "Get a demo"
+      "eyebrow": "ابدأ مع Cystence",
+      "title": "أدر حساباتك بسرعة مبيعاتك نفسها.",
+      "body": "جرّب Finards Lite مجاناً لمدة 14 يوماً.",
+      "primary": "ابدأ التجربة المجانية",
+      "secondary": "اطلب عرضاً توضيحياً"
     },
     "lineup": {
-      "eyebrow": "Our products",
-      "title1": "One company,",
-      "title2": "software for every part of the business.",
-      "body": "Finards Lite is live today. Nova Enterprise runs the whole organisation. Our IoT and hotel teams are building what comes next.",
+      "eyebrow": "منتجاتنا",
+      "title1": "شركة واحدة،",
+      "title2": "برمجيات لكل جزء من أعمالك.",
+      "body": "Finards Lite متاح اليوم. وNova Enterprise يدير المؤسسة بأكملها. وفرقنا في IoT والفنادق تبني ما هو قادم.",
       "status": {
-        "live": "Live",
-        "enterprise": "Enterprise suite",
-        "building": "In development"
+        "live": "متاح",
+        "enterprise": "حزمة المؤسسات",
+        "building": "قيد التطوير"
       },
       "items": [
         {
@@ -1434,15 +1450,15 @@
           "kind": "finards",
           "status": "live",
           "name": "Finards Lite",
-          "tagline": "Our running product.",
-          "body": "AI-powered ERP and digital invoicing for growing businesses. It tracks stock, sales and taxes and files every invoice with FBR, PRA and SRB in real time.",
+          "tagline": "منتجنا العامل حالياً.",
+          "body": "نظام ERP وفوترة رقمية مدعوم بالذكاء الاصطناعي للأعمال النامية. يتتبع المخزون والمبيعات والضرائب ويرسل كل فاتورة إلى FBR وPRA وSRB فورياً.",
           "chips": [
             "ERP",
-            "FBR · PRA · SRB invoicing",
+            "فوترة FBR · PRA · SRB",
             "POS",
-            "Multi-branch"
+            "متعدد الفروع"
           ],
-          "cta": "Explore Finards Lite",
+          "cta": "استكشف Finards Lite",
           "href": "/finards-lite"
         },
         {
@@ -1450,16 +1466,16 @@
           "kind": "nova",
           "status": "enterprise",
           "name": "Nova Enterprise",
-          "tagline": "A complete enterprise suite.",
-          "body": "Nova Enterprise brings the whole organisation onto one platform, with HRM and the other modules a large business runs on, working from the same data.",
+          "tagline": "حزمة مؤسسية متكاملة.",
+          "body": "يجمع Nova Enterprise المؤسسة بأكملها على منصة واحدة، مع HRM والوحدات الأخرى التي تعتمد عليها الأعمال الكبيرة، وكلها تعمل من البيانات نفسها.",
           "chips": [
             "HRM",
-            "Enterprise modules",
-            "One platform"
+            "وحدات المؤسسات",
+            "منصة واحدة"
           ],
           "hrm": "HRM",
-          "more": "More modules",
-          "cta": "Talk to us",
+          "more": "وحدات إضافية",
+          "cta": "تحدّث إلينا",
           "href": "/demo"
         },
         {
@@ -1467,15 +1483,15 @@
           "kind": "iot",
           "status": "building",
           "name": "Cystence IoT",
-          "tagline": "A digital lock for PSO.",
-          "body": "We are building a digital lock for PSO under the Asaan Safar scheme, taking Cystence software from the screen to physical devices.",
+          "tagline": "قفل رقمي لـ PSO.",
+          "body": "نعمل على بناء قفل رقمي لـ PSO ضمن مبادرة Asaan Safar، لننقل برمجيات Cystence من الشاشة إلى الأجهزة المادية.",
           "chips": [
-            "Digital lock",
+            "قفل رقمي",
             "PSO",
             "Asaan Safar"
           ],
-          "lockLabel": "Digital lock",
-          "lockState": "Locked",
+          "lockLabel": "قفل رقمي",
+          "lockState": "مقفل",
           "cta": "",
           "href": ""
         },
@@ -1483,11 +1499,11 @@
           "id": "hotel",
           "kind": "hotel",
           "status": "building",
-          "name": "Hotel management",
-          "tagline": "Our next product.",
-          "body": "We are working on hotel management software, built with the same care as Finards Lite.",
+          "name": "إدارة الفنادق",
+          "tagline": "منتجنا القادم.",
+          "body": "نعمل على برنامج لإدارة الفنادق، مبني بالعناية نفسها التي بُني بها Finards Lite.",
           "chips": [
-            "Hotel management"
+            "إدارة الفنادق"
           ],
           "cta": "",
           "href": ""
@@ -1498,269 +1514,269 @@
   "enterprisePage": {
     "hero": {
       "badge": "NOVA",
-      "badgeText": "Enterprise ERP from Cystence",
-      "title": "One system for the whole enterprise",
-      "sub": "NOVA is Cystence’s complete enterprise ERP: finance, supply chain, operations and people on one ledger, with audit built in.",
-      "primary": "Talk to us",
-      "secondary": "All products",
+      "badgeText": "نظام ERP للمؤسسات من Cystence",
+      "title": "نظام واحد للمؤسسة بأكملها",
+      "sub": "NOVA هو نظام ERP المتكامل للمؤسسات من Cystence: المالية وسلسلة التوريد والعمليات والموارد البشرية في دفتر أستاذ واحد، مع تدقيق مدمج.",
+      "primary": "تحدّث إلينا",
+      "secondary": "جميع المنتجات",
       "flow": {
         "sources": [
-          "Purchase order",
-          "Vendor invoice",
-          "Goods receipt"
+          "أمر شراء",
+          "فاتورة مورّد",
+          "إيصال استلام بضائع"
         ],
         "checks": [
-          "3-way match",
-          "Budget check"
+          "مطابقة ثلاثية",
+          "التحقق من الميزانية"
         ],
-        "review": "Approval",
+        "review": "الاعتماد",
         "reviewMeta": [
-          "Rules",
-          "and",
-          "Approver"
+          "القواعد",
+          "و",
+          "المعتمِد"
         ],
         "risks": [
-          "over budget",
-          "price variance",
-          "within tolerance"
+          "تجاوز الميزانية",
+          "فرق في السعر",
+          "ضمن حدود التفاوت"
         ],
-        "approver": "approver",
+        "approver": "المعتمِد",
         "approverName": "@controller",
-        "approverRole": "finance",
-        "posted": "Posted",
+        "approverRole": "المالية",
+        "posted": "تم الترحيل",
         "lines": [
-          "Dr Inventory  Cr GR/IR clearing",
-          "Dr GR/IR clearing  Cr Payables",
-          "Dr Payables  Cr Bank"
+          "مدين المخزون  دائن مقاصة GR/IR",
+          "مدين مقاصة GR/IR  دائن الذمم الدائنة",
+          "مدين الذمم الدائنة  دائن البنك"
         ],
-        "more": "+ more"
+        "more": "+ المزيد"
       },
       "strip": [
-        "General ledger",
-        "Payables & receivables",
-        "Cost centres",
-        "Sales orders",
-        "Procurement",
-        "Inventory",
-        "Warehouse",
+        "دفتر الأستاذ العام",
+        "الذمم الدائنة والمدينة",
+        "مراكز التكلفة",
+        "أوامر البيع",
+        "المشتريات",
+        "المخزون",
+        "المستودع",
         "MRP",
-        "Quality",
-        "Maintenance",
-        "Projects",
-        "Payroll"
+        "الجودة",
+        "الصيانة",
+        "المشاريع",
+        "الرواتب"
       ]
     },
     "platform": {
-      "title": "NOVA is the ERP for enterprises that run finance, supply chain, operations and people on one set of books, every transaction traceable to its source.",
+      "title": "NOVA هو نظام ERP للمؤسسات التي تدير المالية وسلسلة التوريد والعمليات والموارد البشرية في مجموعة دفاتر واحدة، مع إمكانية تتبّع كل معاملة إلى مصدرها.",
       "tabs": [
         {
           "id": "finance",
-          "name": "Finance & Reporting",
-          "eyebrow": "Finance & reporting",
-          "title": "Close the books with confidence.",
-          "body": "General ledger, controlling, project accounting and reporting share one chart of accounts, so every figure can be traced to the document that created it.",
-          "link": "Talk to us",
+          "name": "المالية والتقارير",
+          "eyebrow": "المالية والتقارير",
+          "title": "أقفل الدفاتر بثقة.",
+          "body": "يتشارك دفتر الأستاذ العام والرقابة ومحاسبة المشاريع والتقارير دليل حسابات واحدًا، بحيث يمكن تتبّع كل رقم إلى المستند الذي أنشأه.",
+          "link": "تحدّث إلينا",
           "modules": [
             {
-              "name": "Financial Accounting",
+              "name": "المحاسبة المالية",
               "features": [
-                "General ledger with parallel ledgers",
-                "Accounts payable and receivable",
-                "Asset accounting and depreciation",
-                "Bank accounting and reconciliation",
-                "Period-end and year-end close",
-                "Tax determination and returns"
+                "دفتر أستاذ عام مع دفاتر موازية",
+                "الذمم الدائنة والمدينة",
+                "محاسبة الأصول والإهلاك",
+                "المحاسبة البنكية والتسويات",
+                "إقفال نهاية الفترة ونهاية السنة",
+                "تحديد الضرائب والإقرارات الضريبية"
               ]
             },
             {
-              "name": "Controlling",
+              "name": "الرقابة",
               "features": [
-                "Cost centre accounting",
-                "Profit centre accounting",
-                "Internal orders",
-                "Product costing",
-                "Profitability analysis"
+                "محاسبة مراكز التكلفة",
+                "محاسبة مراكز الربح",
+                "الأوامر الداخلية",
+                "تكلفة المنتجات",
+                "تحليل الربحية"
               ]
             },
             {
-              "name": "Project System",
+              "name": "نظام المشاريع",
               "features": [
-                "Work breakdown structures",
-                "Networks and milestones",
-                "Project budgets and commitments",
-                "Results analysis and settlement"
+                "هياكل تجزئة العمل",
+                "الشبكات والمراحل الرئيسية",
+                "ميزانيات المشاريع والالتزامات",
+                "تحليل النتائج والتسوية"
               ]
             },
             {
-              "name": "Business Intelligence",
+              "name": "ذكاء الأعمال",
               "features": [
-                "Real-time financial statements",
-                "Drill-down from report to document",
-                "Role-based dashboards",
-                "Scheduled and ad-hoc reports",
-                "Export to spreadsheet"
+                "قوائم مالية في الوقت الفعلي",
+                "التعمق من التقرير إلى المستند",
+                "لوحات معلومات حسب الدور",
+                "تقارير مجدولة وتقارير فورية",
+                "التصدير إلى جدول بيانات"
               ]
             }
           ]
         },
         {
           "id": "supply",
-          "name": "Supply Chain",
-          "eyebrow": "Supply chain",
-          "title": "From quotation to cash, from requisition to payment.",
-          "body": "Sales, purchasing, inventory and warehouse run on shared master data, so stock, commitments and revenue stay in step with finance.",
-          "link": "Talk to us",
+          "name": "سلسلة التوريد",
+          "eyebrow": "سلسلة التوريد",
+          "title": "من عرض السعر إلى التحصيل، ومن طلب الشراء إلى السداد.",
+          "body": "تعمل المبيعات والمشتريات والمخزون والمستودعات على بيانات رئيسية مشتركة، فيبقى المخزون والالتزامات والإيرادات متوافقة مع المالية.",
+          "link": "تحدّث إلينا",
           "modules": [
             {
-              "name": "Sales & Distribution",
+              "name": "المبيعات والتوزيع",
               "features": [
-                "Quotations and sales orders",
-                "Pricing conditions and discounts",
-                "Delivery and shipping",
-                "Billing and credit memos",
-                "Credit management"
+                "عروض الأسعار وأوامر البيع",
+                "شروط التسعير والخصومات",
+                "التسليم والشحن",
+                "الفوترة والإشعارات الدائنة",
+                "إدارة الائتمان"
               ]
             },
             {
-              "name": "Materials Management",
+              "name": "إدارة المواد",
               "features": [
-                "Purchase requisitions and orders",
-                "Vendor master and evaluation",
-                "Inventory management",
-                "Invoice verification",
-                "Contracts and scheduling agreements"
+                "طلبات الشراء وأوامر الشراء",
+                "بيانات الموردين وتقييمهم",
+                "إدارة المخزون",
+                "التحقق من الفواتير",
+                "العقود واتفاقيات الجدولة"
               ]
             },
             {
-              "name": "Warehouse Management",
+              "name": "إدارة المستودعات",
               "features": [
-                "Storage bins and locations",
-                "Putaway and picking strategies",
-                "Transfer orders",
-                "Physical inventory and cycle counts"
+                "خانات ومواقع التخزين",
+                "استراتيجيات التخزين والانتقاء",
+                "أوامر النقل",
+                "الجرد الفعلي والجرد الدوري"
               ]
             },
             {
-              "name": "Supply Chain Planning",
+              "name": "تخطيط سلسلة التوريد",
               "features": [
-                "Demand planning",
-                "Supply and distribution planning",
-                "Safety stock and reorder points",
-                "Available-to-promise checks"
+                "تخطيط الطلب",
+                "تخطيط التوريد والتوزيع",
+                "مخزون الأمان ونقاط إعادة الطلب",
+                "التحقق من التوفر للالتزام"
               ]
             }
           ]
         },
         {
           "id": "operations",
-          "name": "Operations & People",
-          "eyebrow": "Operations & people",
-          "title": "Plan the plant. Pay the people.",
-          "body": "Production, quality and maintenance share work centres and materials with logistics, and human capital ties every hour worked back to cost.",
-          "link": "Talk to us",
+          "name": "العمليات والموارد البشرية",
+          "eyebrow": "العمليات والموارد البشرية",
+          "title": "خطّط للمصنع. وادفع رواتب فريقك.",
+          "body": "يتشارك الإنتاج والجودة والصيانة مراكز العمل والمواد مع الخدمات اللوجستية، ويربط رأس المال البشري كل ساعة عمل بالتكلفة.",
+          "link": "تحدّث إلينا",
           "modules": [
             {
-              "name": "Production Planning",
+              "name": "تخطيط الإنتاج",
               "features": [
-                "Material requirements planning",
-                "Bills of materials",
-                "Routings and work centres",
-                "Production orders and confirmations",
-                "Capacity planning"
+                "تخطيط احتياجات المواد",
+                "قوائم المواد",
+                "مسارات التصنيع ومراكز العمل",
+                "أوامر الإنتاج وتأكيداتها",
+                "تخطيط الطاقة الإنتاجية"
               ]
             },
             {
-              "name": "Quality Management",
+              "name": "إدارة الجودة",
               "features": [
-                "Inspection plans",
-                "Inspection lots and results",
-                "Quality notifications",
-                "Certificates and usage decisions"
+                "خطط الفحص",
+                "دفعات الفحص ونتائجه",
+                "إشعارات الجودة",
+                "الشهادات وقرارات الاستخدام"
               ]
             },
             {
-              "name": "Plant Maintenance",
+              "name": "صيانة المصانع",
               "features": [
-                "Equipment and functional locations",
-                "Preventive maintenance plans",
-                "Maintenance orders",
-                "Breakdown notifications",
-                "Maintenance cost tracking"
+                "المعدات والمواقع الوظيفية",
+                "خطط الصيانة الوقائية",
+                "أوامر الصيانة",
+                "إشعارات الأعطال",
+                "تتبّع تكاليف الصيانة"
               ]
             },
             {
-              "name": "Human Capital",
+              "name": "رأس المال البشري",
               "features": [
-                "Organisational management",
-                "Personnel administration",
-                "Payroll",
-                "Time management",
-                "Recruitment",
-                "Performance management"
+                "الإدارة التنظيمية",
+                "شؤون الموظفين",
+                "الرواتب",
+                "إدارة الوقت",
+                "التوظيف",
+                "إدارة الأداء"
               ]
             }
           ]
         }
       ],
-      "cardFeatures": "Features",
-      "learnMore": "Learn more"
+      "cardFeatures": "الميزات",
+      "learnMore": "اعرف المزيد"
     },
     "compare": {
-      "before": "Before NOVA",
-      "after": "After NOVA",
-      "handle": "Drag to compare",
+      "before": "قبل NOVA",
+      "after": "بعد NOVA",
+      "handle": "اسحب للمقارنة",
       "people": [
-        "Finance",
-        "Operations"
+        "المالية",
+        "العمليات"
       ],
       "tools": [
         "Excel",
         "Gmail",
         "Slack",
-        "Separate apps",
+        "تطبيقات منفصلة",
         "Google Drive",
-        "Paper forms",
+        "نماذج ورقية",
         "Google Sheets",
-        "Re-keyed invoices"
+        "فواتير يُعاد إدخالها يدويًا"
       ],
-      "warn": "Numbers do not match",
+      "warn": "الأرقام غير متطابقة",
       "hub": "NOVA",
       "steps": [
-        "Request",
-        "Approve",
-        "Post",
-        "Report"
+        "الطلب",
+        "الاعتماد",
+        "الترحيل",
+        "التقرير"
       ],
-      "ledger": "One ledger"
+      "ledger": "دفتر أستاذ واحد"
     },
     "hub": {
-      "eyebrow": "Platform",
-      "title": "Controls built into every transaction",
-      "body": "Role-based access, multi-level approvals and a full audit trail apply to every module, every company code and every currency.",
-      "cta": "Talk to us",
+      "eyebrow": "المنصة",
+      "title": "ضوابط مدمجة في كل معاملة",
+      "body": "تنطبق صلاحيات الوصول حسب الدور والاعتمادات متعددة المستويات وسجل التدقيق الكامل على كل وحدة وكل رمز شركة وكل عملة.",
+      "cta": "تحدّث إلينا",
       "left": [
-        "Role-based access",
-        "Workflow & approvals",
-        "Audit trail",
-        "Multi-company"
+        "الوصول حسب الدور",
+        "سير العمل والاعتمادات",
+        "سجل التدقيق",
+        "تعدد الشركات"
       ],
       "right": [
-        "Finance",
-        "Sales",
-        "Purchasing",
-        "Inventory",
-        "Production",
-        "Quality",
-        "Maintenance",
-        "People"
+        "المالية",
+        "المبيعات",
+        "المشتريات",
+        "المخزون",
+        "الإنتاج",
+        "الجودة",
+        "الصيانة",
+        "الموارد البشرية"
       ],
       "center": "NOVA"
     },
     "connect": {
-      "eyebrow": "Integrations",
-      "title": "Connected to the systems around it",
-      "body": "APIs and integrations for banks, tax authorities, e-commerce, point of sale and your existing tools, with multi-currency and multi-company support throughout.",
-      "cta": "See all products",
+      "eyebrow": "التكاملات",
+      "title": "متصل بالأنظمة المحيطة به",
+      "body": "واجهات API وتكاملات مع البنوك والجهات الضريبية والتجارة الإلكترونية ونقاط البيع وأدواتك الحالية، مع دعم تعدد العملات وتعدد الشركات في كل مكان.",
+      "cta": "اطّلع على جميع المنتجات",
       "tiles": [
         "Google Docs",
         "Excel",
@@ -1773,79 +1789,79 @@
       ]
     },
     "processes": {
-      "eyebrow": "End-to-end processes",
-      "title": "Every process runs from first document to final posting",
+      "eyebrow": "عمليات متكاملة من البداية إلى النهاية",
+      "title": "كل عملية تسير من المستند الأول حتى الترحيل النهائي",
       "items": [
         {
           "id": "p2p",
-          "tab": "Procure to pay",
+          "tab": "من الشراء إلى السداد",
           "big": "P2P",
-          "caption": "Requisition, order, receipt, invoice, payment",
-          "text": "A purchase requisition becomes an order, the goods receipt updates stock, invoice verification matches all three, and payment clears the vendor, each step posted to the ledger as it happens.",
+          "caption": "طلب الشراء، الأمر، الاستلام، الفاتورة، السداد",
+          "text": "يتحول طلب الشراء إلى أمر شراء، ويحدّث إيصال استلام البضائع المخزون، ويطابق التحقق من الفاتورة المستندات الثلاثة، ويسوّي السداد حساب المورّد، مع ترحيل كل خطوة إلى دفتر الأستاذ لحظة حدوثها.",
           "modules": [
-            "Materials Management",
-            "Financial Accounting"
+            "إدارة المواد",
+            "المحاسبة المالية"
           ]
         },
         {
           "id": "o2c",
-          "tab": "Order to cash",
+          "tab": "من الطلب إلى التحصيل",
           "big": "O2C",
-          "caption": "Quotation, order, delivery, billing, receipt",
-          "text": "Quotations turn into sales orders with pricing and credit checks, deliveries pick from the warehouse, and billing creates the receivable that cash receipts clear.",
+          "caption": "عرض السعر، الأمر، التسليم، الفوترة، التحصيل",
+          "text": "تتحول عروض الأسعار إلى أوامر بيع مع التحقق من التسعير والائتمان، ويُنتقى التسليم من المستودع، وتُنشئ الفوترة الذمة المدينة التي تسوّيها المقبوضات النقدية.",
           "modules": [
-            "Sales & Distribution",
-            "Warehouse Management"
+            "المبيعات والتوزيع",
+            "إدارة المستودعات"
           ]
         },
         {
           "id": "r2r",
-          "tab": "Record to report",
+          "tab": "من التسجيل إلى التقرير",
           "big": "R2R",
-          "caption": "Post, reconcile, allocate, close, report",
-          "text": "Postings from every module land in one general ledger, controlling allocates costs to centres and products, and period close produces statements you can drill back to source.",
+          "caption": "الترحيل، التسوية، التوزيع، الإقفال، التقرير",
+          "text": "تصل القيود من كل وحدة إلى دفتر أستاذ عام واحد، وتوزّع الرقابة التكاليف على المراكز والمنتجات، وينتج إقفال الفترة قوائم يمكنك التعمق فيها حتى المصدر.",
           "modules": [
-            "Financial Accounting",
-            "Controlling"
+            "المحاسبة المالية",
+            "الرقابة"
           ]
         }
       ],
-      "cta": "Talk to us"
+      "cta": "تحدّث إلينا"
     },
     "final": {
-      "title": "Explore NOVA, the enterprise ERP from Cystence",
-      "primary": "Talk to us",
-      "secondary": "All products"
+      "title": "استكشف NOVA، نظام ERP للمؤسسات من Cystence",
+      "primary": "تحدّث إلينا",
+      "secondary": "جميع المنتجات"
     },
     "ask": {
-      "title": "Looking for something lighter?",
-      "body": "Finards Lite and the rest of the Cystence lineup cover growing businesses.",
-      "cta": "See all products"
+      "title": "تبحث عن حل أخف؟",
+      "body": "يخدم Finards Lite وبقية منتجات Cystence الشركات النامية.",
+      "cta": "اطّلع على جميع المنتجات"
     }
   },
   "companyPages": {
     "common": {
       "status": {
-        "live": "Live",
-        "enterprise": "Enterprise suite",
-        "building": "In development"
+        "live": "متاح الآن",
+        "enterprise": "حزمة المؤسسات",
+        "building": "قيد التطوير"
       },
       "office": {
-        "eyebrow": "Visit us",
-        "title1": "Built in Hyderabad,",
-        "title2": "for businesses in Pakistan.",
-        "label": "Head office",
+        "eyebrow": "زورونا",
+        "title1": "صُنع في حيدر آباد،",
+        "title2": "للشركات في باكستان.",
+        "label": "المكتب الرئيسي",
         "company": "Cystence (Pvt) Ltd",
-        "address": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
-        "maps": "Open in Google Maps",
-        "mapRoad": "Auto Bahn",
-        "mapPin": "Dawood Centre",
-        "mapCity": "Hyderabad",
-        "mapNote": "Stylised map, not to scale"
+        "address": "مكتب رقم 314، الطابق 8، مركز داود، أوتو بان، حيدر آباد، باكستان",
+        "maps": "افتح في خرائط Google",
+        "mapRoad": "أوتو بان",
+        "mapPin": "مركز داود",
+        "mapCity": "حيدر آباد",
+        "mapNote": "خريطة توضيحية، ليست بمقياس رسم"
       },
       "social": {
-        "eyebrow": "Follow along",
-        "title": "Find Cystence on social.",
+        "eyebrow": "تابعونا",
+        "title": "تابع Cystence على وسائل التواصل الاجتماعي.",
         "linkedin": "LinkedIn",
         "facebook": "Facebook",
         "instagram": "Instagram",
@@ -1854,26 +1870,26 @@
     },
     "about": {
       "hero": {
-        "eyebrow": "About Cystence",
-        "title1": "Software that runs",
-        "title2": "businesses in Pakistan.",
-        "sub": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: AI-powered ERP and digital invoicing today, an enterprise suite, and IoT and hotel software on the way.",
-        "primary": "See what we build",
-        "secondary": "Get a demo"
+        "eyebrow": "عن Cystence",
+        "title1": "برمجيات تدير",
+        "title2": "الشركات في باكستان.",
+        "sub": "تطوّر Cystence (Pvt) Ltd برمجيات للشركات في باكستان: نظام ERP مدعوم بالذكاء الاصطناعي والفوترة الرقمية اليوم، وحزمة للمؤسسات، وبرمجيات إنترنت الأشياء (IoT) وإدارة الفنادق في الطريق.",
+        "primary": "اكتشف ما نبنيه",
+        "secondary": "احصل على عرض توضيحي"
       },
       "build": {
-        "eyebrow": "What we build",
-        "title1": "Four products,",
-        "title2": "one way of building.",
-        "body": "One product is live, one runs whole organisations, and two are being built right now.",
+        "eyebrow": "ما نبنيه",
+        "title1": "أربعة منتجات،",
+        "title2": "ونهج واحد في البناء.",
+        "body": "منتج متاح الآن، وآخر يدير مؤسسات بأكملها، واثنان قيد التطوير حاليًا.",
         "items": [
           {
             "id": "finards-lite",
             "kind": "finards",
             "status": "live",
             "name": "Finards Lite",
-            "body": "AI-powered ERP with FBR, PRA and SRB digital invoicing and POS.",
-            "cta": "Explore Finards Lite",
+            "body": "نظام ERP مدعوم بالذكاء الاصطناعي مع الفوترة الرقمية لدى FBR وPRA وSRB ونظام POS.",
+            "cta": "استكشف Finards Lite",
             "href": "/finards-lite"
           },
           {
@@ -1881,8 +1897,8 @@
             "kind": "nova",
             "status": "enterprise",
             "name": "NOVA Enterprise",
-            "body": "A complete enterprise ERP that brings the whole organisation onto one platform, HRM included.",
-            "cta": "See NOVA Enterprise",
+            "body": "نظام ERP متكامل للمؤسسات يجمع المؤسسة بأكملها على منصة واحدة، بما في ذلك إدارة الموارد البشرية.",
+            "cta": "اطّلع على NOVA Enterprise",
             "href": "/enterprise"
           },
           {
@@ -1890,7 +1906,7 @@
             "kind": "iot",
             "status": "building",
             "name": "Cystence IoT",
-            "body": "A digital lock for PSO under the Asaan Safar scheme, taking our software onto physical devices.",
+            "body": "قفل رقمي لشركة PSO ضمن برنامج Asaan Safar، ينقل برمجياتنا إلى أجهزة مادية.",
             "cta": "",
             "href": ""
           },
@@ -1898,178 +1914,576 @@
             "id": "hotel",
             "kind": "hotel",
             "status": "building",
-            "name": "Hotel management",
-            "body": "Software for running a hotel, built with the same care as Finards Lite.",
+            "name": "إدارة الفنادق",
+            "body": "برمجيات لإدارة الفنادق، مبنية بالعناية نفسها التي بُني بها Finards Lite.",
             "cta": "",
             "href": ""
           }
         ]
       },
       "values": {
-        "eyebrow": "How we work",
-        "title1": "Software should fit the business,",
-        "title2": "not the other way round.",
+        "eyebrow": "كيف نعمل",
+        "title1": "يجب أن تتكيف البرمجيات مع العمل،",
+        "title2": "لا العكس.",
         "items": [
           {
-            "title": "Built for local rules",
-            "body": "Tax authorities, invoicing formats and the way businesses here actually operate come first, not as an afterthought."
+            "title": "مصممة وفق اللوائح المحلية",
+            "body": "الجهات الضريبية وصيغ الفواتير والطريقة التي تعمل بها الشركات هنا فعليًا تأتي أولًا، لا كأمر ثانوي."
           },
           {
-            "title": "Plain to use",
-            "body": "Screens a shop owner or an accountant can understand on day one, with the depth there when they need it."
+            "title": "سهلة الاستخدام",
+            "body": "شاشات يفهمها صاحب المتجر أو المحاسب من اليوم الأول، مع عمق متاح حين يحتاجون إليه."
           },
           {
-            "title": "Ship, listen, improve",
-            "body": "We put work in front of the people who use it, learn from them and keep making it better."
+            "title": "نطلق، ونستمع، ونحسّن",
+            "body": "نضع عملنا أمام من يستخدمونه، ونتعلم منهم، ونواصل تحسينه."
           },
           {
-            "title": "Own the details",
-            "body": "From an invoice line to a lock on a fuel station, we care how every part behaves in the real world."
+            "title": "نهتم بالتفاصيل",
+            "body": "من سطر في فاتورة إلى قفل في محطة وقود، نهتم بكيفية أداء كل جزء في العالم الحقيقي."
           }
         ]
       },
       "closing": {
-        "title": "See how Cystence can run your business.",
-        "body": "Book a walkthrough with our team, or try Finards Lite yourself.",
-        "primary": "Get a demo",
-        "secondary": "Start free trial"
+        "title": "اكتشف كيف يمكن لـ Cystence أن تدير أعمالك.",
+        "body": "احجز جولة تعريفية مع فريقنا، أو جرّب Finards Lite بنفسك.",
+        "primary": "احصل على عرض توضيحي",
+        "secondary": "ابدأ تجربة مجانية"
       }
     },
     "careers": {
       "hero": {
-        "eyebrow": "Careers at Cystence",
-        "title1": "Build the software",
-        "title2": "businesses here run on.",
-        "sub": "We work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan, from our office in Hyderabad.",
-        "primary": "See open roles",
-        "secondary": "What we work on"
+        "eyebrow": "الوظائف في Cystence",
+        "title1": "ابنِ البرمجيات",
+        "title2": "التي تعتمد عليها الشركات هنا.",
+        "sub": "نعمل على أنظمة ERP والامتثال الضريبي والذكاء الاصطناعي وأجهزة إنترنت الأشياء (IoT) وبرمجيات الفنادق للشركات في باكستان، من مكتبنا في حيدر آباد.",
+        "primary": "اطّلع على الوظائف المتاحة",
+        "secondary": "ما نعمل عليه"
       },
       "why": {
-        "eyebrow": "Why work here",
-        "title1": "Real problems,",
-        "title2": "real products in use.",
-        "body": "The work here ships. Finards Lite is live and filing invoices with tax authorities, NOVA Enterprise runs whole organisations, and new products are taking shape.",
+        "eyebrow": "لماذا تعمل معنا",
+        "title1": "مشكلات حقيقية،",
+        "title2": "ومنتجات حقيقية قيد الاستخدام.",
+        "body": "العمل هنا يصل إلى المستخدمين. Finards Lite متاح الآن ويرسل الفواتير إلى الجهات الضريبية، وNOVA Enterprise يدير مؤسسات بأكملها، ومنتجات جديدة تتشكل.",
         "points": [
           {
-            "title": "Software people depend on",
-            "body": "Invoicing, stock and accounts that businesses use every day."
+            "title": "برمجيات يعتمد عليها الناس",
+            "body": "الفوترة والمخزون والحسابات التي تستخدمها الشركات كل يوم."
           },
           {
-            "title": "Rules that matter",
-            "body": "FBR, PRA and SRB digital invoicing means getting the details right."
+            "title": "لوائح مهمة",
+            "body": "الفوترة الرقمية لدى FBR وPRA وSRB تعني إتقان التفاصيل."
           },
           {
-            "title": "Screen to device",
-            "body": "Our IoT work takes Cystence software onto physical hardware."
+            "title": "من الشاشة إلى الجهاز",
+            "body": "ينقل عملنا في إنترنت الأشياء (IoT) برمجيات Cystence إلى أجهزة مادية."
           }
         ]
       },
       "areas": {
-        "eyebrow": "Areas we build in",
-        "title1": "Pick a problem",
-        "title2": "you want to own.",
+        "eyebrow": "مجالات عملنا",
+        "title1": "اختر مشكلة",
+        "title2": "تريد أن تتولاها.",
         "items": [
           {
             "icon": "sheet",
-            "title": "ERP and accounting",
-            "body": "Stock, sales, purchases and accounts in Finards Lite and NOVA Enterprise."
+            "title": "ERP والمحاسبة",
+            "body": "المخزون والمبيعات والمشتريات والحسابات في Finards Lite وNOVA Enterprise."
           },
           {
             "icon": "shield",
-            "title": "Tax compliance",
-            "body": "Real-time FBR, PRA and SRB digital invoicing built into the product."
+            "title": "الامتثال الضريبي",
+            "body": "فوترة رقمية فورية لدى FBR وPRA وSRB مدمجة في المنتج."
           },
           {
             "icon": "chat",
             "title": "AI",
-            "body": "The AI features that make Finards Lite an AI-powered ERP."
+            "body": "ميزات الذكاء الاصطناعي التي تجعل Finards Lite نظام ERP مدعومًا بالذكاء الاصطناعي."
           },
           {
             "icon": "people",
-            "title": "Enterprise suite",
-            "body": "HRM and the other modules a large organisation runs on, in NOVA Enterprise."
+            "title": "حزمة المؤسسات",
+            "body": "إدارة الموارد البشرية والوحدات الأخرى التي تعتمد عليها المؤسسات الكبيرة، في NOVA Enterprise."
           },
           {
             "icon": "chip",
             "title": "IoT",
-            "body": "A digital lock for PSO under the Asaan Safar scheme."
+            "body": "قفل رقمي لشركة PSO ضمن برنامج Asaan Safar."
           },
           {
             "icon": "store",
-            "title": "Hotel software",
-            "body": "Hotel management software, in development now."
+            "title": "برمجيات الفنادق",
+            "body": "برمجيات إدارة الفنادق، قيد التطوير حاليًا."
           }
         ]
       },
       "roles": {
-        "eyebrow": "Open roles",
-        "title": "No roles are listed right now.",
-        "body": "When we are hiring, open roles are posted on this page. If you would like to work on what we build, get in touch through our Contact page or on LinkedIn.",
-        "contact": "Contact us",
-        "linkedin": "Cystence on LinkedIn",
-        "placeholder": "Roles will appear here"
+        "eyebrow": "الوظائف المتاحة",
+        "title": "لا توجد وظائف معلنة حاليًا.",
+        "body": "عندما نوظّف، تُنشر الوظائف المتاحة على هذه الصفحة. إذا كنت ترغب في العمل على ما نبنيه، تواصل معنا عبر صفحة اتصل بنا أو على LinkedIn.",
+        "contact": "اتصل بنا",
+        "linkedin": "Cystence على LinkedIn",
+        "placeholder": "ستظهر الوظائف هنا"
       },
       "closing": {
-        "title": "Curious about what we are building?",
-        "body": "Take a look at our products, or read what the team is writing about.",
-        "primary": "See our products",
-        "secondary": "Read the blog"
+        "title": "هل لديك فضول لمعرفة ما نبنيه؟",
+        "body": "اطّلع على منتجاتنا، أو اقرأ ما يكتبه الفريق.",
+        "primary": "اطّلع على منتجاتنا",
+        "secondary": "اقرأ المدونة"
       }
     },
     "contact": {
       "hero": {
-        "eyebrow": "Contact",
-        "title1": "Let's talk about",
-        "title2": "your business.",
-        "sub": "Book a demo, get help with a product you already use, ask about careers, or visit our office in Hyderabad."
+        "eyebrow": "اتصل بنا",
+        "title1": "لنتحدث عن",
+        "title2": "أعمالك.",
+        "sub": "احجز عرضًا توضيحيًا، أو احصل على مساعدة في منتج تستخدمه بالفعل، أو استفسر عن الوظائف، أو زر مكتبنا في حيدر آباد."
       },
       "options": {
-        "eyebrow": "How can we help?",
-        "title1": "Pick the right door",
-        "title2": "and we'll take it from there.",
+        "eyebrow": "كيف يمكننا مساعدتك؟",
+        "title1": "اختر الباب المناسب",
+        "title2": "وسنتولى الباقي.",
         "sales": {
-          "title": "Sales and demos",
-          "body": "See Finards Lite or NOVA Enterprise with our team and find the right fit for your business.",
-          "cta": "Get a demo"
+          "title": "المبيعات والعروض التوضيحية",
+          "body": "تعرّف على Finards Lite أو NOVA Enterprise مع فريقنا واعثر على الحل الأنسب لأعمالك.",
+          "cta": "احصل على عرض توضيحي"
         },
         "support": {
-          "title": "Existing customers",
-          "body": "Already using Finards Lite? Find product details on its page, or visit our office for help.",
+          "title": "العملاء الحاليون",
+          "body": "تستخدم Finards Lite بالفعل؟ اعثر على تفاصيل المنتج في صفحته، أو زر مكتبنا للحصول على المساعدة.",
           "cta": "Finards Lite",
-          "cta2": "Office details"
+          "cta2": "تفاصيل المكتب"
         },
         "careers": {
-          "title": "Careers",
-          "body": "Interested in working on ERP, compliance, AI, IoT or hotel software with us?",
-          "cta": "See careers"
+          "title": "الوظائف",
+          "body": "هل ترغب في العمل معنا على أنظمة ERP أو الامتثال أو الذكاء الاصطناعي أو إنترنت الأشياء (IoT) أو برمجيات الفنادق؟",
+          "cta": "اطّلع على الوظائف"
         }
       },
       "form": {
-        "eyebrow": "Send a message",
-        "title1": "Tell us what you need.",
-        "title2": "We'll get back to you.",
-        "body": "Questions about Finards Lite, NOVA Enterprise or working with us? Leave a message and the Cystence team will reply.",
-        "name": "Your name",
-        "email": "Email",
-        "phone": "Phone",
-        "company": "Company",
-        "topic": "What is it about?",
+        "eyebrow": "أرسل رسالة",
+        "title1": "أخبرنا بما تحتاج إليه.",
+        "title2": "وسنعود إليك.",
+        "body": "لديك أسئلة حول Finards Lite أو NOVA Enterprise أو العمل معنا؟ اترك رسالة وسيرد عليك فريق Cystence.",
+        "name": "اسمك",
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "company": "الشركة",
+        "topic": "ما موضوع رسالتك؟",
         "topics": {
-          "sales": "Sales & demo",
-          "support": "Support",
-          "careers": "Careers",
-          "other": "Something else"
+          "sales": "المبيعات والعرض التوضيحي",
+          "support": "الدعم",
+          "careers": "الوظائف",
+          "other": "أمر آخر"
         },
-        "message": "Message",
-        "placeholder": "How can we help?",
-        "optional": "(optional)",
-        "send": "Send message",
-        "sending": "Sending…",
-        "sent": "Message sent",
-        "sentBody": "Thank you. Your message has reached the Cystence team.",
-        "again": "Send another message",
-        "error": "Something went wrong. Please try again.",
-        "invalid": "Please add your name, a valid email and a short message."
+        "message": "الرسالة",
+        "placeholder": "كيف يمكننا مساعدتك؟",
+        "optional": "(اختياري)",
+        "send": "إرسال الرسالة",
+        "sending": "جارٍ الإرسال…",
+        "sent": "تم إرسال الرسالة",
+        "sentBody": "شكرًا لك. لقد وصلت رسالتك إلى فريق Cystence.",
+        "again": "إرسال رسالة أخرى",
+        "error": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+        "invalid": "يرجى إدخال اسمك وبريد إلكتروني صالح ورسالة قصيرة."
+      }
+    }
+  },
+  "legalPages": {
+    "common": {
+      "updated": "آخر تحديث",
+      "updatedDate": "18 ديسمبر 2026",
+      "onThisPage": "في هذه الصفحة",
+      "related": "صفحات ذات صلة",
+      "terms": "شروط الخدمة",
+      "privacy": "بيان الخصوصية",
+      "security": "الأمان والامتثال",
+      "status": "حالة الخدمات",
+      "questions": {
+        "title": "هل لديك أسئلة حول هذه الصفحة؟",
+        "body": "أرسل إلينا رسالة وسيرد عليك فريق Cystence.",
+        "cta": "تواصل معنا"
+      }
+    },
+    "terms": {
+      "hero": {
+        "eyebrow": "الشؤون القانونية",
+        "title1": "شروط",
+        "title2": "الخدمة.",
+        "sub": "القواعد التي تنطبق عند استخدامك cystence.com وFinards Lite وNOVA Enterprise وسائر منتجاتنا. كُتبت لتُقرأ، لا ليُمرّ عليها سريعًا."
+      },
+      "sections": [
+        {
+          "id": "agreement",
+          "title": "حول هذه الشروط",
+          "body": [
+            "تُعد هذه الشروط اتفاقًا بينك وبين Cystence (Pvt) Ltd، وهي شركة مقرها حيدر آباد، باكستان. وتشمل موقع cystence.com وجميع منتجات Cystence وخدماتها، بما في ذلك Finards Lite وNOVA Enterprise.",
+            "بإنشائك حسابًا أو استخدامك منتجاتنا، فإنك توافق على هذه الشروط. وإذا كنت تستخدمها لصالح شركة أو مؤسسة أخرى، فإنك تقبل هذه الشروط نيابةً عنها وتؤكد أنك مخوّل بذلك."
+          ]
+        },
+        {
+          "id": "accounts",
+          "title": "حسابك",
+          "body": [
+            "أنت مسؤول عن حسابك وعن كل ما يتم من خلاله."
+          ],
+          "list": [
+            "قدّم لنا بيانات دقيقة وحافظ على تحديثها.",
+            "احتفظ بكلمة المرور وطرق تسجيل الدخول الخاصة بك بسرية.",
+            "امنح كل فرد في فريقك بيانات دخول خاصة به، ولا تمنحه إلا الصلاحيات التي يحتاجها عمله.",
+            "أبلغنا فورًا إذا كنت تعتقد أن أحدًا استخدم حسابك دون إذن."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "الاستخدام المقبول",
+          "body": [
+            "استخدم منتجات Cystence لأغراض تجارية مشروعة فقط. ولا يجوز لك:"
+          ],
+          "list": [
+            "مخالفة أي قانون، أو مساعدة غيرك على مخالفته؛",
+            "محاولة الوصول إلى حسابات أو بيانات أو أنظمة لا تخصك؛",
+            "نسخ برامجنا أو إعادة بيعها أو إجراء هندسة عكسية لها، إلا في الحدود التي يسمح بها القانون؛",
+            "رفع برامج ضارة أو التدخل في طريقة عمل خدماتنا؛",
+            "استخدام منتجاتنا لإرسال رسائل مزعجة أو معلومات مضللة."
+          ]
+        },
+        {
+          "id": "data",
+          "title": "بياناتك",
+          "body": [
+            "بيانات العمل التي تُدخلها، مثل الفواتير والمخزون والعملاء والحسابات، مملوكة لك. وأنت تمنحنا الإذن بتخزينها ومعالجتها فقط لكي نقدّم لك الخدمة.",
+            "يوضح بيان الخصوصية الخاص بنا كيفية تعاملنا مع المعلومات الشخصية. ويمكنك أن تطلب منا نسخة من بياناتك في أي وقت."
+          ]
+        },
+        {
+          "id": "tax",
+          "title": "ميزات الضرائب والامتثال",
+          "body": [
+            "يمكن لـ Finards Lite إعداد الفواتير الإلكترونية وتقديمها إلى FBR وPRA وSRB. تساعدك هذه الميزات على الوفاء بالتزاماتك، لكنك تظل مسؤولًا عن دقة فواتيرك ونسب الضرائب وإقراراتك.",
+            "تدير الجهات الضريبية أنظمتها الخاصة. ولسنا مسؤولين عن أي تأخير أو أخطاء ناتجة عن تعطّل تلك الأنظمة."
+          ]
+        },
+        {
+          "id": "fees",
+          "title": "الخطط والرسوم والفترات التجريبية",
+          "body": [
+            "تظهر الأسعار وحدود الخطط في صفحة الأسعار لدينا أو في طلبك. تُحصّل الرسوم مقدمًا عن كل فترة فوترة، ولا تشمل الضرائب ما لم يُذكر خلاف ذلك.",
+            "تنتهي الفترات التجريبية المجانية في التاريخ الظاهر عند تسجيلك. وإذا تأخر سداد أي دفعة، فقد نقيّد حسابك أو نوقفه مؤقتًا بعد إخطارك."
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "التوافر والتغييرات",
+          "body": [
+            "نعمل على إبقاء خدماتنا متاحة وسريعة، لكننا لا نستطيع أن نعد بأنها لن تنقطع أبدًا. قد نحتاج إلى أعمال صيانة مجدولة، وسنحاول جدولتها خارج ساعات العمل.",
+            "نعمل على تحسين منتجاتنا باستمرار. وإذا أزلنا ميزة تعتمد عليها، فسنخبرك مسبقًا كلما أمكننا ذلك بشكل معقول."
+          ]
+        },
+        {
+          "id": "ip",
+          "title": "ملكيتنا الفكرية",
+          "body": [
+            "برامج Cystence وتصاميمها وشعاراتها ومحتواها مملوكة لـ Cystence أو للجهات المرخِّصة لنا. تمنحك هذه الشروط حق استخدام منتجاتنا، لا حق امتلاكها. وإذا أرسلت إلينا ملاحظاتك، فيجوز لنا استخدامها لتحسين منتجاتنا دون أي التزام تجاهك."
+          ]
+        },
+        {
+          "id": "termination",
+          "title": "إنهاء استخدامك",
+          "body": [
+            "يمكنك التوقف عن استخدام منتجاتنا في أي وقت. ويجوز لنا تعليق أو إغلاق أي حساب يخالف هذه الشروط، بعد الإخطار متى سمح الموقف بذلك.",
+            "عند إغلاق الحساب، يمكنك طلب تصدير بياناتك خلال 30 يومًا. وبعد ذلك، يجوز لنا حذفها، إلا إذا ألزمنا القانون بالاحتفاظ بها."
+          ]
+        },
+        {
+          "id": "liability",
+          "title": "إخلاء المسؤولية وحدودها",
+          "body": [
+            "تُقدَّم منتجاتنا كما هي. وفي الحدود التي يسمح بها القانون، لا نقدّم أي ضمان غير منصوص عليه في هذه الشروط.",
+            "في الحدود التي يسمح بها القانون، لا تتحمل Cystence المسؤولية عن الخسائر غير المباشرة أو التبعية، مثل خسارة الأرباح أو فقدان البيانات. وتقتصر مسؤوليتنا الإجمالية عن أي مطالبة على الرسوم التي دفعتها لنا خلال الـ 12 شهرًا السابقة للمطالبة."
+          ]
+        },
+        {
+          "id": "law",
+          "title": "القانون الحاكم",
+          "body": [
+            "تخضع هذه الشروط لقوانين باكستان. وتختص محاكم حيدر آباد في إقليم السند بالنظر في أي نزاع، ما لم يقتضِ القانون خلاف ذلك."
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "التغييرات على هذه الشروط",
+          "body": [
+            "قد نحدّث هذه الشروط. وعندما يكون التغيير مهمًا، سنخبرك عبر البريد الإلكتروني أو داخل المنتج قبل سريانه. ويوضح التاريخ في أعلى هذه الصفحة موعد آخر تغيير لها."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "hero": {
+        "eyebrow": "الشؤون القانونية",
+        "title1": "بيان",
+        "title2": "الخصوصية.",
+        "sub": "ما المعلومات التي نجمعها، ولماذا نحتاجها، ومع من نشاركها، والخيارات المتاحة لك. بلغة واضحة."
+      },
+      "sections": [
+        {
+          "id": "who",
+          "title": "من نحن",
+          "body": [
+            "تطوّر Cystence (Pvt) Ltd برامج للأعمال، منها Finards Lite وNOVA Enterprise. يقع مكتبنا في Dawood Centre، Auto Bahn، حيدر آباد، باكستان. ويشمل هذا البيان cystence.com ومنتجاتنا."
+          ]
+        },
+        {
+          "id": "collect",
+          "title": "المعلومات التي نجمعها",
+          "body": [
+            "لا نجمع إلا ما نحتاجه لتشغيل موقعنا ومنتجاتنا:"
+          ],
+          "list": [
+            "بيانات التواصل التي ترسلها إلينا، مثل اسمك وبريدك الإلكتروني ورقم هاتفك وشركتك ورسالتك.",
+            "بيانات الحساب، مثل أسماء أفراد فريقك وعناوين بريدهم الإلكتروني وأدوارهم.",
+            "بيانات العمل التي تُدخلها في منتجاتنا، مثل الفواتير والمخزون والعملاء والحسابات.",
+            "البيانات التقنية، مثل متصفحك وجهازك والصفحات التي تزورها، للحفاظ على أمان خدماتنا وعملها."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "كيف نستخدمها",
+          "body": [
+            "نستخدم معلوماتك من أجل:"
+          ],
+          "list": [
+            "تشغيل منتجاتنا ودعمها وتحسينها؛",
+            "الرد على أسئلتك وطلبات العروض التوضيحية؛",
+            "إرسال رسائل الخدمة إليك، مثل تنبيهات الأمان وإشعارات الفوترة؛",
+            "حماية خدماتنا وعملائنا من الاحتيال وإساءة الاستخدام؛",
+            "الوفاء بالتزاماتنا القانونية."
+          ]
+        },
+        {
+          "id": "share",
+          "title": "مع من نشاركها",
+          "body": [
+            "نحن لا نبيع معلوماتك الشخصية. ولا نشاركها إلا عند الحاجة:"
+          ],
+          "list": [
+            "مع مزودي الخدمات الذين يستضيفون منتجاتنا أو يدعمونها، بموجب عقود تحمي بياناتك؛",
+            "مع FBR أو PRA أو SRB عندما تقدّم فواتير إلكترونية عبر Finards Lite؛",
+            "عندما يقتضي ذلك القانون أو طلب قانوني صحيح."
+          ]
+        },
+        {
+          "id": "cookies",
+          "title": "ملفات تعريف الارتباط والتخزين المحلي",
+          "body": [
+            "يستخدم موقعنا ملف تعريف ارتباط لتذكّر لغتك، ويستخدم مساحة التخزين في متصفحك لتذكّر ما إذا كنت قد اخترت المظهر الفاتح أو الداكن. وهذه ضرورية لكي يعمل الموقع بالطريقة التي ضبطتها."
+          ]
+        },
+        {
+          "id": "retention",
+          "title": "مدة الاحتفاظ بها",
+          "body": [
+            "نحتفظ بمعلوماتك ما دام حسابك نشطًا أو ما دمنا نحتاجها للرد عليك. وعندما لا تعود هناك حاجة إليها، نحذفها، إلا إذا ألزمتنا قوانين الضرائب أو غيرها بالاحتفاظ بها مدة أطول."
+          ]
+        },
+        {
+          "id": "security",
+          "title": "كيف نحميها",
+          "body": [
+            "نستخدم التشفير أثناء النقل وأثناء التخزين، والوصول حسب الأدوار، وسجلات التدقيق، والنسخ الاحتياطي التلقائي. وتشرح صفحة الأمان والامتثال هذه الإجراءات بمزيد من التفصيل."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "خياراتك",
+          "body": [
+            "يمكنك أن تطلب منا:"
+          ],
+          "list": [
+            "أن نُطلعك على المعلومات الشخصية التي نحتفظ بها عنك؛",
+            "تصحيح المعلومات غير الصحيحة؛",
+            "حذف المعلومات التي لم نعد بحاجة إليها؛",
+            "تزويدك بنسخة من بياناتك بصيغة يمكنك استخدامها في مكان آخر؛",
+            "التوقف عن إرسال الرسائل التسويقية إليك."
+          ]
+        },
+        {
+          "id": "children",
+          "title": "الأطفال",
+          "body": [
+            "صُمّمت منتجاتنا للشركات. وهي ليست موجهة للأطفال، ولا نجمع عن علم أي معلومات منهم."
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "التغييرات والتواصل",
+          "body": [
+            "قد نحدّث هذا البيان مع تغيّر منتجاتنا. ويوضح التاريخ في أعلى هذه الصفحة موعد آخر تغيير له. لطرح سؤال أو تقديم طلب، تواصل معنا عبر صفحة التواصل."
+          ]
+        }
+      ]
+    },
+    "security": {
+      "hero": {
+        "eyebrow": "الأمان والامتثال",
+        "title1": "دفاترك",
+        "title2": "في أمان.",
+        "sub": "أنت تأتمن Cystence على فواتيرك ومخزونك وحساباتك. إليك كيف نحميها، وكيف أن الامتثال الضريبي جزء أساسي منها.",
+        "primary": "كيف نحمي البيانات",
+        "secondary": "الإبلاغ عن مشكلة"
+      },
+      "pillars": {
+        "eyebrow": "كيف نحمي بياناتك",
+        "title1": "أمان مدمج من الأساس،",
+        "title2": "لا إضافة لاحقة.",
+        "items": [
+          {
+            "icon": "people",
+            "title": "الوصول حسب الأدوار",
+            "body": "لا يرى كل شخص إلا ما يحتاجه عمله. ويتيح SSO لفريقك تسجيل الدخول بالحسابات التي يستخدمها بالفعل."
+          },
+          {
+            "icon": "shield",
+            "title": "تشفير من طرف إلى طرف",
+            "body": "يحمي TLS/SSL البيانات أثناء النقل، ويحميها AES-256 أثناء التخزين."
+          },
+          {
+            "icon": "doc",
+            "title": "كل تغيير مسجّل",
+            "body": "تُظهر سجلات التدقيق من غيّر ماذا ومتى، فلا يحدث شيء دون أثر."
+          },
+          {
+            "icon": "cloud",
+            "title": "نسخ احتياطي تلقائي",
+            "body": "تحافظ النسخ الاحتياطية السحابية التلقائية على سلامة دفاترك إذا حدث أي خلل."
+          }
+        ]
+      },
+      "compliance": {
+        "eyebrow": "الامتثال الضريبي",
+        "title1": "فوترة إلكترونية",
+        "title2": "متوافقة مع القواعد.",
+        "body": "يقدّم Finards Lite الفواتير الإلكترونية إلى الجهات الضريبية في الوقت الفعلي، لتتطابق سجلاتك مع سجلاتها.",
+        "items": [
+          {
+            "title": "FBR",
+            "body": "مزامنة فورية مع المجلس الاتحادي للإيرادات (FBR)."
+          },
+          {
+            "title": "PRA",
+            "body": "الفوترة الإلكترونية لدى هيئة إيرادات البنجاب (PRA)."
+          },
+          {
+            "title": "SRB",
+            "body": "الفوترة الإلكترونية لدى مجلس إيرادات السند (SRB)."
+          }
+        ]
+      },
+      "yourPart": {
+        "eyebrow": "دورك",
+        "title1": "الأمان مسؤولية مشتركة.",
+        "title2": "إليك أكثر ما يساعد.",
+        "body": "تعمل ضوابطنا بأفضل شكل عندما يحسن فريقك استخدامها. هذه الخطوات تستغرق دقائق وتُحدث فرقًا حقيقيًا.",
+        "points": [
+          {
+            "title": "امنح كل شخص بيانات دخول خاصة به",
+            "body": "الحسابات المشتركة تجعل سجل التدقيق بلا فائدة."
+          },
+          {
+            "title": "اجعل الأدوار محدودة",
+            "body": "راجع من يمكنه رؤية ماذا، وألغِ الصلاحيات عند مغادرة أي شخص."
+          },
+          {
+            "title": "راجع سجل التدقيق",
+            "body": "نظرة سريعة كل شهر تساعدك على اكتشاف أي أمر غير معتاد مبكرًا."
+          }
+        ]
+      },
+      "report": {
+        "eyebrow": "الإفصاح المسؤول",
+        "title": "هل وجدت مشكلة أمنية؟",
+        "body": "إذا كنت تعتقد أنك وجدت ثغرة في أحد منتجات Cystence، فيُرجى إبلاغنا بشكل خاص قبل مشاركتها في أي مكان آخر. أرفق خطوات إعادة حدوثها، وسنتحقق منها سريعًا.",
+        "cta": "أبلغنا عنها",
+        "board": "ما يجب تضمينه",
+        "items": [
+          "المنتج والصفحة المعنيّان",
+          "خطوات إعادة حدوث المشكلة",
+          "ما كنت تتوقع حدوثه"
+        ]
+      },
+      "closing": {
+        "title": "هل لديك أسئلة حول الأمان؟",
+        "body": "تحدّث مع فريقنا حول الوصول أو التعامل مع البيانات أو الامتثال لعملك.",
+        "primary": "تواصل معنا",
+        "secondary": "بيان الخصوصية"
+      }
+    },
+    "status": {
+      "hero": {
+        "eyebrow": "حالة النظام",
+        "title1": "Cystence",
+        "title2": "حالة الخدمات.",
+        "sub": "الحالة الراهنة لموقعنا ومنتجاتنا ومزامنة الفواتير مع الجهات الضريبية. يتولى فريق Cystence تحديث هذه الصفحة."
+      },
+      "overall": {
+        "operational": "جميع الأنظمة تعمل بشكل طبيعي",
+        "degraded": "بعض الأنظمة تواجه مشكلات",
+        "outage": "بعض الأنظمة متوقفة",
+        "maintenance": "الصيانة جارية"
+      },
+      "states": {
+        "operational": "يعمل",
+        "degraded": "أداء منخفض",
+        "outage": "متوقف",
+        "maintenance": "صيانة"
+      },
+      "components": {
+        "eyebrow": "الخدمات",
+        "title": "الحالة الراهنة لكل خدمة",
+        "items": [
+          {
+            "key": "website",
+            "name": "الموقع الإلكتروني",
+            "body": "cystence.com وصفحاته."
+          },
+          {
+            "key": "finards",
+            "name": "Finards Lite",
+            "body": "تطبيق Finards Lite."
+          },
+          {
+            "key": "taxSync",
+            "name": "المزامنة مع الجهات الضريبية",
+            "body": "تقديم الفواتير الإلكترونية إلى FBR وPRA وSRB."
+          },
+          {
+            "key": "nova",
+            "name": "NOVA Enterprise",
+            "body": "حزمة NOVA Enterprise."
+          },
+          {
+            "key": "ai",
+            "name": "Cystence AI",
+            "body": "إجابات وملخصات بالذكاء الاصطناعي داخل منتجاتنا."
+          },
+          {
+            "key": "api",
+            "name": "Cystence API",
+            "body": "واجهة REST API للتكاملات."
+          }
+        ]
+      },
+      "incidents": {
+        "eyebrow": "الحوادث الأخيرة",
+        "title": "سجل الحوادث",
+        "empty": "لم يُنشر أي حادث.",
+        "authority": "تدير FBR وPRA وSRB أنظمتها الخاصة. وعندما تتعطل أنظمتها، قد تتأخر مزامنة الفواتير حتى إن كانت Cystence تعمل بشكل طبيعي."
+      },
+      "help": {
+        "title": "هل تواجه مشكلة؟",
+        "body": "إذا كان هناك شيء لا يعمل ولم يُذكر هنا، فأخبرنا بذلك.",
+        "cta": "تواصل مع الدعم"
       }
     }
   }

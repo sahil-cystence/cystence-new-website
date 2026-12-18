@@ -27,15 +27,17 @@
   position: sticky;
   top: 104px;
   z-index: 2;
-  height: 106px;
+  height: 216px;
   /* unpin together with the stack (see .sy-work-stack margin-top) */
   margin-bottom: 588px;
 }
 .sy-work .sy-work-heading {
   position: absolute;
-  left: 160.5px;
+  left: 0;
+  right: 0;
   top: 0;
-  width: max-content;
+  width: auto;
+  text-align: center;
   margin: 0;
   font-family: var(--sw-display);
   font-weight: 500;
@@ -51,11 +53,13 @@
   transform: translateY(108%);
   transition: transform 1s var(--sw-ease) var(--d, 0s);
 }
+/* description sits under the heading (head is 216px tall, cards pin at 352px) */
 .sy-work-body {
   position: absolute;
-  left: 639.5px;
-  top: 12.5px;
-  width: 500px;
+  left: 370px;
+  top: 122px;
+  width: 560px;
+  text-align: center;
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.9s var(--sw-ease) 0.18s, transform 0.9s var(--sw-ease) 0.18s;
@@ -80,7 +84,7 @@
 }
 .sy-work-slot {
   position: sticky;
-  top: var(--stack-top, 242px);
+  top: var(--stack-top, 352px);
   height: 500px;
   margin-bottom: 56px;
 }
@@ -547,4 +551,15 @@
 .sy-work .sy-work-heading { left: 50%; transform: translateX(-50%); text-align: center; }
 @media (max-width: 1199.98px) {
   .sy-work .sy-work-heading { left: auto; transform: none; margin: 0 auto; }
+}
+
+/* centred header: heading and description centred at every width */
+@media (max-width: 1199.98px) {
+  .sy-work .sy-work-heading, .sy-work-body { margin-left: auto; margin-right: auto; text-align: center; }
+}
+
+/* RTL (Arabic, Urdu), desktop: copy on the right, visual on the left */
+@media (min-width: 1200px) {
+  [dir="rtl"] .sy-work-cardcopy { left: auto; right: 80px; }
+  [dir="rtl"] .sy-work-visual { left: 0; right: 540px; }
 }

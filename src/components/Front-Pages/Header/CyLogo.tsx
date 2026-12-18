@@ -41,7 +41,7 @@ export default function CyLogo() {
   }, []);
 
   return (
-    <svg ref={ref} className="cy-logo" style={{ width: "100%", height: "100%", overflow: "visible" }} viewBox="0 0 112 22">
+    <svg ref={ref} className="cy-logo" direction="ltr" style={{ width: "100%", height: "100%", overflow: "visible" }} viewBox="0 0 112 22">
       <g className="cy-logo-mark">
       <g transform="scale(0.03235) translate(-290 -250)" fill="none" stroke="#002233" strokeWidth="112">
         <path d="M758.8 367.8 A262 262 0 1 0 543.4 840.6" />

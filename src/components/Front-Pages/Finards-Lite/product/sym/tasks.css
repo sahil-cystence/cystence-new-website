@@ -314,3 +314,9 @@
 .cy-dark .sy-tasks-card[data-k="1"] .sy-tasks-new + .sy-tasks-txt,
 .cy-dark .sy-tasks-card[data-k="1"] .sy-tasks-new ~ .sy-tasks-txt .sy-tasks-num { color: #f1ede9 !important; }
 .cy-dark .sy-tasks-art .sy-tasks-slab { filter: brightness(0.94); }
+
+/* RTL (Arabic, Urdu), desktop: card copy sits at the card's right edge */
+@media (min-width: 1200px) {
+  [dir="rtl"] .sy-tasks-copy { left: auto; right: 48px; }
+  [dir="rtl"] .sy-tasks-body { left: auto; right: 0; } /* body lines hang off the copy's right edge, not its left */
+}

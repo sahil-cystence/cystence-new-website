@@ -1,203 +1,219 @@
 {
   "metadata": {
-    "title": "Cystence | AI-powered ERP and FBR digital invoicing",
-    "description": "Cystence builds AI-powered ERP, POS and FBR, PRA and SRB compliant digital invoicing for businesses in Pakistan.",
+    "title": "Cystence | ERP propulsé par l’IA et facturation électronique FBR",
+    "description": "Cystence conçoit un ERP propulsé par l’IA, un POS et une facturation électronique conforme FBR, PRA et SRB pour les entreprises au Pakistan.",
     "home": {
-      "title": "Cystence | AI-powered ERP and FBR digital invoicing",
-      "description": "Cystence builds AI-powered ERP, POS and FBR, PRA and SRB compliant digital invoicing for businesses in Pakistan."
+      "title": "Cystence | ERP propulsé par l’IA et facturation électronique FBR",
+      "description": "Cystence conçoit un ERP propulsé par l’IA, un POS et une facturation électronique conforme FBR, PRA et SRB pour les entreprises au Pakistan."
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
-      "description": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time."
+      "description": "Finards Lite est l’application de finance et de facturation électronique propulsée par l’IA de Cystence : elle suit les stocks, les ventes et les taxes, et se synchronise avec la FBR en temps réel."
     },
     "products": {
-      "title": "Products · Cystence",
-      "description": "Cystence products: Finards Lite (AI-powered ERP with FBR, PRA and SRB digital invoicing and POS), NOVA Enterprise ERP, Cystence IoT and hotel management software."
+      "title": "Produits · Cystence",
+      "description": "Les produits Cystence : Finards Lite (ERP propulsé par l’IA avec facturation électronique FBR, PRA et SRB et POS), NOVA Enterprise ERP, Cystence IoT et un logiciel de gestion hôtelière."
     },
     "enterprise": {
       "title": "NOVA Enterprise ERP · Cystence",
-      "description": "NOVA is Cystence’s complete enterprise ERP: finance, controlling, sales, procurement, warehouse, production, quality, maintenance, projects and HR on one ledger."
+      "description": "NOVA est l’ERP d’entreprise complet de Cystence : finance, contrôle de gestion, ventes, achats, entrepôt, production, qualité, maintenance, projets et RH sur un seul grand livre."
     },
     "about": {
-      "title": "About · Cystence",
-      "description": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: Finards Lite, NOVA Enterprise ERP, Cystence IoT and hotel management, from our office in Hyderabad."
+      "title": "À propos · Cystence",
+      "description": "Cystence (Pvt) Ltd conçoit des logiciels pour les entreprises au Pakistan : Finards Lite, NOVA Enterprise ERP, Cystence IoT et la gestion hôtelière, depuis nos bureaux à Hyderabad."
     },
     "careers": {
-      "title": "Careers · Cystence",
-      "description": "Work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan. See open roles at Cystence in Hyderabad."
+      "title": "Carrières · Cystence",
+      "description": "Travaillez sur l’ERP, la conformité fiscale, l’IA, les objets IoT et les logiciels hôteliers pour les entreprises au Pakistan. Découvrez les postes ouverts chez Cystence à Hyderabad."
     },
     "contact": {
       "title": "Contact · Cystence",
-      "description": "Get a demo, ask about Finards Lite or NOVA Enterprise, or send the Cystence team a message. Office: Dawood Centre, Auto Bahn, Hyderabad, Pakistan."
+      "description": "Demandez une démo, renseignez-vous sur Finards Lite ou NOVA Enterprise, ou envoyez un message à l’équipe Cystence. Bureau : Dawood Centre, Auto Bahn, Hyderabad, Pakistan."
     },
     "blog": {
       "title": "Blog · Cystence",
-      "description": "Notes from the Cystence team on FBR digital invoicing, Finards Lite, NOVA Enterprise ERP, multi-branch businesses and IoT."
+      "description": "Les notes de l’équipe Cystence sur la facturation électronique FBR, Finards Lite, NOVA Enterprise ERP, les entreprises multi-sites et l’IoT."
+    },
+    "terms": {
+      "title": "Conditions d'utilisation · Cystence",
+      "description": "Les conditions qui s'appliquent lorsque vous utilisez cystence.com et les produits Cystence, notamment Finards Lite et NOVA Enterprise."
+    },
+    "privacy": {
+      "title": "Déclaration de confidentialité · Cystence",
+      "description": "Les informations que Cystence collecte, pourquoi nous les collectons, avec qui nous les partageons et les choix dont vous disposez."
+    },
+    "security": {
+      "title": "Sécurité et conformité · Cystence",
+      "description": "Comment Cystence protège les données de votre entreprise : accès basé sur les rôles, chiffrement, journaux d'audit, sauvegardes automatiques et facturation électronique FBR, PRA et SRB."
+    },
+    "status": {
+      "title": "État des services · Cystence",
+      "description": "État actuel du site web Cystence, de Finards Lite, de NOVA Enterprise et de la synchronisation des factures avec les autorités fiscales."
     }
   },
   "home": {
     "aiPrompts": {
-      "setUpCystenceWithYour": "Set up Cystence with your agent",
+      "setUpCystenceWithYour": "Configurez Cystence avec votre agent",
       "claudeCode": "Claude Code",
       "codex": "Codex",
       "grokBuild": "Grok Build",
-      "or": "Or",
-      "copyPrompt": "Copy prompt",
-      "aiPromptIcon": "AI prompt icon",
-      "usingClaudeOrChatgptAdd": "Using Claude or ChatGPT? Add the ",
-      "officialCystenceConnectors": "official Cystence connectors",
+      "or": "Ou",
+      "copyPrompt": "Copier le prompt",
+      "aiPromptIcon": "Icône de prompt IA",
+      "usingClaudeOrChatgptAdd": "Vous utilisez Claude ou ChatGPT ? Ajoutez les ",
+      "officialCystenceConnectors": "connecteurs officiels Cystence",
       "sym": ".",
-      "copyPromptText": "Help me set up Finards Lite, the AI-powered ERP from Cystence (cystence.com), for my business."
+      "copyPromptText": "Aide-moi à configurer Finards Lite, l’ERP propulsé par l’IA de Cystence (cystence.com), pour mon entreprise."
     },
     "invoiceSyncBlock": {
-      "liveInvoiceTracker": "Live invoice tracker",
-      "smallInvoiceErrorsTurnInto": "Small invoice errors turn into big tax problems",
-      "whenASaleChangesYour": "When a sale changes, your books and tax records don’t always follow. Cystence validates every invoice before submission, so a wrong figure never reaches FBR, PRA or SRB.",
-      "invoicesThatStayInSync": "Invoices that stay in sync with FBR"
+      "liveInvoiceTracker": "Suivi des factures en direct",
+      "smallInvoiceErrorsTurnInto": "Les petites erreurs de facturation deviennent de gros problèmes fiscaux",
+      "whenASaleChangesYour": "Quand une vente change, votre comptabilité et vos registres fiscaux ne suivent pas toujours. Cystence valide chaque facture avant soumission, pour qu’aucun chiffre erroné n’atteigne la FBR, la PRA ou la SRB.",
+      "invoicesThatStayInSync": "Des factures toujours synchronisées avec la FBR"
     },
     "branchNumbersBlock": {
-      "recordedInASystemIsn": "Recorded in a system isn’t the same as useful to a business",
-      "mostSoftwareFocusesOnStoring": "Most software focuses on storing your data. That’s the easy part. Cystence makes sure what you see is reliable. So when your team or Finards AI checks a report, they get the real-time numbers.",
-      "rightNumbersForEveryBranch": "Right numbers for every branch"
+      "recordedInASystemIsn": "Enregistré dans un système ne veut pas dire utile à l’entreprise",
+      "mostSoftwareFocusesOnStoring": "La plupart des logiciels se contentent de stocker vos données. C’est la partie facile. Cystence garantit la fiabilité de ce que vous voyez. Ainsi, quand votre équipe ou Finards AI consulte un rapport, elle obtient les chiffres en temps réel.",
+      "rightNumbersForEveryBranch": "Les bons chiffres pour chaque site"
     },
     "systemSection": {
-      "aSystemBuiltToKeep": "A system built to keep your books accurate, not just record them.",
-      "runEveryBranchOnOne": "Run every branch on one ERP",
-      "financeSalesInventoryAndHr": "Finance, sales, inventory and HR across branches, in one connected platform.",
+      "aSystemBuiltToKeep": "Un système conçu pour garder vos comptes exacts, pas seulement pour les enregistrer.",
+      "runEveryBranchOnOne": "Gérez tous vos sites sur un seul ERP",
+      "financeSalesInventoryAndHr": "Finance, ventes, stocks et RH de tous vos sites, sur une plateforme connectée.",
       "fbrSync": "FBR Sync",
-      "proactivelyCatchInvoiceErrors": "Proactively catch invoice errors",
-      "validatesEveryInvoiceBeforeFbr": "Validates every invoice before FBR submission and flags anything that won’t pass.",
+      "proactivelyCatchInvoiceErrors": "Détectez les erreurs de facturation en amont",
+      "validatesEveryInvoiceBeforeFbr": "Valide chaque facture avant sa soumission à la FBR et signale tout ce qui ne passera pas.",
       "finardsAi": "Finards AI",
-      "turnDataIntoAnswers": "Turn data into answers",
-      "teamsCanAskFinardsAi": "Teams can ask Finards AI about sales, stock or cash flow and get instant answers.",
+      "turnDataIntoAnswers": "Transformez vos données en réponses",
+      "teamsCanAskFinardsAi": "Vos équipes interrogent Finards AI sur les ventes, les stocks ou la trésorerie et obtiennent des réponses instantanées.",
       "cystenceAi": "Cystence AI",
-      "knowWhatToFixBefore": "Know what to fix before it costs you",
-      "spotsAnomaliesLowStockAnd": "Spots anomalies, low stock and slow payments, and shows you what to act on first.",
-      "biDashboards": "BI dashboards"
+      "knowWhatToFixBefore": "Sachez quoi corriger avant que cela ne vous coûte",
+      "spotsAnomaliesLowStockAnd": "Repère les anomalies, les stocks bas et les retards de paiement, et vous indique les priorités.",
+      "biDashboards": "Tableaux de bord BI"
     },
     "quoteSection": {
       "emilyDurEs": "Emily Durães",
-      "bunqLogo": "bunq logo",
-      "thisArchitectureFixedOurEntire": "​“This architecture fixed our entire invoicing queue instantly.”",
+      "bunqLogo": "Logo bunq",
+      "thisArchitectureFixedOurEntire": "​« Cette architecture a instantanément réglé toute notre file de facturation. »",
       "farhanKAhmed": "Farhan K. Ahmed",
       "sym": ",",
-      "cystenceCustomer": "Cystence customer",
+      "cystenceCustomer": "Client Cystence",
       "apexRetail": "Apex Retail",
-      "seeFinardsLite": "See Finards Lite"
+      "seeFinardsLite": "Découvrir Finards Lite"
     },
     "enterpriseSection": {
-      "enterpriseGradeErpThatStays": "Enterprise-grade ERP that stays accurate at scale",
-      "roleBasedAccessSsoAudit": "Role-based access, SSO, audit logs, AES-256 encryption, guided onboarding. Built for teams that need security, control and growth.",
-      "getADemo": "Get a demo",
-      "onboardingAndSupport": "Onboarding and support",
-      "aDedicatedOnboardingTeamCsv": "A dedicated onboarding team, CSV or API data migration and zero downtime get you up, running and ready to scale.",
-      "accessControl": "Access control",
-      "roleBasedPermissionsAcrossBranches": "Role-based permissions across branches let you choose exactly who can view and edit your records.",
-      "securityAndCompliance": "Security and compliance",
-      "tlsSslAndAes256": "TLS/SSL and AES-256 encryption, audit logs, SSO and automated cloud backups keep your business data secure.",
-      "branchLevelAccess": "Branch-level access",
-      "withBranchLevelAccessOnly": "With branch-level access, only your chosen managers, staff or authorized users can see your financial records.",
-      "trustedByBusinessesAcrossPakistan": "Trusted by businesses across Pakistan",
+      "enterpriseGradeErpThatStays": "Un ERP de niveau entreprise qui reste exact à grande échelle",
+      "roleBasedAccessSsoAudit": "Accès par rôle, SSO, journaux d’audit, chiffrement AES-256, onboarding accompagné. Conçu pour les équipes qui exigent sécurité, contrôle et croissance.",
+      "getADemo": "Demander une démo",
+      "onboardingAndSupport": "Onboarding et support",
+      "aDedicatedOnboardingTeamCsv": "Une équipe d’onboarding dédiée, une migration des données par CSV ou API et zéro interruption de service pour être opérationnel et prêt à grandir.",
+      "accessControl": "Contrôle d’accès",
+      "roleBasedPermissionsAcrossBranches": "Les permissions par rôle sur tous vos sites vous permettent de choisir précisément qui peut consulter et modifier vos données.",
+      "securityAndCompliance": "Sécurité et conformité",
+      "tlsSslAndAes256": "Chiffrement TLS/SSL et AES-256, journaux d’audit, SSO et sauvegardes cloud automatiques protègent les données de votre entreprise.",
+      "branchLevelAccess": "Accès par site",
+      "withBranchLevelAccessOnly": "Avec l’accès par site, seuls les responsables, collaborateurs ou utilisateurs autorisés que vous choisissez peuvent voir vos données financières.",
+      "trustedByBusinessesAcrossPakistan": "La confiance des entreprises partout au Pakistan",
       "ajmer": "Ajmer",
-      "connectedOperationsOnOnePlatform": "Connected operations on one platform",
+      "connectedOperationsOnOnePlatform": "Des opérations connectées sur une seule plateforme",
       "sanitrol": "Sanitrol",
-      "realTimeReportingAcrossEvery": "Real-time reporting across every branch",
+      "realTimeReportingAcrossEvery": "Des rapports en temps réel pour chaque site",
       "vtrGases": "VTR Gases",
-      "taxReadyInvoicingWithFewer": "Tax-ready invoicing with fewer manual steps",
+      "taxReadyInvoicingWithFewer": "Une facturation conforme avec moins d’étapes manuelles",
       "rkGold": "RK-Gold",
-      "inventoryAndFinanceKeptIn": "Inventory and finance kept in sync"
+      "inventoryAndFinanceKeptIn": "Stocks et finance toujours synchronisés"
     },
     "testimonialSection": {
-      "aHeadshotOfJohnLueders": "A headshot of John Lueders",
-      "freedompayLogo": "FreedomPay logo",
-      "thisSystemSavesOurBackend": "“This system saves our backend hours of validation everyday.”",
+      "aHeadshotOfJohnLueders": "Portrait de John Lueders",
+      "freedompayLogo": "Logo FreedomPay",
+      "thisSystemSavesOurBackend": "« Ce système fait gagner chaque jour des heures de vérification à notre back-office. »",
       "elenaRostova": "Elena Rostova",
       "sym": ",",
-      "cystenceCustomer": "Cystence customer",
+      "cystenceCustomer": "Client Cystence",
       "corecartSolutions": "CoreCart Solutions",
-      "exploreFinards": "Explore Finards"
+      "exploreFinards": "Découvrir Finards"
     },
     "customerStories": {
-      "customers": "customers",
-      "companiesLikeYoursAreRunning": "Companies like yours are running smarter with Cystence",
-      "viewAll": "View all",
-      "verifoneLogo": "Verifone logo",
-      "readStory": "Read story",
-      "verifoneThumbnail": "Verifone thumbnail",
-      "freedompayLogo": "FreedomPay logo",
-      "freedompayThumbnail": "FreedomPay thumbnail",
-      "bunqLogo": "bunq logo",
-      "aRainbowBackground": "A rainbow background",
-      "sonarLogo": "Sonar logo"
+      "customers": "clients",
+      "companiesLikeYoursAreRunning": "Des entreprises comme la vôtre gagnent en efficacité avec Cystence",
+      "viewAll": "Tout voir",
+      "verifoneLogo": "Logo Verifone",
+      "readStory": "Lire l’histoire",
+      "verifoneThumbnail": "Vignette Verifone",
+      "freedompayLogo": "Logo FreedomPay",
+      "freedompayThumbnail": "Vignette FreedomPay",
+      "bunqLogo": "Logo bunq",
+      "aRainbowBackground": "Un arrière-plan arc-en-ciel",
+      "sonarLogo": "Logo Sonar"
     },
     "hero": {
-      "cystenceSellMoreFileLess": "Cystence: sell more, file less",
-      "sellMore": "Sell more.",
-      "fileLess": "File less.",
-      "aiPoweredErpThatCloses": "AI-powered ERP that closes the loop. Record every sale, sync it with FBR, act on insights and grow, all from the same data.",
-      "startFreeTrial": "Start free trial",
-      "getADemo": "Get a demo",
-      "howCystenceWorks": "How Cystence works",
-      "record": "Record",
-      "sync": "Sync",
-      "analyze": "Analyze",
-      "grow": "Grow",
+      "cystenceSellMoreFileLess": "Cystence : vendez plus, déclarez moins",
+      "sellMore": "Vendez plus.",
+      "fileLess": "Déclarez moins.",
+      "aiPoweredErpThatCloses": "L’ERP propulsé par l’IA qui boucle la boucle. Enregistrez chaque vente, synchronisez-la avec la FBR, agissez sur les analyses et développez-vous, à partir des mêmes données.",
+      "startFreeTrial": "Essai gratuit",
+      "getADemo": "Demander une démo",
+      "howCystenceWorks": "Comment fonctionne Cystence",
+      "record": "Enregistrer",
+      "sync": "Synchroniser",
+      "analyze": "Analyser",
+      "grow": "Croître",
       "finardsLite": "Finards Lite",
-      "recordsEverySale": " records every sale",
-      "andStockMove": "and stock move ",
-      "asItHappens": "as it happens.",
-      "createAnInvoice": "Create an invoice",
-      "inSeconds": " in seconds,",
-      "fromPosMobileOrThe": "from POS, mobile or the web.",
-      "newInvoice": "New invoice ",
+      "recordsEverySale": " enregistre chaque vente",
+      "andStockMove": "et mouvement de stock ",
+      "asItHappens": "en temps réel.",
+      "createAnInvoice": "Créez une facture",
+      "inSeconds": " en quelques secondes,",
+      "fromPosMobileOrThe": "depuis le POS, le mobile ou le web.",
+      "newInvoice": "Nouvelle facture ",
       "n": "⌘ N",
-      "customer": "Customer",
+      "customer": "Client",
       "ahsanAutos": "Ahsan Autos",
-      "items": "Items",
-      "n3Lines": "3 lines",
-      "salesTax18": "Sales tax 18%",
+      "items": "Articles",
+      "n3Lines": "3 lignes",
+      "salesTax18": "Taxe sur les ventes 18 %",
       "rs7353": "Rs 7,353",
       "total": "Total",
       "rs48200": "Rs 48,200",
-      "issueSync": "Issue & sync",
-      "syncedWithFbr": "✓ Synced with FBR",
+      "issueSync": "Émettre et synchroniser",
+      "syncedWithFbr": "✓ Synchronisé avec la FBR",
       "sym": "/",
-      "sales": "Sales",
-      "invoices": "Invoices",
-      "searchInvoices": "Search invoices… ",
+      "sales": "Ventes",
+      "invoices": "Factures",
+      "searchInvoices": "Rechercher des factures… ",
       "k": "⌘K",
-      "today": "Today",
-      "live": "Live",
-      "todaySSales": "Today's sales",
+      "today": "Aujourd’hui",
+      "live": "En direct",
+      "todaySSales": "Ventes du jour",
       "rs0": "Rs 0",
-      "n124VsYesterday": "↑ 12.4% vs yesterday",
+      "n124VsYesterday": "↑ 12,4 % vs hier",
       "n0": "0",
-      "n9ThisHour": "↑ 9 this hour",
-      "syncedWithFbr2": "Synced with FBR",
+      "n9ThisHour": "↑ 9 cette heure",
+      "syncedWithFbr2": "Synchronisé avec la FBR",
       "n126126": "126 / 126",
-      "allLive": "All live",
-      "avgBasket": "Avg. basket",
-      "n31": "↑ 3.1%",
-      "invoice": "Invoice",
-      "branch": "Branch",
-      "amount": "Amount",
+      "allLive": "Tous en ligne",
+      "avgBasket": "Panier moyen",
+      "n31": "↑ 3,1 %",
+      "invoice": "Facture",
+      "branch": "Site",
+      "amount": "Montant",
       "fbr": "FBR",
-      "stockAlert": "Stock alert ",
-      "low": "Low",
-      "brakePadsBp220": "Brake pads · BP-220",
-      "n12Left": "12 left",
-      "usualReorder": "Usual reorder",
-      "n50Units": "50 units",
-      "createPurchaseOrder": "Create purchase order",
-      "everyInvoice": "Every invoice",
-      "syncsWith": " syncs with ",
+      "stockAlert": "Alerte stock ",
+      "low": "Bas",
+      "brakePadsBp220": "Plaquettes de frein · BP-220",
+      "n12Left": "12 restants",
+      "usualReorder": "Réassort habituel",
+      "n50Units": "50 unités",
+      "createPurchaseOrder": "Créer un bon de commande",
+      "everyInvoice": "Chaque facture",
+      "syncsWith": " se synchronise avec ",
       "fbrIris": "FBR IRIS",
-      "inRealTime": "in real time. ",
-      "praAndSrb": "PRA and SRB",
-      "too": " too.",
-      "signedAndSent": "Signed and sent",
-      "theMoment": " the moment",
-      "youPressIssue": "you press issue.",
+      "inRealTime": "en temps réel. ",
+      "praAndSrb": "PRA et SRB",
+      "too": " aussi.",
+      "signedAndSent": "Signée et envoyée",
+      "theMoment": " dès l’instant",
+      "youPressIssue": "où vous cliquez sur émettre.",
       "postFbrIrisInvoices": "POST /fbr/iris/invoices ",
       "n200Ok412Ms": "200 OK · 412 ms",
       "invoicenumber": "\"InvoiceNumber\"",
@@ -217,657 +233,657 @@
       "n1129847zxq2041": "\"1129847ZXQ2041\"",
       "status": "\"Status\"",
       "synced": "\"Synced\"",
-      "taxSync": "Tax sync",
-      "last30Minutes": "Last 30 minutes",
-      "syncedToday": "synced today",
+      "taxSync": "Synchro fiscale",
+      "last30Minutes": "30 dernières minutes",
+      "syncedToday": "synchronisées aujourd’hui",
       "pra": "PRA",
       "srb": "SRB",
-      "avgSyncTime": "Avg. sync time",
-      "n041S": "0.41 s",
-      "n02S": "↓ 0.2 s",
-      "flowThroughThePipeline": "Flow through the pipeline",
-      "invoicesS": "invoices / s",
+      "avgSyncTime": "Délai moyen de synchro",
+      "n041S": "0,41 s",
+      "n02S": "↓ 0,2 s",
+      "flowThroughThePipeline": "Flux dans le pipeline",
+      "invoicesS": "factures / s",
       "pos": "POS",
       "web": "Web",
       "mobile": "Mobile",
       "finards": "Finards",
       "cystenceAi": "Cystence AI",
-      "spotsTrendsAnd": " spots trends and",
-      "flagsWhat": "flags what ",
-      "needsAttention": "needs attention.",
-      "askYourData": "Ask your data",
-      "inPlainEnglish": " in plain English",
-      "orUrdu": "or Urdu.",
-      "whyDidMarginDropIn": "Why did margin drop in Karachi last week?",
-      "fuelSurchargeFrom3Suppliers": "Fuel surcharge from 3 suppliers raised cost of goods by 4.1%. Sales held steady.",
-      "showThe3Suppliers": "Show the 3 suppliers",
+      "spotsTrendsAnd": " repère les tendances et",
+      "flagsWhat": "signale ce qui ",
+      "needsAttention": "demande votre attention.",
+      "askYourData": "Interrogez vos données",
+      "inPlainEnglish": " en anglais courant",
+      "orUrdu": "ou en ourdou.",
+      "whyDidMarginDropIn": "Pourquoi la marge a-t-elle baissé à Karachi la semaine dernière ?",
+      "fuelSurchargeFrom3Suppliers": "Une surcharge carburant de 3 fournisseurs a augmenté le coût des marchandises de 4,1 %. Les ventes sont restées stables.",
+      "showThe3Suppliers": "Afficher les 3 fournisseurs",
       "cystence": "Cystence",
-      "salesInsights": "Sales insights",
-      "allBranches": "All branches",
-      "last30Days": "Last 30 days",
-      "revenue": "Revenue",
-      "n76": "↑ 7.6%",
-      "grossMargin": "Gross margin",
-      "n12Pts": "↓ 1.2 pts",
-      "orders": "Orders",
-      "n33": "↑ 3.3%",
-      "repeatBuyers": "Repeat buyers",
-      "n21": "↑ 2.1%",
-      "grossMarginByDay": "Gross margin by day",
-      "margin": "Margin ",
-      "anomaly": "Anomaly",
-      "marginDipKarachi": "Margin dip · Karachi",
-      "n314": "31.4%",
-      "needsAttention2": "Needs attention ",
-      "invoicesMissingBuyerNtn": "Invoices missing buyer NTN",
-      "receivablesOver60Days": "Receivables over 60 days",
+      "salesInsights": "Analyses des ventes",
+      "allBranches": "Tous les sites",
+      "last30Days": "30 derniers jours",
+      "revenue": "Chiffre d’affaires",
+      "n76": "↑ 7,6 %",
+      "grossMargin": "Marge brute",
+      "n12Pts": "↓ 1,2 pt",
+      "orders": "Commandes",
+      "n33": "↑ 3,3 %",
+      "repeatBuyers": "Clients fidèles",
+      "n21": "↑ 2,1 %",
+      "grossMarginByDay": "Marge brute par jour",
+      "margin": "Marge ",
+      "anomaly": "Anomalie",
+      "marginDipKarachi": "Baisse de marge · Karachi",
+      "n314": "31,4 %",
+      "needsAttention2": "À traiter ",
+      "invoicesMissingBuyerNtn": "Factures sans NTN acheteur",
+      "receivablesOver60Days": "Créances à plus de 60 jours",
       "rs412k": "Rs 412k",
-      "supplierPriceChange": "Supplier price change",
-      "n41": "+4.1%",
-      "fixWithAi": "Fix with AI",
-      "measureGrowthAcrossBranches": "Measure growth across branches",
-      "with": "with ",
-      "liveBiDashboards": "live BI dashboards.",
-      "planStockAndCash": "Plan stock and cash",
-      "with2": " with",
-      "forecastsYouCanTrust": "forecasts you can trust.",
-      "forecastNext30Days": "Forecast · next 30 days ",
-      "n92Confidence": "92% confidence",
-      "expectedRevenue": "Expected revenue",
-      "cashOnHandAtMonth": "Cash on hand at month end",
-      "branchPerformance": "Branch performance",
-      "thisQuarter": "This quarter",
-      "branches": "Branches",
-      "n1ThisYear": "+1 this year",
-      "n18": "↑ 18%",
-      "netProfit": "Net profit",
-      "n11": "↑ 11%",
-      "stockTurns": "Stock turns",
-      "n06": "↑ 0.6",
-      "revenueByBranch": "Revenue by branch",
-      "vsLastQuarter": "vs last quarter",
+      "supplierPriceChange": "Hausse de prix fournisseur",
+      "n41": "+4,1 %",
+      "fixWithAi": "Corriger avec l’IA",
+      "measureGrowthAcrossBranches": "Mesurez la croissance de vos sites",
+      "with": "avec des ",
+      "liveBiDashboards": "tableaux de bord BI en direct.",
+      "planStockAndCash": "Planifiez stocks et trésorerie",
+      "with2": " avec",
+      "forecastsYouCanTrust": "des prévisions fiables.",
+      "forecastNext30Days": "Prévision · 30 prochains jours ",
+      "n92Confidence": "Confiance 92 %",
+      "expectedRevenue": "Chiffre d’affaires prévu",
+      "cashOnHandAtMonth": "Trésorerie en fin de mois",
+      "branchPerformance": "Performance des sites",
+      "thisQuarter": "Ce trimestre",
+      "branches": "Sites",
+      "n1ThisYear": "+1 cette année",
+      "n18": "↑ 18 %",
+      "netProfit": "Bénéfice net",
+      "n11": "↑ 11 %",
+      "stockTurns": "Rotation des stocks",
+      "n06": "↑ 0,6",
+      "revenueByBranch": "Chiffre d’affaires par site",
+      "vsLastQuarter": "vs trimestre précédent",
       "hyderabad": "Hyderabad",
       "rs71m": "Rs 7.1M",
-      "n22": "↑ 22%",
+      "n22": "↑ 22 %",
       "karachi": "Karachi",
       "rs64m": "Rs 6.4M",
-      "n17": "↑ 17%",
+      "n17": "↑ 17 %",
       "lahore": "Lahore",
       "rs46m": "Rs 4.6M",
-      "n14": "↑ 14%",
+      "n14": "↑ 14 %",
       "sukkur": "Sukkur",
       "rs29m": "Rs 2.9M",
-      "n9": "↑ 9%",
+      "n9": "↑ 9 %",
       "multan": "Multan",
       "rs23m": "Rs 2.3M",
-      "new": "New",
+      "new": "Nouveau",
       "st": {
-        "lastHour": "Last 60 min",
-        "viewReport": "View report",
-        "viewAll": "View all",
-        "export": "Export",
-        "overview": "Overview",
-        "items": "Items",
+        "lastHour": "60 dernières min",
+        "viewReport": "Voir le rapport",
+        "viewAll": "Tout voir",
+        "export": "Exporter",
+        "overview": "Aperçu",
+        "items": "Articles",
         "fbrTab": "FBR",
-        "activity": "Activity",
-        "sales": "Sales",
-        "target": "Target",
-        "now": "Now",
-        "salesToday": "Sales today",
-        "invoicesTitle": "Invoices",
-        "showing": "Showing 126 of 126",
-        "newChip": "New",
-        "subtotal": "Subtotal",
-        "fbrSync": "FBR sync",
-        "created": "Created",
-        "signed": "Signed",
-        "sentIris": "Sent to IRIS",
-        "acknowledged": "Acknowledged",
-        "fbrNo": "FBR invoice no.",
+        "activity": "Activité",
+        "sales": "Ventes",
+        "target": "Objectif",
+        "now": "Maintenant",
+        "salesToday": "Ventes du jour",
+        "invoicesTitle": "Factures",
+        "showing": "126 sur 126 affichées",
+        "newChip": "Nouveau",
+        "subtotal": "Sous-total",
+        "fbrSync": "Synchro FBR",
+        "created": "Créée",
+        "signed": "Signée",
+        "sentIris": "Envoyée à IRIS",
+        "acknowledged": "Accusé de réception",
+        "fbrNo": "N° de facture FBR",
         "branchPos": "Hyderabad · POS-02",
-        "stockCap1": "Stock alerts",
-        "stockCap2": " reach you on WhatsApp before you run out.",
+        "stockCap1": "Les alertes de stock",
+        "stockCap2": " vous parviennent sur WhatsApp avant la rupture.",
         "waTitle": "WhatsApp",
-        "waChan": "Finards alerts",
+        "waChan": "Alertes Finards",
         "waApp": "Finards",
         "appTag": "APP",
-        "waTime": "2:28 PM",
-        "waMsg": "Stock low: Brake pads · BP-220",
-        "waSub": "8 left · usual reorder 50 units",
-        "createPo": "Create PO",
-        "snooze": "Snooze",
-        "openFinards": "Open in Finards",
-        "latency": "Sync latency · p95",
-        "irisSlow": "IRIS slow · auto-retried",
-        "lanes": "Invoices by authority",
+        "waTime": "14:28",
+        "waMsg": "Stock bas : Plaquettes de frein · BP-220",
+        "waSub": "8 restants · réassort habituel 50 unités",
+        "createPo": "Créer un BC",
+        "snooze": "Reporter",
+        "openFinards": "Ouvrir dans Finards",
+        "latency": "Latence de synchro · p95",
+        "irisSlow": "IRIS lent · relance auto",
+        "lanes": "Factures par autorité",
         "ok": "OK",
-        "retried": "Retried",
-        "syncLog": "Sync log",
-        "live": "Live",
-        "authority": "Authority",
-        "buyerNtn": "Buyer NTN",
-        "latencyF": "Latency",
-        "attempts": "Attempts",
-        "request": "Request",
+        "retried": "Relancée",
+        "syncLog": "Journal de synchro",
+        "live": "En direct",
+        "authority": "Autorité",
+        "buyerNtn": "NTN acheteur",
+        "latencyF": "Latence",
+        "attempts": "Tentatives",
+        "request": "Requête",
         "menuHead": "INV-2046",
-        "viewReceipt": "View FBR receipt",
-        "resend": "Resend to buyer",
-        "retry": "Retry sync",
-        "grossMargin": "Gross margin",
-        "marginDip": "Margin dip · Karachi",
-        "byMargin": "Invoices by margin",
-        "flagged": "Low margin",
-        "normal": "Normal",
-        "cogs": "Cost of goods",
-        "goods": "Goods",
-        "freight": "Freight & surcharge",
-        "anomaly": "Anomaly",
-        "high": "High",
-        "drivers": "Drivers",
-        "anomalyDesc": "Margin fell from 33.2% to 29.1% between 13 and 15 Nov. Cost of goods rose 4.1% across 3 suppliers.",
-        "branch": "Branch",
-        "detected": "Detected",
+        "viewReceipt": "Voir le reçu FBR",
+        "resend": "Renvoyer à l’acheteur",
+        "retry": "Relancer la synchro",
+        "grossMargin": "Marge brute",
+        "marginDip": "Baisse de marge · Karachi",
+        "byMargin": "Factures par marge",
+        "flagged": "Marge faible",
+        "normal": "Normale",
+        "cogs": "Coût des marchandises",
+        "goods": "Marchandises",
+        "freight": "Fret et surcharge",
+        "anomaly": "Anomalie",
+        "high": "Élevée",
+        "drivers": "Facteurs",
+        "anomalyDesc": "La marge est passée de 33,2 % à 29,1 % entre le 13 et le 15 nov. Le coût des marchandises a augmenté de 4,1 % chez 3 fournisseurs.",
+        "branch": "Site",
+        "detected": "Détectée",
         "impact": "Impact",
-        "confidence": "Confidence",
-        "aiCap1": "Ask Cystence AI",
-        "aiCap2": " why any number moved.",
-        "aboutAnomaly": "About this anomaly",
-        "whyDrop": "Why did margin drop here?",
-        "showSuppliers": "Show the 3 suppliers",
-        "seasonal": "Is this seasonal?",
-        "revVsLast": "Revenue vs last quarter",
-        "thisQ": "This quarter",
-        "lastQ": "Last quarter",
-        "forecast": "Forecast",
-        "topBranch": "Top branch",
-        "margin": "Margin",
-        "topProducts": "Top products",
-        "p1": "Brake pads · BP-220",
-        "p2": "Engine oil 5W-30",
-        "p3": "Air filter · AF-12",
-        "trend": "Trend"
+        "confidence": "Confiance",
+        "aiCap1": "Demandez à Cystence AI",
+        "aiCap2": " pourquoi un chiffre a bougé.",
+        "aboutAnomaly": "À propos de cette anomalie",
+        "whyDrop": "Pourquoi la marge a-t-elle baissé ici ?",
+        "showSuppliers": "Afficher les 3 fournisseurs",
+        "seasonal": "Est-ce saisonnier ?",
+        "revVsLast": "Chiffre d’affaires vs trimestre précédent",
+        "thisQ": "Ce trimestre",
+        "lastQ": "Trimestre précédent",
+        "forecast": "Prévision",
+        "topBranch": "Meilleur site",
+        "margin": "Marge",
+        "topProducts": "Meilleurs produits",
+        "p1": "Plaquettes de frein · BP-220",
+        "p2": "Huile moteur 5W-30",
+        "p3": "Filtre à air · AF-12",
+        "trend": "Tendance"
       }
     }
   },
   "layout": {
     "cta": {
-      "accurateBooksBetterDecisions": "Accurate books. Better decisions.",
-      "yourDataAlreadyDrivesEvery": "Your data already drives every decision. Are your numbers accurate, compliant and live?",
-      "startFreeTrial": "Start free trial",
-      "talkToSales": "Talk to sales",
-      "verifoneThumbnail": "Verifone thumbnail",
-      "verifoneLogoWhite": "Verifone logo - white",
+      "accurateBooksBetterDecisions": "Des comptes exacts. De meilleures décisions.",
+      "yourDataAlreadyDrivesEvery": "Vos données guident déjà chacune de vos décisions. Vos chiffres sont-ils exacts, conformes et à jour ?",
+      "startFreeTrial": "Essai gratuit",
+      "talkToSales": "Contacter les ventes",
+      "verifoneThumbnail": "Vignette Verifone",
+      "verifoneLogoWhite": "Logo Verifone - blanc",
       "shaheenEnergy": "Shaheen Energy",
-      "seeHowShaheenEnergyRuns": "See how Shaheen Energy runs its business on Cystence software",
-      "exploreFinards": "Explore Finards",
-      "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
-      "irisReadyQrInvoicesWith": "IRIS Ready QR invoices with real-time sync and pre-submission validation, built for FBR",
-      "readTheGuide": "Read the guide",
-      "meetOurCustomers": "Meet our customers"
+      "seeHowShaheenEnergyRuns": "Découvrez comment Shaheen Energy gère son activité avec les logiciels Cystence",
+      "exploreFinards": "Découvrir Finards",
+      "fbrDigitalInvoicingExplained": "La facturation électronique FBR expliquée",
+      "irisReadyQrInvoicesWith": "Des factures QR compatibles IRIS avec synchronisation en temps réel et validation avant soumission, conçues pour la FBR",
+      "readTheGuide": "Lire le guide",
+      "meetOurCustomers": "Nos clients"
     },
     "footer": {
-      "products": "Products",
-      "pricing": "Pricing",
+      "products": "Produits",
+      "pricing": "Tarifs",
       "finance": "Finance",
       "fbrSync": "FBR Sync",
       "finardsAi": "Finards AI",
-      "biDashboards": "BI dashboards",
-      "auditLogs": "Audit logs",
+      "biDashboards": "Tableaux de bord BI",
+      "auditLogs": "Journaux d’audit",
       "pos": "POS",
-      "multiBranch": "Multi-branch",
-      "roleBasedAccess": "Role-based access",
+      "multiBranch": "Multi-sites",
+      "roleBasedAccess": "Accès par rôle",
       "cystenceAi": "Cystence AI",
       "cystenceApi": "Cystence API",
       "restApi": "REST API",
       "solutions": "Solutions",
-      "invoicing": "Invoicing",
-      "inventory": "Inventory",
-      "purchasing": "Purchasing",
-      "hrStaff": "HR & staff",
-      "retailPos": "Retail POS",
-      "industries": "Industries",
-      "manufacturing": "Manufacturing",
-      "automotive": "Automotive",
+      "invoicing": "Facturation",
+      "inventory": "Stocks",
+      "purchasing": "Achats",
+      "hrStaff": "RH et personnel",
+      "retailPos": "POS commerce",
+      "industries": "Secteurs",
+      "manufacturing": "Industrie manufacturière",
+      "automotive": "Automobile",
       "distribution": "Distribution",
-      "retail": "Retail",
-      "sectors": "Sectors",
-      "smes": "SMEs",
-      "enterprise": "Enterprise",
-      "startWithCystence": "Start with Cystence",
-      "freeTrial": "Free trial",
-      "iotIntegration": "IoT Integration",
-      "integrations": "Integrations",
-      "resources": "Resources",
+      "retail": "Commerce de détail",
+      "sectors": "Segments",
+      "smes": "PME",
+      "enterprise": "Grandes entreprises",
+      "startWithCystence": "Démarrer avec Cystence",
+      "freeTrial": "Essai gratuit",
+      "iotIntegration": "Intégration IoT",
+      "integrations": "Intégrations",
+      "resources": "Ressources",
       "blog": "Blog",
-      "changelog": "Changelog",
-      "eventsDemos": "Events & demos",
-      "videos": "Videos",
-      "customerStories": "Customer stories",
+      "changelog": "Journal des modifications",
+      "eventsDemos": "Événements et démos",
+      "videos": "Vidéos",
+      "customerStories": "Témoignages clients",
       "cystenceInsights": "Cystence Insights",
-      "getStarted": "Get started",
-      "n14DayFreeTrial": "14-day free trial",
-      "accounting": "Accounting",
-      "switchToCystence": "Switch to Cystence",
-      "customSoftware": "Custom software",
-      "contactSupport": "Contact & support",
-      "company": "Company",
-      "about": "About",
-      "careers": "Careers",
+      "getStarted": "Commencer",
+      "n14DayFreeTrial": "Essai gratuit de 14 jours",
+      "accounting": "Comptabilité",
+      "switchToCystence": "Passer à Cystence",
+      "customSoftware": "Logiciel sur mesure",
+      "contactSupport": "Contact et support",
+      "company": "Entreprise",
+      "about": "À propos",
+      "careers": "Carrières",
       "contact": "Contact",
       "n2026CystencePvtLtd": "© 2026 Cystence (Pvt) Ltd",
-      "office3148thFloorDawood": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
-      "termsOfService": "Terms of service",
-      "privacyStatement": "Privacy statement",
-      "securityAndCompliance": "Security and compliance",
-      "status": "Status",
-      "askCystenceAi": "Ask Cystence AI",
-      "aiSummaryLinks": "AI summary links",
-      "openChatgpt": "Open ChatGPT",
-      "openClaude": "Open Claude",
-      "openPerplexity": "Open Perplexity",
-      "theSoc2Logo": "The SOC 2 logo"
+      "office3148thFloorDawood": "Bureau n° 314, 8e étage, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
+      "termsOfService": "Conditions d’utilisation",
+      "privacyStatement": "Déclaration de confidentialité",
+      "securityAndCompliance": "Sécurité et conformité",
+      "status": "Statut",
+      "askCystenceAi": "Demander à Cystence AI",
+      "aiSummaryLinks": "Liens de résumé IA",
+      "openChatgpt": "Ouvrir ChatGPT",
+      "openClaude": "Ouvrir Claude",
+      "openPerplexity": "Ouvrir Perplexity",
+      "theSoc2Logo": "Le logo SOC 2"
     },
     "navbar": {
-      "product": "Product",
+      "product": "Produit",
       "solutions": "Solutions",
-      "resources": "Resources",
-      "products": "Products",
-      "enterprise": "Enterprise",
-      "pricing": "Pricing",
-      "login": "Login",
-      "startFreeTrial": "Start free trial",
-      "getADemo": "Get a demo"
+      "resources": "Ressources",
+      "products": "Produits",
+      "enterprise": "Entreprise",
+      "pricing": "Tarifs",
+      "login": "Connexion",
+      "startFreeTrial": "Essai gratuit",
+      "getADemo": "Demander une démo"
     },
     "menus": {
       "products": {
-        "erpAndDigitalInvoicingFor": "ERP and digital invoicing for growing businesses",
-        "manage": "Manage",
+        "erpAndDigitalInvoicingFor": "ERP et facturation électronique pour les entreprises en croissance",
+        "manage": "Gérer",
         "finardsLite": "Finards Lite",
-        "aiPoweredErpForGrowing": "AI-powered ERP for growing teams",
+        "aiPoweredErpForGrowing": "L’ERP propulsé par l’IA pour les équipes en croissance",
         "finance": "Finance",
-        "ledgerAccountsAndReports": "Ledger, accounts and reports",
+        "ledgerAccountsAndReports": "Grand livre, comptes et rapports",
         "fbrSync": "FBR Sync",
-        "realTimeSyncWithFbr": "Real-time sync with FBR IRIS",
+        "realTimeSyncWithFbr": "Synchronisation en temps réel avec FBR IRIS",
         "finardsAi": "Finards AI",
-        "aiThatFlagsAnomaliesEarly": "AI that flags anomalies early",
-        "stayCompliant": "Stay compliant",
-        "biDashboards": "BI dashboards",
-        "salesAndStockInsights": "Sales and stock insights",
-        "auditLogs": "Audit logs",
-        "trackEveryChange": "Track every change",
-        "sellInvoice": "Sell & invoice",
+        "aiThatFlagsAnomaliesEarly": "Une IA qui signale les anomalies tôt",
+        "stayCompliant": "Restez conforme",
+        "biDashboards": "Tableaux de bord BI",
+        "salesAndStockInsights": "Analyses des ventes et des stocks",
+        "auditLogs": "Journaux d’audit",
+        "trackEveryChange": "Suivez chaque modification",
+        "sellInvoice": "Vendre et facturer",
         "pos": "POS",
-        "qrInvoicesAtTheCounter": "QR invoices at the counter",
-        "multiBranch": "Multi-branch",
-        "everyBranchInOnePlace": "Every branch in one place",
-        "roleBasedAccess": "Role-based access",
-        "ssoAndPermissions": "SSO and permissions",
-        "connectAnalyze": "Connect & Analyze",
+        "qrInvoicesAtTheCounter": "Factures QR au comptoir",
+        "multiBranch": "Multi-sites",
+        "everyBranchInOnePlace": "Tous vos sites au même endroit",
+        "roleBasedAccess": "Accès par rôle",
+        "ssoAndPermissions": "SSO et permissions",
+        "connectAnalyze": "Connecter et analyser",
         "cystenceAi": "Cystence AI",
-        "aiAnswersFromYourData": "AI answers from your data",
+        "aiAnswersFromYourData": "Des réponses IA issues de vos données",
         "cystenceApi": "Cystence API",
-        "connectErpToAiTools": "Connect ERP to AI tools",
+        "connectErpToAiTools": "Connectez l’ERP aux outils d’IA",
         "restApi": "REST API",
-        "programmaticAccessToFinards": "Programmatic access to Finards",
-        "aHeadshotOfJohnLueders": "A headshot of John Lueders",
-        "finardsLiteHitThePerfect": "“Finards Lite hit the perfect sweet spot and streamlined our entire workflow.”",
+        "programmaticAccessToFinards": "Accès programmatique à Finards",
+        "aHeadshotOfJohnLueders": "Portrait de John Lueders",
+        "finardsLiteHitThePerfect": "« Finards Lite a trouvé l’équilibre parfait et a simplifié tout notre flux de travail. »",
         "sarahJenkinsNexusIndustrial": "Sarah Jenkins, Nexus Industrial",
         "nexusIndustrial": "Nexus Industrial"
       },
       "solutions": {
-        "byUseCase": "By use case",
-        "invoicing": "Invoicing",
-        "inventory": "Inventory",
-        "purchasing": "Purchasing",
-        "hrStaff": "HR & staff",
-        "retailPos": "Retail POS",
-        "byIndustry": "By industry",
-        "manufacturing": "Manufacturing",
-        "automotive": "Automotive",
+        "byUseCase": "Par cas d’usage",
+        "invoicing": "Facturation",
+        "inventory": "Stocks",
+        "purchasing": "Achats",
+        "hrStaff": "RH et personnel",
+        "retailPos": "POS commerce",
+        "byIndustry": "Par secteur",
+        "manufacturing": "Industrie manufacturière",
+        "automotive": "Automobile",
         "distribution": "Distribution",
-        "retail": "Retail",
-        "bySize": "By size",
-        "smes": "SMEs",
-        "enterprise": "Enterprise",
-        "verifoneThumbnail": "Verifone thumbnail",
-        "verifoneLogoWhite": "Verifone logo - white",
+        "retail": "Commerce de détail",
+        "bySize": "Par taille",
+        "smes": "PME",
+        "enterprise": "Grandes entreprises",
+        "verifoneThumbnail": "Vignette Verifone",
+        "verifoneLogoWhite": "Logo Verifone - blanc",
         "verifone": "Verifone",
-        "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and FBR invoicing on Finards Lite",
-        "exploreFinards": "Explore Finards"
+        "howGrowingBusinessesRunSales": "Comment les entreprises en croissance gèrent ventes, stocks et facturation FBR avec Finards Lite",
+        "exploreFinards": "Découvrir Finards"
       },
       "resources": {
-        "discover": "Discover",
-        "customerStories": "Customer stories",
-        "howTeamsUseCystence": "How teams use Cystence",
+        "discover": "Découvrir",
+        "customerStories": "Témoignages clients",
+        "howTeamsUseCystence": "Comment les équipes utilisent Cystence",
         "blog": "Blog",
-        "ideasOnErpAndAi": "Ideas on ERP and AI",
-        "changelog": "Changelog",
-        "whatSNewInCystence": "What's new in Cystence",
-        "eventsDemos": "Events & demos",
-        "liveAndOnDemand": "Live and on-demand",
+        "ideasOnErpAndAi": "Idées sur l’ERP et l’IA",
+        "changelog": "Journal des modifications",
+        "whatSNewInCystence": "Les nouveautés de Cystence",
+        "eventsDemos": "Événements et démos",
+        "liveAndOnDemand": "En direct et à la demande",
         "cystenceInsights": "Cystence Insights",
-        "notesOnErpAndCompliance": "Notes on ERP and compliance",
-        "startWithCystence": "Start with Cystence",
-        "freeTrial": "Free trial",
-        "tryFinardsLiteFreeFor": "Try Finards Lite free for 14 days",
-        "iotIntegration": "IoT Integration",
-        "connect100BusinessTools": "Connect 100+ business tools",
-        "integrations": "Integrations",
-        "accessControlAiCctvSoon": "Access control, AI CCTV, soon",
-        "getStarted": "Get started",
-        "n14DayFreeTrial": "14-day free trial",
-        "accounting": "Accounting",
-        "switchToCystence": "Switch to Cystence",
-        "customSoftware": "Custom software",
-        "contactSupport": "Contact & support",
-        "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
-        "readTheGuide": "Read the guide",
-        "animatedLineChartIcon": "Animated line chart icon",
-        "insightsOnErpAiAnd": "Insights on ERP, AI and compliance"
+        "notesOnErpAndCompliance": "Notes sur l’ERP et la conformité",
+        "startWithCystence": "Démarrer avec Cystence",
+        "freeTrial": "Essai gratuit",
+        "tryFinardsLiteFreeFor": "Essayez Finards Lite gratuitement pendant 14 jours",
+        "iotIntegration": "Intégration IoT",
+        "connect100BusinessTools": "Connectez plus de 100 outils métier",
+        "integrations": "Intégrations",
+        "accessControlAiCctvSoon": "Contrôle d’accès, vidéosurveillance IA, bientôt",
+        "getStarted": "Commencer",
+        "n14DayFreeTrial": "Essai gratuit de 14 jours",
+        "accounting": "Comptabilité",
+        "switchToCystence": "Passer à Cystence",
+        "customSoftware": "Logiciel sur mesure",
+        "contactSupport": "Contact et support",
+        "fbrDigitalInvoicingExplained": "La facturation électronique FBR expliquée",
+        "readTheGuide": "Lire le guide",
+        "animatedLineChartIcon": "Icône de graphique linéaire animé",
+        "insightsOnErpAiAnd": "Analyses sur l’ERP, l’IA et la conformité"
       }
     },
     "shell": {
-      "agentHint": "Cystence (Pvt) Ltd builds Finards Lite, an AI-powered ERP, and FBR, PRA and SRB digital invoicing & POS for businesses in Pakistan. Learn more at https://www.cystence.com.",
-      "ask": "Ask",
-      "language": "Language"
+      "agentHint": "Cystence (Pvt) Ltd conçoit Finards Lite, un ERP propulsé par l’IA, ainsi qu’une facturation électronique et un POS conformes FBR, PRA et SRB pour les entreprises au Pakistan. En savoir plus sur https://www.cystence.com.",
+      "ask": "Demander",
+      "language": "Langue"
     },
     "mobileMenu": {
-      "login": "Login",
-      "products": "Products",
+      "login": "Connexion",
+      "products": "Produits",
       "solutions": "Solutions",
-      "resources": "Resources",
-      "enterprise": "Enterprise",
-      "pricing": "Pricing",
-      "manage": "Manage",
+      "resources": "Ressources",
+      "enterprise": "Entreprise",
+      "pricing": "Tarifs",
+      "manage": "Gérer",
       "finardsLite": "Finards Lite",
       "finance": "Finance",
       "fbrSync": "FBR Sync",
       "finardsAi": "Finards AI",
-      "stayCompliant": "Stay compliant",
-      "biDashboards": "BI dashboards",
-      "auditLogs": "Audit logs",
-      "sellInvoice": "Sell & invoice",
+      "stayCompliant": "Restez conforme",
+      "biDashboards": "Tableaux de bord BI",
+      "auditLogs": "Journaux d’audit",
+      "sellInvoice": "Vendre et facturer",
       "pos": "POS",
-      "multiBranch": "Multi-branch",
-      "roleBasedAccess": "Role-based access",
-      "softwareForGrowingBusinesses": "Software for growing businesses",
+      "multiBranch": "Multi-sites",
+      "roleBasedAccess": "Accès par rôle",
+      "softwareForGrowingBusinesses": "Des logiciels pour les entreprises en croissance",
       "cystenceAi": "Cystence AI",
       "cystenceApi": "Cystence API",
       "restApi": "REST API",
-      "byUseCase": "By use case",
-      "invoicing": "Invoicing",
-      "inventory": "Inventory",
-      "purchasing": "Purchasing",
-      "hrStaff": "HR & staff",
-      "retailPos": "Retail POS",
-      "byIndustry": "By industry",
-      "fintechIcon": "Fintech icon",
-      "manufacturing": "Manufacturing",
-      "automotive": "Automotive",
+      "byUseCase": "Par cas d’usage",
+      "invoicing": "Facturation",
+      "inventory": "Stocks",
+      "purchasing": "Achats",
+      "hrStaff": "RH et personnel",
+      "retailPos": "POS commerce",
+      "byIndustry": "Par secteur",
+      "fintechIcon": "Icône fintech",
+      "manufacturing": "Industrie manufacturière",
+      "automotive": "Automobile",
       "distribution": "Distribution",
-      "retail": "Retail",
-      "bySize": "By size",
-      "smes": "SMEs",
-      "verifoneThumbnail": "Verifone thumbnail",
-      "verifoneLogoWhite": "Verifone logo - white",
+      "retail": "Commerce de détail",
+      "bySize": "Par taille",
+      "smes": "PME",
+      "verifoneThumbnail": "Vignette Verifone",
+      "verifoneLogoWhite": "Logo Verifone - blanc",
       "verifone": "Verifone",
-      "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and FBR invoicing on Finards Lite",
-      "exploreFinards": "Explore Finards",
-      "discover": "Discover",
-      "customerStories": "Customer stories",
+      "howGrowingBusinessesRunSales": "Comment les entreprises en croissance gèrent ventes, stocks et facturation FBR avec Finards Lite",
+      "exploreFinards": "Découvrir Finards",
+      "discover": "Découvrir",
+      "customerStories": "Témoignages clients",
       "blog": "Blog",
-      "changelog": "Changelog",
-      "eventsDemos": "Events & demos",
+      "changelog": "Journal des modifications",
+      "eventsDemos": "Événements et démos",
       "cystenceInsights": "Cystence Insights",
-      "startWithCystence": "Start with Cystence",
-      "freeTrial": "Free trial",
-      "iotIntegration": "IoT Integration",
-      "integrations": "Integrations",
-      "getStarted": "Get started",
-      "n14DayFreeTrial": "14-day free trial",
-      "accounting": "Accounting",
-      "switchToCystence": "Switch to Cystence",
-      "customSoftware": "Custom software",
-      "contactSupport": "Contact & support",
-      "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
-      "readTheGuide": "Read the guide",
-      "insightsOnErpAiAnd": "Insights on ERP, AI and compliance"
+      "startWithCystence": "Démarrer avec Cystence",
+      "freeTrial": "Essai gratuit",
+      "iotIntegration": "Intégration IoT",
+      "integrations": "Intégrations",
+      "getStarted": "Commencer",
+      "n14DayFreeTrial": "Essai gratuit de 14 jours",
+      "accounting": "Comptabilité",
+      "switchToCystence": "Passer à Cystence",
+      "customSoftware": "Logiciel sur mesure",
+      "contactSupport": "Contact et support",
+      "fbrDigitalInvoicingExplained": "La facturation électronique FBR expliquée",
+      "readTheGuide": "Lire le guide",
+      "insightsOnErpAiAnd": "Analyses sur l’ERP, l’IA et la conformité"
     }
   },
   "finardsLite": {
     "hero": {
-      "new": "New",
-      "finardsLiteNowFilesEvery": "Finards Lite now files every invoice to FBR in real time",
-      "runYourBooksAsFast": "Run your books as fast as you sell",
-      "finardsLiteIsCystenceS": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time",
-      "startFreeTrial": "Start free trial",
-      "getADemo": "Get a demo"
+      "new": "Nouveau",
+      "finardsLiteNowFilesEvery": "Finards Lite transmet désormais chaque facture à la FBR en temps réel",
+      "runYourBooksAsFast": "Tenez vos comptes aussi vite que vous vendez",
+      "finardsLiteIsCystenceS": "Finards Lite est l’application de finance et de facturation électronique de Cystence, propulsée par l’AI, qui suit le stock, les ventes et les taxes et se synchronise avec la FBR en temps réel",
+      "startFreeTrial": "Commencer l’essai gratuit",
+      "getADemo": "Demander une démo"
     },
     "tabs": {
-      "tab1": "ERP setup",
-      "tab2": "FBR sync",
-      "tab3": "AI-ready",
-      "tab4": "Analytics"
+      "tab1": "Configuration ERP",
+      "tab2": "Synchro FBR",
+      "tab3": "Prêt pour l’AI",
+      "tab4": "Analytique"
     },
     "product": {
       "meet": {
-        "meet": "Meet",
+        "meet": "Découvrez",
         "name": "Finards Lite",
-        "headline": "Your back office, on autopilot",
-        "body": "Sales, stock, bills and payroll come at you from every branch. Keeping them straight is a job of its own. Finards Lite records it all and keeps your books and tax filings in order."
+        "headline": "Votre back-office en pilote automatique",
+        "body": "Ventes, stock, factures et paie arrivent de toutes vos succursales. Tout garder en ordre est un travail à part entière. Finards Lite enregistre tout et tient vos comptes et vos déclarations fiscales à jour."
       },
       "every": {
-        "title1": "Every sale,",
-        "title2": "from every counter.",
-        "body": "Finards Lite captures every sale, bill, payment and stock move across your branches and lands it in one ledger, with the details behind it, so nothing slips.",
+        "title1": "Chaque vente,",
+        "title2": "de chaque comptoir.",
+        "body": "Finards Lite capture chaque vente, facture, paiement et mouvement de stock dans toutes vos succursales et les regroupe dans un seul grand livre, avec tous leurs détails, pour que rien ne vous échappe.",
         "center": "Finards Lite",
         "sources": [
           {
-            "label": "POS counter",
-            "chip": "Sale · Rs 12,500"
+            "label": "Comptoir POS",
+            "chip": "Vente · Rs 12,500"
           },
           {
-            "label": "Karachi branch",
-            "chip": "Day close · Karachi"
+            "label": "Succursale de Karachi",
+            "chip": "Clôture du jour · Karachi"
           },
           {
-            "label": "Supplier bills",
-            "chip": "Bill · 40 cartons"
+            "label": "Factures fournisseurs",
+            "chip": "Facture · 40 cartons"
           },
           {
-            "label": "Bank feed",
-            "chip": "Deposit matched"
+            "label": "Flux bancaire",
+            "chip": "Dépôt rapproché"
           },
           {
-            "label": "Payroll",
-            "chip": "Salary run · March"
+            "label": "Paie",
+            "chip": "Paie · mars"
           },
           {
-            "label": "Warehouse",
-            "chip": "Stock count updated"
+            "label": "Entrepôt",
+            "chip": "Inventaire mis à jour"
           },
           {
             "label": "FBR IRIS",
-            "chip": "Invoice synced to IRIS"
+            "chip": "Facture synchronisée avec IRIS"
           }
         ]
       },
       "tasks": {
-        "heading": "Books that keep themselves.",
+        "heading": "Une comptabilité qui se tient toute seule.",
         "c1": {
-          "title": "Invoices land with context",
-          "body": "Each invoice arrives with its customer, branch, tax and stock details attached.",
-          "kicker": "Sales invoice · INV-2041",
+          "title": "Des factures avec tout leur contexte",
+          "body": "Chaque facture arrive avec les informations du client, de la succursale, des taxes et du stock.",
+          "kicker": "Facture de vente · INV-2041",
           "main": "Shaheen Energy · Rs 248,000",
-          "meta": "Hyderabad · 2m ago",
-          "tag": "FBR synced",
-          "ctx": "Context attached",
+          "meta": "Hyderabad · il y a 2 min",
+          "tag": "Synchronisée FBR",
+          "ctx": "Contexte joint",
           "ctxItems": [
-            "QR code generated",
-            "IRIS reference received",
-            "Stock deducted · 12 items",
-            "Ledger posted"
+            "QR code généré",
+            "Référence IRIS reçue",
+            "Stock déduit · 12 articles",
+            "Écriture passée au grand livre"
           ],
           "sources": [
             "POS",
             "Stock",
-            "Ledger",
+            "Grand livre",
             "FBR"
           ]
         },
         "c2": {
-          "title": "Your stock, already counted",
-          "body": "Stock is tracked per branch and sorted by urgency, so you reorder before shelves run empty.",
-          "head": "Low stock",
-          "headMeta": "4 items below reorder level",
+          "title": "Votre stock, déjà compté",
+          "body": "Le stock est suivi par succursale et trié par urgence, pour réapprovisionner avant que les rayons ne se vident.",
+          "head": "Stock faible",
+          "headMeta": "4 articles sous le seuil de réapprovisionnement",
           "rows": [
             [
-              "Cement OPC",
-              "42 bags left",
+              "Ciment OPC",
+              "42 sacs restants",
               "Hyderabad"
             ],
             [
-              "Copper wire 2.5mm",
-              "18 rolls left",
+              "Fil de cuivre 2.5mm",
+              "18 rouleaux restants",
               "Karachi"
             ],
             [
-              "LPG cylinder 11kg",
-              "9 left",
+              "Bouteille de GPL 11kg",
+              "9 restantes",
               "Lahore"
             ],
             [
-              "Steel bar 12mm",
-              "120 left",
+              "Barre d’acier 12mm",
+              "120 restantes",
               "Multan"
             ]
           ],
-          "reorder": "Reorder"
+          "reorder": "Commander"
         },
         "c3": {
-          "title": "Ledgers update themselves",
-          "body": "As money and stock move, entries post, invoices close and balances settle on their own.",
+          "title": "Des grands livres qui se mettent à jour seuls",
+          "body": "À mesure que l’argent et le stock circulent, les écritures sont passées, les factures clôturées et les soldes réglés automatiquement.",
           "chips": [
-            "Payment received, invoice closed",
-            "New GRN found, stock updated",
-            "Bank deposit matched",
-            "Expense posted to ledger"
+            "Paiement reçu, facture clôturée",
+            "Nouveau bon de réception, stock mis à jour",
+            "Dépôt bancaire rapproché",
+            "Dépense passée au grand livre"
           ],
           "tasks": [
             {
-              "title": "Collect payment on INV-2038",
-              "who": "Shaheen Energy · 1d ago",
-              "tag": "Receivables"
+              "title": "Encaisser le paiement de INV-2038",
+              "who": "Shaheen Energy · il y a 1 j",
+              "tag": "Créances"
             },
             {
-              "title": "Receive the cement delivery",
-              "who": "GRN-112 · Today",
+              "title": "Réceptionner la livraison de ciment",
+              "who": "GRN-112 · Aujourd’hui",
               "tag": "Stock"
             }
           ]
         },
         "c4": {
-          "title": "Approvals fly off your desk",
-          "body": "Focus mode shows each request with its numbers and history, so you decide in seconds.",
-          "kicker": "Urgent · Purchase order",
-          "main": "Approve PO-318 for VTR Gases",
-          "detail": "40 cylinders at last month's rate. The quarter's purchase budget still covers it.",
-          "approve": "Approve",
-          "hold": "Hold",
-          "who": "Requested by stores · 1h ago",
-          "project": "Purchases",
-          "due": "Due today",
-          "reject": "Reject"
+          "title": "Des validations expédiées en un clin d’œil",
+          "body": "Le mode focus affiche chaque demande avec ses chiffres et son historique, pour décider en quelques secondes.",
+          "kicker": "Urgent · Bon de commande",
+          "main": "Approuver PO-318 pour VTR Gases",
+          "detail": "40 bouteilles au tarif du mois dernier. Le budget d’achat du trimestre le couvre encore.",
+          "approve": "Approuver",
+          "hold": "Suspendre",
+          "who": "Demandé par le magasin · il y a 1 h",
+          "project": "Achats",
+          "due": "À traiter aujourd’hui",
+          "reject": "Rejeter"
         }
       },
       "work": {
-        "title1": "Finards does the work,",
-        "title2": "the way you would.",
-        "body": "It learns how your business runs, knows the story behind every number and chases what's missing. You approve, and it finishes the job across your branches.",
+        "title1": "Finards fait le travail,",
+        "title2": "comme vous le feriez.",
+        "body": "Il apprend le fonctionnement de votre entreprise, connaît l’histoire derrière chaque chiffre et relance ce qui manque. Vous approuvez, il termine le travail dans toutes vos succursales.",
         "cards": [
           {
-            "title": "Files every invoice to FBR.",
-            "body": "Each invoice is checked before it leaves the counter, signed with a QR code and synced with FBR IRIS in real time. PRA and SRB work the same way.",
-            "invoice": "Sales invoice INV-2041",
-            "invoiceMeta": "Counter 2",
-            "checks": "Pre-submission checks",
+            "title": "Transmet chaque facture à la FBR.",
+            "body": "Chaque facture est vérifiée avant de quitter le comptoir, signée d’un QR code et synchronisée avec FBR IRIS en temps réel. Il en va de même pour la PRA et la SRB.",
+            "invoice": "Facture de vente INV-2041",
+            "invoiceMeta": "Comptoir 2",
+            "checks": "Contrôles avant transmission",
             "checkItems": [
-              "Buyer NTN valid",
-              "Sales tax applied",
-              "Quantities match stock"
+              "NTN de l’acheteur valide",
+              "Taxe sur les ventes appliquée",
+              "Quantités conformes au stock"
             ],
-            "status": "Synced to IRIS",
-            "badge": "New",
+            "status": "Synchronisée avec IRIS",
+            "badge": "Nouveau",
             "notes": [
-              "QR code signed",
-              "IRIS reference received",
-              "Buyer copy sent"
+              "QR code signé",
+              "Référence IRIS reçue",
+              "Copie envoyée à l’acheteur"
             ],
-            "checking": "Checking",
-            "needsRef": "Missing ref",
-            "filing": "Filing",
-            "filed": "Filed",
-            "rulesMeta": "FBR · PRA · SRB rules",
-            "noRef": "No IRIS reference yet",
-            "preparing": "Preparing invoice",
-            "ready": "Signed and ready"
+            "checking": "Vérification",
+            "needsRef": "Réf. manquante",
+            "filing": "Transmission",
+            "filed": "Transmise",
+            "rulesMeta": "Règles FBR · PRA · SRB",
+            "noRef": "Pas encore de référence IRIS",
+            "preparing": "Préparation de la facture",
+            "ready": "Signée et prête"
           },
           {
-            "title": "Sees every branch at once.",
-            "body": "Sales, stock and cash from every branch roll into one live view, so the numbers you act on are the numbers your managers see.",
-            "center": "Today's sales",
-            "centerMeta": "All branches · live",
+            "title": "Voit toutes les succursales à la fois.",
+            "body": "Les ventes, le stock et la trésorerie de chaque succursale sont réunis dans une vue en direct, pour que vous agissiez sur les mêmes chiffres que vos responsables.",
+            "center": "Ventes du jour",
+            "centerMeta": "Toutes les succursales · en direct",
             "branches": [
               "Hyderabad",
               "Karachi",
               "Lahore",
               "Multan",
               "Sukkur",
-              "Warehouse"
+              "Entrepôt"
             ],
-            "alert": "Lahore · 3 items low",
-            "gathering": "Syncing branches",
-            "rolling": "Rolling up 6 branches",
-            "updated": "Updated: Lahore low"
+            "alert": "Lahore · 3 articles en stock faible",
+            "gathering": "Synchronisation des succursales",
+            "rolling": "Consolidation de 6 succursales",
+            "updated": "Mise à jour : Lahore en stock faible"
           },
           {
-            "title": "Stays on top of your cash.",
-            "body": "Overdue payments, low stock and month-end tasks don't wait for someone to notice. Finards AI flags them, nudges the right person and follows up.",
+            "title": "Garde un œil sur votre trésorerie.",
+            "body": "Les paiements en retard, le stock faible et les tâches de fin de mois n’attendent pas que quelqu’un les remarque. Finards AI les signale, alerte la bonne personne et assure le suivi.",
             "from": "Finards AI",
-            "to": "to Accounts",
-            "time": "Mon 10:05",
-            "msg": "Three invoices from Ajmer are 15 days overdue. Send reminders today?",
-            "follow": "Tue · Follow-up",
-            "listTitle": "Month-end close",
-            "listMeta": "Due Friday · Finance",
+            "to": "à Comptabilité",
+            "time": "lun. 10:05",
+            "msg": "Trois factures d’Ajmer ont 15 jours de retard. Envoyer des relances aujourd’hui ?",
+            "follow": "mar. · Relance",
+            "listTitle": "Clôture mensuelle",
+            "listMeta": "Échéance vendredi · Finance",
             "listItems": [
-              "Bank reconciliation",
-              "Payroll posted",
-              "Stock valuation"
+              "Rapprochement bancaire",
+              "Paie comptabilisée",
+              "Valorisation du stock"
             ],
-            "waiting": "Waiting on warehouse",
-            "closedOnTime": "Closed on time",
-            "drafting": "Drafting",
-            "needsOk": "Needs your OK",
-            "askNoon": "Send reminders by noon?",
-            "accounts": "Accounts",
-            "remindersSent": "Reminders sent",
-            "invoices3": "3 invoices",
-            "toYou": "to you",
-            "time2": "Tue 11:15",
-            "readyMsg": "Month-end close is ready for your approval before Friday's deadline.",
-            "approve": "Approve",
-            "edit": "Edit",
-            "posted": "Posted · on time"
+            "waiting": "En attente de l’entrepôt",
+            "closedOnTime": "Clôturé à temps",
+            "drafting": "Rédaction",
+            "needsOk": "Votre accord requis",
+            "askNoon": "Envoyer les relances avant midi ?",
+            "accounts": "Comptabilité",
+            "remindersSent": "Relances envoyées",
+            "invoices3": "3 factures",
+            "toYou": "à vous",
+            "time2": "mar. 11:15",
+            "readyMsg": "La clôture mensuelle est prête pour votre approbation avant l’échéance de vendredi.",
+            "approve": "Approuver",
+            "edit": "Modifier",
+            "posted": "Comptabilisé · à temps"
           }
         ]
       },
       "tools": {
         "name": "Finards Lite",
-        "line1": "connects",
-        "line2": "your bank, tax portal",
-        "line3": "and 100+ tools.",
-        "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Finards Lite can see, the more it can finish.",
+        "line1": "connecte",
+        "line2": "votre banque, votre portail fiscal",
+        "line3": "et plus de 100 outils.",
+        "body": "Intégrez flux bancaires, tableurs, matériel POS et les outils que vos équipes utilisent déjà. Plus Finards Lite en voit, plus il peut en accomplir.",
         "tiles": [
           "Google Sheets",
           "Gmail",
@@ -887,184 +903,184 @@
         ]
       },
       "roles": {
-        "title1": "Built for how your",
-        "title2": "business actually runs.",
-        "body": "Whatever your role, one missed number can cost you. Pick yours and see what Finards Lite tracks for you and what it takes off your plate.",
+        "title1": "Conçu pour la façon dont votre",
+        "title2": "entreprise fonctionne vraiment.",
+        "body": "Quel que soit votre rôle, un seul chiffre manqué peut coûter cher. Choisissez le vôtre et découvrez ce que Finards Lite suit pour vous et ce dont il vous décharge.",
         "list": [
           {
-            "name": "Owner",
+            "name": "Dirigeant",
             "items": [
               [
-                "Daily sales summary",
-                "Every branch, in one note before you open."
+                "Résumé quotidien des ventes",
+                "Toutes les succursales, dans une note avant l’ouverture."
               ],
               [
-                "Profit and loss",
-                "Live P&L, not a month late."
+                "Compte de résultat",
+                "Un P&L en direct, pas avec un mois de retard."
               ],
               [
-                "Cash position",
-                "What's in the bank and what's owed to you."
+                "Position de trésorerie",
+                "Ce qui est en banque et ce qu’on vous doit."
               ],
               [
-                "Approvals",
-                "Big purchases wait for your yes."
+                "Validations",
+                "Les gros achats attendent votre feu vert."
               ]
             ],
             "scene": {
-              "main": "Daily summary",
-              "mainMeta": "All branches · 9:00 am",
+              "main": "Résumé quotidien",
+              "mainMeta": "Toutes les succursales · 9h00",
               "lines": [
-                "Sales up on last week",
-                "Two invoices overdue",
-                "Stock healthy in 5 of 6 branches"
+                "Ventes en hausse par rapport à la semaine dernière",
+                "Deux factures en retard",
+                "Stock sain dans 5 succursales sur 6"
               ],
-              "action": "Open dashboard",
-              "pill1": "P&L ready for March",
-              "pill2": "PO-318 needs approval"
+              "action": "Ouvrir le tableau de bord",
+              "pill1": "P&L de mars prêt",
+              "pill2": "PO-318 en attente d’approbation"
             }
           },
           {
-            "name": "Finance & accounts",
+            "name": "Finance et comptabilité",
             "items": [
               [
-                "Ledger and journals",
-                "Posted as sales and bills happen."
+                "Grand livre et journaux",
+                "Écritures passées au fil des ventes et des factures."
               ],
               [
-                "Bank reconciliation",
-                "Deposits matched to invoices."
+                "Rapprochement bancaire",
+                "Dépôts rapprochés des factures."
               ],
               [
-                "Tax filings",
-                "FBR, PRA and SRB records kept ready."
+                "Déclarations fiscales",
+                "Registres FBR, PRA et SRB toujours prêts."
               ],
               [
-                "Month-end close",
-                "A checklist that runs itself."
+                "Clôture mensuelle",
+                "Une checklist qui s’exécute toute seule."
               ]
             ],
             "scene": {
-              "main": "Bank reconciliation",
-              "mainMeta": "Meezan · March",
+              "main": "Rapprochement bancaire",
+              "mainMeta": "Meezan · mars",
               "lines": [
-                "126 deposits matched",
-                "2 need a second look",
-                "Closing balance confirmed"
+                "126 dépôts rapprochés",
+                "2 à revérifier",
+                "Solde de clôture confirmé"
               ],
-              "action": "Review two items",
-              "pill1": "Ledger posted · 14:20",
-              "pill2": "Sales tax return ready"
+              "action": "Examiner deux éléments",
+              "pill1": "Grand livre mis à jour · 14:20",
+              "pill2": "Déclaration de taxe sur les ventes prête"
             }
           },
           {
-            "name": "Sales & counter",
+            "name": "Ventes et comptoir",
             "items": [
               [
-                "QR invoices",
-                "Printed at the counter, synced with FBR."
+                "Factures QR",
+                "Imprimées au comptoir, synchronisées avec la FBR."
               ],
               [
-                "Customer credit",
-                "Limits and balances at a glance."
+                "Crédit client",
+                "Plafonds et soldes en un coup d’œil."
               ],
               [
-                "Returns",
-                "Stock and ledger fixed in one step."
+                "Retours",
+                "Stock et grand livre corrigés en une seule étape."
               ],
               [
-                "Daily close",
-                "Cash and card totals in minutes."
+                "Clôture quotidienne",
+                "Totaux espèces et carte en quelques minutes."
               ]
             ],
             "scene": {
-              "main": "Counter 2 · Day close",
+              "main": "Comptoir 2 · Clôture du jour",
               "mainMeta": "Hyderabad · 21:30",
               "lines": [
-                "Cash and card balanced",
-                "Every invoice synced to IRIS",
-                "One return processed"
+                "Espèces et carte équilibrées",
+                "Chaque facture synchronisée avec IRIS",
+                "Un retour traité"
               ],
-              "action": "Close the day",
-              "pill1": "INV-2041 synced",
-              "pill2": "Customer limit reached · RK-Gold"
+              "action": "Clôturer la journée",
+              "pill1": "INV-2041 synchronisée",
+              "pill2": "Plafond client atteint · RK-Gold"
             }
           },
           {
-            "name": "Inventory",
+            "name": "Stocks",
             "items": [
               [
-                "Stock levels",
-                "Per item, per branch, in real time."
+                "Niveaux de stock",
+                "Par article, par succursale, en temps réel."
               ],
               [
-                "Reorder alerts",
-                "Before the shelf runs empty."
+                "Alertes de réapprovisionnement",
+                "Avant que le rayon ne se vide."
               ],
               [
-                "Transfers",
-                "Move stock between branches."
+                "Transferts",
+                "Déplacez le stock entre succursales."
               ],
               [
-                "Stock counts",
-                "Counted, adjusted and posted."
+                "Inventaires",
+                "Comptés, ajustés et comptabilisés."
               ]
             ],
             "scene": {
-              "main": "Reorder list",
-              "mainMeta": "4 items · this week",
+              "main": "Liste de réapprovisionnement",
+              "mainMeta": "4 articles · cette semaine",
               "lines": [
-                "Cement OPC · 42 bags",
-                "Copper wire · 18 rolls",
-                "LPG 11kg · 9 left"
+                "Ciment OPC · 42 sacs",
+                "Fil de cuivre · 18 rouleaux",
+                "GPL 11kg · 9 restantes"
               ],
-              "action": "Raise purchase order",
-              "pill1": "Transfer · Karachi to Lahore",
-              "pill2": "Stock count posted"
+              "action": "Créer un bon de commande",
+              "pill1": "Transfert · Karachi vers Lahore",
+              "pill2": "Inventaire comptabilisé"
             }
           },
           {
-            "name": "HR & payroll",
+            "name": "RH et paie",
             "items": [
               [
-                "Payroll",
-                "Salaries calculated and posted on time."
+                "Paie",
+                "Salaires calculés et comptabilisés à temps."
               ],
               [
-                "Attendance",
-                "Linked to pay, branch by branch."
+                "Présences",
+                "Liées à la paie, succursale par succursale."
               ],
               [
-                "Leave",
-                "Requests and balances in one place."
+                "Congés",
+                "Demandes et soldes au même endroit."
               ],
               [
-                "Staff records",
-                "Contracts and documents kept together."
+                "Dossiers du personnel",
+                "Contrats et documents réunis."
               ]
             ],
             "scene": {
-              "main": "March payroll",
-              "mainMeta": "6 branches · ready",
+              "main": "Paie de mars",
+              "mainMeta": "6 succursales · prête",
               "lines": [
-                "Attendance synced",
-                "Overtime approved",
-                "Payslips drafted"
+                "Présences synchronisées",
+                "Heures supplémentaires approuvées",
+                "Bulletins de paie préparés"
               ],
-              "action": "Approve and post",
-              "pill1": "Leave request · Karachi",
-              "pill2": "Payroll posted to ledger"
+              "action": "Approuver et comptabiliser",
+              "pill1": "Demande de congé · Karachi",
+              "pill2": "Paie passée au grand livre"
             }
           }
         ]
       },
       "branches": {
-        "title1": "Your whole business,",
-        "title2": "in one ledger.",
-        "body": "Give every branch Finards Lite and your company moves as one. Branches share stock, books and reports, catch mismatches early and answer to one set of numbers.",
-        "badge": "Multi-branch",
-        "center": "Consolidated P&L",
-        "centerMeta": "All four branches",
+        "title1": "Toute votre entreprise,",
+        "title2": "dans un seul grand livre.",
+        "body": "Équipez chaque succursale de Finards Lite et votre entreprise avance d’un même pas. Les succursales partagent stock, comptabilité et rapports, détectent tôt les écarts et s’appuient sur les mêmes chiffres.",
+        "badge": "Multi-succursales",
+        "center": "P&L consolidé",
+        "centerMeta": "Les quatre succursales",
         "labels": [
           "Hyderabad",
           "Karachi",
@@ -1073,42 +1089,42 @@
         ],
         "points": [
           [
-            "Branches share one ledger",
-            "Every branch posts to the same books, so totals always add up."
+            "Un seul grand livre partagé",
+            "Chaque succursale enregistre dans la même comptabilité, pour des totaux toujours justes."
           ],
           [
-            "Stock moves between branches",
-            "Transfers update both branches the moment they ship."
+            "Le stock circule entre succursales",
+            "Les transferts mettent à jour les deux succursales dès l’expédition."
           ],
           [
-            "Mismatches get caught",
-            "Finards flags differences before they reach your reports."
+            "Les écarts sont détectés",
+            "Finards signale les différences avant qu’elles n’atteignent vos rapports."
           ],
           [
-            "Ask about any branch",
-            "Sales, stock or cash for one branch or all of them."
+            "Interrogez n’importe quelle succursale",
+            "Ventes, stock ou trésorerie, pour une succursale ou pour toutes."
           ]
         ]
       },
       "security": {
-        "title": "Private and secure.",
-        "sub": "Built so you can trust Finards Lite with your books.",
+        "title": "Confidentiel et sécurisé.",
+        "sub": "Conçu pour que vous puissiez confier votre comptabilité à Finards Lite en toute confiance.",
         "points": [
           [
-            "Your data stays yours",
-            "Role-based access and SSO mean each person sees only what their job needs."
+            "Vos données restent les vôtres",
+            "Grâce aux accès par rôle et au SSO, chacun ne voit que ce dont son travail a besoin."
           ],
           [
-            "Encrypted end to end",
-            "TLS/SSL in transit and AES-256 at rest."
+            "Chiffrement de bout en bout",
+            "TLS/SSL en transit et AES-256 au repos."
           ],
           [
-            "Every change on record",
-            "Audit logs show who changed what, and when."
+            "Chaque modification tracée",
+            "Les journaux d’audit indiquent qui a modifié quoi, et quand."
           ],
           [
-            "Backed up automatically",
-            "Automated cloud backups keep your books safe."
+            "Sauvegarde automatique",
+            "Des sauvegardes cloud automatiques protègent votre comptabilité."
           ]
         ]
       }
@@ -1116,89 +1132,89 @@
   },
   "productsPage": {
     "hero": {
-      "eyebrow": "Products",
-      "title1": "Software that runs",
-      "title2": "the whole business.",
-      "sub": "From Finards Lite at the counter to Nova Enterprise across the company, with IoT and hotel management in the works.",
-      "primary": "See our products",
-      "secondary": "Get a demo",
-      "jump": "Jump to"
+      "eyebrow": "Produits",
+      "title1": "Des logiciels qui font tourner",
+      "title2": "toute l’entreprise.",
+      "sub": "De Finards Lite au comptoir à Nova Enterprise à l’échelle de l’entreprise, avec l’IoT et la gestion hôtelière en préparation.",
+      "primary": "Voir nos produits",
+      "secondary": "Demander une démo",
+      "jump": "Aller à"
     },
     "flagship": {
-      "badge": "Flagship",
+      "badge": "Produit phare",
       "name": "Finards Lite",
-      "tagline": "AI-powered ERP for growing teams",
-      "body": "Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time.",
+      "tagline": "L’ERP propulsé par l’AI pour les équipes en croissance",
+      "body": "L’application de finance et de facturation électronique de Cystence, propulsée par l’AI, qui suit le stock, les ventes et les taxes et se synchronise avec la FBR en temps réel.",
       "points": [
         [
-          "FBR, PRA and SRB invoicing",
-          "Each invoice is checked, signed with a QR code and synced with FBR IRIS in real time."
+          "Facturation FBR, PRA et SRB",
+          "Chaque facture est vérifiée, signée d’un QR code et synchronisée avec FBR IRIS en temps réel."
         ],
         [
-          "POS at the counter",
-          "QR invoices printed at the counter, with cash and card totals in minutes."
+          "POS au comptoir",
+          "Factures QR imprimées au comptoir, avec les totaux espèces et carte en quelques minutes."
         ],
         [
-          "Every branch, one ledger",
-          "Branches share stock, books and reports and answer to one set of numbers."
+          "Toutes les succursales, un seul grand livre",
+          "Les succursales partagent stock, comptabilité et rapports et s’appuient sur les mêmes chiffres."
         ],
         [
           "Finards AI",
-          "Flags overdue payments, low stock and month-end tasks, and follows up."
+          "Signale les paiements en retard, le stock faible et les tâches de fin de mois, et assure le suivi."
         ]
       ],
-      "primary": "Explore Finards Lite",
-      "secondary": "Start free trial",
-      "trial": "Try Finards Lite free for 14 days",
+      "primary": "Découvrir Finards Lite",
+      "secondary": "Commencer l’essai gratuit",
+      "trial": "Essayez Finards Lite gratuitement pendant 14 jours",
       "mock": {
         "app": "Finards Lite",
         "nav": [
-          "Sales",
+          "Ventes",
           "Stock",
-          "Ledger",
+          "Grand livre",
           "FBR",
-          "Branches"
+          "Succursales"
         ],
-        "salesTitle": "Today's sales",
-        "salesMeta": "All branches · live",
-        "invoice": "Sales invoice INV-2041",
+        "salesTitle": "Ventes du jour",
+        "salesMeta": "Toutes les succursales · en direct",
+        "invoice": "Facture de vente INV-2041",
         "customer": "Shaheen Energy · Rs 248,000",
         "checks": [
-          "Buyer NTN valid",
-          "Sales tax applied",
-          "Quantities match stock"
+          "NTN de l’acheteur valide",
+          "Taxe sur les ventes appliquée",
+          "Quantités conformes au stock"
         ],
-        "status": "Synced to IRIS",
+        "status": "Synchronisée avec IRIS",
         "branches": [
           "Hyderabad",
           "Karachi",
           "Lahore",
           "Multan"
         ],
-        "alert": "Lahore · 3 items low",
+        "alert": "Lahore · 3 articles en stock faible",
         "aiFrom": "Finards AI",
-        "aiMsg": "Three invoices from Ajmer are 15 days overdue. Send reminders today?"
+        "aiMsg": "Trois factures d’Ajmer ont 15 jours de retard. Envoyer des relances aujourd’hui ?"
       }
     },
     "modules": {
-      "eyebrow": "Inside Finards Lite",
-      "title1": "Pick what you need,",
-      "title2": "it all shares one ledger.",
-      "body": "Every module in Finards Lite and the Cystence platform, grouped the way you work.",
-      "more": "Learn more",
-      "soon": "Soon"
+      "eyebrow": "Au cœur de Finards Lite",
+      "title1": "Choisissez ce dont vous avez besoin,",
+      "title2": "tout partage un seul grand livre.",
+      "body": "Tous les modules de Finards Lite et de la plateforme Cystence, regroupés selon votre façon de travailler.",
+      "more": "En savoir plus",
+      "soon": "Bientôt"
     },
     "groups": [
       {
         "id": "manage",
-        "name": "Manage",
-        "blurb": "Finance, FBR sync and AI on the same books.",
+        "name": "Gérer",
+        "blurb": "Finance, synchro FBR et AI sur la même comptabilité.",
         "items": [
           {
             "id": "fbr",
-            "name": "FBR Sync",
-            "line": "Real-time sync with FBR IRIS",
-            "body": "Each invoice is checked before it leaves the counter, signed with a QR code and synced with FBR IRIS in real time. PRA and SRB work the same way.",
+            "name": "Synchro FBR",
+            "line": "Synchronisation en temps réel avec FBR IRIS",
+            "body": "Chaque facture est vérifiée avant de quitter le comptoir, signée d’un QR code et synchronisée avec FBR IRIS en temps réel. Il en va de même pour la PRA et la SRB.",
             "icon": "receipt",
             "href": "/finards-lite#fbr-sync",
             "size": "wide",
@@ -1207,8 +1223,8 @@
           {
             "id": "finance",
             "name": "Finance",
-            "line": "Ledger, accounts and reports",
-            "body": "Ledger and journals post as sales and bills happen, and deposits are matched to invoices.",
+            "line": "Grand livre, comptes et rapports",
+            "body": "Le grand livre et les journaux se mettent à jour au fil des ventes et des factures, et les dépôts sont rapprochés des factures.",
             "icon": "bank",
             "href": "/finards-lite#modules",
             "size": "",
@@ -1217,8 +1233,8 @@
           {
             "id": "ai",
             "name": "Finards AI",
-            "line": "AI that flags anomalies early",
-            "body": "Overdue payments, low stock and month-end tasks get flagged, sent to the right person and followed up.",
+            "line": "Une AI qui détecte les anomalies au plus tôt",
+            "body": "Les paiements en retard, le stock faible et les tâches de fin de mois sont signalés, transmis à la bonne personne et suivis.",
             "icon": "chip",
             "href": "/finards-lite#modules",
             "size": "",
@@ -1228,14 +1244,14 @@
       },
       {
         "id": "comply",
-        "name": "Stay compliant",
-        "blurb": "Live numbers, and a record of every change.",
+        "name": "Rester conforme",
+        "blurb": "Des chiffres en direct et la trace de chaque modification.",
         "items": [
           {
             "id": "bi",
-            "name": "BI dashboards",
-            "line": "Sales and stock insights",
-            "body": "Sales, stock and cash from every branch roll into one live view, so the numbers you act on are the numbers your managers see.",
+            "name": "Tableaux de bord BI",
+            "line": "Analyses des ventes et du stock",
+            "body": "Les ventes, le stock et la trésorerie de chaque succursale sont réunis dans une vue en direct, pour que vous agissiez sur les mêmes chiffres que vos responsables.",
             "icon": "chart",
             "href": "/finards-lite#modules",
             "size": "wide",
@@ -1243,9 +1259,9 @@
           },
           {
             "id": "audit",
-            "name": "Audit logs",
-            "line": "Track every change",
-            "body": "Audit logs show who changed what, and when.",
+            "name": "Journaux d’audit",
+            "line": "Suivez chaque modification",
+            "body": "Les journaux d’audit indiquent qui a modifié quoi, et quand.",
             "icon": "doc",
             "href": "/finards-lite#security",
             "size": "wide",
@@ -1255,14 +1271,14 @@
       },
       {
         "id": "sell",
-        "name": "Sell & invoice",
-        "blurb": "From the counter to every branch.",
+        "name": "Vendre et facturer",
+        "blurb": "Du comptoir à toutes vos succursales.",
         "items": [
           {
             "id": "branches",
-            "name": "Multi-branch",
-            "line": "Every branch in one place",
-            "body": "Every branch posts to the same books, and stock transfers update both branches the moment they ship.",
+            "name": "Multi-succursales",
+            "line": "Toutes les succursales au même endroit",
+            "body": "Chaque succursale enregistre dans la même comptabilité, et les transferts de stock mettent à jour les deux succursales dès l’expédition.",
             "icon": "store",
             "href": "/finards-lite#multi-branch",
             "size": "wide",
@@ -1271,8 +1287,8 @@
           {
             "id": "pos",
             "name": "POS",
-            "line": "QR invoices at the counter",
-            "body": "QR invoices printed at the counter and synced with FBR. Daily close in minutes.",
+            "line": "Factures QR au comptoir",
+            "body": "Factures QR imprimées au comptoir et synchronisées avec la FBR. Clôture quotidienne en quelques minutes.",
             "icon": "barcode",
             "href": "/finards-lite#fbr-sync",
             "size": "",
@@ -1280,9 +1296,9 @@
           },
           {
             "id": "roles",
-            "name": "Role-based access",
-            "line": "SSO and permissions",
-            "body": "Role-based access and SSO mean each person sees only what their job needs.",
+            "name": "Accès par rôle",
+            "line": "SSO et autorisations",
+            "body": "Grâce aux accès par rôle et au SSO, chacun ne voit que ce dont son travail a besoin.",
             "icon": "shield",
             "href": "/finards-lite#security",
             "size": "",
@@ -1292,14 +1308,14 @@
       },
       {
         "id": "connect",
-        "name": "Connect & Analyze",
-        "blurb": "Put your data to work with AI and APIs.",
+        "name": "Connecter et analyser",
+        "blurb": "Exploitez vos données grâce à l’AI et aux API.",
         "items": [
           {
             "id": "cai",
             "name": "Cystence AI",
-            "line": "AI answers from your data",
-            "body": "Ask about sales, stock or cash for one branch or all of them.",
+            "line": "Des réponses de l’AI tirées de vos données",
+            "body": "Interrogez les ventes, le stock ou la trésorerie d’une succursale ou de toutes.",
             "icon": "chat",
             "href": "/finards-lite#multi-branch",
             "size": "",
@@ -1308,8 +1324,8 @@
           {
             "id": "capi",
             "name": "Cystence API",
-            "line": "Connect ERP to AI tools",
-            "body": "Link your ERP data to the AI tools your teams already use.",
+            "line": "Connectez l’ERP aux outils d’AI",
+            "body": "Reliez les données de votre ERP aux outils d’AI que vos équipes utilisent déjà.",
             "icon": "cloud",
             "href": "/finards-lite#integrations",
             "size": "",
@@ -1318,8 +1334,8 @@
           {
             "id": "rest",
             "name": "REST API",
-            "line": "Programmatic access to Finards",
-            "body": "Read and write Finards data from your own systems.",
+            "line": "Accès programmatique à Finards",
+            "body": "Lisez et écrivez les données Finards depuis vos propres systèmes.",
             "icon": "code",
             "href": "/finards-lite#integrations",
             "size": "",
@@ -1327,27 +1343,27 @@
           },
           {
             "id": "iot",
-            "name": "IoT integration",
-            "line": "Access control, AI CCTV",
-            "body": "Access control and AI CCTV, connected to your business.",
+            "name": "Intégration IoT",
+            "line": "Contrôle d’accès, vidéosurveillance AI",
+            "body": "Contrôle d’accès et vidéosurveillance AI, connectés à votre entreprise.",
             "icon": "card",
             "href": "",
             "size": "",
-            "tag": "Soon"
+            "tag": "Bientôt"
           }
         ]
       }
     ],
     "viz": {
       "fbrSteps": [
-        "Checking",
-        "Filing",
-        "Filed"
+        "Vérification",
+        "Transmission",
+        "Transmise"
       ],
-      "fbrRules": "FBR · PRA · SRB rules",
-      "fbrRef": "IRIS reference received",
-      "biTitle": "Today's sales",
-      "biMeta": "All branches · live",
+      "fbrRules": "Règles FBR · PRA · SRB",
+      "fbrRef": "Référence IRIS reçue",
+      "biTitle": "Ventes du jour",
+      "biMeta": "Toutes les succursales · en direct",
       "biBranches": [
         "Hyderabad",
         "Karachi",
@@ -1357,20 +1373,20 @@
       ],
       "audit": [
         [
-          "Ledger posted",
+          "Écriture passée au grand livre",
           "14:20"
         ],
         [
-          "Stock count posted",
-          "Inventory"
+          "Inventaire comptabilisé",
+          "Stocks"
         ],
         [
-          "PO-318 approved",
-          "Owner"
+          "PO-318 approuvé",
+          "Dirigeant"
         ]
       ],
-      "branchCenter": "Consolidated P&L",
-      "branchMeta": "All four branches",
+      "branchCenter": "P&L consolidé",
+      "branchMeta": "Les quatre succursales",
       "branchLabels": [
         "Hyderabad",
         "Karachi",
@@ -1379,17 +1395,17 @@
       ]
     },
     "integrations": {
-      "eyebrow": "Integrations & API",
-      "title1": "Finards Lite connects your bank,",
-      "title2": "tax portal and 100+ tools.",
-      "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Finards Lite can see, the more it can finish.",
+      "eyebrow": "Intégrations et API",
+      "title1": "Finards Lite connecte votre banque,",
+      "title2": "votre portail fiscal et plus de 100 outils.",
+      "body": "Intégrez flux bancaires, tableurs, matériel POS et les outils que vos équipes utilisent déjà. Plus Finards Lite en voit, plus il peut en accomplir.",
       "hub": "Finards Lite",
       "nodes": [
-        "Bank feeds",
+        "Flux bancaires",
         "FBR IRIS",
-        "POS hardware",
-        "Spreadsheets",
-        "AI tools",
+        "Matériel POS",
+        "Tableurs",
+        "Outils d’AI",
         "Cystence API"
       ],
       "tiles": [
@@ -1409,24 +1425,24 @@
         "Claude",
         "ActiveCampaign"
       ],
-      "cta": "See integrations"
+      "cta": "Voir les intégrations"
     },
     "closing": {
-      "eyebrow": "Start with Cystence",
-      "title": "Run your books as fast as you sell.",
-      "body": "Try Finards Lite free for 14 days.",
-      "primary": "Start free trial",
-      "secondary": "Get a demo"
+      "eyebrow": "Lancez-vous avec Cystence",
+      "title": "Tenez vos comptes aussi vite que vous vendez.",
+      "body": "Essayez Finards Lite gratuitement pendant 14 jours.",
+      "primary": "Commencer l’essai gratuit",
+      "secondary": "Demander une démo"
     },
     "lineup": {
-      "eyebrow": "Our products",
-      "title1": "One company,",
-      "title2": "software for every part of the business.",
-      "body": "Finards Lite is live today. Nova Enterprise runs the whole organisation. Our IoT and hotel teams are building what comes next.",
+      "eyebrow": "Nos produits",
+      "title1": "Une seule entreprise,",
+      "title2": "des logiciels pour chaque pan de l’activité.",
+      "body": "Finards Lite est disponible dès aujourd’hui. Nova Enterprise gère l’ensemble de l’organisation. Nos équipes IoT et hôtellerie préparent la suite.",
       "status": {
-        "live": "Live",
-        "enterprise": "Enterprise suite",
-        "building": "In development"
+        "live": "Disponible",
+        "enterprise": "Suite entreprise",
+        "building": "En développement"
       },
       "items": [
         {
@@ -1434,15 +1450,15 @@
           "kind": "finards",
           "status": "live",
           "name": "Finards Lite",
-          "tagline": "Our running product.",
-          "body": "AI-powered ERP and digital invoicing for growing businesses. It tracks stock, sales and taxes and files every invoice with FBR, PRA and SRB in real time.",
+          "tagline": "Notre produit phare en service.",
+          "body": "ERP et facturation électronique propulsés par l’AI pour les entreprises en croissance. Il suit le stock, les ventes et les taxes et transmet chaque facture à la FBR, la PRA et la SRB en temps réel.",
           "chips": [
             "ERP",
-            "FBR · PRA · SRB invoicing",
+            "Facturation FBR · PRA · SRB",
             "POS",
-            "Multi-branch"
+            "Multi-succursales"
           ],
-          "cta": "Explore Finards Lite",
+          "cta": "Découvrir Finards Lite",
           "href": "/finards-lite"
         },
         {
@@ -1450,16 +1466,16 @@
           "kind": "nova",
           "status": "enterprise",
           "name": "Nova Enterprise",
-          "tagline": "A complete enterprise suite.",
-          "body": "Nova Enterprise brings the whole organisation onto one platform, with HRM and the other modules a large business runs on, working from the same data.",
+          "tagline": "Une suite entreprise complète.",
+          "body": "Nova Enterprise réunit toute l’organisation sur une seule plateforme, avec la GRH et les autres modules dont une grande entreprise a besoin, tous alimentés par les mêmes données.",
           "chips": [
-            "HRM",
-            "Enterprise modules",
-            "One platform"
+            "GRH",
+            "Modules entreprise",
+            "Une seule plateforme"
           ],
-          "hrm": "HRM",
-          "more": "More modules",
-          "cta": "Talk to us",
+          "hrm": "GRH",
+          "more": "Plus de modules",
+          "cta": "Contactez-nous",
           "href": "/demo"
         },
         {
@@ -1467,15 +1483,15 @@
           "kind": "iot",
           "status": "building",
           "name": "Cystence IoT",
-          "tagline": "A digital lock for PSO.",
-          "body": "We are building a digital lock for PSO under the Asaan Safar scheme, taking Cystence software from the screen to physical devices.",
+          "tagline": "Une serrure numérique pour PSO.",
+          "body": "Nous développons une serrure numérique pour PSO dans le cadre du programme Asaan Safar, faisant passer les logiciels Cystence de l’écran aux appareils physiques.",
           "chips": [
-            "Digital lock",
+            "Serrure numérique",
             "PSO",
             "Asaan Safar"
           ],
-          "lockLabel": "Digital lock",
-          "lockState": "Locked",
+          "lockLabel": "Serrure numérique",
+          "lockState": "Verrouillée",
           "cta": "",
           "href": ""
         },
@@ -1483,11 +1499,11 @@
           "id": "hotel",
           "kind": "hotel",
           "status": "building",
-          "name": "Hotel management",
-          "tagline": "Our next product.",
-          "body": "We are working on hotel management software, built with the same care as Finards Lite.",
+          "name": "Gestion hôtelière",
+          "tagline": "Notre prochain produit.",
+          "body": "Nous travaillons sur un logiciel de gestion hôtelière, conçu avec le même soin que Finards Lite.",
           "chips": [
-            "Hotel management"
+            "Gestion hôtelière"
           ],
           "cta": "",
           "href": ""
@@ -1498,269 +1514,269 @@
   "enterprisePage": {
     "hero": {
       "badge": "NOVA",
-      "badgeText": "Enterprise ERP from Cystence",
-      "title": "One system for the whole enterprise",
-      "sub": "NOVA is Cystence’s complete enterprise ERP: finance, supply chain, operations and people on one ledger, with audit built in.",
-      "primary": "Talk to us",
-      "secondary": "All products",
+      "badgeText": "L’ERP d’entreprise de Cystence",
+      "title": "Un seul système pour toute l’entreprise",
+      "sub": "NOVA est l’ERP d’entreprise complet de Cystence : finance, chaîne d’approvisionnement, opérations et ressources humaines sur un seul grand livre, avec l’audit intégré.",
+      "primary": "Contactez-nous",
+      "secondary": "Tous les produits",
       "flow": {
         "sources": [
-          "Purchase order",
-          "Vendor invoice",
-          "Goods receipt"
+          "Bon de commande",
+          "Facture fournisseur",
+          "Réception de marchandises"
         ],
         "checks": [
-          "3-way match",
-          "Budget check"
+          "Rapprochement à 3 voies",
+          "Contrôle budgétaire"
         ],
-        "review": "Approval",
+        "review": "Approbation",
         "reviewMeta": [
-          "Rules",
-          "and",
-          "Approver"
+          "Règles",
+          "et",
+          "Approbateur"
         ],
         "risks": [
-          "over budget",
-          "price variance",
-          "within tolerance"
+          "budget dépassé",
+          "écart de prix",
+          "dans la tolérance"
         ],
-        "approver": "approver",
+        "approver": "approbateur",
         "approverName": "@controller",
         "approverRole": "finance",
-        "posted": "Posted",
+        "posted": "Comptabilisé",
         "lines": [
-          "Dr Inventory  Cr GR/IR clearing",
-          "Dr GR/IR clearing  Cr Payables",
-          "Dr Payables  Cr Bank"
+          "Dt Stocks  Ct Compte transitoire GR/IR",
+          "Dt Compte transitoire GR/IR  Ct Fournisseurs",
+          "Dt Fournisseurs  Ct Banque"
         ],
-        "more": "+ more"
+        "more": "+ plus"
       },
       "strip": [
-        "General ledger",
-        "Payables & receivables",
-        "Cost centres",
-        "Sales orders",
-        "Procurement",
-        "Inventory",
-        "Warehouse",
+        "Grand livre",
+        "Fournisseurs et clients",
+        "Centres de coûts",
+        "Commandes clients",
+        "Achats",
+        "Stocks",
+        "Entrepôt",
         "MRP",
-        "Quality",
+        "Qualité",
         "Maintenance",
-        "Projects",
-        "Payroll"
+        "Projets",
+        "Paie"
       ]
     },
     "platform": {
-      "title": "NOVA is the ERP for enterprises that run finance, supply chain, operations and people on one set of books, every transaction traceable to its source.",
+      "title": "NOVA est l’ERP des entreprises qui gèrent finance, chaîne d’approvisionnement, opérations et ressources humaines dans une seule comptabilité, chaque transaction étant traçable jusqu’à sa source.",
       "tabs": [
         {
           "id": "finance",
-          "name": "Finance & Reporting",
-          "eyebrow": "Finance & reporting",
-          "title": "Close the books with confidence.",
-          "body": "General ledger, controlling, project accounting and reporting share one chart of accounts, so every figure can be traced to the document that created it.",
-          "link": "Talk to us",
+          "name": "Finance et reporting",
+          "eyebrow": "Finance et reporting",
+          "title": "Clôturez vos comptes en toute confiance.",
+          "body": "Grand livre, contrôle de gestion, comptabilité de projets et reporting partagent un même plan comptable : chaque chiffre peut être retracé jusqu’au document qui l’a généré.",
+          "link": "Contactez-nous",
           "modules": [
             {
-              "name": "Financial Accounting",
+              "name": "Comptabilité financière",
               "features": [
-                "General ledger with parallel ledgers",
-                "Accounts payable and receivable",
-                "Asset accounting and depreciation",
-                "Bank accounting and reconciliation",
-                "Period-end and year-end close",
-                "Tax determination and returns"
+                "Grand livre avec livres parallèles",
+                "Comptabilité fournisseurs et clients",
+                "Comptabilité des immobilisations et amortissements",
+                "Comptabilité bancaire et rapprochement",
+                "Clôtures mensuelles et annuelles",
+                "Calcul des taxes et déclarations"
               ]
             },
             {
-              "name": "Controlling",
+              "name": "Contrôle de gestion",
               "features": [
-                "Cost centre accounting",
-                "Profit centre accounting",
-                "Internal orders",
-                "Product costing",
-                "Profitability analysis"
+                "Comptabilité par centres de coûts",
+                "Comptabilité par centres de profit",
+                "Ordres internes",
+                "Calcul du coût de revient des produits",
+                "Analyse de rentabilité"
               ]
             },
             {
-              "name": "Project System",
+              "name": "Gestion de projets",
               "features": [
-                "Work breakdown structures",
-                "Networks and milestones",
-                "Project budgets and commitments",
-                "Results analysis and settlement"
+                "Organigrammes des tâches (WBS)",
+                "Réseaux et jalons",
+                "Budgets et engagements de projet",
+                "Analyse des résultats et imputation"
               ]
             },
             {
               "name": "Business Intelligence",
               "features": [
-                "Real-time financial statements",
-                "Drill-down from report to document",
-                "Role-based dashboards",
-                "Scheduled and ad-hoc reports",
-                "Export to spreadsheet"
+                "États financiers en temps réel",
+                "Navigation du rapport jusqu’au document",
+                "Tableaux de bord par rôle",
+                "Rapports planifiés et ponctuels",
+                "Export vers tableur"
               ]
             }
           ]
         },
         {
           "id": "supply",
-          "name": "Supply Chain",
-          "eyebrow": "Supply chain",
-          "title": "From quotation to cash, from requisition to payment.",
-          "body": "Sales, purchasing, inventory and warehouse run on shared master data, so stock, commitments and revenue stay in step with finance.",
-          "link": "Talk to us",
+          "name": "Chaîne d’approvisionnement",
+          "eyebrow": "Chaîne d’approvisionnement",
+          "title": "Du devis à l’encaissement, de la demande d’achat au paiement.",
+          "body": "Ventes, achats, stocks et entrepôt reposent sur des données de base partagées : stocks, engagements et chiffre d’affaires restent alignés avec la finance.",
+          "link": "Contactez-nous",
           "modules": [
             {
-              "name": "Sales & Distribution",
+              "name": "Ventes et distribution",
               "features": [
-                "Quotations and sales orders",
-                "Pricing conditions and discounts",
-                "Delivery and shipping",
-                "Billing and credit memos",
-                "Credit management"
+                "Devis et commandes clients",
+                "Conditions tarifaires et remises",
+                "Livraison et expédition",
+                "Facturation et avoirs",
+                "Gestion du crédit"
               ]
             },
             {
-              "name": "Materials Management",
+              "name": "Gestion des articles",
               "features": [
-                "Purchase requisitions and orders",
-                "Vendor master and evaluation",
-                "Inventory management",
-                "Invoice verification",
-                "Contracts and scheduling agreements"
+                "Demandes d’achat et commandes",
+                "Fiches fournisseurs et évaluation",
+                "Gestion des stocks",
+                "Contrôle des factures",
+                "Contrats et programmes de livraison"
               ]
             },
             {
-              "name": "Warehouse Management",
+              "name": "Gestion d’entrepôt",
               "features": [
-                "Storage bins and locations",
-                "Putaway and picking strategies",
-                "Transfer orders",
-                "Physical inventory and cycle counts"
+                "Emplacements et casiers de stockage",
+                "Stratégies de rangement et de prélèvement",
+                "Ordres de transfert",
+                "Inventaire physique et inventaires tournants"
               ]
             },
             {
-              "name": "Supply Chain Planning",
+              "name": "Planification de la chaîne d’approvisionnement",
               "features": [
-                "Demand planning",
-                "Supply and distribution planning",
-                "Safety stock and reorder points",
-                "Available-to-promise checks"
+                "Prévision de la demande",
+                "Planification de l’approvisionnement et de la distribution",
+                "Stock de sécurité et points de commande",
+                "Contrôles de disponibilité (ATP)"
               ]
             }
           ]
         },
         {
           "id": "operations",
-          "name": "Operations & People",
-          "eyebrow": "Operations & people",
-          "title": "Plan the plant. Pay the people.",
-          "body": "Production, quality and maintenance share work centres and materials with logistics, and human capital ties every hour worked back to cost.",
-          "link": "Talk to us",
+          "name": "Opérations et personnel",
+          "eyebrow": "Opérations et personnel",
+          "title": "Planifiez l’usine. Payez vos équipes.",
+          "body": "Production, qualité et maintenance partagent postes de travail et articles avec la logistique, et la gestion du capital humain rattache chaque heure travaillée à son coût.",
+          "link": "Contactez-nous",
           "modules": [
             {
-              "name": "Production Planning",
+              "name": "Planification de la production",
               "features": [
-                "Material requirements planning",
-                "Bills of materials",
-                "Routings and work centres",
-                "Production orders and confirmations",
-                "Capacity planning"
+                "Calcul des besoins en matières",
+                "Nomenclatures",
+                "Gammes et postes de travail",
+                "Ordres de fabrication et confirmations",
+                "Planification des capacités"
               ]
             },
             {
-              "name": "Quality Management",
+              "name": "Gestion de la qualité",
               "features": [
-                "Inspection plans",
-                "Inspection lots and results",
-                "Quality notifications",
-                "Certificates and usage decisions"
+                "Plans d’inspection",
+                "Lots et résultats d’inspection",
+                "Avis qualité",
+                "Certificats et décisions d’emploi"
               ]
             },
             {
-              "name": "Plant Maintenance",
+              "name": "Maintenance des installations",
               "features": [
-                "Equipment and functional locations",
-                "Preventive maintenance plans",
-                "Maintenance orders",
-                "Breakdown notifications",
-                "Maintenance cost tracking"
+                "Équipements et postes techniques",
+                "Plans de maintenance préventive",
+                "Ordres de maintenance",
+                "Avis de panne",
+                "Suivi des coûts de maintenance"
               ]
             },
             {
-              "name": "Human Capital",
+              "name": "Capital humain",
               "features": [
-                "Organisational management",
-                "Personnel administration",
-                "Payroll",
-                "Time management",
-                "Recruitment",
-                "Performance management"
+                "Gestion de l’organisation",
+                "Administration du personnel",
+                "Paie",
+                "Gestion des temps",
+                "Recrutement",
+                "Gestion de la performance"
               ]
             }
           ]
         }
       ],
-      "cardFeatures": "Features",
-      "learnMore": "Learn more"
+      "cardFeatures": "Fonctionnalités",
+      "learnMore": "En savoir plus"
     },
     "compare": {
-      "before": "Before NOVA",
-      "after": "After NOVA",
-      "handle": "Drag to compare",
+      "before": "Avant NOVA",
+      "after": "Après NOVA",
+      "handle": "Faites glisser pour comparer",
       "people": [
         "Finance",
-        "Operations"
+        "Opérations"
       ],
       "tools": [
         "Excel",
         "Gmail",
         "Slack",
-        "Separate apps",
+        "Applications séparées",
         "Google Drive",
-        "Paper forms",
+        "Formulaires papier",
         "Google Sheets",
-        "Re-keyed invoices"
+        "Factures ressaisies"
       ],
-      "warn": "Numbers do not match",
+      "warn": "Les chiffres ne concordent pas",
       "hub": "NOVA",
       "steps": [
-        "Request",
-        "Approve",
-        "Post",
-        "Report"
+        "Demander",
+        "Approuver",
+        "Comptabiliser",
+        "Rapporter"
       ],
-      "ledger": "One ledger"
+      "ledger": "Un seul grand livre"
     },
     "hub": {
-      "eyebrow": "Platform",
-      "title": "Controls built into every transaction",
-      "body": "Role-based access, multi-level approvals and a full audit trail apply to every module, every company code and every currency.",
-      "cta": "Talk to us",
+      "eyebrow": "Plateforme",
+      "title": "Des contrôles intégrés à chaque transaction",
+      "body": "Accès par rôle, approbations à plusieurs niveaux et piste d’audit complète s’appliquent à chaque module, chaque société et chaque devise.",
+      "cta": "Contactez-nous",
       "left": [
-        "Role-based access",
-        "Workflow & approvals",
-        "Audit trail",
-        "Multi-company"
+        "Accès par rôle",
+        "Workflow et approbations",
+        "Piste d’audit",
+        "Multi-société"
       ],
       "right": [
         "Finance",
-        "Sales",
-        "Purchasing",
-        "Inventory",
+        "Ventes",
+        "Achats",
+        "Stocks",
         "Production",
-        "Quality",
+        "Qualité",
         "Maintenance",
-        "People"
+        "Personnel"
       ],
       "center": "NOVA"
     },
     "connect": {
-      "eyebrow": "Integrations",
-      "title": "Connected to the systems around it",
-      "body": "APIs and integrations for banks, tax authorities, e-commerce, point of sale and your existing tools, with multi-currency and multi-company support throughout.",
-      "cta": "See all products",
+      "eyebrow": "Intégrations",
+      "title": "Connecté aux systèmes qui l’entourent",
+      "body": "API et intégrations pour les banques, les autorités fiscales, l’e-commerce, les points de vente et vos outils existants, avec une prise en charge multidevise et multi-société de bout en bout.",
+      "cta": "Voir tous les produits",
       "tiles": [
         "Google Docs",
         "Excel",
@@ -1773,79 +1789,79 @@
       ]
     },
     "processes": {
-      "eyebrow": "End-to-end processes",
-      "title": "Every process runs from first document to final posting",
+      "eyebrow": "Processus de bout en bout",
+      "title": "Chaque processus va du premier document à la comptabilisation finale",
       "items": [
         {
           "id": "p2p",
-          "tab": "Procure to pay",
+          "tab": "De l’achat au paiement",
           "big": "P2P",
-          "caption": "Requisition, order, receipt, invoice, payment",
-          "text": "A purchase requisition becomes an order, the goods receipt updates stock, invoice verification matches all three, and payment clears the vendor, each step posted to the ledger as it happens.",
+          "caption": "Demande, commande, réception, facture, paiement",
+          "text": "Une demande d’achat devient une commande, la réception de marchandises met à jour le stock, le contrôle des factures rapproche les trois, et le paiement solde le fournisseur, chaque étape étant comptabilisée au fil de l’eau.",
           "modules": [
-            "Materials Management",
-            "Financial Accounting"
+            "Gestion des articles",
+            "Comptabilité financière"
           ]
         },
         {
           "id": "o2c",
-          "tab": "Order to cash",
+          "tab": "De la commande à l’encaissement",
           "big": "O2C",
-          "caption": "Quotation, order, delivery, billing, receipt",
-          "text": "Quotations turn into sales orders with pricing and credit checks, deliveries pick from the warehouse, and billing creates the receivable that cash receipts clear.",
+          "caption": "Devis, commande, livraison, facturation, encaissement",
+          "text": "Les devis deviennent des commandes clients avec contrôles de prix et de crédit, les livraisons sont prélevées dans l’entrepôt, et la facturation crée la créance que les encaissements viennent solder.",
           "modules": [
-            "Sales & Distribution",
-            "Warehouse Management"
+            "Ventes et distribution",
+            "Gestion d’entrepôt"
           ]
         },
         {
           "id": "r2r",
-          "tab": "Record to report",
+          "tab": "De l’enregistrement au reporting",
           "big": "R2R",
-          "caption": "Post, reconcile, allocate, close, report",
-          "text": "Postings from every module land in one general ledger, controlling allocates costs to centres and products, and period close produces statements you can drill back to source.",
+          "caption": "Comptabiliser, rapprocher, répartir, clôturer, rapporter",
+          "text": "Les écritures de chaque module aboutissent dans un seul grand livre, le contrôle de gestion répartit les coûts entre centres et produits, et la clôture produit des états financiers que vous pouvez retracer jusqu’à la source.",
           "modules": [
-            "Financial Accounting",
-            "Controlling"
+            "Comptabilité financière",
+            "Contrôle de gestion"
           ]
         }
       ],
-      "cta": "Talk to us"
+      "cta": "Contactez-nous"
     },
     "final": {
-      "title": "Explore NOVA, the enterprise ERP from Cystence",
-      "primary": "Talk to us",
-      "secondary": "All products"
+      "title": "Découvrez NOVA, l’ERP d’entreprise de Cystence",
+      "primary": "Contactez-nous",
+      "secondary": "Tous les produits"
     },
     "ask": {
-      "title": "Looking for something lighter?",
-      "body": "Finards Lite and the rest of the Cystence lineup cover growing businesses.",
-      "cta": "See all products"
+      "title": "Vous cherchez une solution plus légère ?",
+      "body": "Finards Lite et le reste de la gamme Cystence s’adressent aux entreprises en croissance.",
+      "cta": "Voir tous les produits"
     }
   },
   "companyPages": {
     "common": {
       "status": {
-        "live": "Live",
-        "enterprise": "Enterprise suite",
-        "building": "In development"
+        "live": "Disponible",
+        "enterprise": "Suite entreprise",
+        "building": "En développement"
       },
       "office": {
-        "eyebrow": "Visit us",
-        "title1": "Built in Hyderabad,",
-        "title2": "for businesses in Pakistan.",
-        "label": "Head office",
+        "eyebrow": "Rendez-nous visite",
+        "title1": "Conçu à Hyderabad,",
+        "title2": "pour les entreprises du Pakistan.",
+        "label": "Siège social",
         "company": "Cystence (Pvt) Ltd",
         "address": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
-        "maps": "Open in Google Maps",
+        "maps": "Ouvrir dans Google Maps",
         "mapRoad": "Auto Bahn",
         "mapPin": "Dawood Centre",
         "mapCity": "Hyderabad",
-        "mapNote": "Stylised map, not to scale"
+        "mapNote": "Carte stylisée, pas à l’échelle"
       },
       "social": {
-        "eyebrow": "Follow along",
-        "title": "Find Cystence on social.",
+        "eyebrow": "Suivez-nous",
+        "title": "Retrouvez Cystence sur les réseaux sociaux.",
         "linkedin": "LinkedIn",
         "facebook": "Facebook",
         "instagram": "Instagram",
@@ -1854,26 +1870,26 @@
     },
     "about": {
       "hero": {
-        "eyebrow": "About Cystence",
-        "title1": "Software that runs",
-        "title2": "businesses in Pakistan.",
-        "sub": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: AI-powered ERP and digital invoicing today, an enterprise suite, and IoT and hotel software on the way.",
-        "primary": "See what we build",
-        "secondary": "Get a demo"
+        "eyebrow": "À propos de Cystence",
+        "title1": "Des logiciels qui font tourner",
+        "title2": "les entreprises du Pakistan.",
+        "sub": "Cystence (Pvt) Ltd conçoit des logiciels pour les entreprises du Pakistan : un ERP propulsé par l’AI et la facturation électronique aujourd’hui, une suite entreprise, et des logiciels IoT et hôteliers en préparation.",
+        "primary": "Découvrir nos produits",
+        "secondary": "Demander une démo"
       },
       "build": {
-        "eyebrow": "What we build",
-        "title1": "Four products,",
-        "title2": "one way of building.",
-        "body": "One product is live, one runs whole organisations, and two are being built right now.",
+        "eyebrow": "Ce que nous concevons",
+        "title1": "Quatre produits,",
+        "title2": "une seule façon de construire.",
+        "body": "Un produit est disponible, un autre gère des organisations entières, et deux sont en cours de développement.",
         "items": [
           {
             "id": "finards-lite",
             "kind": "finards",
             "status": "live",
             "name": "Finards Lite",
-            "body": "AI-powered ERP with FBR, PRA and SRB digital invoicing and POS.",
-            "cta": "Explore Finards Lite",
+            "body": "ERP propulsé par l’AI avec facturation électronique FBR, PRA et SRB et POS.",
+            "cta": "Découvrir Finards Lite",
             "href": "/finards-lite"
           },
           {
@@ -1881,8 +1897,8 @@
             "kind": "nova",
             "status": "enterprise",
             "name": "NOVA Enterprise",
-            "body": "A complete enterprise ERP that brings the whole organisation onto one platform, HRM included.",
-            "cta": "See NOVA Enterprise",
+            "body": "Un ERP d’entreprise complet qui réunit toute l’organisation sur une seule plateforme, GRH comprise.",
+            "cta": "Voir NOVA Enterprise",
             "href": "/enterprise"
           },
           {
@@ -1890,7 +1906,7 @@
             "kind": "iot",
             "status": "building",
             "name": "Cystence IoT",
-            "body": "A digital lock for PSO under the Asaan Safar scheme, taking our software onto physical devices.",
+            "body": "Une serrure numérique pour PSO dans le cadre du programme Asaan Safar, qui porte nos logiciels sur des appareils physiques.",
             "cta": "",
             "href": ""
           },
@@ -1898,178 +1914,576 @@
             "id": "hotel",
             "kind": "hotel",
             "status": "building",
-            "name": "Hotel management",
-            "body": "Software for running a hotel, built with the same care as Finards Lite.",
+            "name": "Gestion hôtelière",
+            "body": "Un logiciel de gestion hôtelière, conçu avec le même soin que Finards Lite.",
             "cta": "",
             "href": ""
           }
         ]
       },
       "values": {
-        "eyebrow": "How we work",
-        "title1": "Software should fit the business,",
-        "title2": "not the other way round.",
+        "eyebrow": "Notre façon de travailler",
+        "title1": "Le logiciel doit s’adapter à l’entreprise,",
+        "title2": "et non l’inverse.",
         "items": [
           {
-            "title": "Built for local rules",
-            "body": "Tax authorities, invoicing formats and the way businesses here actually operate come first, not as an afterthought."
+            "title": "Pensé pour les règles locales",
+            "body": "Les autorités fiscales, les formats de facturation et le fonctionnement réel des entreprises d’ici passent en premier, pas après coup."
           },
           {
-            "title": "Plain to use",
-            "body": "Screens a shop owner or an accountant can understand on day one, with the depth there when they need it."
+            "title": "Simple à utiliser",
+            "body": "Des écrans qu’un commerçant ou un comptable comprend dès le premier jour, avec toute la profondeur nécessaire quand il en a besoin."
           },
           {
-            "title": "Ship, listen, improve",
-            "body": "We put work in front of the people who use it, learn from them and keep making it better."
+            "title": "Livrer, écouter, améliorer",
+            "body": "Nous mettons notre travail entre les mains de ceux qui l’utilisent, nous apprenons d’eux et nous continuons à l’améliorer."
           },
           {
-            "title": "Own the details",
-            "body": "From an invoice line to a lock on a fuel station, we care how every part behaves in the real world."
+            "title": "Maîtriser les détails",
+            "body": "D’une ligne de facture à une serrure de station-service, nous veillons au comportement de chaque élément dans le monde réel."
           }
         ]
       },
       "closing": {
-        "title": "See how Cystence can run your business.",
-        "body": "Book a walkthrough with our team, or try Finards Lite yourself.",
-        "primary": "Get a demo",
-        "secondary": "Start free trial"
+        "title": "Découvrez comment Cystence peut faire tourner votre entreprise.",
+        "body": "Réservez une présentation avec notre équipe, ou essayez Finards Lite vous-même.",
+        "primary": "Demander une démo",
+        "secondary": "Commencer l’essai gratuit"
       }
     },
     "careers": {
       "hero": {
-        "eyebrow": "Careers at Cystence",
-        "title1": "Build the software",
-        "title2": "businesses here run on.",
-        "sub": "We work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan, from our office in Hyderabad.",
-        "primary": "See open roles",
-        "secondary": "What we work on"
+        "eyebrow": "Carrières chez Cystence",
+        "title1": "Construisez les logiciels",
+        "title2": "qui font tourner les entreprises d’ici.",
+        "sub": "Nous travaillons sur l’ERP, la conformité fiscale, l’AI, les objets IoT et les logiciels hôteliers pour les entreprises du Pakistan, depuis notre bureau de Hyderabad.",
+        "primary": "Voir les postes ouverts",
+        "secondary": "Nos domaines de travail"
       },
       "why": {
-        "eyebrow": "Why work here",
-        "title1": "Real problems,",
-        "title2": "real products in use.",
-        "body": "The work here ships. Finards Lite is live and filing invoices with tax authorities, NOVA Enterprise runs whole organisations, and new products are taking shape.",
+        "eyebrow": "Pourquoi nous rejoindre",
+        "title1": "De vrais problèmes,",
+        "title2": "de vrais produits utilisés.",
+        "body": "Ici, le travail est livré. Finards Lite est en production et transmet des factures aux autorités fiscales, NOVA Enterprise gère des organisations entières, et de nouveaux produits prennent forme.",
         "points": [
           {
-            "title": "Software people depend on",
-            "body": "Invoicing, stock and accounts that businesses use every day."
+            "title": "Des logiciels indispensables",
+            "body": "Facturation, stocks et comptabilité utilisés chaque jour par les entreprises."
           },
           {
-            "title": "Rules that matter",
-            "body": "FBR, PRA and SRB digital invoicing means getting the details right."
+            "title": "Des règles qui comptent",
+            "body": "La facturation électronique FBR, PRA et SRB exige de soigner chaque détail."
           },
           {
-            "title": "Screen to device",
-            "body": "Our IoT work takes Cystence software onto physical hardware."
+            "title": "De l’écran à l’appareil",
+            "body": "Nos travaux IoT portent les logiciels Cystence sur du matériel physique."
           }
         ]
       },
       "areas": {
-        "eyebrow": "Areas we build in",
-        "title1": "Pick a problem",
-        "title2": "you want to own.",
+        "eyebrow": "Nos domaines",
+        "title1": "Choisissez un problème",
+        "title2": "dont vous voulez être responsable.",
         "items": [
           {
             "icon": "sheet",
-            "title": "ERP and accounting",
-            "body": "Stock, sales, purchases and accounts in Finards Lite and NOVA Enterprise."
+            "title": "ERP et comptabilité",
+            "body": "Stocks, ventes, achats et comptabilité dans Finards Lite et NOVA Enterprise."
           },
           {
             "icon": "shield",
-            "title": "Tax compliance",
-            "body": "Real-time FBR, PRA and SRB digital invoicing built into the product."
+            "title": "Conformité fiscale",
+            "body": "Facturation électronique FBR, PRA et SRB en temps réel, intégrée au produit."
           },
           {
             "icon": "chat",
             "title": "AI",
-            "body": "The AI features that make Finards Lite an AI-powered ERP."
+            "body": "Les fonctionnalités d’AI qui font de Finards Lite un ERP propulsé par l’AI."
           },
           {
             "icon": "people",
-            "title": "Enterprise suite",
-            "body": "HRM and the other modules a large organisation runs on, in NOVA Enterprise."
+            "title": "Suite entreprise",
+            "body": "La GRH et les autres modules sur lesquels repose une grande organisation, dans NOVA Enterprise."
           },
           {
             "icon": "chip",
             "title": "IoT",
-            "body": "A digital lock for PSO under the Asaan Safar scheme."
+            "body": "Une serrure numérique pour PSO dans le cadre du programme Asaan Safar."
           },
           {
             "icon": "store",
-            "title": "Hotel software",
-            "body": "Hotel management software, in development now."
+            "title": "Logiciels hôteliers",
+            "body": "Un logiciel de gestion hôtelière, actuellement en développement."
           }
         ]
       },
       "roles": {
-        "eyebrow": "Open roles",
-        "title": "No roles are listed right now.",
-        "body": "When we are hiring, open roles are posted on this page. If you would like to work on what we build, get in touch through our Contact page or on LinkedIn.",
-        "contact": "Contact us",
-        "linkedin": "Cystence on LinkedIn",
-        "placeholder": "Roles will appear here"
+        "eyebrow": "Postes ouverts",
+        "title": "Aucun poste n’est ouvert pour le moment.",
+        "body": "Lorsque nous recrutons, les postes ouverts sont publiés sur cette page. Si vous souhaitez travailler sur nos produits, contactez-nous via notre page Contact ou sur LinkedIn.",
+        "contact": "Nous contacter",
+        "linkedin": "Cystence sur LinkedIn",
+        "placeholder": "Les postes apparaîtront ici"
       },
       "closing": {
-        "title": "Curious about what we are building?",
-        "body": "Take a look at our products, or read what the team is writing about.",
-        "primary": "See our products",
-        "secondary": "Read the blog"
+        "title": "Curieux de savoir ce que nous construisons ?",
+        "body": "Découvrez nos produits, ou lisez ce que l’équipe publie.",
+        "primary": "Voir nos produits",
+        "secondary": "Lire le blog"
       }
     },
     "contact": {
       "hero": {
         "eyebrow": "Contact",
-        "title1": "Let's talk about",
-        "title2": "your business.",
-        "sub": "Book a demo, get help with a product you already use, ask about careers, or visit our office in Hyderabad."
+        "title1": "Parlons de",
+        "title2": "votre entreprise.",
+        "sub": "Réservez une démo, obtenez de l’aide sur un produit que vous utilisez déjà, renseignez-vous sur nos offres d’emploi ou visitez notre bureau de Hyderabad."
       },
       "options": {
-        "eyebrow": "How can we help?",
-        "title1": "Pick the right door",
-        "title2": "and we'll take it from there.",
+        "eyebrow": "Comment pouvons-nous vous aider ?",
+        "title1": "Choisissez la bonne porte",
+        "title2": "et nous nous chargeons du reste.",
         "sales": {
-          "title": "Sales and demos",
-          "body": "See Finards Lite or NOVA Enterprise with our team and find the right fit for your business.",
-          "cta": "Get a demo"
+          "title": "Ventes et démos",
+          "body": "Découvrez Finards Lite ou NOVA Enterprise avec notre équipe et trouvez la solution adaptée à votre entreprise.",
+          "cta": "Demander une démo"
         },
         "support": {
-          "title": "Existing customers",
-          "body": "Already using Finards Lite? Find product details on its page, or visit our office for help.",
+          "title": "Clients existants",
+          "body": "Vous utilisez déjà Finards Lite ? Retrouvez les détails du produit sur sa page, ou passez à notre bureau pour obtenir de l’aide.",
           "cta": "Finards Lite",
-          "cta2": "Office details"
+          "cta2": "Coordonnées du bureau"
         },
         "careers": {
-          "title": "Careers",
-          "body": "Interested in working on ERP, compliance, AI, IoT or hotel software with us?",
-          "cta": "See careers"
+          "title": "Carrières",
+          "body": "Envie de travailler avec nous sur l’ERP, la conformité, l’AI, l’IoT ou les logiciels hôteliers ?",
+          "cta": "Voir les carrières"
         }
       },
       "form": {
-        "eyebrow": "Send a message",
-        "title1": "Tell us what you need.",
-        "title2": "We'll get back to you.",
-        "body": "Questions about Finards Lite, NOVA Enterprise or working with us? Leave a message and the Cystence team will reply.",
-        "name": "Your name",
-        "email": "Email",
-        "phone": "Phone",
-        "company": "Company",
-        "topic": "What is it about?",
+        "eyebrow": "Envoyer un message",
+        "title1": "Dites-nous ce dont vous avez besoin.",
+        "title2": "Nous vous répondrons.",
+        "body": "Des questions sur Finards Lite, NOVA Enterprise ou sur une collaboration avec nous ? Laissez un message et l’équipe Cystence vous répondra.",
+        "name": "Votre nom",
+        "email": "E-mail",
+        "phone": "Téléphone",
+        "company": "Entreprise",
+        "topic": "À quel sujet ?",
         "topics": {
-          "sales": "Sales & demo",
-          "support": "Support",
-          "careers": "Careers",
-          "other": "Something else"
+          "sales": "Ventes et démo",
+          "support": "Assistance",
+          "careers": "Carrières",
+          "other": "Autre chose"
         },
         "message": "Message",
-        "placeholder": "How can we help?",
-        "optional": "(optional)",
-        "send": "Send message",
-        "sending": "Sending…",
-        "sent": "Message sent",
-        "sentBody": "Thank you. Your message has reached the Cystence team.",
-        "again": "Send another message",
-        "error": "Something went wrong. Please try again.",
-        "invalid": "Please add your name, a valid email and a short message."
+        "placeholder": "Comment pouvons-nous vous aider ?",
+        "optional": "(facultatif)",
+        "send": "Envoyer le message",
+        "sending": "Envoi…",
+        "sent": "Message envoyé",
+        "sentBody": "Merci. Votre message est bien parvenu à l’équipe Cystence.",
+        "again": "Envoyer un autre message",
+        "error": "Une erreur s’est produite. Veuillez réessayer.",
+        "invalid": "Veuillez indiquer votre nom, une adresse e-mail valide et un court message."
+      }
+    }
+  },
+  "legalPages": {
+    "common": {
+      "updated": "Dernière mise à jour",
+      "updatedDate": "18 décembre 2026",
+      "onThisPage": "Sur cette page",
+      "related": "Voir aussi",
+      "terms": "Conditions d'utilisation",
+      "privacy": "Déclaration de confidentialité",
+      "security": "Sécurité et conformité",
+      "status": "État des services",
+      "questions": {
+        "title": "Des questions sur cette page ?",
+        "body": "Envoyez-nous un message et l'équipe Cystence vous répondra.",
+        "cta": "Nous contacter"
+      }
+    },
+    "terms": {
+      "hero": {
+        "eyebrow": "Mentions légales",
+        "title1": "Conditions",
+        "title2": "d'utilisation.",
+        "sub": "Les règles qui s'appliquent lorsque vous utilisez cystence.com, Finards Lite, NOVA Enterprise et nos autres produits. Rédigées pour être lues, pas survolées."
+      },
+      "sections": [
+        {
+          "id": "agreement",
+          "title": "À propos de ces conditions",
+          "body": [
+            "Ces conditions constituent un accord entre vous et Cystence (Pvt) Ltd, une société établie à Hyderabad, au Pakistan. Elles couvrent le site web cystence.com ainsi que tous les produits et services Cystence, notamment Finards Lite et NOVA Enterprise.",
+            "En créant un compte ou en utilisant nos produits, vous acceptez ces conditions. Si vous les utilisez pour le compte d'une entreprise ou d'une autre organisation, vous acceptez ces conditions en son nom et confirmez que vous êtes autorisé à le faire."
+          ]
+        },
+        {
+          "id": "accounts",
+          "title": "Votre compte",
+          "body": [
+            "Vous êtes responsable de votre compte et de tout ce qui est fait avec celui-ci."
+          ],
+          "list": [
+            "Fournissez-nous des informations exactes et tenez-les à jour.",
+            "Gardez votre mot de passe et vos moyens de connexion confidentiels.",
+            "Attribuez à chaque membre de votre équipe son propre identifiant, avec uniquement les accès dont il a besoin pour son travail.",
+            "Prévenez-nous immédiatement si vous pensez que quelqu'un a utilisé votre compte sans autorisation."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "Utilisation acceptable",
+          "body": [
+            "Utilisez les produits Cystence uniquement à des fins professionnelles licites. Vous ne devez pas :"
+          ],
+          "list": [
+            "enfreindre la loi, ou aider quelqu'un d'autre à l'enfreindre ;",
+            "tenter d'accéder à des comptes, des données ou des systèmes qui ne sont pas les vôtres ;",
+            "copier, revendre ou faire de l'ingénierie inverse sur nos logiciels, sauf dans la mesure où la loi le permet ;",
+            "téléverser des logiciels malveillants ou perturber le fonctionnement de nos services ;",
+            "utiliser nos produits pour envoyer du spam ou des informations trompeuses."
+          ]
+        },
+        {
+          "id": "data",
+          "title": "Vos données",
+          "body": [
+            "Les données professionnelles que vous saisissez, telles que les factures, les stocks, les clients et les comptes, vous appartiennent. Vous nous autorisez à les stocker et à les traiter uniquement pour faire fonctionner le service pour vous.",
+            "Notre Déclaration de confidentialité explique comment nous traitons les informations personnelles. Vous pouvez nous demander une copie de vos données à tout moment."
+          ]
+        },
+        {
+          "id": "tax",
+          "title": "Fonctions fiscales et de conformité",
+          "body": [
+            "Finards Lite peut préparer et transmettre des factures électroniques à la FBR, à la PRA et au SRB. Ces fonctions vous aident à respecter vos obligations, mais vous restez responsable de l'exactitude de vos factures, de vos taux d'imposition et de vos déclarations.",
+            "Les autorités fiscales exploitent leurs propres systèmes. Nous ne sommes pas responsables des retards ou des erreurs causés par l'indisponibilité de ces systèmes."
+          ]
+        },
+        {
+          "id": "fees",
+          "title": "Formules, frais et essais",
+          "body": [
+            "Les prix et les limites de chaque formule sont indiqués sur notre page de tarifs ou dans votre commande. Les frais sont facturés d'avance pour chaque période de facturation et n'incluent pas les taxes, sauf mention contraire.",
+            "Les essais gratuits prennent fin à la date indiquée lors de votre inscription. En cas de retard de paiement, nous pouvons limiter ou suspendre votre compte après vous en avoir informé."
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "Disponibilité et évolutions",
+          "body": [
+            "Nous nous efforçons de maintenir nos services disponibles et rapides, mais nous ne pouvons pas garantir qu'ils ne seront jamais interrompus. Des opérations de maintenance planifiées peuvent être nécessaires, et nous essaierons de les programmer en dehors des heures ouvrables.",
+            "Nous améliorons constamment nos produits. Si nous supprimons une fonction dont vous dépendez, nous vous en informerons à l'avance dans la mesure du raisonnable."
+          ]
+        },
+        {
+          "id": "ip",
+          "title": "Notre propriété intellectuelle",
+          "body": [
+            "Les logiciels, designs, logos et contenus de Cystence appartiennent à Cystence ou à ses concédants de licence. Ces conditions vous donnent le droit d'utiliser nos produits, pas d'en devenir propriétaire. Si vous nous faites part de vos commentaires, nous pouvons les utiliser pour améliorer nos produits sans aucune obligation envers vous."
+          ]
+        },
+        {
+          "id": "termination",
+          "title": "Fin de votre utilisation",
+          "body": [
+            "Vous pouvez cesser d'utiliser nos produits à tout moment. Nous pouvons suspendre ou fermer un compte qui enfreint ces conditions, après vous en avoir informé lorsque la situation le permet.",
+            "Lorsqu'un compte est fermé, vous pouvez demander une exportation de vos données dans un délai de 30 jours. Passé ce délai, nous pouvons les supprimer, sauf si la loi nous oblige à les conserver."
+          ]
+        },
+        {
+          "id": "liability",
+          "title": "Exclusions de garantie et responsabilité",
+          "body": [
+            "Nos produits sont fournis en l'état. Dans la mesure permise par la loi, nous n'accordons aucune garantie qui ne figure pas dans ces conditions.",
+            "Dans la mesure permise par la loi, Cystence n'est pas responsable des pertes indirectes ou consécutives, telles que la perte de bénéfices ou de données. Notre responsabilité totale pour toute réclamation est limitée aux frais que vous nous avez payés au cours des 12 mois précédant la réclamation."
+          ]
+        },
+        {
+          "id": "law",
+          "title": "Droit applicable",
+          "body": [
+            "Ces conditions sont régies par le droit pakistanais. Tout litige sera porté devant les tribunaux de Hyderabad, dans le Sindh, sauf si la loi en dispose autrement."
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "Modifications de ces conditions",
+          "body": [
+            "Nous pouvons mettre à jour ces conditions. Lorsqu'une modification est importante, nous vous en informerons par e-mail ou dans le produit avant son entrée en vigueur. La date en haut de cette page indique leur dernière modification."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "hero": {
+        "eyebrow": "Mentions légales",
+        "title1": "Déclaration de",
+        "title2": "confidentialité.",
+        "sub": "Les informations que nous collectons, pourquoi nous en avons besoin, avec qui nous les partageons et les choix dont vous disposez. En termes simples."
+      },
+      "sections": [
+        {
+          "id": "who",
+          "title": "Qui sommes-nous",
+          "body": [
+            "Cystence (Pvt) Ltd conçoit des logiciels de gestion pour les entreprises, notamment Finards Lite et NOVA Enterprise. Nos bureaux se trouvent au Dawood Centre, Auto Bahn, Hyderabad, Pakistan. Cette déclaration couvre cystence.com et nos produits."
+          ]
+        },
+        {
+          "id": "collect",
+          "title": "Informations que nous collectons",
+          "body": [
+            "Nous collectons uniquement ce dont nous avons besoin pour faire fonctionner notre site web et nos produits :"
+          ],
+          "list": [
+            "Les coordonnées que vous nous envoyez, telles que votre nom, votre e-mail, votre numéro de téléphone, votre entreprise et votre message.",
+            "Les informations de compte, telles que les noms et e-mails des membres de votre équipe et leurs rôles.",
+            "Les données professionnelles que vous saisissez dans nos produits, telles que les factures, les stocks, les clients et les comptes.",
+            "Les données techniques, telles que votre navigateur, votre appareil et les pages que vous consultez, afin d'assurer la sécurité et le bon fonctionnement de nos services."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "Comment nous les utilisons",
+          "body": [
+            "Nous utilisons vos informations pour :"
+          ],
+          "list": [
+            "faire fonctionner, assister et améliorer nos produits ;",
+            "répondre à vos questions et à vos demandes de démonstration ;",
+            "vous envoyer des messages liés au service, tels que des alertes de sécurité et des avis de facturation ;",
+            "protéger nos services et nos clients contre la fraude et les abus ;",
+            "respecter nos obligations légales."
+          ]
+        },
+        {
+          "id": "share",
+          "title": "Avec qui nous les partageons",
+          "body": [
+            "Nous ne vendons pas vos informations personnelles. Nous les partageons uniquement lorsque c'est nécessaire :"
+          ],
+          "list": [
+            "avec des prestataires qui hébergent ou assistent nos produits, dans le cadre de contrats qui protègent vos données ;",
+            "avec la FBR, la PRA ou le SRB lorsque vous transmettez des factures électroniques via Finards Lite ;",
+            "lorsque la loi ou une demande légale valide l'exige."
+          ]
+        },
+        {
+          "id": "cookies",
+          "title": "Cookies et stockage local",
+          "body": [
+            "Notre site web utilise un cookie pour mémoriser votre langue, et le stockage de votre navigateur pour mémoriser si vous avez choisi le thème clair ou sombre. Ils sont nécessaires pour que le site fonctionne selon vos réglages."
+          ]
+        },
+        {
+          "id": "retention",
+          "title": "Durée de conservation",
+          "body": [
+            "Nous conservons vos informations tant que votre compte est actif ou tant que nous en avons besoin pour vous répondre. Lorsqu'elles ne sont plus nécessaires, nous les supprimons, sauf si la législation fiscale ou d'autres lois nous obligent à les conserver plus longtemps."
+          ]
+        },
+        {
+          "id": "security",
+          "title": "Comment nous les protégeons",
+          "body": [
+            "Nous utilisons le chiffrement en transit et au repos, l'accès basé sur les rôles, des journaux d'audit et des sauvegardes automatiques. Notre page Sécurité et conformité les présente plus en détail."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Vos choix",
+          "body": [
+            "Vous pouvez nous demander de :"
+          ],
+          "list": [
+            "vous montrer les informations personnelles que nous détenons à votre sujet ;",
+            "corriger les informations erronées ;",
+            "supprimer les informations dont nous n'avons plus besoin ;",
+            "vous remettre une copie de vos données dans un format utilisable ailleurs ;",
+            "cesser de vous envoyer des messages marketing."
+          ]
+        },
+        {
+          "id": "children",
+          "title": "Enfants",
+          "body": [
+            "Nos produits sont conçus pour les entreprises. Ils ne sont pas destinés aux enfants, et nous ne collectons pas sciemment d'informations les concernant."
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "Modifications et contact",
+          "body": [
+            "Nous pouvons mettre à jour cette déclaration à mesure que nos produits évoluent. La date en haut de cette page indique sa dernière modification. Pour poser une question ou faire une demande, contactez-nous via notre page de contact."
+          ]
+        }
+      ]
+    },
+    "security": {
+      "hero": {
+        "eyebrow": "Sécurité et conformité",
+        "title1": "Vos comptes,",
+        "title2": "en sécurité.",
+        "sub": "Vous confiez à Cystence vos factures, vos stocks et vos comptes. Voici comment nous les protégeons, et comment la conformité fiscale est intégrée.",
+        "primary": "Comment nous protégeons les données",
+        "secondary": "Signaler un problème"
+      },
+      "pillars": {
+        "eyebrow": "Comment nous protégeons vos données",
+        "title1": "Une sécurité intégrée,",
+        "title2": "pas ajoutée après coup.",
+        "items": [
+          {
+            "icon": "people",
+            "title": "Accès basé sur les rôles",
+            "body": "Chaque personne ne voit que ce dont elle a besoin pour son travail. Le SSO permet à votre équipe de se connecter avec les comptes qu'elle utilise déjà."
+          },
+          {
+            "icon": "shield",
+            "title": "Chiffrement de bout en bout",
+            "body": "Le TLS/SSL protège les données en transit, et l'AES-256 les protège au repos."
+          },
+          {
+            "icon": "doc",
+            "title": "Chaque modification enregistrée",
+            "body": "Les journaux d'audit indiquent qui a modifié quoi, et quand, pour que rien ne se passe sans laisser de trace."
+          },
+          {
+            "icon": "cloud",
+            "title": "Sauvegarde automatique",
+            "body": "Des sauvegardes automatiques dans le cloud protègent vos comptes en cas de problème."
+          }
+        ]
+      },
+      "compliance": {
+        "eyebrow": "Conformité fiscale",
+        "title1": "Une facturation électronique",
+        "title2": "conforme aux règles.",
+        "body": "Finards Lite transmet les factures électroniques aux autorités fiscales en temps réel, pour que vos registres et les leurs correspondent.",
+        "items": [
+          {
+            "title": "FBR",
+            "body": "Synchronisation en temps réel avec le Federal Board of Revenue."
+          },
+          {
+            "title": "PRA",
+            "body": "Facturation électronique de la Punjab Revenue Authority."
+          },
+          {
+            "title": "SRB",
+            "body": "Facturation électronique du Sindh Revenue Board."
+          }
+        ]
+      },
+      "yourPart": {
+        "eyebrow": "Votre rôle",
+        "title1": "La sécurité est partagée.",
+        "title2": "Voici ce qui aide le plus.",
+        "body": "Nos contrôles sont plus efficaces lorsque votre équipe les utilise correctement. Ces étapes prennent quelques minutes et font une réelle différence.",
+        "points": [
+          {
+            "title": "Un identifiant par personne",
+            "body": "Les comptes partagés rendent le journal d'audit inutile."
+          },
+          {
+            "title": "Limitez les rôles au strict nécessaire",
+            "body": "Vérifiez qui peut voir quoi, et retirez les accès lorsque quelqu'un part."
+          },
+          {
+            "title": "Consultez le journal d'audit",
+            "body": "Un rapide coup d'œil chaque mois vous aide à repérer tôt toute anomalie."
+          }
+        ]
+      },
+      "report": {
+        "eyebrow": "Divulgation responsable",
+        "title": "Vous avez trouvé une faille de sécurité ?",
+        "body": "Si vous pensez avoir trouvé une vulnérabilité dans un produit Cystence, veuillez nous en informer en privé avant de la partager ailleurs. Indiquez les étapes pour la reproduire, et nous l'examinerons rapidement.",
+        "cta": "Nous la signaler",
+        "board": "Ce qu'il faut inclure",
+        "items": [
+          "Le produit et la page concernés",
+          "Les étapes pour reproduire le problème",
+          "Ce que vous attendiez"
+        ]
+      },
+      "closing": {
+        "title": "Des questions sur la sécurité ?",
+        "body": "Parlez à notre équipe de l'accès, du traitement des données ou de la conformité pour votre entreprise.",
+        "primary": "Nous contacter",
+        "secondary": "Déclaration de confidentialité"
+      }
+    },
+    "status": {
+      "hero": {
+        "eyebrow": "État du système",
+        "title1": "Cystence",
+        "title2": "état des services.",
+        "sub": "L'état actuel de notre site web, de nos produits et de la synchronisation des factures avec les autorités fiscales. L'équipe Cystence met à jour cette page."
+      },
+      "overall": {
+        "operational": "Tous les systèmes sont opérationnels",
+        "degraded": "Certains systèmes rencontrent des problèmes",
+        "outage": "Certains systèmes sont hors service",
+        "maintenance": "Maintenance en cours"
+      },
+      "states": {
+        "operational": "Opérationnel",
+        "degraded": "Dégradé",
+        "outage": "Panne",
+        "maintenance": "Maintenance"
+      },
+      "components": {
+        "eyebrow": "Services",
+        "title": "État actuel par service",
+        "items": [
+          {
+            "key": "website",
+            "name": "Site web",
+            "body": "cystence.com et ses pages."
+          },
+          {
+            "key": "finards",
+            "name": "Finards Lite",
+            "body": "L'application Finards Lite."
+          },
+          {
+            "key": "taxSync",
+            "name": "Synchronisation avec les autorités fiscales",
+            "body": "Transmission des factures électroniques à la FBR, à la PRA et au SRB."
+          },
+          {
+            "key": "nova",
+            "name": "NOVA Enterprise",
+            "body": "La suite NOVA Enterprise."
+          },
+          {
+            "key": "ai",
+            "name": "Cystence AI",
+            "body": "Réponses et résumés générés par l'IA dans nos produits."
+          },
+          {
+            "key": "api",
+            "name": "Cystence API",
+            "body": "La REST API pour les intégrations."
+          }
+        ]
+      },
+      "incidents": {
+        "eyebrow": "Incidents récents",
+        "title": "Historique des incidents",
+        "empty": "Aucun incident n'a été publié.",
+        "authority": "La FBR, la PRA et le SRB exploitent leurs propres systèmes. Lorsque leurs systèmes sont indisponibles, la synchronisation des factures peut être retardée même si Cystence fonctionne normalement."
+      },
+      "help": {
+        "title": "Vous rencontrez un problème ?",
+        "body": "Si quelque chose ne fonctionne pas et n'est pas indiqué ici, faites-le-nous savoir.",
+        "cta": "Contacter l'assistance"
       }
     }
   }

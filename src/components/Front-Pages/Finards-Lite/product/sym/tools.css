@@ -268,3 +268,12 @@
 .cy-dark .sy-tools-face { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), -6px 6px 0 0 var(--st-slab); }
 .cy-dark .sy-tools-tile.soon .sy-tools-face { box-shadow: inset 0 0 0 1px rgba(222, 170, 50, 0.4), -6px 6px 0 0 #241f10; }
 .cy-dark .sy-tools-leaf svg { stroke: #8cc0de; }
+
+/* RTL (Arabic, Urdu), desktop: copy on the right; the tile field is mirrored to the left.
+   The frame flip mirrors the tile positions; each plane then maps x to 80 - x before the
+   isometric matrix, so the two reflections cancel and logos and labels never read backwards. */
+@media (min-width: 1200px) {
+  [dir="rtl"] .sy-tools .sy-tools-title, [dir="rtl"] .sy-tools .sy-tools-body { left: auto; right: 160px; }
+  [dir="rtl"] .sy-tools-frame { transform: scaleX(-1); }
+  [dir="rtl"] .sy-tools-plane { transform: matrix(-0.83205, 0.5547, 0.830139, 0.557556, 66.564, -44.376); }
+}

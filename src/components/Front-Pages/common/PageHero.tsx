@@ -18,7 +18,7 @@ type Props = {
 
 const d = (n: number) => ({ "--d": `${n * 0.08}s` }) as CSSProperties;
 const Arrow = () => (
-  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+  <svg className="ph-arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
     <path d="M2.5 7h9M7.5 3l4 4-4 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );

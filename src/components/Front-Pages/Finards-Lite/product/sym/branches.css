@@ -5,7 +5,7 @@
   --ink: #2e2926;
   --surface: #f5f3f2;
   position: relative;
-  height: 700px;
+  height: 810px;
   color: var(--ink);
   font-family: Inter, "Inter Placeholder", sans-serif;
 }
@@ -14,8 +14,10 @@
 /* badge */
 .sy-branches-soon {
   position: absolute;
-  left: 160.5px;
+  left: 0;
+  right: 0;
   top: 0;
+  text-align: center;
   opacity: 0;
   transform: translateY(10px);
   transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
@@ -42,9 +44,11 @@
 /* header */
 .sy-branches-title {
   position: absolute;
-  left: 160.5px;
+  left: 0;
+  right: 0;
   top: 44px;
-  width: 440px;
+  width: auto;
+  text-align: center;
   margin: 0;
   font-family: "General Sans", "General Sans Placeholder", sans-serif;
   font-weight: 500;
@@ -55,11 +59,13 @@
 }
 .sy-branches-ln { display: block; overflow: clip; overflow-clip-margin: 0.12em; }
 .sy-branches-ln > span { display: block; transform: translateY(108%); transition: transform 1.1s var(--ease) var(--d, 0s); }
+/* description sits under the heading; the card below is pushed down 110px to make room */
 .sy-branches-lede {
   position: absolute;
-  left: 639.5px;
-  top: 56.5px;
-  width: 500px;
+  left: 370px;
+  top: 166px;
+  width: 560px;
+  text-align: center;
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 1.1s var(--ease) 0.22s, transform 1.1s var(--ease) 0.22s;
@@ -70,7 +76,7 @@
 .sy-branches-card {
   position: absolute;
   left: 0;
-  top: 186px;
+  top: 296px;
   width: 1300px;
   height: 514px;
   border-radius: 24px;
@@ -252,4 +258,15 @@
   .sy-branches-soon, .sy-branches-lede, .sy-branches-point, .sy-branches-plane, .sy-branches-centre, .sy-branches-move, .sy-branches-ln > span { opacity: 1 !important; transform: none !important; transition: none !important; }
   .sy-branches-tag i::after { animation: none; opacity: 0; }
   .sy-branches-pill, .sy-branches-dots i { animation: none; }
+}
+
+/* centred header: heading and description centred at every width */
+@media (max-width: 1199.98px) {
+  .sy-branches-soon, .sy-branches-title, .sy-branches-lede { margin-left: auto; margin-right: auto; text-align: center; }
+}
+
+/* RTL (Arabic, Urdu), desktop: points on the left, diagram mirrored to the right (1300 - 314.3) */
+@media (min-width: 1200px) {
+  [dir="rtl"] .sy-branches-points { left: 48px; }
+  [dir="rtl"] .sy-branches-origin { left: 985.7px; }
 }

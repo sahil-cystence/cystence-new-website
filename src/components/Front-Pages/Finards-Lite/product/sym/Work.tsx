@@ -503,11 +503,11 @@ export default function Work({ t }: { t: W }) {
     let raf = 0;
     const update = () => {
       raf = 0;
-      /* pin line: desktop 242 (CSS), tablet under the 72px bar, phone under the sticky heading */
+      /* pin line: desktop 352 (CSS), tablet under the 72px bar, phone under the sticky heading */
       const vw = window.innerWidth;
-      /* short desktop screens (Symmetry: under ~780px tall): heading scrolls away, cards pin at 136 */
+      /* short desktop screens (under ~880px tall, so the 216px head + 500px card fit): heading scrolls away, cards pin at 136 */
       const zoom = parseFloat((el.closest(".fp") as HTMLElement | null)?.style.zoom || "") || 1;
-      const compact = vw >= 1200 && window.innerHeight / zoom < 780;
+      const compact = vw >= 1200 && window.innerHeight / zoom < 880;
       el.toggleAttribute("data-compact", compact);
       const want = compact ? "136px" : vw >= 1200 ? "" : vw >= 768 ? "88px" : `${64 + heading.offsetHeight + 10}px`;
       if (el.style.getPropertyValue("--stack-top") !== want) el.style.setProperty("--stack-top", want);

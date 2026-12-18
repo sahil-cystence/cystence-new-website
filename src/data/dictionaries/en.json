@@ -33,6 +33,22 @@
     "blog": {
       "title": "Blog · Cystence",
       "description": "Notes from the Cystence team on FBR digital invoicing, Finards Lite, NOVA Enterprise ERP, multi-branch businesses and IoT."
+    },
+    "terms": {
+      "title": "Terms of service · Cystence",
+      "description": "The terms that apply when you use cystence.com and Cystence products, including Finards Lite and NOVA Enterprise."
+    },
+    "privacy": {
+      "title": "Privacy statement · Cystence",
+      "description": "What information Cystence collects, why we collect it, who we share it with and the choices you have."
+    },
+    "security": {
+      "title": "Security and compliance · Cystence",
+      "description": "How Cystence protects your business data: role-based access, encryption, audit logs, automatic backups and FBR, PRA and SRB digital invoicing."
+    },
+    "status": {
+      "title": "Status · Cystence",
+      "description": "Current status of the Cystence website, Finards Lite, NOVA Enterprise and tax authority invoice sync."
     }
   },
   "home": {
@@ -2070,6 +2086,404 @@
         "again": "Send another message",
         "error": "Something went wrong. Please try again.",
         "invalid": "Please add your name, a valid email and a short message."
+      }
+    }
+  },
+  "legalPages": {
+    "common": {
+      "updated": "Last updated",
+      "updatedDate": "18 December 2026",
+      "onThisPage": "On this page",
+      "related": "Related",
+      "terms": "Terms of service",
+      "privacy": "Privacy statement",
+      "security": "Security and compliance",
+      "status": "Status",
+      "questions": {
+        "title": "Questions about this page?",
+        "body": "Send us a message and the Cystence team will get back to you.",
+        "cta": "Contact us"
+      }
+    },
+    "terms": {
+      "hero": {
+        "eyebrow": "Legal",
+        "title1": "Terms of",
+        "title2": "service.",
+        "sub": "The rules that apply when you use cystence.com, Finards Lite, NOVA Enterprise and our other products. Written to be read, not skimmed past."
+      },
+      "sections": [
+        {
+          "id": "agreement",
+          "title": "About these terms",
+          "body": [
+            "These terms are an agreement between you and Cystence (Pvt) Ltd, a company based in Hyderabad, Pakistan. They cover the cystence.com website and every Cystence product and service, including Finards Lite and NOVA Enterprise.",
+            "By creating an account or using our products, you agree to these terms. If you use them for a business or other organisation, you accept these terms on its behalf and confirm you are allowed to do so."
+          ]
+        },
+        {
+          "id": "accounts",
+          "title": "Your account",
+          "body": [
+            "You are responsible for your account and for everything done with it."
+          ],
+          "list": [
+            "Give us accurate details and keep them up to date.",
+            "Keep your password and sign-in methods private.",
+            "Give each person on your team their own login and only the access their job needs.",
+            "Tell us straight away if you think someone has used your account without permission."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "Acceptable use",
+          "body": [
+            "Use Cystence products for lawful business purposes only. You must not:"
+          ],
+          "list": [
+            "break any law, or help someone else break one;",
+            "try to access accounts, data or systems that are not yours;",
+            "copy, resell or reverse engineer our software, except where the law allows it;",
+            "upload malware or interfere with how our services run;",
+            "use our products to send spam or misleading information."
+          ]
+        },
+        {
+          "id": "data",
+          "title": "Your data",
+          "body": [
+            "The business data you enter, such as invoices, stock, customers and accounts, belongs to you. You give us permission to store and process it only so we can run the service for you.",
+            "Our Privacy statement explains how we handle personal information. You can ask us for a copy of your data at any time."
+          ]
+        },
+        {
+          "id": "tax",
+          "title": "Tax and compliance features",
+          "body": [
+            "Finards Lite can prepare and submit digital invoices to the FBR, PRA and SRB. These features help you meet your obligations, but you remain responsible for the accuracy of your invoices, tax rates and filings.",
+            "The tax authorities run their own systems. We are not responsible for delays or errors caused by those systems being unavailable."
+          ]
+        },
+        {
+          "id": "fees",
+          "title": "Plans, fees and trials",
+          "body": [
+            "Prices and plan limits are shown on our pricing page or in your order. Fees are charged in advance for each billing period and do not include taxes unless stated.",
+            "Free trials end on the date shown when you sign up. If a payment is overdue, we may limit or pause your account after giving you notice."
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "Availability and changes",
+          "body": [
+            "We work to keep our services available and fast, but we cannot promise they will never be interrupted. We may need planned maintenance, and we will try to schedule it outside business hours.",
+            "We improve our products all the time. If we remove a feature you depend on, we will tell you in advance where we reasonably can."
+          ]
+        },
+        {
+          "id": "ip",
+          "title": "Our intellectual property",
+          "body": [
+            "Cystence software, designs, logos and content belong to Cystence or our licensors. These terms give you the right to use our products, not to own them. If you send us feedback, we may use it to improve our products without any obligation to you."
+          ]
+        },
+        {
+          "id": "termination",
+          "title": "Ending your use",
+          "body": [
+            "You can stop using our products at any time. We may suspend or close an account that breaks these terms, after giving notice where the situation allows.",
+            "When an account closes, you can ask for an export of your data within 30 days. After that, we may delete it, except where the law requires us to keep it."
+          ]
+        },
+        {
+          "id": "liability",
+          "title": "Disclaimers and liability",
+          "body": [
+            "Our products are provided as they are. To the extent the law allows, we do not give any warranty that is not written in these terms.",
+            "To the extent the law allows, Cystence is not liable for indirect or consequential losses, such as lost profits or lost data. Our total liability for any claim is limited to the fees you paid us in the 12 months before the claim."
+          ]
+        },
+        {
+          "id": "law",
+          "title": "Governing law",
+          "body": [
+            "These terms are governed by the laws of Pakistan. Any dispute will be handled by the courts in Hyderabad, Sindh, unless the law requires otherwise."
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "Changes to these terms",
+          "body": [
+            "We may update these terms. When a change is important, we will tell you by email or in the product before it takes effect. The date at the top of this page shows when they last changed."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "hero": {
+        "eyebrow": "Legal",
+        "title1": "Privacy",
+        "title2": "statement.",
+        "sub": "What information we collect, why we need it, who we share it with and the choices you have. In plain language."
+      },
+      "sections": [
+        {
+          "id": "who",
+          "title": "Who we are",
+          "body": [
+            "Cystence (Pvt) Ltd builds business software, including Finards Lite and NOVA Enterprise. Our office is at Dawood Centre, Auto Bahn, Hyderabad, Pakistan. This statement covers cystence.com and our products."
+          ]
+        },
+        {
+          "id": "collect",
+          "title": "Information we collect",
+          "body": [
+            "We only collect what we need to run our website and products:"
+          ],
+          "list": [
+            "Contact details you send us, such as your name, email, phone number, company and message.",
+            "Account details, such as the names and emails of the people on your team and their roles.",
+            "Business data you enter into our products, such as invoices, stock, customers and accounts.",
+            "Technical data, such as your browser, device and the pages you visit, to keep our services secure and working."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "How we use it",
+          "body": [
+            "We use your information to:"
+          ],
+          "list": [
+            "run, support and improve our products;",
+            "answer your questions and demo requests;",
+            "send you service messages, such as security alerts and billing notices;",
+            "protect our services and our customers from fraud and abuse;",
+            "meet our legal obligations."
+          ]
+        },
+        {
+          "id": "share",
+          "title": "Who we share it with",
+          "body": [
+            "We do not sell your personal information. We only share it when we need to:"
+          ],
+          "list": [
+            "with service providers who host or support our products, under contracts that protect your data;",
+            "with the FBR, PRA or SRB when you submit digital invoices through Finards Lite;",
+            "when the law or a valid legal request requires it."
+          ]
+        },
+        {
+          "id": "cookies",
+          "title": "Cookies and local storage",
+          "body": [
+            "Our website uses a cookie to remember your language and your browser's storage to remember whether you chose the light or dark theme. These are needed for the site to work the way you set it."
+          ]
+        },
+        {
+          "id": "retention",
+          "title": "How long we keep it",
+          "body": [
+            "We keep your information while your account is active or while we need it to answer you. When it is no longer needed, we delete it, unless tax or other laws require us to keep it for longer."
+          ]
+        },
+        {
+          "id": "security",
+          "title": "How we protect it",
+          "body": [
+            "We use encryption in transit and at rest, role-based access, audit logs and automatic backups. Our Security and compliance page explains these in more detail."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Your choices",
+          "body": [
+            "You can ask us to:"
+          ],
+          "list": [
+            "show you the personal information we hold about you;",
+            "correct information that is wrong;",
+            "delete information we no longer need;",
+            "give you a copy of your data in a format you can use elsewhere;",
+            "stop sending you marketing messages."
+          ]
+        },
+        {
+          "id": "children",
+          "title": "Children",
+          "body": [
+            "Our products are built for businesses. They are not meant for children, and we do not knowingly collect information from them."
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "Changes and contact",
+          "body": [
+            "We may update this statement as our products change. The date at the top of this page shows when it last changed. To ask a question or make a request, contact us through our contact page."
+          ]
+        }
+      ]
+    },
+    "security": {
+      "hero": {
+        "eyebrow": "Security and compliance",
+        "title1": "Your books,",
+        "title2": "kept safe.",
+        "sub": "You trust Cystence with your invoices, stock and accounts. Here is how we protect them, and how tax compliance is built in.",
+        "primary": "How we protect data",
+        "secondary": "Report an issue"
+      },
+      "pillars": {
+        "eyebrow": "How we protect your data",
+        "title1": "Security built in,",
+        "title2": "not added on.",
+        "items": [
+          {
+            "icon": "people",
+            "title": "Role-based access",
+            "body": "Each person sees only what their job needs. SSO lets your team sign in with the accounts they already use."
+          },
+          {
+            "icon": "shield",
+            "title": "Encrypted end to end",
+            "body": "TLS/SSL protects data in transit, and AES-256 protects it at rest."
+          },
+          {
+            "icon": "doc",
+            "title": "Every change on record",
+            "body": "Audit logs show who changed what, and when, so nothing happens without a trace."
+          },
+          {
+            "icon": "cloud",
+            "title": "Backed up automatically",
+            "body": "Automated cloud backups keep your books safe if something goes wrong."
+          }
+        ]
+      },
+      "compliance": {
+        "eyebrow": "Tax compliance",
+        "title1": "Digital invoicing",
+        "title2": "that meets the rules.",
+        "body": "Finards Lite submits digital invoices to the tax authorities in real time, so your records and theirs match.",
+        "items": [
+          {
+            "title": "FBR",
+            "body": "Real-time sync with the Federal Board of Revenue."
+          },
+          {
+            "title": "PRA",
+            "body": "Punjab Revenue Authority digital invoicing."
+          },
+          {
+            "title": "SRB",
+            "body": "Sindh Revenue Board digital invoicing."
+          }
+        ]
+      },
+      "yourPart": {
+        "eyebrow": "Your part",
+        "title1": "Security is shared.",
+        "title2": "Here is what helps most.",
+        "body": "Our controls work best when your team uses them well. These steps take minutes and make a real difference.",
+        "points": [
+          {
+            "title": "Give each person their own login",
+            "body": "Shared accounts make the audit log useless."
+          },
+          {
+            "title": "Keep roles tight",
+            "body": "Review who can see what, and remove access when someone leaves."
+          },
+          {
+            "title": "Check the audit log",
+            "body": "A quick look each month helps you spot anything unusual early."
+          }
+        ]
+      },
+      "report": {
+        "eyebrow": "Responsible disclosure",
+        "title": "Found a security issue?",
+        "body": "If you think you have found a vulnerability in a Cystence product, please tell us privately before sharing it anywhere else. Include the steps to reproduce it, and we will look into it quickly.",
+        "cta": "Report it to us",
+        "board": "What to include",
+        "items": [
+          "Which product and page",
+          "Steps to reproduce",
+          "What you expected to happen"
+        ]
+      },
+      "closing": {
+        "title": "Questions about security?",
+        "body": "Talk to our team about access, data handling or compliance for your business.",
+        "primary": "Contact us",
+        "secondary": "Privacy statement"
+      }
+    },
+    "status": {
+      "hero": {
+        "eyebrow": "System status",
+        "title1": "Cystence",
+        "title2": "service status.",
+        "sub": "The current state of our website, products and tax authority invoice sync. The Cystence team updates this page."
+      },
+      "overall": {
+        "operational": "All systems operational",
+        "degraded": "Some systems are having problems",
+        "outage": "Some systems are down",
+        "maintenance": "Maintenance in progress"
+      },
+      "states": {
+        "operational": "Operational",
+        "degraded": "Degraded",
+        "outage": "Outage",
+        "maintenance": "Maintenance"
+      },
+      "components": {
+        "eyebrow": "Services",
+        "title": "Current status by service",
+        "items": [
+          {
+            "key": "website",
+            "name": "Website",
+            "body": "cystence.com and its pages."
+          },
+          {
+            "key": "finards",
+            "name": "Finards Lite",
+            "body": "The Finards Lite app."
+          },
+          {
+            "key": "taxSync",
+            "name": "Tax authority sync",
+            "body": "Digital invoice submission to the FBR, PRA and SRB."
+          },
+          {
+            "key": "nova",
+            "name": "NOVA Enterprise",
+            "body": "The NOVA Enterprise suite."
+          },
+          {
+            "key": "ai",
+            "name": "Cystence AI",
+            "body": "AI answers and summaries inside our products."
+          },
+          {
+            "key": "api",
+            "name": "Cystence API",
+            "body": "The REST API for integrations."
+          }
+        ]
+      },
+      "incidents": {
+        "eyebrow": "Recent incidents",
+        "title": "Incident history",
+        "empty": "No incidents have been posted.",
+        "authority": "The FBR, PRA and SRB run their own systems. When their systems are down, invoice sync can be delayed even when Cystence is working normally."
+      },
+      "help": {
+        "title": "Having a problem?",
+        "body": "If something is not working and it is not listed here, let us know.",
+        "cta": "Contact support"
       }
     }
   }

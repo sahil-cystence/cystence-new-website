@@ -1,0 +1,2490 @@
+{
+  "metadata": {
+    "title": "Cystence | AI سے چلنے والا ERP اور FBR ڈیجیٹل انوائسنگ",
+    "description": "Cystence پاکستان کے کاروباروں کے لیے AI سے چلنے والا ERP، POS اور FBR، PRA اور SRB کے مطابق ڈیجیٹل انوائسنگ تیار کرتا ہے۔",
+    "home": {
+      "title": "Cystence | AI سے چلنے والا ERP اور FBR ڈیجیٹل انوائسنگ",
+      "description": "Cystence پاکستان کے کاروباروں کے لیے AI سے چلنے والا ERP، POS اور FBR، PRA اور SRB کے مطابق ڈیجیٹل انوائسنگ تیار کرتا ہے۔"
+    },
+    "finardsLite": {
+      "title": "Finards Lite · Cystence",
+      "description": "Finards Lite، Cystence کی AI سے چلنے والی فنانس اور ڈیجیٹل انوائسنگ ایپ ہے جو اسٹاک، سیلز اور ٹیکس کا حساب رکھتی ہے اور FBR کے ساتھ ریئل ٹائم میں سنک ہوتی ہے۔"
+    },
+    "products": {
+      "title": "پروڈکٹس · Cystence",
+      "description": "Cystence کی پروڈکٹس: Finards Lite (FBR، PRA اور SRB ڈیجیٹل انوائسنگ اور POS کے ساتھ AI سے چلنے والا ERP)، NOVA Enterprise ERP، Cystence IoT اور ہوٹل مینجمنٹ سافٹ ویئر۔"
+    },
+    "enterprise": {
+      "title": "NOVA Enterprise ERP · Cystence",
+      "description": "NOVA، Cystence کا مکمل انٹرپرائز ERP ہے: فنانس، کنٹرولنگ، سیلز، پروکیورمنٹ، ویئرہاؤس، پروڈکشن، کوالٹی، مینٹیننس، پروجیکٹس اور HR، سب ایک ہی لیجر پر۔"
+    },
+    "about": {
+      "title": "ہمارے بارے میں · Cystence",
+      "description": "Cystence (Pvt) Ltd حیدرآباد میں اپنے دفتر سے پاکستان کے کاروباروں کے لیے سافٹ ویئر بناتی ہے: Finards Lite، NOVA Enterprise ERP، Cystence IoT اور ہوٹل مینجمنٹ۔"
+    },
+    "careers": {
+      "title": "کیریئرز · Cystence",
+      "description": "پاکستان کے کاروباروں کے لیے ERP، ٹیکس کمپلائنس، AI، IoT ڈیوائسز اور ہوٹل سافٹ ویئر پر کام کریں۔ حیدرآباد میں Cystence کی خالی آسامیاں دیکھیں۔"
+    },
+    "contact": {
+      "title": "رابطہ · Cystence",
+      "description": "ڈیمو حاصل کریں، Finards Lite یا NOVA Enterprise کے بارے میں پوچھیں، یا Cystence ٹیم کو پیغام بھیجیں۔ دفتر: داؤد سینٹر، آٹو بھان، حیدرآباد، پاکستان۔"
+    },
+    "blog": {
+      "title": "بلاگ · Cystence",
+      "description": "FBR ڈیجیٹل انوائسنگ، Finards Lite، NOVA Enterprise ERP، ملٹی برانچ کاروبار اور IoT پر Cystence ٹیم کی تحریریں۔"
+    },
+    "terms": {
+      "title": "شرائطِ استعمال · Cystence",
+      "description": "وہ شرائط جو cystence.com اور Cystence کی پروڈکٹس، بشمول Finards Lite اور NOVA Enterprise، استعمال کرنے پر لاگو ہوتی ہیں۔"
+    },
+    "privacy": {
+      "title": "پرائیویسی اسٹیٹمنٹ · Cystence",
+      "description": "Cystence کون سی معلومات جمع کرتا ہے، کیوں جمع کرتا ہے، کس کے ساتھ شیئر کرتا ہے اور آپ کے پاس کیا اختیارات ہیں۔"
+    },
+    "security": {
+      "title": "سیکیورٹی اور کمپلائنس · Cystence",
+      "description": "Cystence آپ کے کاروباری ڈیٹا کی حفاظت کیسے کرتا ہے: رول کی بنیاد پر رسائی، انکرپشن، آڈٹ لاگز، خودکار بیک اپ اور FBR، PRA اور SRB ڈیجیٹل انوائسنگ۔"
+    },
+    "status": {
+      "title": "سروس اسٹیٹس · Cystence",
+      "description": "Cystence ویب سائٹ، Finards Lite، NOVA Enterprise اور ٹیکس اتھارٹی انوائس سنک کی موجودہ صورتحال۔"
+    }
+  },
+  "home": {
+    "aiPrompts": {
+      "setUpCystenceWithYour": "اپنے ایجنٹ کے ذریعے Cystence سیٹ اپ کریں",
+      "claudeCode": "Claude Code",
+      "codex": "Codex",
+      "grokBuild": "Grok Build",
+      "or": "یا",
+      "copyPrompt": "پرامپٹ کاپی کریں",
+      "aiPromptIcon": "AI پرامپٹ آئیکن",
+      "usingClaudeOrChatgptAdd": "Claude یا ChatGPT استعمال کر رہے ہیں؟ شامل کریں ",
+      "officialCystenceConnectors": "Cystence کے آفیشل کنیکٹرز",
+      "sym": ".",
+      "copyPromptText": "میرے کاروبار کے لیے Cystence (cystence.com) کا AI سے چلنے والا ERP، Finards Lite سیٹ اپ کرنے میں میری مدد کریں۔"
+    },
+    "invoiceSyncBlock": {
+      "liveInvoiceTracker": "لائیو انوائس ٹریکر",
+      "smallInvoiceErrorsTurnInto": "انوائس کی چھوٹی غلطیاں بڑے ٹیکس مسائل بن جاتی ہیں",
+      "whenASaleChangesYour": "جب کوئی سیل بدلتی ہے تو آپ کے کھاتے اور ٹیکس ریکارڈ ہمیشہ ساتھ نہیں بدلتے۔ Cystence ہر انوائس کو جمع کرانے سے پہلے جانچتا ہے، تاکہ کوئی غلط رقم کبھی FBR، PRA یا SRB تک نہ پہنچے۔",
+      "invoicesThatStayInSync": "انوائسز جو FBR کے ساتھ ہمیشہ سنک رہیں"
+    },
+    "branchNumbersBlock": {
+      "recordedInASystemIsn": "سسٹم میں درج ہونا اور کاروبار کے لیے مفید ہونا ایک بات نہیں",
+      "mostSoftwareFocusesOnStoring": "زیادہ تر سافٹ ویئر صرف آپ کا ڈیٹا محفوظ کرنے پر توجہ دیتے ہیں۔ یہ آسان حصہ ہے۔ Cystence یقینی بناتا ہے کہ آپ جو دیکھیں وہ قابلِ بھروسہ ہو۔ اس لیے جب آپ کی ٹیم یا Finards AI کوئی رپورٹ دیکھے تو انہیں ریئل ٹائم اعداد ملیں۔",
+      "rightNumbersForEveryBranch": "ہر برانچ کے لیے درست اعداد"
+    },
+    "systemSection": {
+      "aSystemBuiltToKeep": "ایک ایسا سسٹم جو آپ کے کھاتوں کو صرف درج ہی نہیں بلکہ درست بھی رکھے۔",
+      "runEveryBranchOnOne": "ہر برانچ ایک ERP پر چلائیں",
+      "financeSalesInventoryAndHr": "تمام برانچوں میں فنانس، سیلز، انوینٹری اور HR، ایک مربوط پلیٹ فارم پر۔",
+      "fbrSync": "FBR سنک",
+      "proactivelyCatchInvoiceErrors": "انوائس کی غلطیاں پہلے ہی پکڑیں",
+      "validatesEveryInvoiceBeforeFbr": "FBR کو جمع کرانے سے پہلے ہر انوائس کی جانچ کرتا ہے اور جو پاس نہ ہو اس کی نشاندہی کرتا ہے۔",
+      "finardsAi": "Finards AI",
+      "turnDataIntoAnswers": "ڈیٹا کو جوابات میں بدلیں",
+      "teamsCanAskFinardsAi": "ٹیمیں سیلز، اسٹاک یا کیش فلو کے بارے میں Finards AI سے پوچھ کر فوری جوابات حاصل کر سکتی ہیں۔",
+      "cystenceAi": "Cystence AI",
+      "knowWhatToFixBefore": "نقصان سے پہلے جانیں کہ کیا ٹھیک کرنا ہے",
+      "spotsAnomaliesLowStockAnd": "بے قاعدگیوں، کم اسٹاک اور سست ادائیگیوں کی نشاندہی کرتا ہے، اور بتاتا ہے کہ پہلے کس پر عمل کریں۔",
+      "biDashboards": "BI ڈیش بورڈز"
+    },
+    "quoteSection": {
+      "emilyDurEs": "ایملی دوراز",
+      "bunqLogo": "bunq لوگو",
+      "thisArchitectureFixedOurEntire": "​“اس آرکیٹیکچر نے ہماری پوری انوائسنگ قطار فوراً ٹھیک کر دی۔”",
+      "farhanKAhmed": "فرحان کے احمد",
+      "sym": "،",
+      "cystenceCustomer": "Cystence کسٹمر",
+      "apexRetail": "Apex Retail",
+      "seeFinardsLite": "Finards Lite دیکھیں"
+    },
+    "enterpriseSection": {
+      "enterpriseGradeErpThatStays": "انٹرپرائز گریڈ ERP جو بڑے پیمانے پر بھی درست رہے",
+      "roleBasedAccessSsoAudit": "رول بیسڈ رسائی، SSO، آڈٹ لاگز، AES-256 انکرپشن اور رہنمائی کے ساتھ آن بورڈنگ۔ ان ٹیموں کے لیے جنہیں سیکیورٹی، کنٹرول اور ترقی چاہیے۔",
+      "getADemo": "ڈیمو حاصل کریں",
+      "onboardingAndSupport": "آن بورڈنگ اور سپورٹ",
+      "aDedicatedOnboardingTeamCsv": "مخصوص آن بورڈنگ ٹیم، CSV یا API کے ذریعے ڈیٹا منتقلی اور صفر ڈاؤن ٹائم کے ساتھ آپ جلد کام شروع کر کے ترقی کے لیے تیار ہو جاتے ہیں۔",
+      "accessControl": "رسائی کنٹرول",
+      "roleBasedPermissionsAcrossBranches": "تمام برانچوں میں رول بیسڈ اجازتوں سے آپ طے کر سکتے ہیں کہ کون آپ کے ریکارڈ دیکھ اور ایڈٹ کر سکتا ہے۔",
+      "securityAndCompliance": "سیکیورٹی اور کمپلائنس",
+      "tlsSslAndAes256": "TLS/SSL اور AES-256 انکرپشن، آڈٹ لاگز، SSO اور خودکار کلاؤڈ بیک اپس آپ کے کاروباری ڈیٹا کو محفوظ رکھتے ہیں۔",
+      "branchLevelAccess": "برانچ لیول رسائی",
+      "withBranchLevelAccessOnly": "برانچ لیول رسائی کے ساتھ صرف آپ کے منتخب مینیجرز، عملہ یا مجاز صارفین ہی آپ کے مالی ریکارڈ دیکھ سکتے ہیں۔",
+      "trustedByBusinessesAcrossPakistan": "پورے پاکستان کے کاروباروں کا اعتماد",
+      "ajmer": "Ajmer",
+      "connectedOperationsOnOnePlatform": "ایک پلیٹ فارم پر مربوط آپریشنز",
+      "sanitrol": "Sanitrol",
+      "realTimeReportingAcrossEvery": "ہر برانچ میں ریئل ٹائم رپورٹنگ",
+      "vtrGases": "VTR Gases",
+      "taxReadyInvoicingWithFewer": "کم دستی مراحل کے ساتھ ٹیکس کے لیے تیار انوائسنگ",
+      "rkGold": "RK-Gold",
+      "inventoryAndFinanceKeptIn": "انوینٹری اور فنانس ہمیشہ سنک میں"
+    },
+    "testimonialSection": {
+      "aHeadshotOfJohnLueders": "جان لوڈرز کی تصویر",
+      "freedompayLogo": "FreedomPay لوگو",
+      "thisSystemSavesOurBackend": "“یہ سسٹم روزانہ ہماری بیک اینڈ ٹیم کے جانچ پڑتال کے کئی گھنٹے بچاتا ہے۔”",
+      "elenaRostova": "ایلینا روستووا",
+      "sym": "،",
+      "cystenceCustomer": "Cystence کسٹمر",
+      "corecartSolutions": "CoreCart Solutions",
+      "exploreFinards": "Finards دیکھیں"
+    },
+    "customerStories": {
+      "customers": "کسٹمرز",
+      "companiesLikeYoursAreRunning": "آپ جیسی کمپنیاں Cystence کے ساتھ زیادہ سمجھداری سے کام کر رہی ہیں",
+      "viewAll": "سب دیکھیں",
+      "verifoneLogo": "Verifone لوگو",
+      "readStory": "کہانی پڑھیں",
+      "verifoneThumbnail": "Verifone تھمب نیل",
+      "freedompayLogo": "FreedomPay لوگو",
+      "freedompayThumbnail": "FreedomPay تھمب نیل",
+      "bunqLogo": "bunq لوگو",
+      "aRainbowBackground": "قوسِ قزح والا پس منظر",
+      "sonarLogo": "Sonar لوگو"
+    },
+    "hero": {
+      "cystenceSellMoreFileLess": "Cystence: زیادہ بیچیں، کم فائل کریں",
+      "sellMore": "زیادہ بیچیں۔",
+      "fileLess": "کم فائل کریں۔",
+      "aiPoweredErpThatCloses": "AI سے چلنے والا ERP جو پورا چکر مکمل کرے۔ ہر سیل درج کریں، اسے FBR کے ساتھ سنک کریں، انسائٹس پر عمل کریں اور ترقی کریں، سب ایک ہی ڈیٹا سے۔",
+      "startFreeTrial": "مفت ٹرائل شروع کریں",
+      "getADemo": "ڈیمو حاصل کریں",
+      "howCystenceWorks": "Cystence کیسے کام کرتا ہے",
+      "record": "درج کریں",
+      "sync": "سنک",
+      "analyze": "تجزیہ",
+      "grow": "ترقی",
+      "finardsLite": "Finards Lite",
+      "recordsEverySale": " ہر سیل",
+      "andStockMove": "اور اسٹاک کی ہر نقل و حرکت ",
+      "asItHappens": "اسی وقت درج کرتا ہے۔",
+      "createAnInvoice": "انوائس بنائیں",
+      "inSeconds": " سیکنڈوں میں،",
+      "fromPosMobileOrThe": "POS، موبائل یا ویب سے۔",
+      "newInvoice": "نئی انوائس ",
+      "n": "⌘ N",
+      "customer": "کسٹمر",
+      "ahsanAutos": "احسن آٹوز",
+      "items": "آئٹمز",
+      "n3Lines": "3 لائنیں",
+      "salesTax18": "سیلز ٹیکس 18%",
+      "rs7353": "Rs 7,353",
+      "total": "کل",
+      "rs48200": "Rs 48,200",
+      "issueSync": "جاری اور سنک کریں",
+      "syncedWithFbr": "✓ FBR کے ساتھ سنک ہو گئی",
+      "sym": "/",
+      "sales": "سیلز",
+      "invoices": "انوائسز",
+      "searchInvoices": "انوائسز تلاش کریں… ",
+      "k": "⌘K",
+      "today": "آج",
+      "live": "لائیو",
+      "todaySSales": "آج کی سیلز",
+      "rs0": "Rs 0",
+      "n124VsYesterday": "↑ 12.4% کل کے مقابلے میں",
+      "n0": "0",
+      "n9ThisHour": "↑ 9 اس گھنٹے",
+      "syncedWithFbr2": "FBR کے ساتھ سنک شدہ",
+      "n126126": "126 / 126",
+      "allLive": "سب لائیو",
+      "avgBasket": "اوسط باسکٹ",
+      "n31": "↑ 3.1%",
+      "invoice": "انوائس",
+      "branch": "برانچ",
+      "amount": "رقم",
+      "fbr": "FBR",
+      "stockAlert": "اسٹاک الرٹ ",
+      "low": "کم",
+      "brakePadsBp220": "بریک پیڈز · BP-220",
+      "n12Left": "12 باقی",
+      "usualReorder": "معمول کا ری آرڈر",
+      "n50Units": "50 یونٹس",
+      "createPurchaseOrder": "پرچیز آرڈر بنائیں",
+      "everyInvoice": "ہر انوائس",
+      "syncsWith": " سنک ہوتی ہے ",
+      "fbrIris": "FBR IRIS",
+      "inRealTime": "کے ساتھ ریئل ٹائم میں۔ ",
+      "praAndSrb": "PRA اور SRB",
+      "too": " بھی۔",
+      "signedAndSent": "دستخط شدہ اور روانہ",
+      "theMoment": " جیسے ہی",
+      "youPressIssue": "آپ جاری کریں دبائیں۔",
+      "postFbrIrisInvoices": "POST /fbr/iris/invoices ",
+      "n200Ok412Ms": "200 OK · 412 ms",
+      "invoicenumber": "\"InvoiceNumber\"",
+      "sym2": ": ",
+      "inv2041": "\"INV-2041\"",
+      "sym3": ",",
+      "buyerntn": "\"BuyerNTN\"",
+      "n42177531": "\"4217753-1\"",
+      "items2": "\"Items\"",
+      "n3": "3",
+      "sym4": ", ",
+      "totalsalevalue": "\"TotalSaleValue\"",
+      "n40847": "40847",
+      "taxcharged": "\"TaxCharged\"",
+      "n7353": "7353",
+      "fbrinvoicenumber": "\"FBRInvoiceNumber\"",
+      "n1129847zxq2041": "\"1129847ZXQ2041\"",
+      "status": "\"Status\"",
+      "synced": "\"Synced\"",
+      "taxSync": "ٹیکس سنک",
+      "last30Minutes": "پچھلے 30 منٹ",
+      "syncedToday": "آج سنک ہوئیں",
+      "pra": "PRA",
+      "srb": "SRB",
+      "avgSyncTime": "اوسط سنک وقت",
+      "n041S": "0.41 s",
+      "n02S": "↓ 0.2 s",
+      "flowThroughThePipeline": "پائپ لائن میں بہاؤ",
+      "invoicesS": "انوائسز / s",
+      "pos": "POS",
+      "web": "ویب",
+      "mobile": "موبائل",
+      "finards": "Finards",
+      "cystenceAi": "Cystence AI",
+      "spotsTrendsAnd": " رجحانات پہچانتا ہے اور",
+      "flagsWhat": "بتاتا ہے کہ کس چیز پر ",
+      "needsAttention": "توجہ کی ضرورت ہے۔",
+      "askYourData": "اپنے ڈیٹا سے پوچھیں",
+      "inPlainEnglish": " سادہ انگریزی",
+      "orUrdu": "یا اردو میں۔",
+      "whyDidMarginDropIn": "پچھلے ہفتے کراچی میں مارجن کیوں کم ہوا؟",
+      "fuelSurchargeFrom3Suppliers": "3 سپلائرز کے فیول سرچارج سے اشیاء کی لاگت 4.1% بڑھ گئی۔ سیلز مستحکم رہیں۔",
+      "showThe3Suppliers": "3 سپلائرز دکھائیں",
+      "cystence": "Cystence",
+      "salesInsights": "سیلز انسائٹس",
+      "allBranches": "تمام برانچیں",
+      "last30Days": "پچھلے 30 دن",
+      "revenue": "آمدنی",
+      "n76": "↑ 7.6%",
+      "grossMargin": "مجموعی مارجن",
+      "n12Pts": "↓ 1.2 پوائنٹس",
+      "orders": "آرڈرز",
+      "n33": "↑ 3.3%",
+      "repeatBuyers": "دوبارہ خریدار",
+      "n21": "↑ 2.1%",
+      "grossMarginByDay": "یومیہ مجموعی مارجن",
+      "margin": "مارجن ",
+      "anomaly": "بے قاعدگی",
+      "marginDipKarachi": "مارجن میں کمی · کراچی",
+      "n314": "31.4%",
+      "needsAttention2": "توجہ درکار ",
+      "invoicesMissingBuyerNtn": "خریدار NTN کے بغیر انوائسز",
+      "receivablesOver60Days": "60 دن سے زائد واجب الوصول رقوم",
+      "rs412k": "Rs 412k",
+      "supplierPriceChange": "سپلائر کی قیمت میں تبدیلی",
+      "n41": "+4.1%",
+      "fixWithAi": "AI سے ٹھیک کریں",
+      "measureGrowthAcrossBranches": "تمام برانچوں میں ترقی ناپیں",
+      "with": " ",
+      "liveBiDashboards": "لائیو BI ڈیش بورڈز کے ساتھ۔",
+      "planStockAndCash": "اسٹاک اور کیش کی منصوبہ بندی کریں",
+      "with2": " ",
+      "forecastsYouCanTrust": "قابلِ اعتماد پیش گوئیوں کے ساتھ۔",
+      "forecastNext30Days": "پیش گوئی · اگلے 30 دن ",
+      "n92Confidence": "92% اعتماد",
+      "expectedRevenue": "متوقع آمدنی",
+      "cashOnHandAtMonth": "مہینے کے آخر میں موجود کیش",
+      "branchPerformance": "برانچ کارکردگی",
+      "thisQuarter": "اس سہ ماہی",
+      "branches": "برانچیں",
+      "n1ThisYear": "+1 اس سال",
+      "n18": "↑ 18%",
+      "netProfit": "خالص منافع",
+      "n11": "↑ 11%",
+      "stockTurns": "اسٹاک ٹرنز",
+      "n06": "↑ 0.6",
+      "revenueByBranch": "برانچ کے لحاظ سے آمدنی",
+      "vsLastQuarter": "پچھلی سہ ماہی کے مقابلے میں",
+      "hyderabad": "حیدرآباد",
+      "rs71m": "Rs 7.1M",
+      "n22": "↑ 22%",
+      "karachi": "کراچی",
+      "rs64m": "Rs 6.4M",
+      "n17": "↑ 17%",
+      "lahore": "لاہور",
+      "rs46m": "Rs 4.6M",
+      "n14": "↑ 14%",
+      "sukkur": "سکھر",
+      "rs29m": "Rs 2.9M",
+      "n9": "↑ 9%",
+      "multan": "ملتان",
+      "rs23m": "Rs 2.3M",
+      "new": "نیا",
+      "st": {
+        "lastHour": "پچھلے 60 منٹ",
+        "viewReport": "رپورٹ دیکھیں",
+        "viewAll": "سب دیکھیں",
+        "export": "ایکسپورٹ",
+        "overview": "جائزہ",
+        "items": "آئٹمز",
+        "fbrTab": "FBR",
+        "activity": "سرگرمی",
+        "sales": "سیلز",
+        "target": "ہدف",
+        "now": "ابھی",
+        "salesToday": "آج کی سیلز",
+        "invoicesTitle": "انوائسز",
+        "showing": "126 میں سے 126 دکھائی جا رہی ہیں",
+        "newChip": "نیا",
+        "subtotal": "ذیلی کل",
+        "fbrSync": "FBR سنک",
+        "created": "بنائی گئی",
+        "signed": "دستخط شدہ",
+        "sentIris": "IRIS کو بھیجی گئی",
+        "acknowledged": "وصولی کی تصدیق",
+        "fbrNo": "FBR انوائس نمبر",
+        "branchPos": "حیدرآباد · POS-02",
+        "stockCap1": "اسٹاک الرٹس",
+        "stockCap2": " اسٹاک ختم ہونے سے پہلے آپ کو WhatsApp پر مل جاتے ہیں۔",
+        "waTitle": "WhatsApp",
+        "waChan": "Finards الرٹس",
+        "waApp": "Finards",
+        "appTag": "APP",
+        "waTime": "2:28 PM",
+        "waMsg": "اسٹاک کم: بریک پیڈز · BP-220",
+        "waSub": "8 باقی · معمول کا ری آرڈر 50 یونٹس",
+        "createPo": "PO بنائیں",
+        "snooze": "بعد میں یاد دلائیں",
+        "openFinards": "Finards میں کھولیں",
+        "latency": "سنک لیٹنسی · p95",
+        "irisSlow": "IRIS سست · خودکار دوبارہ کوشش",
+        "lanes": "اتھارٹی کے لحاظ سے انوائسز",
+        "ok": "OK",
+        "retried": "دوبارہ کوشش",
+        "syncLog": "سنک لاگ",
+        "live": "لائیو",
+        "authority": "اتھارٹی",
+        "buyerNtn": "خریدار NTN",
+        "latencyF": "لیٹنسی",
+        "attempts": "کوششیں",
+        "request": "ریکویسٹ",
+        "menuHead": "INV-2046",
+        "viewReceipt": "FBR رسید دیکھیں",
+        "resend": "خریدار کو دوبارہ بھیجیں",
+        "retry": "سنک دوبارہ کریں",
+        "grossMargin": "مجموعی مارجن",
+        "marginDip": "مارجن میں کمی · کراچی",
+        "byMargin": "مارجن کے لحاظ سے انوائسز",
+        "flagged": "کم مارجن",
+        "normal": "معمول",
+        "cogs": "اشیاء کی لاگت",
+        "goods": "اشیاء",
+        "freight": "کرایہ اور سرچارج",
+        "anomaly": "بے قاعدگی",
+        "high": "زیادہ",
+        "drivers": "وجوہات",
+        "anomalyDesc": "13 سے 15 نومبر کے درمیان مارجن 33.2% سے کم ہو کر 29.1% رہ گیا۔ 3 سپلائرز کی وجہ سے اشیاء کی لاگت 4.1% بڑھ گئی۔",
+        "branch": "برانچ",
+        "detected": "شناخت",
+        "impact": "اثر",
+        "confidence": "اعتماد",
+        "aiCap1": "Cystence AI سے پوچھیں",
+        "aiCap2": " کہ کوئی بھی عدد کیوں بدلا۔",
+        "aboutAnomaly": "اس بے قاعدگی کے بارے میں",
+        "whyDrop": "یہاں مارجن کیوں کم ہوا؟",
+        "showSuppliers": "3 سپلائرز دکھائیں",
+        "seasonal": "کیا یہ موسمی ہے؟",
+        "revVsLast": "آمدنی بمقابلہ پچھلی سہ ماہی",
+        "thisQ": "اس سہ ماہی",
+        "lastQ": "پچھلی سہ ماہی",
+        "forecast": "پیش گوئی",
+        "topBranch": "سرفہرست برانچ",
+        "margin": "مارجن",
+        "topProducts": "سرفہرست پروڈکٹس",
+        "p1": "بریک پیڈز · BP-220",
+        "p2": "انجن آئل 5W-30",
+        "p3": "ایئر فلٹر · AF-12",
+        "trend": "رجحان"
+      }
+    }
+  },
+  "layout": {
+    "cta": {
+      "accurateBooksBetterDecisions": "درست کھاتے۔ بہتر فیصلے۔",
+      "yourDataAlreadyDrivesEvery": "آپ کا ڈیٹا پہلے ہی ہر فیصلے کی بنیاد ہے۔ کیا آپ کے اعداد درست، قوانین کے مطابق اور لائیو ہیں؟",
+      "startFreeTrial": "مفت ٹرائل شروع کریں",
+      "talkToSales": "سیلز ٹیم سے بات کریں",
+      "verifoneThumbnail": "Verifone تھمب نیل",
+      "verifoneLogoWhite": "Verifone لوگو - سفید",
+      "shaheenEnergy": "Shaheen Energy",
+      "seeHowShaheenEnergyRuns": "دیکھیں کہ Shaheen Energy اپنا کاروبار Cystence سافٹ ویئر پر کیسے چلاتی ہے",
+      "exploreFinards": "Finards دیکھیں",
+      "fbrDigitalInvoicingExplained": "FBR ڈیجیٹل انوائسنگ کی وضاحت",
+      "irisReadyQrInvoicesWith": "IRIS کے لیے تیار QR انوائسز، ریئل ٹائم سنک اور جمع کرانے سے پہلے جانچ کے ساتھ، FBR کے لیے تیار کردہ",
+      "readTheGuide": "گائیڈ پڑھیں",
+      "meetOurCustomers": "ہمارے کسٹمرز سے ملیں"
+    },
+    "footer": {
+      "products": "پروڈکٹس",
+      "pricing": "قیمتیں",
+      "finance": "فنانس",
+      "fbrSync": "FBR سنک",
+      "finardsAi": "Finards AI",
+      "biDashboards": "BI ڈیش بورڈز",
+      "auditLogs": "آڈٹ لاگز",
+      "pos": "POS",
+      "multiBranch": "ملٹی برانچ",
+      "roleBasedAccess": "رول بیسڈ رسائی",
+      "cystenceAi": "Cystence AI",
+      "cystenceApi": "Cystence API",
+      "restApi": "REST API",
+      "solutions": "سلوشنز",
+      "invoicing": "انوائسنگ",
+      "inventory": "انوینٹری",
+      "purchasing": "خریداری",
+      "hrStaff": "HR اور عملہ",
+      "retailPos": "ریٹیل POS",
+      "industries": "صنعتیں",
+      "manufacturing": "مینوفیکچرنگ",
+      "automotive": "آٹوموٹیو",
+      "distribution": "ڈسٹری بیوشن",
+      "retail": "ریٹیل",
+      "sectors": "شعبے",
+      "smes": "SMEs",
+      "enterprise": "انٹرپرائز",
+      "startWithCystence": "Cystence سے آغاز",
+      "freeTrial": "مفت ٹرائل",
+      "iotIntegration": "IoT انٹیگریشن",
+      "integrations": "انٹیگریشنز",
+      "resources": "وسائل",
+      "blog": "بلاگ",
+      "changelog": "تبدیلیوں کی فہرست",
+      "eventsDemos": "ایونٹس اور ڈیمو",
+      "videos": "ویڈیوز",
+      "customerStories": "کسٹمرز کی کہانیاں",
+      "cystenceInsights": "Cystence Insights",
+      "getStarted": "شروع کریں",
+      "n14DayFreeTrial": "14 دن کا مفت ٹرائل",
+      "accounting": "اکاؤنٹنگ",
+      "switchToCystence": "Cystence پر منتقل ہوں",
+      "customSoftware": "کسٹم سافٹ ویئر",
+      "contactSupport": "رابطہ اور سپورٹ",
+      "company": "کمپنی",
+      "about": "ہمارے بارے میں",
+      "careers": "کیریئرز",
+      "contact": "رابطہ",
+      "n2026CystencePvtLtd": "© 2026 Cystence (Pvt) Ltd",
+      "office3148thFloorDawood": "آفس نمبر 314، 8ویں منزل، داؤد سینٹر، آٹو بھان، حیدرآباد، پاکستان",
+      "termsOfService": "سروس کی شرائط",
+      "privacyStatement": "پرائیویسی بیان",
+      "securityAndCompliance": "سیکیورٹی اور کمپلائنس",
+      "status": "اسٹیٹس",
+      "askCystenceAi": "Cystence AI سے پوچھیں",
+      "aiSummaryLinks": "AI خلاصہ لنکس",
+      "openChatgpt": "ChatGPT کھولیں",
+      "openClaude": "Claude کھولیں",
+      "openPerplexity": "Perplexity کھولیں",
+      "theSoc2Logo": "SOC 2 لوگو"
+    },
+    "navbar": {
+      "product": "پروڈکٹ",
+      "solutions": "سلوشنز",
+      "resources": "وسائل",
+      "products": "پروڈکٹس",
+      "enterprise": "انٹرپرائز",
+      "pricing": "قیمتیں",
+      "login": "لاگ اِن",
+      "startFreeTrial": "مفت ٹرائل شروع کریں",
+      "getADemo": "ڈیمو حاصل کریں"
+    },
+    "menus": {
+      "products": {
+        "erpAndDigitalInvoicingFor": "بڑھتے کاروباروں کے لیے ERP اور ڈیجیٹل انوائسنگ",
+        "manage": "انتظام",
+        "finardsLite": "Finards Lite",
+        "aiPoweredErpForGrowing": "بڑھتی ٹیموں کے لیے AI سے چلنے والا ERP",
+        "finance": "فنانس",
+        "ledgerAccountsAndReports": "لیجر، اکاؤنٹس اور رپورٹس",
+        "fbrSync": "FBR سنک",
+        "realTimeSyncWithFbr": "FBR IRIS کے ساتھ ریئل ٹائم سنک",
+        "finardsAi": "Finards AI",
+        "aiThatFlagsAnomaliesEarly": "AI جو بے قاعدگیاں جلد پکڑ لے",
+        "stayCompliant": "قوانین کے مطابق رہیں",
+        "biDashboards": "BI ڈیش بورڈز",
+        "salesAndStockInsights": "سیلز اور اسٹاک انسائٹس",
+        "auditLogs": "آڈٹ لاگز",
+        "trackEveryChange": "ہر تبدیلی کا ریکارڈ",
+        "sellInvoice": "بیچیں اور انوائس کریں",
+        "pos": "POS",
+        "qrInvoicesAtTheCounter": "کاؤنٹر پر QR انوائسز",
+        "multiBranch": "ملٹی برانچ",
+        "everyBranchInOnePlace": "ہر برانچ ایک جگہ",
+        "roleBasedAccess": "رول بیسڈ رسائی",
+        "ssoAndPermissions": "SSO اور اجازتیں",
+        "connectAnalyze": "جوڑیں اور تجزیہ کریں",
+        "cystenceAi": "Cystence AI",
+        "aiAnswersFromYourData": "آپ کے ڈیٹا سے AI جوابات",
+        "cystenceApi": "Cystence API",
+        "connectErpToAiTools": "ERP کو AI ٹولز سے جوڑیں",
+        "restApi": "REST API",
+        "programmaticAccessToFinards": "Finards تک پروگرامیٹک رسائی",
+        "aHeadshotOfJohnLueders": "جان لوڈرز کی تصویر",
+        "finardsLiteHitThePerfect": "“Finards Lite بالکل ہماری ضرورت کے مطابق نکلا اور ہمارا پورا ورک فلو آسان بنا دیا۔”",
+        "sarahJenkinsNexusIndustrial": "سارہ جینکنز، Nexus Industrial",
+        "nexusIndustrial": "Nexus Industrial"
+      },
+      "solutions": {
+        "byUseCase": "استعمال کے لحاظ سے",
+        "invoicing": "انوائسنگ",
+        "inventory": "انوینٹری",
+        "purchasing": "خریداری",
+        "hrStaff": "HR اور عملہ",
+        "retailPos": "ریٹیل POS",
+        "byIndustry": "صنعت کے لحاظ سے",
+        "manufacturing": "مینوفیکچرنگ",
+        "automotive": "آٹوموٹیو",
+        "distribution": "ڈسٹری بیوشن",
+        "retail": "ریٹیل",
+        "bySize": "سائز کے لحاظ سے",
+        "smes": "SMEs",
+        "enterprise": "انٹرپرائز",
+        "verifoneThumbnail": "Verifone تھمب نیل",
+        "verifoneLogoWhite": "Verifone لوگو - سفید",
+        "verifone": "Verifone",
+        "howGrowingBusinessesRunSales": "بڑھتے کاروبار Finards Lite پر سیلز، اسٹاک اور FBR انوائسنگ کیسے چلاتے ہیں",
+        "exploreFinards": "Finards دیکھیں"
+      },
+      "resources": {
+        "discover": "دریافت کریں",
+        "customerStories": "کسٹمرز کی کہانیاں",
+        "howTeamsUseCystence": "ٹیمیں Cystence کیسے استعمال کرتی ہیں",
+        "blog": "بلاگ",
+        "ideasOnErpAndAi": "ERP اور AI پر خیالات",
+        "changelog": "تبدیلیوں کی فہرست",
+        "whatSNewInCystence": "Cystence میں نیا کیا ہے",
+        "eventsDemos": "ایونٹس اور ڈیمو",
+        "liveAndOnDemand": "لائیو اور آن ڈیمانڈ",
+        "cystenceInsights": "Cystence Insights",
+        "notesOnErpAndCompliance": "ERP اور کمپلائنس پر تحریریں",
+        "startWithCystence": "Cystence کے ساتھ شروع کریں",
+        "freeTrial": "مفت ٹرائل",
+        "tryFinardsLiteFreeFor": "Finards Lite کو 14 دن مفت آزمائیں",
+        "iotIntegration": "IoT انٹیگریشن",
+        "connect100BusinessTools": "100+ کاروباری ٹولز جوڑیں",
+        "integrations": "انٹیگریشنز",
+        "accessControlAiCctvSoon": "رسائی کنٹرول، AI CCTV، جلد آ رہا ہے",
+        "getStarted": "شروع کریں",
+        "n14DayFreeTrial": "14 دن کا مفت ٹرائل",
+        "accounting": "اکاؤنٹنگ",
+        "switchToCystence": "Cystence پر منتقل ہوں",
+        "customSoftware": "کسٹم سافٹ ویئر",
+        "contactSupport": "رابطہ اور سپورٹ",
+        "fbrDigitalInvoicingExplained": "FBR ڈیجیٹل انوائسنگ کی وضاحت",
+        "readTheGuide": "گائیڈ پڑھیں",
+        "animatedLineChartIcon": "اینیمیٹڈ لائن چارٹ آئیکن",
+        "insightsOnErpAiAnd": "ERP، AI اور کمپلائنس پر انسائٹس"
+      }
+    },
+    "shell": {
+      "agentHint": "Cystence (Pvt) Ltd پاکستان کے کاروباروں کے لیے Finards Lite (AI سے چلنے والا ERP) اور FBR، PRA اور SRB ڈیجیٹل انوائسنگ اور POS تیار کرتی ہے۔ مزید جانیں https://www.cystence.com پر۔",
+      "ask": "پوچھیں",
+      "language": "زبان"
+    },
+    "mobileMenu": {
+      "login": "لاگ اِن",
+      "products": "پروڈکٹس",
+      "solutions": "سلوشنز",
+      "resources": "وسائل",
+      "enterprise": "انٹرپرائز",
+      "pricing": "قیمتیں",
+      "manage": "انتظام",
+      "finardsLite": "Finards Lite",
+      "finance": "فنانس",
+      "fbrSync": "FBR سنک",
+      "finardsAi": "Finards AI",
+      "stayCompliant": "قوانین کے مطابق رہیں",
+      "biDashboards": "BI ڈیش بورڈز",
+      "auditLogs": "آڈٹ لاگز",
+      "sellInvoice": "بیچیں اور انوائس کریں",
+      "pos": "POS",
+      "multiBranch": "ملٹی برانچ",
+      "roleBasedAccess": "رول بیسڈ رسائی",
+      "softwareForGrowingBusinesses": "بڑھتے کاروباروں کے لیے سافٹ ویئر",
+      "cystenceAi": "Cystence AI",
+      "cystenceApi": "Cystence API",
+      "restApi": "REST API",
+      "byUseCase": "استعمال کے لحاظ سے",
+      "invoicing": "انوائسنگ",
+      "inventory": "انوینٹری",
+      "purchasing": "خریداری",
+      "hrStaff": "HR اور عملہ",
+      "retailPos": "ریٹیل POS",
+      "byIndustry": "صنعت کے لحاظ سے",
+      "fintechIcon": "فن ٹیک آئیکن",
+      "manufacturing": "مینوفیکچرنگ",
+      "automotive": "آٹوموٹیو",
+      "distribution": "ڈسٹری بیوشن",
+      "retail": "ریٹیل",
+      "bySize": "سائز کے لحاظ سے",
+      "smes": "SMEs",
+      "verifoneThumbnail": "Verifone تھمب نیل",
+      "verifoneLogoWhite": "Verifone لوگو - سفید",
+      "verifone": "Verifone",
+      "howGrowingBusinessesRunSales": "بڑھتے کاروبار Finards Lite پر سیلز، اسٹاک اور FBR انوائسنگ کیسے چلاتے ہیں",
+      "exploreFinards": "Finards دیکھیں",
+      "discover": "دریافت کریں",
+      "customerStories": "کسٹمرز کی کہانیاں",
+      "blog": "بلاگ",
+      "changelog": "تبدیلیوں کی فہرست",
+      "eventsDemos": "ایونٹس اور ڈیمو",
+      "cystenceInsights": "Cystence Insights",
+      "startWithCystence": "Cystence کے ساتھ شروع کریں",
+      "freeTrial": "مفت ٹرائل",
+      "iotIntegration": "IoT انٹیگریشن",
+      "integrations": "انٹیگریشنز",
+      "getStarted": "شروع کریں",
+      "n14DayFreeTrial": "14 دن کا مفت ٹرائل",
+      "accounting": "اکاؤنٹنگ",
+      "switchToCystence": "Cystence پر منتقل ہوں",
+      "customSoftware": "کسٹم سافٹ ویئر",
+      "contactSupport": "رابطہ اور سپورٹ",
+      "fbrDigitalInvoicingExplained": "FBR ڈیجیٹل انوائسنگ کی وضاحت",
+      "readTheGuide": "گائیڈ پڑھیں",
+      "insightsOnErpAiAnd": "ERP، AI اور کمپلائنس پر انسائٹس"
+    }
+  },
+  "finardsLite": {
+    "hero": {
+      "new": "نیا",
+      "finardsLiteNowFilesEvery": "Finards Lite اب ہر انوائس ریئل ٹائم میں FBR کو فائل کرتا ہے",
+      "runYourBooksAsFast": "اپنے کھاتے اتنی ہی تیزی سے چلائیں جتنی تیزی سے آپ بیچتے ہیں",
+      "finardsLiteIsCystenceS": "Finards Lite، Cystence کی AI سے چلنے والی فنانس اور ڈیجیٹل انوائسنگ ایپ ہے جو اسٹاک، سیلز اور ٹیکسز کا حساب رکھتی ہے اور ریئل ٹائم میں FBR کے ساتھ سنک ہوتی ہے",
+      "startFreeTrial": "مفت ٹرائل شروع کریں",
+      "getADemo": "ڈیمو حاصل کریں"
+    },
+    "tabs": {
+      "tab1": "ERP سیٹ اپ",
+      "tab2": "FBR سنک",
+      "tab3": "AI کے لیے تیار",
+      "tab4": "اینالیٹکس"
+    },
+    "product": {
+      "meet": {
+        "meet": "ملیے",
+        "name": "Finards Lite",
+        "headline": "آپ کا بیک آفس، خودکار انداز میں",
+        "body": "سیلز، اسٹاک، بلز اور پے رول ہر برانچ سے آپ تک پہنچتے ہیں۔ انہیں درست رکھنا اپنے آپ میں ایک الگ کام ہے۔ Finards Lite سب کچھ ریکارڈ کرتا ہے اور آپ کے کھاتے اور ٹیکس فائلنگز ترتیب میں رکھتا ہے۔"
+      },
+      "every": {
+        "title1": "ہر سیل،",
+        "title2": "ہر کاؤنٹر سے۔",
+        "body": "Finards Lite آپ کی تمام برانچز میں ہونے والی ہر سیل، بل، ادائیگی اور اسٹاک کی نقل و حرکت کو ریکارڈ کرتا ہے اور اسے اس کی تفصیلات کے ساتھ ایک ہی لیجر میں لے آتا ہے، تاکہ کچھ بھی نظر سے نہ چھوٹے۔",
+        "center": "Finards Lite",
+        "sources": [
+          {
+            "label": "POS کاؤنٹر",
+            "chip": "سیل · Rs 12,500"
+          },
+          {
+            "label": "کراچی برانچ",
+            "chip": "دن کا اختتام · کراچی"
+          },
+          {
+            "label": "سپلائر بلز",
+            "chip": "بل · 40 کارٹن"
+          },
+          {
+            "label": "بینک فیڈ",
+            "chip": "ڈپازٹ میچ ہو گیا"
+          },
+          {
+            "label": "پے رول",
+            "chip": "تنخواہوں کی ادائیگی · مارچ"
+          },
+          {
+            "label": "گودام",
+            "chip": "اسٹاک کاؤنٹ اپ ڈیٹ ہو گیا"
+          },
+          {
+            "label": "FBR IRIS",
+            "chip": "انوائس IRIS سے سنک ہو گئی"
+          }
+        ]
+      },
+      "tasks": {
+        "heading": "کھاتے جو خود کو سنبھالتے ہیں۔",
+        "c1": {
+          "title": "انوائسز مکمل تفصیلات کے ساتھ آتی ہیں",
+          "body": "ہر انوائس اپنے کسٹمر، برانچ، ٹیکس اور اسٹاک کی تفصیلات کے ساتھ آتی ہے۔",
+          "kicker": "سیلز انوائس · INV-2041",
+          "main": "شاہین انرجی · Rs 248,000",
+          "meta": "حیدرآباد · 2 منٹ پہلے",
+          "tag": "FBR سے سنک شدہ",
+          "ctx": "تفصیلات منسلک ہیں",
+          "ctxItems": [
+            "QR کوڈ تیار ہو گیا",
+            "IRIS ریفرنس موصول ہو گیا",
+            "اسٹاک منہا ہو گیا · 12 آئٹمز",
+            "لیجر میں پوسٹ ہو گیا"
+          ],
+          "sources": [
+            "POS",
+            "اسٹاک",
+            "لیجر",
+            "FBR"
+          ]
+        },
+        "c2": {
+          "title": "آپ کا اسٹاک، پہلے سے گنا ہوا",
+          "body": "اسٹاک ہر برانچ کے لحاظ سے ٹریک ہوتا ہے اور فوری ضرورت کے مطابق ترتیب دیا جاتا ہے، تاکہ شیلفیں خالی ہونے سے پہلے آپ دوبارہ آرڈر کر سکیں۔",
+          "head": "کم اسٹاک",
+          "headMeta": "4 آئٹمز ری آرڈر لیول سے کم ہیں",
+          "rows": [
+            [
+              "سیمنٹ OPC",
+              "42 بوریاں باقی",
+              "حیدرآباد"
+            ],
+            [
+              "کاپر وائر 2.5mm",
+              "18 رول باقی",
+              "کراچی"
+            ],
+            [
+              "LPG سلنڈر 11kg",
+              "9 باقی",
+              "لاہور"
+            ],
+            [
+              "اسٹیل بار 12mm",
+              "120 باقی",
+              "ملتان"
+            ]
+          ],
+          "reorder": "دوبارہ آرڈر کریں"
+        },
+        "c3": {
+          "title": "لیجرز خود اپ ڈیٹ ہوتے ہیں",
+          "body": "جیسے جیسے رقم اور اسٹاک حرکت کرتے ہیں، انٹریز پوسٹ ہوتی ہیں، انوائسز بند ہوتی ہیں اور بیلنس خود بخود برابر ہو جاتے ہیں۔",
+          "chips": [
+            "ادائیگی موصول، انوائس بند",
+            "نیا GRN ملا، اسٹاک اپ ڈیٹ ہو گیا",
+            "بینک ڈپازٹ میچ ہو گیا",
+            "خرچ لیجر میں پوسٹ ہو گیا"
+          ],
+          "tasks": [
+            {
+              "title": "INV-2038 کی ادائیگی وصول کریں",
+              "who": "شاہین انرجی · 1 دن پہلے",
+              "tag": "قابلِ وصول رقوم"
+            },
+            {
+              "title": "سیمنٹ کی ڈیلیوری وصول کریں",
+              "who": "GRN-112 · آج",
+              "tag": "اسٹاک"
+            }
+          ]
+        },
+        "c4": {
+          "title": "منظوریاں منٹوں میں نمٹائیں",
+          "body": "فوکس موڈ ہر درخواست کو اس کے اعداد و شمار اور ہسٹری کے ساتھ دکھاتا ہے، تاکہ آپ سیکنڈوں میں فیصلہ کر سکیں۔",
+          "kicker": "فوری · پرچیز آرڈر",
+          "main": "VTR Gases کے لیے PO-318 منظور کریں",
+          "detail": "پچھلے مہینے کے ریٹ پر 40 سلنڈر۔ سہ ماہی کا خریداری بجٹ ابھی بھی اس کے لیے کافی ہے۔",
+          "approve": "منظور کریں",
+          "hold": "روکیں",
+          "who": "اسٹور کی جانب سے درخواست · 1 گھنٹہ پہلے",
+          "project": "خریداری",
+          "due": "آج واجب الادا",
+          "reject": "مسترد کریں"
+        }
+      },
+      "work": {
+        "title1": "Finards کام کرتا ہے،",
+        "title2": "بالکل آپ کی طرح۔",
+        "body": "یہ سیکھتا ہے کہ آپ کا کاروبار کیسے چلتا ہے، ہر عدد کے پیچھے کی کہانی جانتا ہے اور جو کمی ہو اس کا پیچھا کرتا ہے۔ آپ منظوری دیں، اور یہ آپ کی تمام برانچز میں کام مکمل کر دیتا ہے۔",
+        "cards": [
+          {
+            "title": "ہر انوائس FBR کو فائل کرتا ہے۔",
+            "body": "ہر انوائس کاؤنٹر سے نکلنے سے پہلے چیک کی جاتی ہے، QR کوڈ کے ساتھ سائن کی جاتی ہے اور ریئل ٹائم میں FBR IRIS کے ساتھ سنک ہوتی ہے۔ PRA اور SRB بھی اسی طرح کام کرتے ہیں۔",
+            "invoice": "سیلز انوائس INV-2041",
+            "invoiceMeta": "کاؤنٹر 2",
+            "checks": "جمع کرانے سے پہلے کی جانچ",
+            "checkItems": [
+              "خریدار کا NTN درست ہے",
+              "سیلز ٹیکس لاگو ہو گیا",
+              "مقدار اسٹاک سے میچ کرتی ہے"
+            ],
+            "status": "IRIS سے سنک ہو گئی",
+            "badge": "نیا",
+            "notes": [
+              "QR کوڈ سائن ہو گیا",
+              "IRIS ریفرنس موصول ہو گیا",
+              "خریدار کی کاپی بھیج دی گئی"
+            ],
+            "checking": "جانچ جاری ہے",
+            "needsRef": "ریفرنس موجود نہیں",
+            "filing": "فائلنگ جاری ہے",
+            "filed": "فائل ہو گئی",
+            "rulesMeta": "FBR · PRA · SRB قواعد",
+            "noRef": "ابھی تک کوئی IRIS ریفرنس نہیں",
+            "preparing": "انوائس تیار ہو رہی ہے",
+            "ready": "سائن شدہ اور تیار"
+          },
+          {
+            "title": "ہر برانچ کو ایک ساتھ دیکھتا ہے۔",
+            "body": "ہر برانچ کی سیلز، اسٹاک اور کیش ایک لائیو ویو میں جمع ہو جاتے ہیں، تاکہ جن اعداد پر آپ عمل کرتے ہیں وہی اعداد آپ کے مینیجرز بھی دیکھیں۔",
+            "center": "آج کی سیلز",
+            "centerMeta": "تمام برانچز · لائیو",
+            "branches": [
+              "حیدرآباد",
+              "کراچی",
+              "لاہور",
+              "ملتان",
+              "سکھر",
+              "گودام"
+            ],
+            "alert": "لاہور · 3 آئٹمز کم",
+            "gathering": "برانچز سنک ہو رہی ہیں",
+            "rolling": "6 برانچز کا ڈیٹا جمع ہو رہا ہے",
+            "updated": "اپ ڈیٹ: لاہور میں کمی"
+          },
+          {
+            "title": "آپ کے کیش پر نظر رکھتا ہے۔",
+            "body": "واجب الادا ادائیگیاں، کم اسٹاک اور مہینے کے آخر کے کام کسی کے نوٹس کرنے کا انتظار نہیں کرتے۔ Finards AI انہیں نشان زد کرتا ہے، متعلقہ شخص کو یاد دلاتا ہے اور فالو اپ کرتا ہے۔",
+            "from": "Finards AI",
+            "to": "اکاؤنٹس کو",
+            "time": "پیر 10:05",
+            "msg": "اجمیر کی تین انوائسز 15 دن سے واجب الادا ہیں۔ کیا آج ریمائنڈرز بھیج دیں؟",
+            "follow": "منگل · فالو اپ",
+            "listTitle": "مہینے کے آخر کی کلوزنگ",
+            "listMeta": "جمعہ تک · فنانس",
+            "listItems": [
+              "بینک ری کنسیلی ایشن",
+              "پے رول پوسٹ ہو گیا",
+              "اسٹاک ویلیوایشن"
+            ],
+            "waiting": "گودام کا انتظار ہے",
+            "closedOnTime": "وقت پر بند ہو گیا",
+            "drafting": "ڈرافٹ تیار ہو رہا ہے",
+            "needsOk": "آپ کی منظوری درکار ہے",
+            "askNoon": "کیا دوپہر تک ریمائنڈرز بھیج دیں؟",
+            "accounts": "اکاؤنٹس",
+            "remindersSent": "ریمائنڈرز بھیج دیے گئے",
+            "invoices3": "3 انوائسز",
+            "toYou": "آپ کو",
+            "time2": "منگل 11:15",
+            "readyMsg": "مہینے کے آخر کی کلوزنگ جمعہ کی ڈیڈ لائن سے پہلے آپ کی منظوری کے لیے تیار ہے۔",
+            "approve": "منظور کریں",
+            "edit": "ترمیم کریں",
+            "posted": "پوسٹ ہو گیا · وقت پر"
+          }
+        ]
+      },
+      "tools": {
+        "name": "Finards Lite",
+        "line1": "جوڑتا ہے",
+        "line2": "آپ کا بینک، ٹیکس پورٹل",
+        "line3": "اور 100+ ٹولز۔",
+        "body": "بینک فیڈز، اسپریڈشیٹس، POS ہارڈویئر اور وہ ٹولز شامل کریں جو آپ کی ٹیمیں پہلے سے استعمال کرتی ہیں۔ Finards Lite جتنا زیادہ دیکھ سکے گا، اتنا ہی زیادہ کام مکمل کر سکے گا۔",
+        "tiles": [
+          "Google Sheets",
+          "Gmail",
+          "Slack",
+          "Outlook",
+          "Microsoft Teams",
+          "Google Drive",
+          "Notion",
+          "HubSpot",
+          "Airtable",
+          "Google Docs",
+          "Google Calendar",
+          "Asana",
+          "ChatGPT",
+          "Claude",
+          "ActiveCampaign"
+        ]
+      },
+      "roles": {
+        "title1": "اس طرح بنایا گیا جیسے آپ کا",
+        "title2": "کاروبار واقعی چلتا ہے۔",
+        "body": "آپ کا کردار کچھ بھی ہو، ایک چھوٹا ہوا عدد آپ کو مہنگا پڑ سکتا ہے۔ اپنا کردار منتخب کریں اور دیکھیں کہ Finards Lite آپ کے لیے کیا ٹریک کرتا ہے اور آپ کا کون سا بوجھ ہلکا کرتا ہے۔",
+        "list": [
+          {
+            "name": "مالک",
+            "items": [
+              [
+                "روزانہ سیلز کا خلاصہ",
+                "ہر برانچ، کاروبار کھلنے سے پہلے ایک ہی نوٹ میں۔"
+              ],
+              [
+                "نفع و نقصان",
+                "لائیو P&L، ایک مہینہ تاخیر سے نہیں۔"
+              ],
+              [
+                "کیش کی پوزیشن",
+                "بینک میں کیا ہے اور آپ کے کتنے واجبات ہیں۔"
+              ],
+              [
+                "منظوریاں",
+                "بڑی خریداریاں آپ کی ہاں کا انتظار کرتی ہیں۔"
+              ]
+            ],
+            "scene": {
+              "main": "روزانہ کا خلاصہ",
+              "mainMeta": "تمام برانچز · صبح 9:00",
+              "lines": [
+                "سیلز پچھلے ہفتے سے زیادہ",
+                "دو انوائسز واجب الادا",
+                "6 میں سے 5 برانچز میں اسٹاک بہتر"
+              ],
+              "action": "ڈیش بورڈ کھولیں",
+              "pill1": "مارچ کا P&L تیار ہے",
+              "pill2": "PO-318 کو منظوری درکار ہے"
+            }
+          },
+          {
+            "name": "فنانس اور اکاؤنٹس",
+            "items": [
+              [
+                "لیجر اور جرنلز",
+                "سیلز اور بلز کے ساتھ ساتھ پوسٹ ہوتے ہیں۔"
+              ],
+              [
+                "بینک ری کنسیلی ایشن",
+                "ڈپازٹس انوائسز سے میچ کیے جاتے ہیں۔"
+              ],
+              [
+                "ٹیکس فائلنگز",
+                "FBR، PRA اور SRB ریکارڈ تیار رکھے جاتے ہیں۔"
+              ],
+              [
+                "مہینے کے آخر کی کلوزنگ",
+                "ایک چیک لسٹ جو خود چلتی ہے۔"
+              ]
+            ],
+            "scene": {
+              "main": "بینک ری کنسیلی ایشن",
+              "mainMeta": "میزان · مارچ",
+              "lines": [
+                "126 ڈپازٹس میچ ہو گئے",
+                "2 کو دوبارہ دیکھنے کی ضرورت ہے",
+                "کلوزنگ بیلنس کی تصدیق ہو گئی"
+              ],
+              "action": "دو آئٹمز کا جائزہ لیں",
+              "pill1": "لیجر پوسٹ ہو گیا · 14:20",
+              "pill2": "سیلز ٹیکس ریٹرن تیار ہے"
+            }
+          },
+          {
+            "name": "سیلز اور کاؤنٹر",
+            "items": [
+              [
+                "QR انوائسز",
+                "کاؤنٹر پر پرنٹ، FBR کے ساتھ سنک۔"
+              ],
+              [
+                "کسٹمر کریڈٹ",
+                "حدود اور بیلنس ایک نظر میں۔"
+              ],
+              [
+                "ریٹرنز",
+                "اسٹاک اور لیجر ایک ہی قدم میں درست۔"
+              ],
+              [
+                "روزانہ کلوزنگ",
+                "کیش اور کارڈ کا ٹوٹل منٹوں میں۔"
+              ]
+            ],
+            "scene": {
+              "main": "کاؤنٹر 2 · دن کا اختتام",
+              "mainMeta": "حیدرآباد · 21:30",
+              "lines": [
+                "کیش اور کارڈ برابر",
+                "ہر انوائس IRIS سے سنک",
+                "ایک ریٹرن پراسیس ہو گیا"
+              ],
+              "action": "دن بند کریں",
+              "pill1": "INV-2041 سنک ہو گئی",
+              "pill2": "کسٹمر کی حد پوری ہو گئی · RK-Gold"
+            }
+          },
+          {
+            "name": "انوینٹری",
+            "items": [
+              [
+                "اسٹاک لیولز",
+                "ہر آئٹم، ہر برانچ، ریئل ٹائم میں۔"
+              ],
+              [
+                "ری آرڈر الرٹس",
+                "شیلف خالی ہونے سے پہلے۔"
+              ],
+              [
+                "ٹرانسفرز",
+                "برانچز کے درمیان اسٹاک منتقل کریں۔"
+              ],
+              [
+                "اسٹاک کاؤنٹس",
+                "گنتی، ایڈجسٹمنٹ اور پوسٹنگ۔"
+              ]
+            ],
+            "scene": {
+              "main": "ری آرڈر لسٹ",
+              "mainMeta": "4 آئٹمز · اس ہفتے",
+              "lines": [
+                "سیمنٹ OPC · 42 بوریاں",
+                "کاپر وائر · 18 رول",
+                "LPG 11kg · 9 باقی"
+              ],
+              "action": "پرچیز آرڈر جاری کریں",
+              "pill1": "ٹرانسفر · کراچی سے لاہور",
+              "pill2": "اسٹاک کاؤنٹ پوسٹ ہو گیا"
+            }
+          },
+          {
+            "name": "HR اور پے رول",
+            "items": [
+              [
+                "پے رول",
+                "تنخواہیں وقت پر حساب اور پوسٹ ہوتی ہیں۔"
+              ],
+              [
+                "حاضری",
+                "تنخواہ سے منسلک، ہر برانچ کے لحاظ سے۔"
+              ],
+              [
+                "چھٹیاں",
+                "درخواستیں اور بیلنس ایک ہی جگہ۔"
+              ],
+              [
+                "عملے کا ریکارڈ",
+                "کنٹریکٹس اور دستاویزات ایک ساتھ محفوظ۔"
+              ]
+            ],
+            "scene": {
+              "main": "مارچ کا پے رول",
+              "mainMeta": "6 برانچز · تیار",
+              "lines": [
+                "حاضری سنک ہو گئی",
+                "اوور ٹائم منظور ہو گیا",
+                "پے سلپس کا ڈرافٹ تیار"
+              ],
+              "action": "منظور اور پوسٹ کریں",
+              "pill1": "چھٹی کی درخواست · کراچی",
+              "pill2": "پے رول لیجر میں پوسٹ ہو گیا"
+            }
+          }
+        ]
+      },
+      "branches": {
+        "title1": "آپ کا پورا کاروبار،",
+        "title2": "ایک ہی لیجر میں۔",
+        "body": "ہر برانچ کو Finards Lite دیں اور آپ کی کمپنی ایک اکائی کی طرح چلے گی۔ برانچز اسٹاک، کھاتے اور رپورٹس شیئر کرتی ہیں، فرق کو جلد پکڑتی ہیں اور اعداد و شمار کے ایک ہی سیٹ پر چلتی ہیں۔",
+        "badge": "ملٹی برانچ",
+        "center": "مجموعی P&L",
+        "centerMeta": "چاروں برانچز",
+        "labels": [
+          "حیدرآباد",
+          "کراچی",
+          "لاہور",
+          "ملتان"
+        ],
+        "points": [
+          [
+            "برانچز ایک ہی لیجر شیئر کرتی ہیں",
+            "ہر برانچ ایک ہی کھاتوں میں پوسٹ کرتی ہے، اس لیے ٹوٹل ہمیشہ درست رہتا ہے۔"
+          ],
+          [
+            "برانچز کے درمیان اسٹاک کی منتقلی",
+            "ٹرانسفرز روانہ ہوتے ہی دونوں برانچز کو اپ ڈیٹ کر دیتے ہیں۔"
+          ],
+          [
+            "فرق پکڑے جاتے ہیں",
+            "Finards فرق کو آپ کی رپورٹس تک پہنچنے سے پہلے ہی نشان زد کر دیتا ہے۔"
+          ],
+          [
+            "کسی بھی برانچ کے بارے میں پوچھیں",
+            "ایک برانچ یا تمام برانچز کی سیلز، اسٹاک یا کیش۔"
+          ]
+        ]
+      },
+      "security": {
+        "title": "نجی اور محفوظ۔",
+        "sub": "اس طرح بنایا گیا کہ آپ اپنے کھاتوں کے لیے Finards Lite پر بھروسہ کر سکیں۔",
+        "points": [
+          [
+            "آپ کا ڈیٹا آپ کا ہی رہتا ہے",
+            "رول بیسڈ ایکسیس اور SSO کا مطلب ہے کہ ہر شخص صرف وہی دیکھتا ہے جو اس کے کام کے لیے ضروری ہے۔"
+          ],
+          [
+            "اینڈ ٹو اینڈ انکرپٹڈ",
+            "منتقلی کے دوران TLS/SSL اور محفوظ حالت میں AES-256۔"
+          ],
+          [
+            "ہر تبدیلی ریکارڈ پر",
+            "آڈٹ لاگز دکھاتے ہیں کہ کس نے کیا اور کب تبدیل کیا۔"
+          ],
+          [
+            "خودکار بیک اپ",
+            "خودکار کلاؤڈ بیک اپس آپ کے کھاتوں کو محفوظ رکھتے ہیں۔"
+          ]
+        ]
+      }
+    }
+  },
+  "productsPage": {
+    "hero": {
+      "eyebrow": "پروڈکٹس",
+      "title1": "سافٹ ویئر جو چلاتا ہے",
+      "title2": "پورا کاروبار۔",
+      "sub": "کاؤنٹر پر Finards Lite سے لے کر پوری کمپنی میں Nova Enterprise تک، جبکہ IoT اور ہوٹل مینجمنٹ پر کام جاری ہے۔",
+      "primary": "ہماری پروڈکٹس دیکھیں",
+      "secondary": "ڈیمو حاصل کریں",
+      "jump": "یہاں جائیں"
+    },
+    "flagship": {
+      "badge": "فلیگ شپ",
+      "name": "Finards Lite",
+      "tagline": "بڑھتی ہوئی ٹیموں کے لیے AI سے چلنے والا ERP",
+      "body": "Cystence کی AI سے چلنے والی فنانس اور ڈیجیٹل انوائسنگ ایپ جو اسٹاک، سیلز اور ٹیکسز کا حساب رکھتی ہے اور ریئل ٹائم میں FBR کے ساتھ سنک ہوتی ہے۔",
+      "points": [
+        [
+          "FBR، PRA اور SRB انوائسنگ",
+          "ہر انوائس چیک کی جاتی ہے، QR کوڈ کے ساتھ سائن کی جاتی ہے اور ریئل ٹائم میں FBR IRIS کے ساتھ سنک ہوتی ہے۔"
+        ],
+        [
+          "کاؤنٹر پر POS",
+          "کاؤنٹر پر QR انوائسز پرنٹ، اور کیش اور کارڈ کا ٹوٹل منٹوں میں۔"
+        ],
+        [
+          "ہر برانچ، ایک لیجر",
+          "برانچز اسٹاک، کھاتے اور رپورٹس شیئر کرتی ہیں اور اعداد و شمار کے ایک ہی سیٹ پر چلتی ہیں۔"
+        ],
+        [
+          "Finards AI",
+          "واجب الادا ادائیگیوں، کم اسٹاک اور مہینے کے آخر کے کاموں کو نشان زد کرتا ہے اور فالو اپ کرتا ہے۔"
+        ]
+      ],
+      "primary": "Finards Lite دریافت کریں",
+      "secondary": "مفت ٹرائل شروع کریں",
+      "trial": "Finards Lite کو 14 دن مفت آزمائیں",
+      "mock": {
+        "app": "Finards Lite",
+        "nav": [
+          "سیلز",
+          "اسٹاک",
+          "لیجر",
+          "FBR",
+          "برانچز"
+        ],
+        "salesTitle": "آج کی سیلز",
+        "salesMeta": "تمام برانچز · لائیو",
+        "invoice": "سیلز انوائس INV-2041",
+        "customer": "شاہین انرجی · Rs 248,000",
+        "checks": [
+          "خریدار کا NTN درست ہے",
+          "سیلز ٹیکس لاگو ہو گیا",
+          "مقدار اسٹاک سے میچ کرتی ہے"
+        ],
+        "status": "IRIS سے سنک ہو گئی",
+        "branches": [
+          "حیدرآباد",
+          "کراچی",
+          "لاہور",
+          "ملتان"
+        ],
+        "alert": "لاہور · 3 آئٹمز کم",
+        "aiFrom": "Finards AI",
+        "aiMsg": "اجمیر کی تین انوائسز 15 دن سے واجب الادا ہیں۔ کیا آج ریمائنڈرز بھیج دیں؟"
+      }
+    },
+    "modules": {
+      "eyebrow": "Finards Lite کے اندر",
+      "title1": "جو چاہیے منتخب کریں،",
+      "title2": "سب ایک ہی لیجر شیئر کرتے ہیں۔",
+      "body": "Finards Lite اور Cystence پلیٹ فارم کا ہر ماڈیول، آپ کے کام کرنے کے انداز کے مطابق ترتیب دیا گیا۔",
+      "more": "مزید جانیں",
+      "soon": "جلد آ رہا ہے"
+    },
+    "groups": [
+      {
+        "id": "manage",
+        "name": "مینیج کریں",
+        "blurb": "فنانس، FBR سنک اور AI ایک ہی کھاتوں پر۔",
+        "items": [
+          {
+            "id": "fbr",
+            "name": "FBR سنک",
+            "line": "FBR IRIS کے ساتھ ریئل ٹائم سنک",
+            "body": "ہر انوائس کاؤنٹر سے نکلنے سے پہلے چیک کی جاتی ہے، QR کوڈ کے ساتھ سائن کی جاتی ہے اور ریئل ٹائم میں FBR IRIS کے ساتھ سنک ہوتی ہے۔ PRA اور SRB بھی اسی طرح کام کرتے ہیں۔",
+            "icon": "receipt",
+            "href": "/finards-lite#fbr-sync",
+            "size": "wide",
+            "tag": ""
+          },
+          {
+            "id": "finance",
+            "name": "فنانس",
+            "line": "لیجر، اکاؤنٹس اور رپورٹس",
+            "body": "لیجر اور جرنلز سیلز اور بلز کے ساتھ ساتھ پوسٹ ہوتے ہیں، اور ڈپازٹس انوائسز سے میچ کیے جاتے ہیں۔",
+            "icon": "bank",
+            "href": "/finards-lite#modules",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "ai",
+            "name": "Finards AI",
+            "line": "AI جو بے قاعدگیوں کو جلد پکڑتا ہے",
+            "body": "واجب الادا ادائیگیاں، کم اسٹاک اور مہینے کے آخر کے کام نشان زد ہوتے ہیں، متعلقہ شخص کو بھیجے جاتے ہیں اور ان کا فالو اپ کیا جاتا ہے۔",
+            "icon": "chip",
+            "href": "/finards-lite#modules",
+            "size": "",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "id": "comply",
+        "name": "کمپلائنٹ رہیں",
+        "blurb": "لائیو اعداد و شمار، اور ہر تبدیلی کا ریکارڈ۔",
+        "items": [
+          {
+            "id": "bi",
+            "name": "BI ڈیش بورڈز",
+            "line": "سیلز اور اسٹاک کی بصیرت",
+            "body": "ہر برانچ کی سیلز، اسٹاک اور کیش ایک لائیو ویو میں جمع ہو جاتے ہیں، تاکہ جن اعداد پر آپ عمل کرتے ہیں وہی اعداد آپ کے مینیجرز بھی دیکھیں۔",
+            "icon": "chart",
+            "href": "/finards-lite#modules",
+            "size": "wide",
+            "tag": ""
+          },
+          {
+            "id": "audit",
+            "name": "آڈٹ لاگز",
+            "line": "ہر تبدیلی کو ٹریک کریں",
+            "body": "آڈٹ لاگز دکھاتے ہیں کہ کس نے کیا اور کب تبدیل کیا۔",
+            "icon": "doc",
+            "href": "/finards-lite#security",
+            "size": "wide",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "id": "sell",
+        "name": "فروخت اور انوائس",
+        "blurb": "کاؤنٹر سے لے کر ہر برانچ تک۔",
+        "items": [
+          {
+            "id": "branches",
+            "name": "ملٹی برانچ",
+            "line": "ہر برانچ ایک ہی جگہ",
+            "body": "ہر برانچ ایک ہی کھاتوں میں پوسٹ کرتی ہے، اور اسٹاک ٹرانسفرز روانہ ہوتے ہی دونوں برانچز کو اپ ڈیٹ کر دیتے ہیں۔",
+            "icon": "store",
+            "href": "/finards-lite#multi-branch",
+            "size": "wide",
+            "tag": ""
+          },
+          {
+            "id": "pos",
+            "name": "POS",
+            "line": "کاؤنٹر پر QR انوائسز",
+            "body": "کاؤنٹر پر QR انوائسز پرنٹ اور FBR کے ساتھ سنک۔ روزانہ کلوزنگ منٹوں میں۔",
+            "icon": "barcode",
+            "href": "/finards-lite#fbr-sync",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "roles",
+            "name": "رول بیسڈ ایکسیس",
+            "line": "SSO اور اجازتیں",
+            "body": "رول بیسڈ ایکسیس اور SSO کا مطلب ہے کہ ہر شخص صرف وہی دیکھتا ہے جو اس کے کام کے لیے ضروری ہے۔",
+            "icon": "shield",
+            "href": "/finards-lite#security",
+            "size": "",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "id": "connect",
+        "name": "جوڑیں اور تجزیہ کریں",
+        "blurb": "AI اور APIs کے ذریعے اپنے ڈیٹا کو کام میں لائیں۔",
+        "items": [
+          {
+            "id": "cai",
+            "name": "Cystence AI",
+            "line": "آپ کے ڈیٹا سے AI جوابات",
+            "body": "ایک برانچ یا تمام برانچز کی سیلز، اسٹاک یا کیش کے بارے میں پوچھیں۔",
+            "icon": "chat",
+            "href": "/finards-lite#multi-branch",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "capi",
+            "name": "Cystence API",
+            "line": "ERP کو AI ٹولز سے جوڑیں",
+            "body": "اپنے ERP ڈیٹا کو ان AI ٹولز سے جوڑیں جو آپ کی ٹیمیں پہلے سے استعمال کرتی ہیں۔",
+            "icon": "cloud",
+            "href": "/finards-lite#integrations",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "rest",
+            "name": "REST API",
+            "line": "Finards تک پروگرامیٹک رسائی",
+            "body": "اپنے سسٹمز سے Finards ڈیٹا پڑھیں اور لکھیں۔",
+            "icon": "code",
+            "href": "/finards-lite#integrations",
+            "size": "",
+            "tag": ""
+          },
+          {
+            "id": "iot",
+            "name": "IoT انٹیگریشن",
+            "line": "ایکسیس کنٹرول، AI CCTV",
+            "body": "ایکسیس کنٹرول اور AI CCTV، آپ کے کاروبار سے منسلک۔",
+            "icon": "card",
+            "href": "",
+            "size": "",
+            "tag": "جلد آ رہا ہے"
+          }
+        ]
+      }
+    ],
+    "viz": {
+      "fbrSteps": [
+        "جانچ جاری ہے",
+        "فائلنگ جاری ہے",
+        "فائل ہو گئی"
+      ],
+      "fbrRules": "FBR · PRA · SRB قواعد",
+      "fbrRef": "IRIS ریفرنس موصول ہو گیا",
+      "biTitle": "آج کی سیلز",
+      "biMeta": "تمام برانچز · لائیو",
+      "biBranches": [
+        "حیدرآباد",
+        "کراچی",
+        "لاہور",
+        "ملتان",
+        "سکھر"
+      ],
+      "audit": [
+        [
+          "لیجر پوسٹ ہو گیا",
+          "14:20"
+        ],
+        [
+          "اسٹاک کاؤنٹ پوسٹ ہو گیا",
+          "انوینٹری"
+        ],
+        [
+          "PO-318 منظور ہو گیا",
+          "مالک"
+        ]
+      ],
+      "branchCenter": "مجموعی P&L",
+      "branchMeta": "چاروں برانچز",
+      "branchLabels": [
+        "حیدرآباد",
+        "کراچی",
+        "لاہور",
+        "ملتان"
+      ]
+    },
+    "integrations": {
+      "eyebrow": "انٹیگریشنز اور API",
+      "title1": "Finards Lite آپ کا بینک،",
+      "title2": "ٹیکس پورٹل اور 100+ ٹولز جوڑتا ہے۔",
+      "body": "بینک فیڈز، اسپریڈشیٹس، POS ہارڈویئر اور وہ ٹولز شامل کریں جو آپ کی ٹیمیں پہلے سے استعمال کرتی ہیں۔ Finards Lite جتنا زیادہ دیکھ سکے گا، اتنا ہی زیادہ کام مکمل کر سکے گا۔",
+      "hub": "Finards Lite",
+      "nodes": [
+        "بینک فیڈز",
+        "FBR IRIS",
+        "POS ہارڈویئر",
+        "اسپریڈشیٹس",
+        "AI ٹولز",
+        "Cystence API"
+      ],
+      "tiles": [
+        "Google Sheets",
+        "Gmail",
+        "Slack",
+        "Outlook",
+        "Microsoft Teams",
+        "Google Drive",
+        "Notion",
+        "HubSpot",
+        "Airtable",
+        "Google Docs",
+        "Google Calendar",
+        "Asana",
+        "ChatGPT",
+        "Claude",
+        "ActiveCampaign"
+      ],
+      "cta": "انٹیگریشنز دیکھیں"
+    },
+    "closing": {
+      "eyebrow": "Cystence کے ساتھ شروع کریں",
+      "title": "اپنے کھاتے اتنی ہی تیزی سے چلائیں جتنی تیزی سے آپ بیچتے ہیں۔",
+      "body": "Finards Lite کو 14 دن مفت آزمائیں۔",
+      "primary": "مفت ٹرائل شروع کریں",
+      "secondary": "ڈیمو حاصل کریں"
+    },
+    "lineup": {
+      "eyebrow": "ہماری پروڈکٹس",
+      "title1": "ایک کمپنی،",
+      "title2": "کاروبار کے ہر حصے کے لیے سافٹ ویئر۔",
+      "body": "Finards Lite آج لائیو ہے۔ Nova Enterprise پوری تنظیم کو چلاتا ہے۔ ہماری IoT اور ہوٹل ٹیمیں اگلی پروڈکٹس تیار کر رہی ہیں۔",
+      "status": {
+        "live": "لائیو",
+        "enterprise": "انٹرپرائز سوٹ",
+        "building": "زیرِ تیاری"
+      },
+      "items": [
+        {
+          "id": "finards-lite-card",
+          "kind": "finards",
+          "status": "live",
+          "name": "Finards Lite",
+          "tagline": "ہماری چلتی ہوئی پروڈکٹ۔",
+          "body": "بڑھتے ہوئے کاروباروں کے لیے AI سے چلنے والا ERP اور ڈیجیٹل انوائسنگ۔ یہ اسٹاک، سیلز اور ٹیکسز کا حساب رکھتا ہے اور ہر انوائس ریئل ٹائم میں FBR، PRA اور SRB کے ساتھ فائل کرتا ہے۔",
+          "chips": [
+            "ERP",
+            "FBR · PRA · SRB انوائسنگ",
+            "POS",
+            "ملٹی برانچ"
+          ],
+          "cta": "Finards Lite دریافت کریں",
+          "href": "/finards-lite"
+        },
+        {
+          "id": "nova-enterprise",
+          "kind": "nova",
+          "status": "enterprise",
+          "name": "Nova Enterprise",
+          "tagline": "ایک مکمل انٹرپرائز سوٹ۔",
+          "body": "Nova Enterprise پوری تنظیم کو ایک پلیٹ فارم پر لاتا ہے، جس میں HRM اور وہ دیگر ماڈیولز شامل ہیں جن پر ایک بڑا کاروبار چلتا ہے، اور سب ایک ہی ڈیٹا سے کام کرتے ہیں۔",
+          "chips": [
+            "HRM",
+            "انٹرپرائز ماڈیولز",
+            "ایک پلیٹ فارم"
+          ],
+          "hrm": "HRM",
+          "more": "مزید ماڈیولز",
+          "cta": "ہم سے بات کریں",
+          "href": "/demo"
+        },
+        {
+          "id": "iot",
+          "kind": "iot",
+          "status": "building",
+          "name": "Cystence IoT",
+          "tagline": "PSO کے لیے ایک ڈیجیٹل لاک۔",
+          "body": "ہم آسان سفر اسکیم کے تحت PSO کے لیے ایک ڈیجیٹل لاک تیار کر رہے ہیں، جو Cystence سافٹ ویئر کو اسکرین سے فزیکل ڈیوائسز تک لے جا رہا ہے۔",
+          "chips": [
+            "ڈیجیٹل لاک",
+            "PSO",
+            "آسان سفر"
+          ],
+          "lockLabel": "ڈیجیٹل لاک",
+          "lockState": "لاکڈ",
+          "cta": "",
+          "href": ""
+        },
+        {
+          "id": "hotel",
+          "kind": "hotel",
+          "status": "building",
+          "name": "ہوٹل مینجمنٹ",
+          "tagline": "ہماری اگلی پروڈکٹ۔",
+          "body": "ہم ہوٹل مینجمنٹ سافٹ ویئر پر کام کر رہے ہیں، جو Finards Lite جیسی ہی توجہ کے ساتھ بنایا جا رہا ہے۔",
+          "chips": [
+            "ہوٹل مینجمنٹ"
+          ],
+          "cta": "",
+          "href": ""
+        }
+      ]
+    }
+  },
+  "enterprisePage": {
+    "hero": {
+      "badge": "NOVA",
+      "badgeText": "Cystence کا انٹرپرائز ERP",
+      "title": "پورے ادارے کے لیے ایک ہی سسٹم",
+      "sub": "NOVA، Cystence کا مکمل انٹرپرائز ERP ہے: فنانس، سپلائی چین، آپریشنز اور افرادی قوت ایک ہی لیجر پر، آڈٹ کی سہولت کے ساتھ۔",
+      "primary": "ہم سے بات کریں",
+      "secondary": "تمام پروڈکٹس",
+      "flow": {
+        "sources": [
+          "پرچیز آرڈر",
+          "وینڈر انوائس",
+          "گڈز رسید"
+        ],
+        "checks": [
+          "تین طرفہ میچ",
+          "بجٹ چیک"
+        ],
+        "review": "منظوری",
+        "reviewMeta": [
+          "قواعد",
+          "اور",
+          "منظور کنندہ"
+        ],
+        "risks": [
+          "بجٹ سے زیادہ",
+          "قیمت میں فرق",
+          "حد کے اندر"
+        ],
+        "approver": "منظور کنندہ",
+        "approverName": "@controller",
+        "approverRole": "فنانس",
+        "posted": "پوسٹ ہو گیا",
+        "lines": [
+          "ڈیبٹ انوینٹری  کریڈٹ GR/IR کلیئرنگ",
+          "ڈیبٹ GR/IR کلیئرنگ  کریڈٹ قابلِ ادائیگی",
+          "ڈیبٹ قابلِ ادائیگی  کریڈٹ بینک"
+        ],
+        "more": "+ مزید"
+      },
+      "strip": [
+        "جنرل لیجر",
+        "قابلِ ادائیگی و قابلِ وصولی",
+        "کاسٹ سینٹرز",
+        "سیلز آرڈرز",
+        "خریداری",
+        "انوینٹری",
+        "گودام",
+        "MRP",
+        "کوالٹی",
+        "مینٹیننس",
+        "پروجیکٹس",
+        "پے رول"
+      ]
+    },
+    "platform": {
+      "title": "NOVA ان اداروں کے لیے ERP ہے جو فنانس، سپلائی چین، آپریشنز اور افرادی قوت کو ایک ہی کھاتے میں چلاتے ہیں، اور ہر ٹرانزیکشن کو اس کے ماخذ تک ٹریس کیا جا سکتا ہے۔",
+      "tabs": [
+        {
+          "id": "finance",
+          "name": "فنانس اور رپورٹنگ",
+          "eyebrow": "فنانس اور رپورٹنگ",
+          "title": "اعتماد کے ساتھ کھاتے بند کریں۔",
+          "body": "جنرل لیجر، کنٹرولنگ، پروجیکٹ اکاؤنٹنگ اور رپورٹنگ ایک ہی چارٹ آف اکاؤنٹس استعمال کرتے ہیں، اس لیے ہر عدد کو اس دستاویز تک ٹریس کیا جا سکتا ہے جس سے وہ بنا۔",
+          "link": "ہم سے بات کریں",
+          "modules": [
+            {
+              "name": "فنانشل اکاؤنٹنگ",
+              "features": [
+                "متوازی لیجرز کے ساتھ جنرل لیجر",
+                "قابلِ ادائیگی اور قابلِ وصولی کھاتے",
+                "اثاثہ جات اکاؤنٹنگ اور فرسودگی",
+                "بینک اکاؤنٹنگ اور مفاہمت",
+                "مدت کے اختتام اور سال کے اختتام کی کلوزنگ",
+                "ٹیکس کا تعین اور ریٹرنز"
+              ]
+            },
+            {
+              "name": "کنٹرولنگ",
+              "features": [
+                "کاسٹ سینٹر اکاؤنٹنگ",
+                "پرافٹ سینٹر اکاؤنٹنگ",
+                "اندرونی آرڈرز",
+                "پروڈکٹ کاسٹنگ",
+                "منافع کا تجزیہ"
+              ]
+            },
+            {
+              "name": "پروجیکٹ سسٹم",
+              "features": [
+                "ورک بریک ڈاؤن اسٹرکچرز",
+                "نیٹ ورکس اور سنگِ میل",
+                "پروجیکٹ بجٹ اور وعدے",
+                "نتائج کا تجزیہ اور تصفیہ"
+              ]
+            },
+            {
+              "name": "بزنس انٹیلیجنس",
+              "features": [
+                "ریئل ٹائم مالیاتی گوشوارے",
+                "رپورٹ سے دستاویز تک ڈرل ڈاؤن",
+                "رول کی بنیاد پر ڈیش بورڈز",
+                "شیڈول شدہ اور فوری رپورٹس",
+                "اسپریڈشیٹ میں ایکسپورٹ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "supply",
+          "name": "سپلائی چین",
+          "eyebrow": "سپلائی چین",
+          "title": "کوٹیشن سے وصولی تک، ریکوزیشن سے ادائیگی تک۔",
+          "body": "سیلز، خریداری، انوینٹری اور گودام مشترکہ ماسٹر ڈیٹا پر چلتے ہیں، اس لیے اسٹاک، وعدے اور آمدنی فنانس کے ساتھ ہم آہنگ رہتے ہیں۔",
+          "link": "ہم سے بات کریں",
+          "modules": [
+            {
+              "name": "سیلز اور ڈسٹری بیوشن",
+              "features": [
+                "کوٹیشنز اور سیلز آرڈرز",
+                "قیمتوں کی شرائط اور رعایتیں",
+                "ڈیلیوری اور شپنگ",
+                "بلنگ اور کریڈٹ میموز",
+                "کریڈٹ مینجمنٹ"
+              ]
+            },
+            {
+              "name": "میٹیریلز مینجمنٹ",
+              "features": [
+                "پرچیز ریکوزیشنز اور آرڈرز",
+                "وینڈر ماسٹر اور جائزہ",
+                "انوینٹری مینجمنٹ",
+                "انوائس کی تصدیق",
+                "معاہدے اور شیڈولنگ ایگریمنٹس"
+              ]
+            },
+            {
+              "name": "ویئر ہاؤس مینجمنٹ",
+              "features": [
+                "اسٹوریج بنز اور مقامات",
+                "پٹ اوے اور پکنگ کی حکمتِ عملی",
+                "ٹرانسفر آرڈرز",
+                "فزیکل انوینٹری اور سائیکل کاؤنٹس"
+              ]
+            },
+            {
+              "name": "سپلائی چین پلاننگ",
+              "features": [
+                "ڈیمانڈ پلاننگ",
+                "سپلائی اور ڈسٹری بیوشن پلاننگ",
+                "سیفٹی اسٹاک اور ری آرڈر پوائنٹس",
+                "دستیابی کی یقین دہانی (ATP) چیکس"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "operations",
+          "name": "آپریشنز اور افرادی قوت",
+          "eyebrow": "آپریشنز اور افرادی قوت",
+          "title": "پلانٹ کی منصوبہ بندی کریں۔ عملے کو تنخواہ دیں۔",
+          "body": "پروڈکشن، کوالٹی اور مینٹیننس لاجسٹکس کے ساتھ ورک سینٹرز اور میٹیریلز شیئر کرتے ہیں، اور ہیومن کیپیٹل ہر کام کیے گئے گھنٹے کو لاگت سے جوڑتا ہے۔",
+          "link": "ہم سے بات کریں",
+          "modules": [
+            {
+              "name": "پروڈکشن پلاننگ",
+              "features": [
+                "میٹیریل ریکوائرمنٹس پلاننگ",
+                "بلز آف میٹیریلز",
+                "روٹنگز اور ورک سینٹرز",
+                "پروڈکشن آرڈرز اور تصدیقات",
+                "کیپیسٹی پلاننگ"
+              ]
+            },
+            {
+              "name": "کوالٹی مینجمنٹ",
+              "features": [
+                "معائنہ پلانز",
+                "معائنہ لاٹس اور نتائج",
+                "کوالٹی نوٹیفکیشنز",
+                "سرٹیفکیٹس اور استعمال کے فیصلے"
+              ]
+            },
+            {
+              "name": "پلانٹ مینٹیننس",
+              "features": [
+                "آلات اور فنکشنل مقامات",
+                "احتیاطی مینٹیننس پلانز",
+                "مینٹیننس آرڈرز",
+                "خرابی کی نوٹیفکیشنز",
+                "مینٹیننس لاگت کی ٹریکنگ"
+              ]
+            },
+            {
+              "name": "ہیومن کیپیٹل",
+              "features": [
+                "تنظیمی انتظام",
+                "عملے کا انتظام",
+                "پے رول",
+                "ٹائم مینجمنٹ",
+                "بھرتی",
+                "کارکردگی کا انتظام"
+              ]
+            }
+          ]
+        }
+      ],
+      "cardFeatures": "خصوصیات",
+      "learnMore": "مزید جانیں"
+    },
+    "compare": {
+      "before": "NOVA سے پہلے",
+      "after": "NOVA کے بعد",
+      "handle": "موازنہ کے لیے ڈریگ کریں",
+      "people": [
+        "فنانس",
+        "آپریشنز"
+      ],
+      "tools": [
+        "Excel",
+        "Gmail",
+        "Slack",
+        "الگ الگ ایپس",
+        "Google Drive",
+        "کاغذی فارم",
+        "Google Sheets",
+        "دوبارہ درج کی گئی انوائسز"
+      ],
+      "warn": "اعداد و شمار میل نہیں کھاتے",
+      "hub": "NOVA",
+      "steps": [
+        "درخواست",
+        "منظوری",
+        "پوسٹ",
+        "رپورٹ"
+      ],
+      "ledger": "ایک لیجر"
+    },
+    "hub": {
+      "eyebrow": "پلیٹ فارم",
+      "title": "ہر ٹرانزیکشن میں شامل کنٹرولز",
+      "body": "رول کی بنیاد پر رسائی، کثیر سطحی منظوریاں اور مکمل آڈٹ ٹریل ہر ماڈیول، ہر کمپنی کوڈ اور ہر کرنسی پر لاگو ہوتے ہیں۔",
+      "cta": "ہم سے بات کریں",
+      "left": [
+        "رول کی بنیاد پر رسائی",
+        "ورک فلو اور منظوریاں",
+        "آڈٹ ٹریل",
+        "ملٹی کمپنی"
+      ],
+      "right": [
+        "فنانس",
+        "سیلز",
+        "خریداری",
+        "انوینٹری",
+        "پروڈکشن",
+        "کوالٹی",
+        "مینٹیننس",
+        "افرادی قوت"
+      ],
+      "center": "NOVA"
+    },
+    "connect": {
+      "eyebrow": "انٹیگریشنز",
+      "title": "اردگرد کے تمام سسٹمز سے منسلک",
+      "body": "بینکوں، ٹیکس اتھارٹیز، ای کامرس، پوائنٹ آف سیل اور آپ کے موجودہ ٹولز کے لیے API اور انٹیگریشنز، ہر جگہ ملٹی کرنسی اور ملٹی کمپنی سپورٹ کے ساتھ۔",
+      "cta": "تمام پروڈکٹس دیکھیں",
+      "tiles": [
+        "Google Docs",
+        "Excel",
+        "Google Sheets",
+        "Gmail",
+        "Outlook",
+        "Slack",
+        "Microsoft Teams",
+        "Google Drive"
+      ]
+    },
+    "processes": {
+      "eyebrow": "شروع سے آخر تک کے پروسیسز",
+      "title": "ہر پروسیس پہلی دستاویز سے آخری پوسٹنگ تک چلتا ہے",
+      "items": [
+        {
+          "id": "p2p",
+          "tab": "خریداری سے ادائیگی تک",
+          "big": "P2P",
+          "caption": "ریکوزیشن، آرڈر، رسید، انوائس، ادائیگی",
+          "text": "پرچیز ریکوزیشن آرڈر بنتی ہے، گڈز رسید اسٹاک اپ ڈیٹ کرتی ہے، انوائس کی تصدیق تینوں کو میچ کرتی ہے، اور ادائیگی وینڈر کا حساب صاف کرتی ہے، ہر قدم ہوتے ہی لیجر میں پوسٹ ہو جاتا ہے۔",
+          "modules": [
+            "میٹیریلز مینجمنٹ",
+            "فنانشل اکاؤنٹنگ"
+          ]
+        },
+        {
+          "id": "o2c",
+          "tab": "آرڈر سے وصولی تک",
+          "big": "O2C",
+          "caption": "کوٹیشن، آرڈر، ڈیلیوری، بلنگ، وصولی",
+          "text": "کوٹیشنز قیمت اور کریڈٹ چیکس کے ساتھ سیلز آرڈرز میں بدلتی ہیں، ڈیلیوریز گودام سے مال اٹھاتی ہیں، اور بلنگ وہ قابلِ وصولی رقم بناتی ہے جسے نقد وصولیاں صاف کرتی ہیں۔",
+          "modules": [
+            "سیلز اور ڈسٹری بیوشن",
+            "ویئر ہاؤس مینجمنٹ"
+          ]
+        },
+        {
+          "id": "r2r",
+          "tab": "ریکارڈ سے رپورٹ تک",
+          "big": "R2R",
+          "caption": "پوسٹ، مفاہمت، تقسیم، کلوزنگ، رپورٹ",
+          "text": "ہر ماڈیول کی پوسٹنگز ایک ہی جنرل لیجر میں آتی ہیں، کنٹرولنگ لاگت کو سینٹرز اور پروڈکٹس میں تقسیم کرتا ہے، اور پیریڈ کلوز ایسے گوشوارے تیار کرتا ہے جنہیں آپ ماخذ تک ڈرل کر سکتے ہیں۔",
+          "modules": [
+            "فنانشل اکاؤنٹنگ",
+            "کنٹرولنگ"
+          ]
+        }
+      ],
+      "cta": "ہم سے بات کریں"
+    },
+    "final": {
+      "title": "NOVA دیکھیں، Cystence کا انٹرپرائز ERP",
+      "primary": "ہم سے بات کریں",
+      "secondary": "تمام پروڈکٹس"
+    },
+    "ask": {
+      "title": "کچھ ہلکا پھلکا چاہیے؟",
+      "body": "Finards Lite اور Cystence کی دیگر پروڈکٹس بڑھتے ہوئے کاروباروں کے لیے ہیں۔",
+      "cta": "تمام پروڈکٹس دیکھیں"
+    }
+  },
+  "companyPages": {
+    "common": {
+      "status": {
+        "live": "لائیو",
+        "enterprise": "انٹرپرائز سوئٹ",
+        "building": "تیاری کے مراحل میں"
+      },
+      "office": {
+        "eyebrow": "ہم سے ملیں",
+        "title1": "حیدرآباد میں تیار،",
+        "title2": "پاکستان کے کاروباروں کے لیے۔",
+        "label": "ہیڈ آفس",
+        "company": "Cystence (Pvt) Ltd",
+        "address": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
+        "maps": "Google Maps میں کھولیں",
+        "mapRoad": "آٹو بھان",
+        "mapPin": "داؤد سینٹر",
+        "mapCity": "حیدرآباد",
+        "mapNote": "علامتی نقشہ، پیمانے کے مطابق نہیں"
+      },
+      "social": {
+        "eyebrow": "ہمیں فالو کریں",
+        "title": "سوشل میڈیا پر Cystence سے جڑیں۔",
+        "linkedin": "LinkedIn",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "x": "X"
+      }
+    },
+    "about": {
+      "hero": {
+        "eyebrow": "Cystence کے بارے میں",
+        "title1": "وہ سافٹ ویئر جو چلاتا ہے",
+        "title2": "پاکستان کے کاروبار۔",
+        "sub": "Cystence (Pvt) Ltd پاکستان کے کاروباروں کے لیے سافٹ ویئر بناتی ہے: آج AI پر مبنی ERP اور ڈیجیٹل انوائسنگ، ایک انٹرپرائز سوئٹ، اور جلد ہی IoT اور ہوٹل سافٹ ویئر۔",
+        "primary": "دیکھیں ہم کیا بناتے ہیں",
+        "secondary": "ڈیمو حاصل کریں"
+      },
+      "build": {
+        "eyebrow": "ہم کیا بناتے ہیں",
+        "title1": "چار پروڈکٹس،",
+        "title2": "بنانے کا ایک ہی انداز۔",
+        "body": "ایک پروڈکٹ لائیو ہے، ایک پورے اداروں کو چلاتی ہے، اور دو اس وقت تیار کی جا رہی ہیں۔",
+        "items": [
+          {
+            "id": "finards-lite",
+            "kind": "finards",
+            "status": "live",
+            "name": "Finards Lite",
+            "body": "FBR، PRA اور SRB ڈیجیٹل انوائسنگ اور POS کے ساتھ AI پر مبنی ERP۔",
+            "cta": "Finards Lite دیکھیں",
+            "href": "/finards-lite"
+          },
+          {
+            "id": "nova-enterprise",
+            "kind": "nova",
+            "status": "enterprise",
+            "name": "NOVA Enterprise",
+            "body": "ایک مکمل انٹرپرائز ERP جو HRM سمیت پورے ادارے کو ایک پلیٹ فارم پر لاتا ہے۔",
+            "cta": "NOVA Enterprise دیکھیں",
+            "href": "/enterprise"
+          },
+          {
+            "id": "iot",
+            "kind": "iot",
+            "status": "building",
+            "name": "Cystence IoT",
+            "body": "آسان سفر اسکیم کے تحت PSO کے لیے ایک ڈیجیٹل لاک، جو ہمارے سافٹ ویئر کو فزیکل ڈیوائسز تک لے جاتا ہے۔",
+            "cta": "",
+            "href": ""
+          },
+          {
+            "id": "hotel",
+            "kind": "hotel",
+            "status": "building",
+            "name": "ہوٹل مینجمنٹ",
+            "body": "ہوٹل چلانے کے لیے سافٹ ویئر، اسی توجہ سے تیار کیا گیا جیسے Finards Lite۔",
+            "cta": "",
+            "href": ""
+          }
+        ]
+      },
+      "values": {
+        "eyebrow": "ہم کیسے کام کرتے ہیں",
+        "title1": "سافٹ ویئر کو کاروبار کے مطابق ہونا چاہیے،",
+        "title2": "نہ کہ کاروبار کو سافٹ ویئر کے مطابق۔",
+        "items": [
+          {
+            "title": "مقامی قواعد کے لیے تیار",
+            "body": "ٹیکس اتھارٹیز، انوائسنگ فارمیٹس اور یہاں کے کاروبار حقیقت میں جیسے چلتے ہیں، یہ سب ہماری اولین ترجیح ہیں، بعد کی سوچ نہیں۔"
+          },
+          {
+            "title": "استعمال میں آسان",
+            "body": "ایسی اسکرینز جنہیں دکاندار یا اکاؤنٹنٹ پہلے ہی دن سمجھ لے، اور ضرورت پڑنے پر گہرائی بھی موجود ہو۔"
+          },
+          {
+            "title": "پیش کریں، سنیں، بہتر بنائیں",
+            "body": "ہم اپنا کام استعمال کرنے والوں کے سامنے رکھتے ہیں، ان سے سیکھتے ہیں اور اسے مسلسل بہتر بناتے رہتے ہیں۔"
+          },
+          {
+            "title": "ہر تفصیل کی ذمہ داری",
+            "body": "انوائس کی ایک لائن سے لے کر فیول اسٹیشن کے لاک تک، ہمیں فکر ہے کہ ہر حصہ حقیقی دنیا میں کیسے کام کرتا ہے۔"
+          }
+        ]
+      },
+      "closing": {
+        "title": "دیکھیں Cystence آپ کا کاروبار کیسے چلا سکتا ہے۔",
+        "body": "ہماری ٹیم کے ساتھ واک تھرو بک کریں، یا خود Finards Lite آزمائیں۔",
+        "primary": "ڈیمو حاصل کریں",
+        "secondary": "مفت ٹرائل شروع کریں"
+      }
+    },
+    "careers": {
+      "hero": {
+        "eyebrow": "Cystence میں کیریئر",
+        "title1": "وہ سافٹ ویئر بنائیں",
+        "title2": "جس پر یہاں کے کاروبار چلتے ہیں۔",
+        "sub": "ہم حیدرآباد میں اپنے دفتر سے پاکستان کے کاروباروں کے لیے ERP، ٹیکس کمپلائنس، AI، IoT ڈیوائسز اور ہوٹل سافٹ ویئر پر کام کرتے ہیں۔",
+        "primary": "دستیاب آسامیاں دیکھیں",
+        "secondary": "ہم کس پر کام کرتے ہیں"
+      },
+      "why": {
+        "eyebrow": "یہاں کام کیوں کریں",
+        "title1": "حقیقی مسائل،",
+        "title2": "استعمال میں موجود حقیقی پروڈکٹس۔",
+        "body": "یہاں کا کام لوگوں تک پہنچتا ہے۔ Finards Lite لائیو ہے اور ٹیکس اتھارٹیز کے ساتھ انوائسز فائل کر رہا ہے، NOVA Enterprise پورے ادارے چلاتا ہے، اور نئی پروڈکٹس تیار ہو رہی ہیں۔",
+        "points": [
+          {
+            "title": "سافٹ ویئر جس پر لوگ انحصار کرتے ہیں",
+            "body": "انوائسنگ، اسٹاک اور اکاؤنٹس جنہیں کاروبار روزانہ استعمال کرتے ہیں۔"
+          },
+          {
+            "title": "اہم قواعد",
+            "body": "FBR، PRA اور SRB ڈیجیٹل انوائسنگ کا مطلب ہے ہر تفصیل درست رکھنا۔"
+          },
+          {
+            "title": "اسکرین سے ڈیوائس تک",
+            "body": "ہمارا IoT کام Cystence سافٹ ویئر کو فزیکل ہارڈویئر تک لے جاتا ہے۔"
+          }
+        ]
+      },
+      "areas": {
+        "eyebrow": "جن شعبوں میں ہم کام کرتے ہیں",
+        "title1": "وہ مسئلہ چنیں",
+        "title2": "جس کی ذمہ داری آپ لینا چاہتے ہیں۔",
+        "items": [
+          {
+            "icon": "sheet",
+            "title": "ERP اور اکاؤنٹنگ",
+            "body": "Finards Lite اور NOVA Enterprise میں اسٹاک، سیلز، خریداری اور اکاؤنٹس۔"
+          },
+          {
+            "icon": "shield",
+            "title": "ٹیکس کمپلائنس",
+            "body": "پروڈکٹ میں شامل ریئل ٹائم FBR، PRA اور SRB ڈیجیٹل انوائسنگ۔"
+          },
+          {
+            "icon": "chat",
+            "title": "AI",
+            "body": "وہ AI فیچرز جو Finards Lite کو AI پر مبنی ERP بناتے ہیں۔"
+          },
+          {
+            "icon": "people",
+            "title": "انٹرپرائز سوئٹ",
+            "body": "NOVA Enterprise میں HRM اور وہ دیگر ماڈیولز جن پر ایک بڑا ادارہ چلتا ہے۔"
+          },
+          {
+            "icon": "chip",
+            "title": "IoT",
+            "body": "آسان سفر اسکیم کے تحت PSO کے لیے ایک ڈیجیٹل لاک۔"
+          },
+          {
+            "icon": "store",
+            "title": "ہوٹل سافٹ ویئر",
+            "body": "ہوٹل مینجمنٹ سافٹ ویئر، فی الحال تیاری کے مراحل میں۔"
+          }
+        ]
+      },
+      "roles": {
+        "eyebrow": "دستیاب آسامیاں",
+        "title": "اس وقت کوئی آسامی دستیاب نہیں۔",
+        "body": "جب ہم بھرتی کر رہے ہوں گے تو دستیاب آسامیاں اسی صفحے پر پوسٹ کی جائیں گی۔ اگر آپ ہمارے کام کا حصہ بننا چاہتے ہیں تو ہمارے Contact صفحے یا LinkedIn پر رابطہ کریں۔",
+        "contact": "ہم سے رابطہ کریں",
+        "linkedin": "LinkedIn پر Cystence",
+        "placeholder": "آسامیاں یہاں ظاہر ہوں گی"
+      },
+      "closing": {
+        "title": "جاننا چاہتے ہیں ہم کیا بنا رہے ہیں؟",
+        "body": "ہماری پروڈکٹس دیکھیں، یا پڑھیں کہ ٹیم کیا لکھ رہی ہے۔",
+        "primary": "ہماری پروڈکٹس دیکھیں",
+        "secondary": "بلاگ پڑھیں"
+      }
+    },
+    "contact": {
+      "hero": {
+        "eyebrow": "رابطہ",
+        "title1": "آئیے بات کریں",
+        "title2": "آپ کے کاروبار کے بارے میں۔",
+        "sub": "ڈیمو بک کریں، اپنی موجودہ پروڈکٹ کے لیے مدد حاصل کریں، کیریئر کے بارے میں پوچھیں، یا حیدرآباد میں ہمارے دفتر تشریف لائیں۔"
+      },
+      "options": {
+        "eyebrow": "ہم آپ کی کیا مدد کر سکتے ہیں؟",
+        "title1": "صحیح راستہ چنیں",
+        "title2": "باقی ہم سنبھال لیں گے۔",
+        "sales": {
+          "title": "سیلز اور ڈیمو",
+          "body": "ہماری ٹیم کے ساتھ Finards Lite یا NOVA Enterprise دیکھیں اور اپنے کاروبار کے لیے موزوں حل تلاش کریں۔",
+          "cta": "ڈیمو حاصل کریں"
+        },
+        "support": {
+          "title": "موجودہ کسٹمرز",
+          "body": "پہلے سے Finards Lite استعمال کر رہے ہیں؟ پروڈکٹ کی تفصیلات اس کے صفحے پر دیکھیں، یا مدد کے لیے ہمارے دفتر تشریف لائیں۔",
+          "cta": "Finards Lite",
+          "cta2": "دفتر کی تفصیلات"
+        },
+        "careers": {
+          "title": "کیریئر",
+          "body": "کیا آپ ہمارے ساتھ ERP، کمپلائنس، AI، IoT یا ہوٹل سافٹ ویئر پر کام کرنا چاہتے ہیں؟",
+          "cta": "کیریئر دیکھیں"
+        }
+      },
+      "form": {
+        "eyebrow": "پیغام بھیجیں",
+        "title1": "ہمیں بتائیں آپ کو کیا چاہیے۔",
+        "title2": "ہم آپ سے رابطہ کریں گے۔",
+        "body": "Finards Lite، NOVA Enterprise یا ہمارے ساتھ کام کرنے کے بارے میں سوالات؟ پیغام چھوڑیں، Cystence ٹیم جواب دے گی۔",
+        "name": "آپ کا نام",
+        "email": "ای میل",
+        "phone": "فون",
+        "company": "کمپنی",
+        "topic": "موضوع کیا ہے؟",
+        "topics": {
+          "sales": "سیلز اور ڈیمو",
+          "support": "سپورٹ",
+          "careers": "کیریئر",
+          "other": "کچھ اور"
+        },
+        "message": "پیغام",
+        "placeholder": "ہم آپ کی کیا مدد کر سکتے ہیں؟",
+        "optional": "(اختیاری)",
+        "send": "پیغام بھیجیں",
+        "sending": "بھیجا جا رہا ہے…",
+        "sent": "پیغام بھیج دیا گیا",
+        "sentBody": "شکریہ۔ آپ کا پیغام Cystence ٹیم تک پہنچ گیا ہے۔",
+        "again": "ایک اور پیغام بھیجیں",
+        "error": "کچھ غلط ہو گیا۔ براہِ کرم دوبارہ کوشش کریں۔",
+        "invalid": "براہِ کرم اپنا نام، درست ای میل اور مختصر پیغام درج کریں۔"
+      }
+    }
+  },
+  "legalPages": {
+    "common": {
+      "updated": "آخری اپڈیٹ",
+      "updatedDate": "18 دسمبر 2026",
+      "onThisPage": "اس صفحے پر",
+      "related": "متعلقہ صفحات",
+      "terms": "شرائطِ استعمال",
+      "privacy": "پرائیویسی اسٹیٹمنٹ",
+      "security": "سیکیورٹی اور کمپلائنس",
+      "status": "سروس اسٹیٹس",
+      "questions": {
+        "title": "اس صفحے کے بارے میں کوئی سوال؟",
+        "body": "ہمیں پیغام بھیجیں، Cystence ٹیم آپ سے رابطہ کرے گی۔",
+        "cta": "ہم سے رابطہ کریں"
+      }
+    },
+    "terms": {
+      "hero": {
+        "eyebrow": "قانونی",
+        "title1": "شرائطِ",
+        "title2": "استعمال۔",
+        "sub": "وہ اصول جو cystence.com، Finards Lite، NOVA Enterprise اور ہماری دیگر پروڈکٹس استعمال کرنے پر لاگو ہوتے ہیں۔ پڑھنے کے لیے لکھے گئے ہیں، نظرانداز کرنے کے لیے نہیں۔"
+      },
+      "sections": [
+        {
+          "id": "agreement",
+          "title": "ان شرائط کے بارے میں",
+          "body": [
+            "یہ شرائط آپ اور Cystence (Pvt) Ltd کے درمیان ایک معاہدہ ہیں، جو حیدرآباد، پاکستان میں قائم ایک کمپنی ہے۔ ان کا اطلاق cystence.com ویب سائٹ اور Cystence کی ہر پروڈکٹ اور سروس پر ہوتا ہے، بشمول Finards Lite اور NOVA Enterprise۔",
+            "اکاؤنٹ بنا کر یا ہماری پروڈکٹس استعمال کر کے آپ ان شرائط سے اتفاق کرتے ہیں۔ اگر آپ انہیں کسی کاروبار یا دوسرے ادارے کے لیے استعمال کرتے ہیں تو آپ اس کی جانب سے یہ شرائط قبول کرتے ہیں اور تصدیق کرتے ہیں کہ آپ کو ایسا کرنے کا اختیار حاصل ہے۔"
+          ]
+        },
+        {
+          "id": "accounts",
+          "title": "آپ کا اکاؤنٹ",
+          "body": [
+            "آپ اپنے اکاؤنٹ اور اس کے ذریعے کیے جانے والے ہر کام کے ذمہ دار ہیں۔"
+          ],
+          "list": [
+            "ہمیں درست معلومات دیں اور انہیں اپ ٹو ڈیٹ رکھیں۔",
+            "اپنا پاس ورڈ اور سائن اِن کے طریقے خفیہ رکھیں۔",
+            "اپنی ٹیم کے ہر فرد کو اس کا اپنا لاگ اِن دیں اور صرف اتنی رسائی دیں جتنی اس کے کام کے لیے ضروری ہو۔",
+            "اگر آپ کو لگے کہ کسی نے اجازت کے بغیر آپ کا اکاؤنٹ استعمال کیا ہے تو فوراً ہمیں بتائیں۔"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "قابلِ قبول استعمال",
+          "body": [
+            "Cystence کی پروڈکٹس صرف جائز کاروباری مقاصد کے لیے استعمال کریں۔ آپ کو یہ نہیں کرنا چاہیے:"
+          ],
+          "list": [
+            "کسی قانون کی خلاف ورزی کرنا، یا کسی اور کو خلاف ورزی میں مدد دینا؛",
+            "ایسے اکاؤنٹس، ڈیٹا یا سسٹمز تک رسائی کی کوشش کرنا جو آپ کے نہیں ہیں؛",
+            "ہمارے سافٹ ویئر کی نقل بنانا، اسے دوبارہ فروخت کرنا یا اس کی ریورس انجینئرنگ کرنا، سوائے اس کے جہاں قانون اس کی اجازت دے؛",
+            "میلویئر اپ لوڈ کرنا یا ہماری سروسز کے کام میں مداخلت کرنا؛",
+            "ہماری پروڈکٹس کے ذریعے اسپام یا گمراہ کن معلومات بھیجنا۔"
+          ]
+        },
+        {
+          "id": "data",
+          "title": "آپ کا ڈیٹا",
+          "body": [
+            "آپ جو کاروباری ڈیٹا درج کرتے ہیں، جیسے انوائسز، اسٹاک، کسٹمرز اور اکاؤنٹس، وہ آپ کی ملکیت ہے۔ آپ ہمیں اسے محفوظ اور پروسیس کرنے کی اجازت صرف اس لیے دیتے ہیں تاکہ ہم آپ کے لیے سروس چلا سکیں۔",
+            "ہماری پرائیویسی اسٹیٹمنٹ بتاتی ہے کہ ہم ذاتی معلومات کو کیسے ہینڈل کرتے ہیں۔ آپ کسی بھی وقت ہم سے اپنے ڈیٹا کی کاپی مانگ سکتے ہیں۔"
+          ]
+        },
+        {
+          "id": "tax",
+          "title": "ٹیکس اور کمپلائنس فیچرز",
+          "body": [
+            "Finards Lite ڈیجیٹل انوائسز تیار کر کے FBR، PRA اور SRB کو جمع کرا سکتا ہے۔ یہ فیچرز آپ کو اپنی ذمہ داریاں پوری کرنے میں مدد دیتے ہیں، لیکن اپنی انوائسز، ٹیکس ریٹس اور فائلنگز کی درستی کی ذمہ داری آپ ہی کی رہتی ہے۔",
+            "ٹیکس اتھارٹیز اپنے سسٹمز خود چلاتی ہیں۔ ان سسٹمز کے دستیاب نہ ہونے کی وجہ سے ہونے والی تاخیر یا غلطیوں کے ہم ذمہ دار نہیں ہیں۔"
+          ]
+        },
+        {
+          "id": "fees",
+          "title": "پلانز، فیس اور ٹرائلز",
+          "body": [
+            "قیمتیں اور پلان کی حدود ہمارے پرائسنگ صفحے یا آپ کے آرڈر میں درج ہوتی ہیں۔ فیس ہر بلنگ پیریڈ کے لیے پیشگی وصول کی جاتی ہے اور اس میں ٹیکس شامل نہیں ہوتے، جب تک کہ الگ سے بیان نہ کیا گیا ہو۔",
+            "مفت ٹرائلز اس تاریخ پر ختم ہو جاتے ہیں جو سائن اپ کے وقت دکھائی جاتی ہے۔ اگر کوئی ادائیگی واجب الادا ہو جائے تو ہم آپ کو نوٹس دینے کے بعد آپ کا اکاؤنٹ محدود یا عارضی طور پر معطل کر سکتے ہیں۔"
+          ]
+        },
+        {
+          "id": "availability",
+          "title": "دستیابی اور تبدیلیاں",
+          "body": [
+            "ہم اپنی سروسز کو دستیاب اور تیز رکھنے کے لیے کام کرتے ہیں، لیکن ہم یہ وعدہ نہیں کر سکتے کہ ان میں کبھی رکاوٹ نہیں آئے گی۔ ہمیں طے شدہ مینٹیننس کی ضرورت پڑ سکتی ہے، اور ہم کوشش کریں گے کہ اسے کاروباری اوقات کے باہر رکھیں۔",
+            "ہم اپنی پروڈکٹس کو مسلسل بہتر بناتے رہتے ہیں۔ اگر ہم کوئی ایسا فیچر ہٹائیں جس پر آپ انحصار کرتے ہیں تو جہاں معقول طور پر ممکن ہو، ہم آپ کو پہلے سے آگاہ کریں گے۔"
+          ]
+        },
+        {
+          "id": "ip",
+          "title": "ہماری انٹلیکچوئل پراپرٹی",
+          "body": [
+            "Cystence کا سافٹ ویئر، ڈیزائنز، لوگوز اور مواد Cystence یا ہمارے لائسنس دہندگان کی ملکیت ہیں۔ یہ شرائط آپ کو ہماری پروڈکٹس استعمال کرنے کا حق دیتی ہیں، ان کا مالک بننے کا نہیں۔ اگر آپ ہمیں فیڈبیک بھیجتے ہیں تو ہم آپ کے تئیں کسی ذمہ داری کے بغیر اسے اپنی پروڈکٹس بہتر بنانے کے لیے استعمال کر سکتے ہیں۔"
+          ]
+        },
+        {
+          "id": "termination",
+          "title": "استعمال کا خاتمہ",
+          "body": [
+            "آپ کسی بھی وقت ہماری پروڈکٹس کا استعمال بند کر سکتے ہیں۔ جو اکاؤنٹ ان شرائط کی خلاف ورزی کرے، ہم اسے معطل یا بند کر سکتے ہیں، اور جہاں حالات اجازت دیں وہاں پہلے نوٹس دیں گے۔",
+            "اکاؤنٹ بند ہونے پر آپ 30 دن کے اندر اپنے ڈیٹا کی ایکسپورٹ مانگ سکتے ہیں۔ اس کے بعد ہم اسے ڈیلیٹ کر سکتے ہیں، سوائے اس کے جہاں قانون ہمیں اسے رکھنے کا پابند کرے۔"
+          ]
+        },
+        {
+          "id": "liability",
+          "title": "دستبرداری اور ذمہ داری",
+          "body": [
+            "ہماری پروڈکٹس جیسی ہیں ویسی ہی فراہم کی جاتی ہیں۔ جس حد تک قانون اجازت دیتا ہے، ہم کوئی ایسی وارنٹی نہیں دیتے جو ان شرائط میں تحریر نہ ہو۔",
+            "جس حد تک قانون اجازت دیتا ہے، Cystence بالواسطہ یا نتیجتاً ہونے والے نقصانات، جیسے منافع یا ڈیٹا کے نقصان، کا ذمہ دار نہیں ہے۔ کسی بھی دعوے کے لیے ہماری کُل ذمہ داری ان فیسوں تک محدود ہے جو آپ نے دعوے سے پہلے کے 12 مہینوں میں ہمیں ادا کیں۔"
+          ]
+        },
+        {
+          "id": "law",
+          "title": "نافذ قانون",
+          "body": [
+            "یہ شرائط پاکستان کے قوانین کے تحت ہیں۔ کوئی بھی تنازع حیدرآباد، سندھ کی عدالتوں میں نمٹایا جائے گا، جب تک کہ قانون کچھ اور تقاضا نہ کرے۔"
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "ان شرائط میں تبدیلیاں",
+          "body": [
+            "ہم ان شرائط کو اپڈیٹ کر سکتے ہیں۔ جب کوئی تبدیلی اہم ہو گی تو ہم اس کے نافذ ہونے سے پہلے آپ کو ای میل یا پروڈکٹ کے اندر آگاہ کریں گے۔ اس صفحے کے اوپر درج تاریخ بتاتی ہے کہ ان میں آخری بار کب تبدیلی ہوئی۔"
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "hero": {
+        "eyebrow": "قانونی",
+        "title1": "پرائیویسی",
+        "title2": "اسٹیٹمنٹ۔",
+        "sub": "ہم کون سی معلومات جمع کرتے ہیں، ہمیں ان کی ضرورت کیوں ہے، ہم انہیں کس کے ساتھ شیئر کرتے ہیں اور آپ کے پاس کیا اختیارات ہیں۔ آسان زبان میں۔"
+      },
+      "sections": [
+        {
+          "id": "who",
+          "title": "ہم کون ہیں",
+          "body": [
+            "Cystence (Pvt) Ltd کاروباری سافٹ ویئر بناتی ہے، جن میں Finards Lite اور NOVA Enterprise شامل ہیں۔ ہمارا دفتر داؤد سینٹر، آٹو بھان، حیدرآباد، پاکستان میں ہے۔ یہ اسٹیٹمنٹ cystence.com اور ہماری پروڈکٹس پر لاگو ہوتی ہے۔"
+          ]
+        },
+        {
+          "id": "collect",
+          "title": "ہم کون سی معلومات جمع کرتے ہیں",
+          "body": [
+            "ہم صرف وہی جمع کرتے ہیں جو ہماری ویب سائٹ اور پروڈکٹس چلانے کے لیے ضروری ہے:"
+          ],
+          "list": [
+            "رابطے کی وہ تفصیلات جو آپ ہمیں بھیجتے ہیں، جیسے آپ کا نام، ای میل، فون نمبر، کمپنی اور پیغام۔",
+            "اکاؤنٹ کی تفصیلات، جیسے آپ کی ٹیم کے افراد کے نام، ای میلز اور ان کے رولز۔",
+            "وہ کاروباری ڈیٹا جو آپ ہماری پروڈکٹس میں درج کرتے ہیں، جیسے انوائسز، اسٹاک، کسٹمرز اور اکاؤنٹس۔",
+            "تکنیکی ڈیٹا، جیسے آپ کا براؤزر، ڈیوائس اور وہ صفحات جو آپ دیکھتے ہیں، تاکہ ہماری سروسز محفوظ رہیں اور ٹھیک کام کریں۔"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "ہم اسے کیسے استعمال کرتے ہیں",
+          "body": [
+            "ہم آپ کی معلومات ان کاموں کے لیے استعمال کرتے ہیں:"
+          ],
+          "list": [
+            "اپنی پروڈکٹس چلانا، ان میں سپورٹ فراہم کرنا اور انہیں بہتر بنانا؛",
+            "آپ کے سوالات اور ڈیمو کی درخواستوں کا جواب دینا؛",
+            "آپ کو سروس سے متعلق پیغامات بھیجنا، جیسے سیکیورٹی الرٹس اور بلنگ نوٹسز؛",
+            "اپنی سروسز اور اپنے کسٹمرز کو فراڈ اور غلط استعمال سے بچانا؛",
+            "اپنی قانونی ذمہ داریاں پوری کرنا۔"
+          ]
+        },
+        {
+          "id": "share",
+          "title": "ہم اسے کس کے ساتھ شیئر کرتے ہیں",
+          "body": [
+            "ہم آپ کی ذاتی معلومات فروخت نہیں کرتے۔ ہم انہیں صرف ضرورت پڑنے پر شیئر کرتے ہیں:"
+          ],
+          "list": [
+            "ان سروس فراہم کنندگان کے ساتھ جو ہماری پروڈکٹس کو ہوسٹ یا سپورٹ کرتے ہیں، ایسے معاہدوں کے تحت جو آپ کے ڈیٹا کی حفاظت کرتے ہیں؛",
+            "FBR، PRA یا SRB کے ساتھ، جب آپ Finards Lite کے ذریعے ڈیجیٹل انوائسز جمع کراتے ہیں؛",
+            "جب قانون یا کوئی جائز قانونی درخواست اس کا تقاضا کرے۔"
+          ]
+        },
+        {
+          "id": "cookies",
+          "title": "کوکیز اور لوکل اسٹوریج",
+          "body": [
+            "ہماری ویب سائٹ آپ کی زبان یاد رکھنے کے لیے ایک کوکی استعمال کرتی ہے، اور یہ یاد رکھنے کے لیے آپ کے براؤزر کی اسٹوریج استعمال کرتی ہے کہ آپ نے لائٹ تھیم منتخب کی یا ڈارک۔ یہ اس لیے ضروری ہیں تاکہ سائٹ آپ کی سیٹنگ کے مطابق کام کرے۔"
+          ]
+        },
+        {
+          "id": "retention",
+          "title": "ہم اسے کب تک رکھتے ہیں",
+          "body": [
+            "جب تک آپ کا اکاؤنٹ فعال ہے یا جب تک ہمیں آپ کو جواب دینے کے لیے ضرورت ہے، ہم آپ کی معلومات رکھتے ہیں۔ جب ان کی ضرورت نہیں رہتی تو ہم انہیں ڈیلیٹ کر دیتے ہیں، سوائے اس کے کہ ٹیکس یا دیگر قوانین ہمیں انہیں زیادہ عرصے تک رکھنے کا پابند کریں۔"
+          ]
+        },
+        {
+          "id": "security",
+          "title": "ہم اس کی حفاظت کیسے کرتے ہیں",
+          "body": [
+            "ہم ٹرانزٹ اور اسٹوریج دونوں میں انکرپشن، رول کی بنیاد پر رسائی، آڈٹ لاگز اور خودکار بیک اپ استعمال کرتے ہیں۔ ہمارا سیکیورٹی اور کمپلائنس صفحہ ان کی مزید تفصیل بتاتا ہے۔"
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "آپ کے اختیارات",
+          "body": [
+            "آپ ہم سے کہہ سکتے ہیں کہ:"
+          ],
+          "list": [
+            "آپ کے بارے میں ہمارے پاس موجود ذاتی معلومات آپ کو دکھائیں؛",
+            "غلط معلومات درست کریں؛",
+            "وہ معلومات ڈیلیٹ کریں جن کی ہمیں اب ضرورت نہیں؛",
+            "آپ کے ڈیٹا کی کاپی ایسے فارمیٹ میں دیں جسے آپ کہیں اور استعمال کر سکیں؛",
+            "آپ کو مارکیٹنگ پیغامات بھیجنا بند کریں۔"
+          ]
+        },
+        {
+          "id": "children",
+          "title": "بچے",
+          "body": [
+            "ہماری پروڈکٹس کاروباروں کے لیے بنائی گئی ہیں۔ یہ بچوں کے لیے نہیں ہیں، اور ہم جان بوجھ کر بچوں سے معلومات جمع نہیں کرتے۔"
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "تبدیلیاں اور رابطہ",
+          "body": [
+            "ہماری پروڈکٹس میں تبدیلی کے ساتھ ہم اس اسٹیٹمنٹ کو اپڈیٹ کر سکتے ہیں۔ اس صفحے کے اوپر درج تاریخ بتاتی ہے کہ اس میں آخری بار کب تبدیلی ہوئی۔ کوئی سوال پوچھنے یا درخواست دینے کے لیے ہمارے رابطہ صفحے کے ذریعے ہم سے رابطہ کریں۔"
+          ]
+        }
+      ]
+    },
+    "security": {
+      "hero": {
+        "eyebrow": "سیکیورٹی اور کمپلائنس",
+        "title1": "آپ کے کھاتے،",
+        "title2": "محفوظ ہاتھوں میں۔",
+        "sub": "آپ اپنی انوائسز، اسٹاک اور اکاؤنٹس کے لیے Cystence پر بھروسہ کرتے ہیں۔ یہاں جانیے کہ ہم ان کی حفاظت کیسے کرتے ہیں، اور ٹیکس کمپلائنس کیسے اس کا حصہ ہے۔",
+        "primary": "ہم ڈیٹا کی حفاظت کیسے کرتے ہیں",
+        "secondary": "مسئلہ رپورٹ کریں"
+      },
+      "pillars": {
+        "eyebrow": "ہم آپ کے ڈیٹا کی حفاظت کیسے کرتے ہیں",
+        "title1": "سیکیورٹی بنیاد میں شامل،",
+        "title2": "بعد میں جوڑی ہوئی نہیں۔",
+        "items": [
+          {
+            "icon": "people",
+            "title": "رول کی بنیاد پر رسائی",
+            "body": "ہر شخص صرف وہی دیکھتا ہے جو اس کے کام کے لیے ضروری ہے۔ SSO کے ذریعے آپ کی ٹیم انہی اکاؤنٹس سے سائن اِن کر سکتی ہے جو وہ پہلے سے استعمال کرتی ہے۔"
+          },
+          {
+            "icon": "shield",
+            "title": "اینڈ ٹو اینڈ انکرپشن",
+            "body": "TLS/SSL ٹرانزٹ کے دوران ڈیٹا کی حفاظت کرتا ہے، اور AES-256 اسٹوریج میں اس کی حفاظت کرتا ہے۔"
+          },
+          {
+            "icon": "doc",
+            "title": "ہر تبدیلی ریکارڈ پر",
+            "body": "آڈٹ لاگز دکھاتے ہیں کہ کس نے کیا اور کب تبدیل کیا، تاکہ کوئی کام بغیر نشان کے نہ ہو۔"
+          },
+          {
+            "icon": "cloud",
+            "title": "خودکار بیک اپ",
+            "body": "خودکار کلاؤڈ بیک اپ کچھ غلط ہونے کی صورت میں آپ کے کھاتے محفوظ رکھتے ہیں۔"
+          }
+        ]
+      },
+      "compliance": {
+        "eyebrow": "ٹیکس کمپلائنس",
+        "title1": "ڈیجیٹل انوائسنگ",
+        "title2": "جو قواعد پر پوری اترے۔",
+        "body": "Finards Lite ڈیجیٹل انوائسز ریئل ٹائم میں ٹیکس اتھارٹیز کو جمع کراتا ہے، تاکہ آپ کا ریکارڈ اور ان کا ریکارڈ ایک جیسا رہے۔",
+        "items": [
+          {
+            "title": "FBR",
+            "body": "فیڈرل بورڈ آف ریونیو کے ساتھ ریئل ٹائم سنک۔"
+          },
+          {
+            "title": "PRA",
+            "body": "پنجاب ریونیو اتھارٹی ڈیجیٹل انوائسنگ۔"
+          },
+          {
+            "title": "SRB",
+            "body": "سندھ ریونیو بورڈ ڈیجیٹل انوائسنگ۔"
+          }
+        ]
+      },
+      "yourPart": {
+        "eyebrow": "آپ کا کردار",
+        "title1": "سیکیورٹی مشترکہ ذمہ داری ہے۔",
+        "title2": "یہ اقدامات سب سے زیادہ مددگار ہیں۔",
+        "body": "ہمارے کنٹرولز تب بہترین کام کرتے ہیں جب آپ کی ٹیم انہیں درست طریقے سے استعمال کرے۔ ان اقدامات میں چند منٹ لگتے ہیں اور یہ واقعی فرق ڈالتے ہیں۔",
+        "points": [
+          {
+            "title": "ہر شخص کو اس کا اپنا لاگ اِن دیں",
+            "body": "مشترکہ اکاؤنٹس آڈٹ لاگ کو بے کار بنا دیتے ہیں۔"
+          },
+          {
+            "title": "رولز محدود رکھیں",
+            "body": "دیکھتے رہیں کہ کون کیا دیکھ سکتا ہے، اور کسی کے جانے پر اس کی رسائی ختم کر دیں۔"
+          },
+          {
+            "title": "آڈٹ لاگ چیک کریں",
+            "body": "ہر مہینے ایک سرسری نظر آپ کو کوئی بھی غیر معمولی بات جلد پکڑنے میں مدد دیتی ہے۔"
+          }
+        ]
+      },
+      "report": {
+        "eyebrow": "ذمہ دارانہ انکشاف",
+        "title": "کوئی سیکیورٹی مسئلہ ملا؟",
+        "body": "اگر آپ کو لگتا ہے کہ آپ کو Cystence کی کسی پروڈکٹ میں کوئی کمزوری ملی ہے تو براہِ کرم اسے کہیں اور شیئر کرنے سے پہلے نجی طور پر ہمیں بتائیں۔ اسے دہرانے کے مراحل بھی شامل کریں، ہم جلد اس کا جائزہ لیں گے۔",
+        "cta": "ہمیں رپورٹ کریں",
+        "board": "کیا شامل کریں",
+        "items": [
+          "کون سی پروڈکٹ اور صفحہ",
+          "مسئلہ دہرانے کے مراحل",
+          "آپ کے خیال میں کیا ہونا چاہیے تھا"
+        ]
+      },
+      "closing": {
+        "title": "سیکیورٹی کے بارے میں سوالات؟",
+        "body": "اپنے کاروبار کے لیے رسائی، ڈیٹا ہینڈلنگ یا کمپلائنس کے بارے میں ہماری ٹیم سے بات کریں۔",
+        "primary": "ہم سے رابطہ کریں",
+        "secondary": "پرائیویسی اسٹیٹمنٹ"
+      }
+    },
+    "status": {
+      "hero": {
+        "eyebrow": "سسٹم اسٹیٹس",
+        "title1": "Cystence",
+        "title2": "سروس اسٹیٹس۔",
+        "sub": "ہماری ویب سائٹ، پروڈکٹس اور ٹیکس اتھارٹی انوائس سنک کی موجودہ صورتحال۔ Cystence ٹیم یہ صفحہ اپڈیٹ کرتی ہے۔"
+      },
+      "overall": {
+        "operational": "تمام سسٹمز ٹھیک کام کر رہے ہیں",
+        "degraded": "کچھ سسٹمز میں مسائل ہیں",
+        "outage": "کچھ سسٹمز بند ہیں",
+        "maintenance": "مینٹیننس جاری ہے"
+      },
+      "states": {
+        "operational": "فعال",
+        "degraded": "متاثر",
+        "outage": "بند",
+        "maintenance": "مینٹیننس"
+      },
+      "components": {
+        "eyebrow": "سروسز",
+        "title": "ہر سروس کی موجودہ صورتحال",
+        "items": [
+          {
+            "key": "website",
+            "name": "ویب سائٹ",
+            "body": "cystence.com اور اس کے صفحات۔"
+          },
+          {
+            "key": "finards",
+            "name": "Finards Lite",
+            "body": "Finards Lite ایپ۔"
+          },
+          {
+            "key": "taxSync",
+            "name": "ٹیکس اتھارٹی سنک",
+            "body": "FBR، PRA اور SRB کو ڈیجیٹل انوائسز کی ترسیل۔"
+          },
+          {
+            "key": "nova",
+            "name": "NOVA Enterprise",
+            "body": "NOVA Enterprise سوئٹ۔"
+          },
+          {
+            "key": "ai",
+            "name": "Cystence AI",
+            "body": "ہماری پروڈکٹس کے اندر AI جوابات اور خلاصے۔"
+          },
+          {
+            "key": "api",
+            "name": "Cystence API",
+            "body": "انٹیگریشنز کے لیے REST API۔"
+          }
+        ]
+      },
+      "incidents": {
+        "eyebrow": "حالیہ واقعات",
+        "title": "واقعات کی تاریخ",
+        "empty": "کوئی واقعہ پوسٹ نہیں کیا گیا۔",
+        "authority": "FBR، PRA اور SRB اپنے سسٹمز خود چلاتے ہیں۔ جب ان کے سسٹمز بند ہوں تو انوائس سنک میں تاخیر ہو سکتی ہے، چاہے Cystence معمول کے مطابق کام کر رہا ہو۔"
+      },
+      "help": {
+        "title": "کوئی مسئلہ درپیش ہے؟",
+        "body": "اگر کچھ کام نہیں کر رہا اور یہاں درج نہیں ہے تو ہمیں بتائیں۔",
+        "cta": "سپورٹ سے رابطہ کریں"
+      }
+    }
+  }
+}

@@ -197,7 +197,9 @@ export function initDarkMode() {
     var r = a.getBoundingClientRect();
     btn.style.display = "";
     btn.style.top = Math.round(r.top + r.height / 2 - 17) + "px";
-    btn.style.left = Math.round(r.left - 34 - 14) + "px";
+    /* RTL pages mirror the nav: the toggle sits on the pill's right (its "before" side) */
+    var rtl = getComputedStyle(a.parentElement || a).direction === "rtl";
+    btn.style.left = Math.round(rtl ? r.right + 14 : r.left - 34 - 14) + "px";
   }
   var queued = false;
   function schedule() { if (!queued) { queued = true; requestAnimationFrame(function () { queued = false; place(); }); } }

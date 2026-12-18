@@ -27,13 +27,18 @@
 }
 
 /* footer language switcher, styled like the footer legal links */
-.cy-lang { display: inline-flex; align-items: center; gap: 6px; color: rgb(115, 115, 115); font: 400 13px/1 Inter, sans-serif; cursor: pointer; }
-.cy-lang select { appearance: none; -webkit-appearance: none; background: transparent; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+.cy-lang { position: relative; display: inline-flex; align-items: center; color: rgb(115, 115, 115); font: 400 13px/1 Inter, sans-serif; }
+.cy-lang-btn { display: inline-flex; align-items: center; gap: 6px; height: 100%; background: transparent; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
 .cy-lang:hover { color: rgb(28, 25, 23); }
+.cy-lang-flag { display: block; width: 20px; height: 14px; border-radius: 2px; object-fit: cover; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08); flex-shrink: 0; }
+.cy-lang-menu { position: fixed; z-index: 1000; margin: 0; padding: 6px; list-style: none; background: #fff; border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.05); }
+.cy-lang-menu button { display: flex; width: 100%; align-items: center; gap: 12px; padding: 9px 10px; background: transparent; border: 0; border-radius: 8px; color: rgb(28, 25, 23); font: 500 14px/1.2 Inter, sans-serif; cursor: pointer; }
+.cy-lang-menu .cy-lang-name { flex: 1; text-align: start; }
+.cy-lang-menu button:hover, .cy-lang-menu [aria-selected="true"] button { background: rgb(239, 238, 237); }
 /* navbar variant: same pill as the old "Start free trial" button */
-.cy-lang-nav { height: 100%; min-height: 36px; padding: 0 14px; gap: 8px; border-radius: 99px; background: rgba(239, 238, 237, 0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: rgb(28, 25, 23); font: 500 14px/1 Inter, sans-serif; transition: background-color .2s ease; }
+.cy-lang-nav { height: 100%; min-height: 36px; padding: 0 14px; border-radius: 99px; background: rgba(239, 238, 237, 0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: rgb(28, 25, 23); font: 500 14px/1 Inter, sans-serif; transition: background-color .2s ease; }
 .cy-lang-nav:hover { background: rgb(239, 238, 237); }
-.cy-lang-nav select { padding-right: 14px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%231c1917' stroke-width='1.4'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E") no-repeat right center; }
+.cy-lang-nav .cy-lang-btn { gap: 8px; padding-right: 14px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%231c1917' stroke-width='1.4'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E") no-repeat right center; }
 .cy-lang-full { width: 100%; justify-content: center; }
 
 /* Framer hover variants, rebuilt in CSS */
@@ -79,4 +84,61 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
 @media (prefers-reduced-motion: reduce) {
   .cy-logo-fold, .cy-logo-mark { transition: opacity 0.2s linear !important; }
   .cy-logo[data-collapsed] .cy-logo-mark { transform: none; }
+}
+
+/* RTL (Arabic, Urdu): Framer CSS pads columns on a physical side. Once a row mirrors, that
+   padding lands on the outer edge and the text runs into the centre art, so swap it. */
+@media (min-width: 1200px) {
+  /* home "enterprise" section: feature columns either side of the centre image */
+  [dir="rtl"] .framer-hcdIf .framer-1vhmtrv { padding: 0 0 0 64px; }
+  [dir="rtl"] .framer-hcdIf .framer-16svp90 { padding: 0 64px 0 0; }
+}
+
+/* RTL (Arabic, Urdu): mirror direction-bearing icons (arrows, chevrons) so they point the
+   way the page reads. Uses the `scale` property, which stacks with any existing transform
+   (inline translate, hover nudges, the Previous button's own scaleX(-1)). Each icon is
+   flipped once: Framer arrows at the <svg> that uses the shared template, not its wrappers. */
+[dir="rtl"] :is(
+  svg:has(> use[href="#svg1908316715_564"]),  /* Framer right arrow (buttons, CTAs) */
+  svg:has(> use[href="#svg1227061258_611"]),  /* Framer diagonal up-right arrow */
+  svg:has(> use[href="#svg-199375932_609"]),  /* same arrow, second template */
+  [data-framer-name="Arrows / Diagonal-Up-Right"]:not(:has(use)),
+  [data-framer-name="Arrows / Right"]:not(:has(use)),
+  svg[data-icon="arrow"], svg[data-icon="chev"], /* Enterprise icon set */
+  .bl-arrow, .co-arrow, .pp-arrow, .ph-arrow
+) { scale: -1 1; }
+/* home customer-stories carousel buttons: the icon is centred with an inline
+   translate(-50%, -50%), which `scale` would push off-centre, so flip inside transform */
+[dir="rtl"] .framer-uP6Bz .framer-bwjq07 { left: 50%; transform: translate(-50%, -50%) scaleX(-1) !important; }
+
+/* Footer: group headings wrap inside their column. Long translations
+   (e.g. Urdu "Get started with Cystence") otherwise spill into the next column. */
+[data-framer-name="Link grid"] [data-framer-name="Group heading"] {
+  max-width: 100%;
+  white-space: normal;
+}
+[data-framer-name="Link grid"] [data-framer-name="Group heading"] > * {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start; /* right edge in Urdu/Arabic, like the links below */
+}
+
+/* Finards Lite hero tubes: wipe the finished drawing in from the left. Only the mask moves,
+   the SVG underneath is painted once (see BigChurro.tsx). */
+.cy-churro-reveal {
+  -webkit-mask-image: linear-gradient(90deg, #000 45%, transparent 55%);
+  mask-image: linear-gradient(90deg, #000 45%, transparent 55%);
+  -webkit-mask-size: 250% 100%;
+  mask-size: 250% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  animation: cy-churro-wipe 2.4s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+.cy-churro-reveal > * { will-change: transform; }
+@keyframes cy-churro-wipe {
+  from { -webkit-mask-position: 100% 0; mask-position: 100% 0; }
+  to { -webkit-mask-position: 0 0; mask-position: 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cy-churro-reveal { animation: none; -webkit-mask-image: none; mask-image: none; }
 }
