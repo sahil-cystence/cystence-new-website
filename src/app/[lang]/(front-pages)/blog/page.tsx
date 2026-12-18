@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import type { Locale } from "@/config/i18n";
 import { getDictionary } from "@/utils/getDictionary";
 import { buildAlternates, getPageSeo } from "@/lib/seo";
-import { BLOG_UI } from "@/data/blog/posts";
+import { BLOG_META } from "@/data/blog/posts";
 import BlogPageView from "@/views/front-pages/BlogPageView";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/blog">): Promise<Metadata> {
   const { lang } = await params;
-  const seo = await getPageSeo(lang, "blog", { title: BLOG_UI.metaTitle, description: BLOG_UI.metaDescription });
+  const seo = await getPageSeo(lang, "blog", BLOG_META);
   return { ...seo, alternates: buildAlternates(lang, "/blog") };
 }
 

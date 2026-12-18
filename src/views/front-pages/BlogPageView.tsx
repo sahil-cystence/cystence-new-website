@@ -8,7 +8,7 @@ type Props = { dictionary: Dictionary; lang: string };
 export default function BlogPageView({ dictionary, lang }: Props) {
   return (
     <FramerShell dict={dictionary} lang={lang}>
-      <BlogIndex lang={lang} />
+      <BlogIndex lang={lang} ui={dictionary.blogPage} />
     </FramerShell>
   );
 }

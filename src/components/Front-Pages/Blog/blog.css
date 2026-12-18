@@ -123,6 +123,7 @@
   color: var(--head);
 }
 .bl .bl-hero-sub { max-width: 560px; font-size: 17px; line-height: 1.55; color: var(--mute); text-wrap: pretty; }
+.bl .bl-hero-note { margin-top: 10px; font-size: 13px; color: var(--mute); }
 
 /* load-in for the top of each page */
 .bl [data-hero] { animation: bl-up 1s var(--ease) var(--d, 0s) both; }

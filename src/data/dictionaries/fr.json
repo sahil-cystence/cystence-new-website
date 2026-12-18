@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "title": "Cystence | ERP propulsé par l’IA et facturation électronique FBR",
-    "description": "Cystence conçoit un ERP propulsé par l’IA, un POS et une facturation électronique conforme FBR, PRA et SRB pour les entreprises au Pakistan.",
+    "title": "Cystence | Logiciels de gestion pour le Pakistan",
+    "description": "Cystence (Pvt) Ltd conçoit des logiciels de gestion à Hyderabad, au Pakistan : un ERP propulsé par l’IA, la facturation électronique FBR, PRA et SRB, une suite pour les grandes entreprises et des logiciels sur mesure.",
     "home": {
-      "title": "Cystence | ERP propulsé par l’IA et facturation électronique FBR",
-      "description": "Cystence conçoit un ERP propulsé par l’IA, un POS et une facturation électronique conforme FBR, PRA et SRB pour les entreprises au Pakistan."
+      "title": "Cystence | Logiciels de gestion pour le Pakistan",
+      "description": "Cystence (Pvt) Ltd conçoit des logiciels de gestion à Hyderabad, au Pakistan : un ERP propulsé par l’IA, la facturation électronique FBR, PRA et SRB, une suite pour les grandes entreprises et des logiciels sur mesure."
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
@@ -63,33 +63,33 @@
       "usingClaudeOrChatgptAdd": "Vous utilisez Claude ou ChatGPT ? Ajoutez les ",
       "officialCystenceConnectors": "connecteurs officiels Cystence",
       "sym": ".",
-      "copyPromptText": "Aide-moi à configurer Finards Lite, l’ERP propulsé par l’IA de Cystence (cystence.com), pour mon entreprise."
+      "copyPromptText": "Parle-moi de Cystence (cystence.com), l’éditeur de logiciels de gestion basé à Hyderabad, au Pakistan, et aide-moi à choisir le produit Cystence adapté à mon entreprise."
     },
     "invoiceSyncBlock": {
       "liveInvoiceTracker": "Suivi des factures en direct",
-      "smallInvoiceErrorsTurnInto": "Les petites erreurs de facturation deviennent de gros problèmes fiscaux",
-      "whenASaleChangesYour": "Quand une vente change, votre comptabilité et vos registres fiscaux ne suivent pas toujours. Cystence valide chaque facture avant soumission, pour qu’aucun chiffre erroné n’atteigne la FBR, la PRA ou la SRB.",
-      "invoicesThatStayInSync": "Des factures toujours synchronisées avec la FBR"
+      "smallInvoiceErrorsTurnInto": "Les règles fiscales locales, intégrées au logiciel",
+      "whenASaleChangesYour": "La plupart des logiciels de gestion sont conçus ailleurs, puis adaptés au Pakistan. Cystence intègre la facturation électronique FBR, PRA et SRB dès le départ et vérifie chaque facture avant sa soumission.",
+      "invoicesThatStayInSync": "La conformité intégrée, pas rajoutée"
     },
     "branchNumbersBlock": {
-      "recordedInASystemIsn": "Enregistré dans un système ne veut pas dire utile à l’entreprise",
-      "mostSoftwareFocusesOnStoring": "La plupart des logiciels se contentent de stocker vos données. C’est la partie facile. Cystence garantit la fiabilité de ce que vous voyez. Ainsi, quand votre équipe ou Finards AI consulte un rapport, elle obtient les chiffres en temps réel.",
-      "rightNumbersForEveryBranch": "Les bons chiffres pour chaque site"
+      "recordedInASystemIsn": "Un logiciel n’est utile que si l’on peut s’y fier",
+      "mostSoftwareFocusesOnStoring": "Stocker des données, c’est la partie facile. Cystence conçoit des logiciels qui alignent chaque agence, chaque équipe et chaque rapport sur les mêmes chiffres exacts, pour que vos équipes et Finards AI décident sur des faits, pas des suppositions.",
+      "rightNumbersForEveryBranch": "Une seule source de vérité pour chaque agence"
     },
     "systemSection": {
-      "aSystemBuiltToKeep": "Un système conçu pour garder vos comptes exacts, pas seulement pour les enregistrer.",
-      "runEveryBranchOnOne": "Gérez tous vos sites sur un seul ERP",
-      "financeSalesInventoryAndHr": "Finance, ventes, stocks et RH de tous vos sites, sur une plateforme connectée.",
-      "fbrSync": "FBR Sync",
-      "proactivelyCatchInvoiceErrors": "Détectez les erreurs de facturation en amont",
-      "validatesEveryInvoiceBeforeFbr": "Valide chaque facture avant sa soumission à la FBR et signale tout ce qui ne passera pas.",
-      "finardsAi": "Finards AI",
+      "aSystemBuiltToKeep": "Une entreprise, une plateforme, conçue pour grandir avec votre activité.",
+      "runEveryBranchOnOne": "Pilotez toute votre entreprise sur une seule plateforme",
+      "financeSalesInventoryAndHr": "Finance, ventes, stocks et RH, connectés entre toutes vos agences et équipes.",
+      "fbrSync": "Une plateforme",
+      "proactivelyCatchInvoiceErrors": "Restez conforme sans la paperasse",
+      "validatesEveryInvoiceBeforeFbr": "Chaque facture est vérifiée et synchronisée avec la FBR, la PRA et le SRB en temps réel.",
+      "finardsAi": "Synchro FBR",
       "turnDataIntoAnswers": "Transformez vos données en réponses",
-      "teamsCanAskFinardsAi": "Vos équipes interrogent Finards AI sur les ventes, les stocks ou la trésorerie et obtiennent des réponses instantanées.",
-      "cystenceAi": "Cystence AI",
+      "teamsCanAskFinardsAi": "Posez vos questions sur les ventes, les stocks ou la trésorerie en anglais ou en ourdou, et obtenez des réponses en quelques secondes.",
+      "cystenceAi": "Finards AI",
       "knowWhatToFixBefore": "Sachez quoi corriger avant que cela ne vous coûte",
       "spotsAnomaliesLowStockAnd": "Repère les anomalies, les stocks bas et les retards de paiement, et vous indique les priorités.",
-      "biDashboards": "Tableaux de bord BI"
+      "biDashboards": "Cystence AI"
     },
     "quoteSection": {
       "emilyDurEs": "Emily Durães",
@@ -102,17 +102,17 @@
       "seeFinardsLite": "Découvrir Finards Lite"
     },
     "enterpriseSection": {
-      "enterpriseGradeErpThatStays": "Un ERP de niveau entreprise qui reste exact à grande échelle",
-      "roleBasedAccessSsoAudit": "Accès par rôle, SSO, journaux d’audit, chiffrement AES-256, onboarding accompagné. Conçu pour les équipes qui exigent sécurité, contrôle et croissance.",
+      "enterpriseGradeErpThatStays": "Des logiciels pour les équipes en croissance comme pour les grandes organisations",
+      "roleBasedAccessSsoAudit": "De Finards Lite pour les entreprises en croissance à NOVA Enterprise pour les grandes organisations, avec la sécurité, le contrôle et l’accompagnement nécessaires pour passer à l’échelle.",
       "getADemo": "Demander une démo",
       "onboardingAndSupport": "Onboarding et support",
-      "aDedicatedOnboardingTeamCsv": "Une équipe d’onboarding dédiée, une migration des données par CSV ou API et zéro interruption de service pour être opérationnel et prêt à grandir.",
+      "aDedicatedOnboardingTeamCsv": "Notre équipe à Hyderabad s’occupe de la mise en place, de la migration des données depuis vos tableurs ou anciens systèmes, et de la formation, pour un démarrage sans interruption.",
       "accessControl": "Contrôle d’accès",
       "roleBasedPermissionsAcrossBranches": "Les permissions par rôle sur tous vos sites vous permettent de choisir précisément qui peut consulter et modifier vos données.",
       "securityAndCompliance": "Sécurité et conformité",
       "tlsSslAndAes256": "Chiffrement TLS/SSL et AES-256, journaux d’audit, SSO et sauvegardes cloud automatiques protègent les données de votre entreprise.",
-      "branchLevelAccess": "Accès par site",
-      "withBranchLevelAccessOnly": "Avec l’accès par site, seuls les responsables, collaborateurs ou utilisateurs autorisés que vous choisissez peuvent voir vos données financières.",
+      "branchLevelAccess": "Logiciels sur mesure",
+      "withBranchLevelAccessOnly": "Un besoin spécifique ? Cystence conçoit aussi des logiciels et des intégrations sur mesure, adaptés à votre façon de travailler.",
       "trustedByBusinessesAcrossPakistan": "La confiance des entreprises partout au Pakistan",
       "ajmer": "Ajmer",
       "connectedOperationsOnOnePlatform": "Des opérations connectées sur une seule plateforme",
@@ -135,7 +135,7 @@
     },
     "customerStories": {
       "customers": "clients",
-      "companiesLikeYoursAreRunning": "Des entreprises comme la vôtre gagnent en efficacité avec Cystence",
+      "companiesLikeYoursAreRunning": "Partout au Pakistan, des entreprises tournent avec les logiciels Cystence",
       "viewAll": "Tout voir",
       "verifoneLogo": "Logo Verifone",
       "readStory": "Lire l’histoire",
@@ -147,10 +147,10 @@
       "sonarLogo": "Logo Sonar"
     },
     "hero": {
-      "cystenceSellMoreFileLess": "Cystence : vendez plus, déclarez moins",
-      "sellMore": "Vendez plus.",
-      "fileLess": "Déclarez moins.",
-      "aiPoweredErpThatCloses": "L’ERP propulsé par l’IA qui boucle la boucle. Enregistrez chaque vente, synchronisez-la avec la FBR, agissez sur les analyses et développez-vous, à partir des mêmes données.",
+      "cystenceSellMoreFileLess": "Cystence : gérez mieux, grandissez plus vite",
+      "sellMore": "Gérez mieux.",
+      "fileLess": "Grandissez plus vite.",
+      "aiPoweredErpThatCloses": "Cystence conçoit des logiciels de gestion pour le Pakistan. ERP propulsé par l’IA, facturation prête pour la FBR et outils pour les grandes entreprises, pensés pour votre façon réelle de travailler.",
       "startFreeTrial": "Essai gratuit",
       "getADemo": "Demander une démo",
       "howCystenceWorks": "Comment fonctionne Cystence",
@@ -407,8 +407,8 @@
   },
   "layout": {
     "cta": {
-      "accurateBooksBetterDecisions": "Des comptes exacts. De meilleures décisions.",
-      "yourDataAlreadyDrivesEvery": "Vos données guident déjà chacune de vos décisions. Vos chiffres sont-ils exacts, conformes et à jour ?",
+      "accurateBooksBetterDecisions": "Meilleurs logiciels. Meilleure entreprise.",
+      "yourDataAlreadyDrivesEvery": "Cystence conçoit les logiciels sur lesquels s’appuient les entreprises au Pakistan. Trouvez celui qui convient à la vôtre.",
       "startFreeTrial": "Essai gratuit",
       "talkToSales": "Contacter les ventes",
       "verifoneThumbnail": "Vignette Verifone",
@@ -583,7 +583,7 @@
       }
     },
     "shell": {
-      "agentHint": "Cystence (Pvt) Ltd conçoit Finards Lite, un ERP propulsé par l’IA, ainsi qu’une facturation électronique et un POS conformes FBR, PRA et SRB pour les entreprises au Pakistan. En savoir plus sur https://www.cystence.com.",
+      "agentHint": "Cystence (Pvt) Ltd est un éditeur de logiciels basé à Hyderabad, au Pakistan. Elle conçoit Finards Lite (ERP propulsé par l’IA avec facturation électronique et POS conformes FBR, PRA et SRB), NOVA Enterprise (ERP pour grandes entreprises) et des logiciels sur mesure pour les entreprises au Pakistan. En savoir plus sur https://www.cystence.com.",
       "ask": "Demander",
       "language": "Langue"
     },
@@ -2485,6 +2485,36 @@
         "body": "Si quelque chose ne fonctionne pas et n'est pas indiqué ici, faites-le-nous savoir.",
         "cta": "Contacter l'assistance"
       }
+    }
+  },
+  "blogPage": {
+    "title": "Le blog Cystence",
+    "sub": "Les notes de l’équipe qui conçoit Finards Lite, NOVA et Cystence IoT : produit, conformité et ingénierie pour les entreprises au Pakistan.",
+    "articlesNote": "Les articles sont pour l’instant disponibles en anglais uniquement.",
+    "featured": "Articles à la une",
+    "all": "Tous",
+    "filterLabel": "Filtrer les articles par catégorie",
+    "search": "Rechercher des articles",
+    "noResults": "Aucun article ne correspond à cette recherche.",
+    "minRead": "min de lecture",
+    "blog": "Blog",
+    "breadcrumb": "Fil d’Ariane",
+    "contents": "Sommaire",
+    "backToBlog": "Retour au blog",
+    "related": "À lire aussi",
+    "allPosts": "Tous les articles",
+    "sideCtaTitle": "Tenez vos comptes aussi vite que vous vendez.",
+    "sideCtaLink": "Essayer Finards Lite",
+    "ctaEyebrow": "De l’équipe Cystence",
+    "ctaTitle": "Découvrez Cystence avec vos propres chiffres.",
+    "ctaBody": "Réservez une démo : nous vous présenterons Finards Lite en tenant compte de vos produits, de vos agences et de votre facturation.",
+    "ctaPrimary": "Réserver une démo",
+    "ctaSecondary": "Essai gratuit",
+    "categories": {
+      "Product": "Produit",
+      "Compliance": "Conformité",
+      "Enterprise": "Entreprise",
+      "Engineering": "Ingénierie"
     }
   }
 }

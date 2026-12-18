@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { BLOG_UI, formatDate, getHeadings, getRelated, readingTime, slugify, type BlogBlock, type BlogPost as Post } from "@/data/blog/posts";
+import { formatDate, getHeadings, getRelated, readingTime, slugify, type BlogBlock, type BlogPost as Post, type BlogUI } from "@/data/blog/posts";
 import BlogReveal from "./BlogReveal";
 import Cover from "./Cover";
 import Toc from "./Toc";
@@ -76,8 +76,7 @@ function Block({ b }: { b: BlogBlock }) {
 }
 
 /* /[lang]/blog/[slug]: breadcrumb, title, meta, cover, body with sticky contents rail, related posts, CTA. */
-export default function BlogPost({ post, lang }: { post: Post; lang: string }) {
-  const t = BLOG_UI;
+export default function BlogPost({ post, lang, ui: t }: { post: Post; lang: string; ui: BlogUI }) {
   const headings = getHeadings(post);
   const related = getRelated(post);
 
@@ -85,11 +84,11 @@ export default function BlogPost({ post, lang }: { post: Post; lang: string }) {
     <div className="bl bl-post cy-keep">
       <BlogReveal />
       <header className="bl-post-head">
-        <nav className="bl-crumb" aria-label="Breadcrumb" data-hero="" style={d(0)}>
+        <nav className="bl-crumb" aria-label={t.breadcrumb} data-hero="" style={d(0)}>
           <i aria-hidden="true">‹</i>
           <a href={`/${lang}/blog`}>{t.blog}</a>
           <span aria-hidden="true">/</span>
-          <span>{post.category}</span>
+          <span>{t.categories[post.category]}</span>
           <i aria-hidden="true">›</i>
         </nav>
         <h1 className="bl-post-title" dir="auto" data-hero="" style={d(1)}>
@@ -150,12 +149,12 @@ export default function BlogPost({ post, lang }: { post: Post; lang: string }) {
         </div>
         <div className="bl-related-grid">
           {related.map((p) => (
-            <PostCard key={p.slug} post={p} lang={lang} size="sm" />
+            <PostCard key={p.slug} post={p} lang={lang} ui={t} size="sm" />
           ))}
         </div>
       </section>
 
-      <BlogCta lang={lang} />
+      <BlogCta lang={lang} ui={t} />
     </div>
   );
 }

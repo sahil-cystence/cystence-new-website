@@ -7,13 +7,14 @@ import { i18n, type Locale } from "@/config/i18n";
 const languages: Record<Locale, { name: string; flag: string }> = {
   en: { name: "English", flag: "/flags/gb.svg" },
   fr: { name: "Français", flag: "/flags/fr.svg" },
-  ar: { name: "العربية", flag: "/flags/sa.svg" },
-  ur: { name: "اردو", flag: "/flags/pk.svg" },
+  ar: { name: "Arabic", flag: "/flags/sa.svg" },
+  ur: { name: "Urdu", flag: "/flags/pk.svg" },
 };
 
 /**
  * Language switcher (navbar and phone menu): sets the locale cookie, swaps the first path segment.
- * Flags sit in a column on the right; LTR names align left, RTL names (Arabic, Urdu) align right.
+ * Names are written in English letters and all align left; flags sit in a column on the right.
+ * The menu opens centred under the button.
  * The menu renders in a portal with fixed positioning: the Framer navbar wrappers clip overflow,
  * so an absolutely positioned menu inside them would be cut off.
  */
@@ -30,7 +31,10 @@ export default function LanguageSelector({ label, className = "" }: { label: str
   const toggle = () => {
     if (open) return setPos(null);
     const r = btnRef.current!.getBoundingClientRect();
-    setPos({ top: r.bottom + 8, right: Math.max(8, window.innerWidth - r.right), minWidth: Math.max(170, r.width) });
+    // centre the menu under the button, kept 8px inside the viewport (the menu is ~220px wide)
+    const half = 110;
+    const center = Math.min(Math.max(r.left + r.width / 2, 8 + half), window.innerWidth - 8 - half);
+    setPos({ top: r.bottom + 8, left: center, transform: "translateX(-50%)", minWidth: Math.max(170, r.width) });
   };
 
   useEffect(() => {
@@ -69,7 +73,7 @@ export default function LanguageSelector({ label, className = "" }: { label: str
         <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true">
           <circle cx="8" cy="8" r="6.5" /><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" />
         </svg>
-        <span lang={currentLang}>{current.name}</span>
+        <span>{current.name}</span>
         <img className="cy-lang-flag" src={current.flag} alt="" width={20} height={14} />
       </button>
       {open && createPortal(
@@ -77,7 +81,7 @@ export default function LanguageSelector({ label, className = "" }: { label: str
           {i18n.locales.map((l) => (
             <li key={l} role="option" aria-selected={l === currentLang}>
               <button type="button" onClick={() => handleLanguageChange(l)}>
-                <span lang={l} dir={i18n.langDirection[l]} className="cy-lang-name">{languages[l].name}</span>
+                <span className="cy-lang-name">{languages[l].name}</span>
                 <img className="cy-lang-flag" src={languages[l].flag} alt="" width={20} height={14} />
               </button>
             </li>

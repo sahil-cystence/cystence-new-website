@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "title": "Cystence | AI سے چلنے والا ERP اور FBR ڈیجیٹل انوائسنگ",
-    "description": "Cystence پاکستان کے کاروباروں کے لیے AI سے چلنے والا ERP، POS اور FBR، PRA اور SRB کے مطابق ڈیجیٹل انوائسنگ تیار کرتا ہے۔",
+    "title": "Cystence | پاکستان کے لیے بزنس سافٹ ویئر",
+    "description": "Cystence (Pvt) Ltd حیدرآباد، پاکستان میں بزنس سافٹ ویئر تیار کرتی ہے: AI سے چلنے والا ERP، FBR، PRA اور SRB ڈیجیٹل انوائسنگ، ایک انٹرپرائز سوئٹ اور کسٹم سافٹ ویئر۔",
     "home": {
-      "title": "Cystence | AI سے چلنے والا ERP اور FBR ڈیجیٹل انوائسنگ",
-      "description": "Cystence پاکستان کے کاروباروں کے لیے AI سے چلنے والا ERP، POS اور FBR، PRA اور SRB کے مطابق ڈیجیٹل انوائسنگ تیار کرتا ہے۔"
+      "title": "Cystence | پاکستان کے لیے بزنس سافٹ ویئر",
+      "description": "Cystence (Pvt) Ltd حیدرآباد، پاکستان میں بزنس سافٹ ویئر تیار کرتی ہے: AI سے چلنے والا ERP، FBR، PRA اور SRB ڈیجیٹل انوائسنگ، ایک انٹرپرائز سوئٹ اور کسٹم سافٹ ویئر۔"
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
@@ -63,33 +63,33 @@
       "usingClaudeOrChatgptAdd": "Claude یا ChatGPT استعمال کر رہے ہیں؟ شامل کریں ",
       "officialCystenceConnectors": "Cystence کے آفیشل کنیکٹرز",
       "sym": ".",
-      "copyPromptText": "میرے کاروبار کے لیے Cystence (cystence.com) کا AI سے چلنے والا ERP، Finards Lite سیٹ اپ کرنے میں میری مدد کریں۔"
+      "copyPromptText": "مجھے Cystence (cystence.com) کے بارے میں بتائیں، جو حیدرآباد، پاکستان کی بزنس سافٹ ویئر کمپنی ہے، اور میرے کاروبار کے لیے Cystence کی درست پروڈکٹ چننے میں میری مدد کریں۔"
     },
     "invoiceSyncBlock": {
       "liveInvoiceTracker": "لائیو انوائس ٹریکر",
-      "smallInvoiceErrorsTurnInto": "انوائس کی چھوٹی غلطیاں بڑے ٹیکس مسائل بن جاتی ہیں",
-      "whenASaleChangesYour": "جب کوئی سیل بدلتی ہے تو آپ کے کھاتے اور ٹیکس ریکارڈ ہمیشہ ساتھ نہیں بدلتے۔ Cystence ہر انوائس کو جمع کرانے سے پہلے جانچتا ہے، تاکہ کوئی غلط رقم کبھی FBR، PRA یا SRB تک نہ پہنچے۔",
-      "invoicesThatStayInSync": "انوائسز جو FBR کے ساتھ ہمیشہ سنک رہیں"
+      "smallInvoiceErrorsTurnInto": "مقامی ٹیکس قوانین، سافٹ ویئر میں شامل",
+      "whenASaleChangesYour": "زیادہ تر بزنس سافٹ ویئر کہیں اور بنتے ہیں اور پھر پاکستان کے لیے جوڑ توڑ کیے جاتے ہیں۔ Cystence پہلے دن سے FBR، PRA اور SRB ڈیجیٹل انوائسنگ شامل کرتا ہے اور ہر انوائس جمع ہونے سے پہلے جانچتا ہے۔",
+      "invoicesThatStayInSync": "قانونی تقاضے شروع سے شامل، بعد میں جوڑے نہیں گئے"
     },
     "branchNumbersBlock": {
-      "recordedInASystemIsn": "سسٹم میں درج ہونا اور کاروبار کے لیے مفید ہونا ایک بات نہیں",
-      "mostSoftwareFocusesOnStoring": "زیادہ تر سافٹ ویئر صرف آپ کا ڈیٹا محفوظ کرنے پر توجہ دیتے ہیں۔ یہ آسان حصہ ہے۔ Cystence یقینی بناتا ہے کہ آپ جو دیکھیں وہ قابلِ بھروسہ ہو۔ اس لیے جب آپ کی ٹیم یا Finards AI کوئی رپورٹ دیکھے تو انہیں ریئل ٹائم اعداد ملیں۔",
-      "rightNumbersForEveryBranch": "ہر برانچ کے لیے درست اعداد"
+      "recordedInASystemIsn": "سافٹ ویئر تبھی مفید ہے جب لوگ اس پر بھروسہ کر سکیں",
+      "mostSoftwareFocusesOnStoring": "ڈیٹا محفوظ کرنا آسان حصہ ہے۔ Cystence ایسا سافٹ ویئر بناتا ہے جو ہر برانچ، ٹیم اور رپورٹ کو ایک جیسے درست اعداد پر رکھے، تاکہ آپ کے لوگ اور Finards AI اندازوں پر نہیں بلکہ حقائق پر فیصلے کریں۔",
+      "rightNumbersForEveryBranch": "ہر برانچ کے لیے ایک ہی درست ذریعہ"
     },
     "systemSection": {
-      "aSystemBuiltToKeep": "ایک ایسا سسٹم جو آپ کے کھاتوں کو صرف درج ہی نہیں بلکہ درست بھی رکھے۔",
-      "runEveryBranchOnOne": "ہر برانچ ایک ERP پر چلائیں",
-      "financeSalesInventoryAndHr": "تمام برانچوں میں فنانس، سیلز، انوینٹری اور HR، ایک مربوط پلیٹ فارم پر۔",
-      "fbrSync": "FBR سنک",
-      "proactivelyCatchInvoiceErrors": "انوائس کی غلطیاں پہلے ہی پکڑیں",
-      "validatesEveryInvoiceBeforeFbr": "FBR کو جمع کرانے سے پہلے ہر انوائس کی جانچ کرتا ہے اور جو پاس نہ ہو اس کی نشاندہی کرتا ہے۔",
-      "finardsAi": "Finards AI",
+      "aSystemBuiltToKeep": "ایک کمپنی، ایک پلیٹ فارم، آپ کے کاروبار کے ساتھ بڑھنے کے لیے۔",
+      "runEveryBranchOnOne": "پورا کاروبار ایک پلیٹ فارم پر چلائیں",
+      "financeSalesInventoryAndHr": "فنانس، سیلز، انوینٹری اور HR، ہر برانچ اور ٹیم میں جڑے ہوئے۔",
+      "fbrSync": "ایک پلیٹ فارم",
+      "proactivelyCatchInvoiceErrors": "کاغذی کارروائی کے بغیر قوانین کی پابندی",
+      "validatesEveryInvoiceBeforeFbr": "ہر انوائس جانچی جاتی ہے اور ریئل ٹائم میں FBR، PRA اور SRB کے ساتھ سنک ہوتی ہے۔",
+      "finardsAi": "FBR سنک",
       "turnDataIntoAnswers": "ڈیٹا کو جوابات میں بدلیں",
-      "teamsCanAskFinardsAi": "ٹیمیں سیلز، اسٹاک یا کیش فلو کے بارے میں Finards AI سے پوچھ کر فوری جوابات حاصل کر سکتی ہیں۔",
-      "cystenceAi": "Cystence AI",
+      "teamsCanAskFinardsAi": "سیلز، اسٹاک یا کیش فلو کے بارے میں سادہ انگریزی یا اردو میں پوچھیں اور سیکنڈوں میں جواب پائیں۔",
+      "cystenceAi": "Finards AI",
       "knowWhatToFixBefore": "نقصان سے پہلے جانیں کہ کیا ٹھیک کرنا ہے",
       "spotsAnomaliesLowStockAnd": "بے قاعدگیوں، کم اسٹاک اور سست ادائیگیوں کی نشاندہی کرتا ہے، اور بتاتا ہے کہ پہلے کس پر عمل کریں۔",
-      "biDashboards": "BI ڈیش بورڈز"
+      "biDashboards": "Cystence AI"
     },
     "quoteSection": {
       "emilyDurEs": "ایملی دوراز",
@@ -102,17 +102,17 @@
       "seeFinardsLite": "Finards Lite دیکھیں"
     },
     "enterpriseSection": {
-      "enterpriseGradeErpThatStays": "انٹرپرائز گریڈ ERP جو بڑے پیمانے پر بھی درست رہے",
-      "roleBasedAccessSsoAudit": "رول بیسڈ رسائی، SSO، آڈٹ لاگز، AES-256 انکرپشن اور رہنمائی کے ساتھ آن بورڈنگ۔ ان ٹیموں کے لیے جنہیں سیکیورٹی، کنٹرول اور ترقی چاہیے۔",
+      "enterpriseGradeErpThatStays": "بڑھتی ٹیموں اور پوری تنظیموں کے لیے سافٹ ویئر",
+      "roleBasedAccessSsoAudit": "بڑھتے کاروباروں کے لیے Finards Lite سے لے کر بڑی تنظیموں کے لیے NOVA Enterprise تک، ترقی کے لیے درکار سیکیورٹی، کنٹرول اور سپورٹ کے ساتھ۔",
       "getADemo": "ڈیمو حاصل کریں",
       "onboardingAndSupport": "آن بورڈنگ اور سپورٹ",
-      "aDedicatedOnboardingTeamCsv": "مخصوص آن بورڈنگ ٹیم، CSV یا API کے ذریعے ڈیٹا منتقلی اور صفر ڈاؤن ٹائم کے ساتھ آپ جلد کام شروع کر کے ترقی کے لیے تیار ہو جاتے ہیں۔",
+      "aDedicatedOnboardingTeamCsv": "حیدرآباد میں ہماری ٹیم سیٹ اپ، اسپریڈشیٹس یا پرانے سسٹمز سے ڈیٹا کی منتقلی اور ٹریننگ سنبھالتی ہے، تاکہ آپ بغیر ڈاؤن ٹائم کے کام شروع کریں۔",
       "accessControl": "رسائی کنٹرول",
       "roleBasedPermissionsAcrossBranches": "تمام برانچوں میں رول بیسڈ اجازتوں سے آپ طے کر سکتے ہیں کہ کون آپ کے ریکارڈ دیکھ اور ایڈٹ کر سکتا ہے۔",
       "securityAndCompliance": "سیکیورٹی اور کمپلائنس",
       "tlsSslAndAes256": "TLS/SSL اور AES-256 انکرپشن، آڈٹ لاگز، SSO اور خودکار کلاؤڈ بیک اپس آپ کے کاروباری ڈیٹا کو محفوظ رکھتے ہیں۔",
-      "branchLevelAccess": "برانچ لیول رسائی",
-      "withBranchLevelAccessOnly": "برانچ لیول رسائی کے ساتھ صرف آپ کے منتخب مینیجرز، عملہ یا مجاز صارفین ہی آپ کے مالی ریکارڈ دیکھ سکتے ہیں۔",
+      "branchLevelAccess": "کسٹم سافٹ ویئر",
+      "withBranchLevelAccessOnly": "کچھ خاص چاہیے؟ Cystence آپ کے کاروبار کے طریقۂ کار کے مطابق کسٹم سافٹ ویئر اور انٹیگریشنز بھی بناتا ہے۔",
       "trustedByBusinessesAcrossPakistan": "پورے پاکستان کے کاروباروں کا اعتماد",
       "ajmer": "Ajmer",
       "connectedOperationsOnOnePlatform": "ایک پلیٹ فارم پر مربوط آپریشنز",
@@ -135,7 +135,7 @@
     },
     "customerStories": {
       "customers": "کسٹمرز",
-      "companiesLikeYoursAreRunning": "آپ جیسی کمپنیاں Cystence کے ساتھ زیادہ سمجھداری سے کام کر رہی ہیں",
+      "companiesLikeYoursAreRunning": "پورے پاکستان میں کاروبار Cystence سافٹ ویئر پر چلتے ہیں",
       "viewAll": "سب دیکھیں",
       "verifoneLogo": "Verifone لوگو",
       "readStory": "کہانی پڑھیں",
@@ -147,10 +147,10 @@
       "sonarLogo": "Sonar لوگو"
     },
     "hero": {
-      "cystenceSellMoreFileLess": "Cystence: زیادہ بیچیں، کم فائل کریں",
-      "sellMore": "زیادہ بیچیں۔",
-      "fileLess": "کم فائل کریں۔",
-      "aiPoweredErpThatCloses": "AI سے چلنے والا ERP جو پورا چکر مکمل کرے۔ ہر سیل درج کریں، اسے FBR کے ساتھ سنک کریں، انسائٹس پر عمل کریں اور ترقی کریں، سب ایک ہی ڈیٹا سے۔",
+      "cystenceSellMoreFileLess": "Cystence: بہتر چلائیں، تیزی سے بڑھیں",
+      "sellMore": "بہتر چلائیں۔",
+      "fileLess": "تیزی سے بڑھیں۔",
+      "aiPoweredErpThatCloses": "Cystence پاکستان کے لیے بزنس سافٹ ویئر بناتا ہے۔ AI سے چلنے والا ERP، FBR کے لیے تیار انوائسنگ اور انٹرپرائز ٹولز، آپ کے کام کرنے کے اصل طریقے کے مطابق۔",
       "startFreeTrial": "مفت ٹرائل شروع کریں",
       "getADemo": "ڈیمو حاصل کریں",
       "howCystenceWorks": "Cystence کیسے کام کرتا ہے",
@@ -407,8 +407,8 @@
   },
   "layout": {
     "cta": {
-      "accurateBooksBetterDecisions": "درست کھاتے۔ بہتر فیصلے۔",
-      "yourDataAlreadyDrivesEvery": "آپ کا ڈیٹا پہلے ہی ہر فیصلے کی بنیاد ہے۔ کیا آپ کے اعداد درست، قوانین کے مطابق اور لائیو ہیں؟",
+      "accurateBooksBetterDecisions": "بہتر سافٹ ویئر۔ بہتر کاروبار۔",
+      "yourDataAlreadyDrivesEvery": "Cystence وہ سافٹ ویئر بناتا ہے جن پر پاکستان کے کاروبار چلتے ہیں۔ اپنے کاروبار کے لیے درست انتخاب تلاش کریں۔",
       "startFreeTrial": "مفت ٹرائل شروع کریں",
       "talkToSales": "سیلز ٹیم سے بات کریں",
       "verifoneThumbnail": "Verifone تھمب نیل",
@@ -583,7 +583,7 @@
       }
     },
     "shell": {
-      "agentHint": "Cystence (Pvt) Ltd پاکستان کے کاروباروں کے لیے Finards Lite (AI سے چلنے والا ERP) اور FBR، PRA اور SRB ڈیجیٹل انوائسنگ اور POS تیار کرتی ہے۔ مزید جانیں https://www.cystence.com پر۔",
+      "agentHint": "Cystence (Pvt) Ltd حیدرآباد، پاکستان کی ایک سافٹ ویئر کمپنی ہے۔ یہ پاکستان کے کاروباروں کے لیے Finards Lite (FBR، PRA اور SRB ڈیجیٹل انوائسنگ اور POS کے ساتھ AI سے چلنے والا ERP)، NOVA Enterprise (انٹرپرائز ERP) اور کسٹم سافٹ ویئر بناتی ہے۔ مزید جانیں https://www.cystence.com پر۔",
       "ask": "پوچھیں",
       "language": "زبان"
     },
@@ -2485,6 +2485,36 @@
         "body": "اگر کچھ کام نہیں کر رہا اور یہاں درج نہیں ہے تو ہمیں بتائیں۔",
         "cta": "سپورٹ سے رابطہ کریں"
       }
+    }
+  },
+  "blogPage": {
+    "title": "Cystence بلاگ",
+    "sub": "Finards Lite، NOVA اور Cystence IoT بنانے والی ٹیم کی تحریریں: پاکستان کے کاروباروں کے لیے پروڈکٹ، ٹیکس قوانین اور انجینئرنگ۔",
+    "articlesNote": "مضامین فی الحال صرف انگریزی میں دستیاب ہیں۔",
+    "featured": "نمایاں مضامین",
+    "all": "تمام",
+    "filterLabel": "زمرے کے لحاظ سے مضامین فلٹر کریں",
+    "search": "مضامین تلاش کریں",
+    "noResults": "اس تلاش سے کوئی مضمون نہیں ملا۔",
+    "minRead": "منٹ کا مطالعہ",
+    "blog": "بلاگ",
+    "breadcrumb": "راستہ",
+    "contents": "فہرست",
+    "backToBlog": "بلاگ پر واپس",
+    "related": "مزید پڑھیں",
+    "allPosts": "تمام مضامین",
+    "sideCtaTitle": "اپنے کھاتے اتنی ہی تیزی سے چلائیں جتنی تیزی سے آپ بیچتے ہیں۔",
+    "sideCtaLink": "Finards Lite آزمائیں",
+    "ctaEyebrow": "Cystence ٹیم کی طرف سے",
+    "ctaTitle": "Cystence کو اپنے اعداد پر دیکھیں۔",
+    "ctaBody": "ڈیمو بُک کریں اور ہم آپ کی پروڈکٹس، برانچوں اور انوائسنگ کو مدِنظر رکھتے ہوئے Finards Lite دکھائیں گے۔",
+    "ctaPrimary": "ڈیمو بُک کریں",
+    "ctaSecondary": "مفت ٹرائل شروع کریں",
+    "categories": {
+      "Product": "پروڈکٹ",
+      "Compliance": "ٹیکس قوانین",
+      "Enterprise": "انٹرپرائز",
+      "Engineering": "انجینئرنگ"
     }
   }
 }

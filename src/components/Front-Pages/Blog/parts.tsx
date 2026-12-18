@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { BLOG_UI, formatDate, readingTime, type BlogPost } from "@/data/blog/posts";
+import { formatDate, readingTime, type BlogPost, type BlogUI } from "@/data/blog/posts";
 import Cover from "./Cover";
 
 /* Small pieces shared by the index and the post page. */
@@ -41,7 +41,7 @@ export function Rich({ text }: { text: string }) {
 }
 
 /** Bordered post card (featured block and related posts). */
-export function PostCard({ post, lang, cover = true, size = "md", className }: { post: BlogPost; lang: string; cover?: boolean; size?: "lg" | "md" | "sm"; className?: string }) {
+export function PostCard({ post, lang, ui, cover = true, size = "md", className }: { post: BlogPost; lang: string; ui: BlogUI; cover?: boolean; size?: "lg" | "md" | "sm"; className?: string }) {
   return (
     <article className={`bl-card bl-card-${size} ${cover ? "" : "bl-card-plain"} ${className ?? ""}`}>
       <a href={`/${lang}/blog/${post.slug}`} className="bl-card-in">
@@ -52,7 +52,7 @@ export function PostCard({ post, lang, cover = true, size = "md", className }: {
         ) : null}
         <div className="bl-card-body">
           <div className="bl-card-meta">
-            <Cat>{post.category}</Cat>
+            <Cat>{ui.categories[post.category]}</Cat>
             <DatePill iso={post.date} />
           </div>
           <h3 className="bl-card-title" dir="auto">
@@ -64,7 +64,7 @@ export function PostCard({ post, lang, cover = true, size = "md", className }: {
             </p>
           ) : null}
           <span className="bl-card-more">
-            {readingTime(post)} {BLOG_UI.minRead}
+            {readingTime(post)} {ui.minRead}
             <Arrow />
           </span>
         </div>
@@ -74,8 +74,7 @@ export function PostCard({ post, lang, cover = true, size = "md", className }: {
 }
 
 /** Closing band on both pages: links to the demo and the free trial, no form. */
-export function BlogCta({ lang }: { lang: string }) {
-  const t = BLOG_UI;
+export function BlogCta({ lang, ui: t }: { lang: string; ui: BlogUI }) {
   return (
     <section className="bl-cta" data-rv="">
       <div className="bl-cta-copy">

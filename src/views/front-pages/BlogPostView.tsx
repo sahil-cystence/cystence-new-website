@@ -9,7 +9,7 @@ type Props = { dictionary: Dictionary; lang: string; post: Post };
 export default function BlogPostView({ dictionary, lang, post }: Props) {
   return (
     <FramerShell dict={dictionary} lang={lang}>
-      <BlogPost post={post} lang={lang} />
+      <BlogPost post={post} lang={lang} ui={dictionary.blogPage} />
     </FramerShell>
   );
 }

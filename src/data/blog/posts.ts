@@ -1,8 +1,10 @@
 /*
- * Blog content for /[lang]/blog. English for every locale (no dictionary keys).
+ * Blog articles for /[lang]/blog. Articles are English for every locale; the interface text is in the dictionaries (blogPage).
  * Facts come only from what the site already says about Cystence; keep it that way when editing.
  * Inline **bold** is supported in paragraphs, list items and callouts.
  */
+
+import type { Dictionary } from "@/utils/getDictionary";
 
 export type BlogCategory = "Product" | "Compliance" | "Enterprise" | "Engineering";
 
@@ -28,30 +30,14 @@ export type BlogPost = {
   body: BlogBlock[];
 };
 
-export const BLOG_UI = {
-  metaTitle: "Blog · Cystence",
-  metaDescription:
+/* Blog interface text (titles, buttons, categories) lives in the dictionaries under "blogPage". */
+export type BlogUI = Dictionary["blogPage"];
+
+/* Fallback for the blog index metadata when a dictionary has no metadata.blog entry. */
+export const BLOG_META = {
+  title: "Blog · Cystence",
+  description:
     "Notes from the Cystence team on Finards Lite, FBR digital invoicing, multi-branch operations, NOVA enterprise ERP and Cystence IoT.",
-  title: "The Cystence Blog",
-  sub: "Notes from the team building Finards Lite, NOVA and Cystence IoT: product, compliance and engineering for businesses in Pakistan.",
-  all: "All",
-  filterLabel: "Filter posts by category",
-  search: "Search posts",
-  noResults: "No posts match that search.",
-  readMore: "Read more",
-  minRead: "min read",
-  blog: "Blog",
-  contents: "Contents",
-  backToBlog: "Back to blog",
-  related: "Keep reading",
-  allPosts: "All posts",
-  sideCtaTitle: "Run your books as fast as you sell.",
-  sideCtaLink: "Try Finards Lite",
-  ctaEyebrow: "From the Cystence team",
-  ctaTitle: "See Cystence on your own numbers.",
-  ctaBody: "Book a demo and we will walk through Finards Lite with your products, branches and invoicing in mind.",
-  ctaPrimary: "Book a demo",
-  ctaSecondary: "Start free trial",
 };
 
 const AUTHOR = "Cystence team";
