@@ -5,8 +5,9 @@
  */
 
 import type { Dictionary } from "@/utils/getDictionary";
+import { TOPIC_POSTS } from "./topics";
 
-export type BlogCategory = "Product" | "Compliance" | "Enterprise" | "Engineering";
+export type BlogCategory = "Product" | "Compliance" | "Enterprise" | "Engineering" | "Industries";
 
 export type CoverKind = "invoice" | "modules" | "branches" | "nova" | "lock" | "audit";
 
@@ -43,7 +44,7 @@ export const BLOG_META = {
 const AUTHOR = "Cystence team";
 const DATE = "2026-12-14";
 
-export const BLOG_POSTS: BlogPost[] = [
+const CORE_POSTS: BlogPost[] = [
   {
     slug: "fbr-digital-invoicing-explained",
     title: "FBR digital invoicing, explained",
@@ -560,6 +561,9 @@ export const BLOG_POSTS: BlogPost[] = [
   },
 ];
 
+/* Topic posts (industries, solutions, ...) come after the articles. */
+export const BLOG_POSTS: BlogPost[] = [...CORE_POSTS, ...TOPIC_POSTS];
+
 /** Order of the three cards in the featured block on the index (first is the large one). */
 export const FEATURED_SLUGS = [
   "fbr-digital-invoicing-explained",
@@ -567,7 +571,7 @@ export const FEATURED_SLUGS = [
   "inside-finards-lite",
 ];
 
-export const BLOG_CATEGORIES: BlogCategory[] = ["Product", "Compliance", "Enterprise", "Engineering"];
+export const BLOG_CATEGORIES: BlogCategory[] = ["Product", "Compliance", "Enterprise", "Engineering", "Industries"];
 
 export function getPost(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);

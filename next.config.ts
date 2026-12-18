@@ -1,5 +1,31 @@
 import type { NextConfig } from "next";
 
+/* Old link path -> where it now leads (topic posts live in src/data/blog/topics.ts). */
+const LINK_TARGETS: Record<string, string> = {
+  "/industries/retail": "/blog/cystence-for-retail",
+  "/industries/distribution": "/blog/cystence-for-distribution",
+  "/industries/manufacturing": "/blog/cystence-for-manufacturing",
+  "/industries/automotive": "/blog/cystence-for-automotive",
+  "/industries/smes": "/blog/cystence-for-smes",
+  "/solutions/invoicing": "/blog/digital-invoicing-with-finards-lite",
+  "/solutions/retail-pos": "/blog/retail-pos-with-finards-lite",
+  "/solutions/inventory": "/blog/inventory-with-finards-lite",
+  "/solutions/purchasing": "/blog/purchasing-with-cystence",
+  "/solutions/hr": "/blog/hr-and-payroll-with-cystence",
+  "/integrations": "/blog/integrations",
+  "/services/custom-software": "/blog/custom-software-from-cystence",
+  "/switch": "/blog/switching-to-cystence",
+  "/iot": "/blog/from-screens-to-devices-cystence-iot",
+  "/insights": "/blog",
+  "/insights/fbr-digital-invoicing": "/blog/fbr-digital-invoicing-explained",
+  "/changelog": "/blog",
+  "/events": "/blog",
+  "/videos": "/blog",
+  "/demo": "/contact",
+  "/free-trial": "/contact",
+  "/pricing": "/contact",
+};
+
 const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
@@ -18,7 +44,15 @@ const nextConfig: NextConfig = {
     },
   },
   // Locale list is hardcoded in these regexes; update when adding a locale.
-  redirects: async () => [{ source: "/", destination: "/en", permanent: true }],
+  redirects: async () => [
+    { source: "/", destination: "/en", permanent: true },
+    // Navbar/footer links with no page of their own go to the blog post or page that covers them.
+    ...Object.entries(LINK_TARGETS).map(([from, to]) => ({
+      source: `/:lang(en|fr|ar|ur)${from}`,
+      destination: `/:lang${to}`,
+      permanent: false,
+    })),
+  ],
   rewrites: async () => ({
     beforeFiles: [
       { source: "/:lang(en|fr|ar|ur)/sitemap.xml", destination: "/sitemap.xml" },
