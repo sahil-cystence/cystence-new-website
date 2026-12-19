@@ -32,11 +32,6 @@ html.cy-dark .cy-theme-toggle:hover { background: rgba(0,77,119,.55); }
 }
 @media (prefers-reduced-motion: reduce) { .cy-theme-toggle, .cy-theme-toggle .cy-ic { transition: none; } }
 
-/* theme switch: the hero's yellow-blue light sweep runs across the whole screen */
-.cy-sweep { position: fixed; inset: 0; z-index: 2147483646; pointer-events: none; transform: translateX(-100%);
-  background: linear-gradient(105deg, transparent 28%, rgba(245, 184, 0, .28) 44%, rgba(255, 214, 102, .22) 48%, rgba(124, 196, 234, .3) 53%, transparent 68%); }
-html.cy-dark .cy-sweep { background: linear-gradient(105deg, transparent 28%, rgba(245, 184, 0, .22) 44%, rgba(255, 214, 102, .16) 48%, rgba(124, 196, 234, .24) 53%, transparent 68%); }
-@media (prefers-reduced-motion: reduce) { .cy-sweep { display: none; } }
 
 /* homepage "system" diagram in dark mode: flip its light art to dark and keep the brand blues */
 html.cy-dark .ds-desk, html.cy-dark .ds-mob { filter: invert(0.92) hue-rotate(180deg) saturate(1.5) brightness(1.08); }

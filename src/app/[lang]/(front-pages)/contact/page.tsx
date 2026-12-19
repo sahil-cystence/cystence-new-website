@@ -9,7 +9,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/contact">)
   const seo = await getPageSeo(lang, "contact", {
     title: "Contact · Cystence",
     description:
-      "Contact Cystence: book a demo, get help with Finards Lite, ask about careers or visit our office at Dawood Centre, Auto Bahn, Hyderabad, Pakistan.",
+      "Contact Cystence: book a demo, get help with Finards Lite, ask about careers or visit our office in Pakistan.",
   });
   return { ...seo, alternates: buildAlternates(lang, "/contact") };
 }

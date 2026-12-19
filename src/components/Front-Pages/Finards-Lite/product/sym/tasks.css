@@ -198,6 +198,11 @@
 }
 .sy-tasks-chip.violet { background: #f6f2fe; }
 .sy-tasks-chip.cyan { background: #e9f6fb; }
+/* Task rows stop at the card edge (TaskBody sets right): a long first chip shortens with an
+   ellipsis and the tag keeps its full width, instead of the row running past the card. */
+.sy-tasks-chips > .sy-tasks-chip { flex: 0 1 auto; min-width: 0; }
+.sy-tasks-chips > .sy-tasks-chip.violet { flex-shrink: 0; }
+.sy-tasks-chip-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .sy-tasks-chip > i { display: grid; place-items: center; flex: none; border-radius: 5.5px; background: #fff; font-style: normal; }
 .sy-tasks-prio { display: grid; place-items: center; flex: none; border-radius: 7px; background: #fef3c7; }
 .sy-tasks-new { display: grid; place-items: center; border-radius: 50%; background: #a9f2c0; }

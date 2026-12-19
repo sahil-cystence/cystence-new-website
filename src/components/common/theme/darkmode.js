@@ -87,26 +87,72 @@ export function initDarkMode() {
   function skip(el) {
     return el.closest && (el.closest(".cy-keep") || el.closest(".cy-ui"));
   }
-  function processEl(el) {
-    if (el.nodeType !== 1 || skip(el)) return;
-    var tag = el.tagName; if (tag === "IMG" || tag === "VIDEO" || tag === "CANVAS" || tag === "SCRIPT" || tag === "STYLE" || tag === "IFRAME") return;
-    var cs = getComputedStyle(el), rec = touched.get(el);
-    for (var i = 0; i < PROPS.length; i++) {
-      var p = PROPS[i], cur = cs[p[1]], have = rec && rec[p[0]];
-      if (have && cur === have.outComputed) continue; // still showing our value
-      var out = mapValue(cur, p[2]);
-      if (!out) continue;
-      if (!rec) { rec = {}; touched.set(el, rec); }
-      if (!have) rec[p[0]] = have = { orig: el.style.getPropertyValue(p[0]), prio: el.style.getPropertyPriority(p[0]) };
-      el.style.setProperty(p[0], out, "important");
-      have.outComputed = getComputedStyle(el)[p[1]];
+  var SKIP_TAGS = { IMG: 1, VIDEO: 1, CANVAS: 1, SCRIPT: 1, STYLE: 1, IFRAME: 1 };
+  /* Remap a list of elements in three passes (read all, write all, read back) so the browser
+     recalculates styles about twice in total instead of once per element; writing and reading
+     element by element made a full-page pass take over a second. */
+  function processList(list) {
+    var jobs = [], i, j;
+    for (i = 0; i < list.length; i++) { // pass 1: read
+      var el = list[i];
+      if (el.nodeType !== 1 || SKIP_TAGS[el.tagName]) continue;
+      var cs = getComputedStyle(el), rec = touched.get(el), outs = null;
+      for (j = 0; j < PROPS.length; j++) {
+        var p = PROPS[j], cur = cs[p[1]], have = rec && rec[p[0]];
+        if (have && cur === have.outComputed) continue; // still showing our value
+        var out = mapValue(cur, p[2]);
+        if (out) (outs || (outs = [])).push(p, out);
+      }
+      if (outs) jobs.push(el, outs);
+    }
+    for (i = 0; i < jobs.length; i += 2) { // pass 2: write
+      var e = jobs[i], o = jobs[i + 1], r = touched.get(e);
+      if (!r) { r = {}; touched.set(e, r); }
+      for (j = 0; j < o.length; j += 2) {
+        var name = o[j][0];
+        if (!r[name]) r[name] = { orig: e.style.getPropertyValue(name), prio: e.style.getPropertyPriority(name) };
+        e.style.setProperty(name, o[j + 1], "important");
+      }
+    }
+    for (i = 0; i < jobs.length; i += 2) { // pass 3: remember what the browser now reports
+      var c = getComputedStyle(jobs[i]), rr = touched.get(jobs[i]), oo = jobs[i + 1];
+      for (j = 0; j < oo.length; j += 2) rr[oo[j][0]].outComputed = c[oo[j][1]];
     }
   }
+  function processEl(el) {
+    if (el.nodeType === 1 && !skip(el)) processList([el]);
+  }
+  function collect(node, list, hidden) {
+    // walk the subtree, leaving out .cy-keep / .cy-ui branches entirely; breakpoint variants that
+    // are hidden at this screen size go to `hidden` (when given) so they can be done after the swap
+    var w = document.createTreeWalker(node, NodeFilter.SHOW_ELEMENT, {
+      acceptNode: function (n) {
+        var cl = n.classList;
+        if (!cl) return NodeFilter.FILTER_ACCEPT;
+        if (cl.contains("cy-keep") || cl.contains("cy-ui")) return NodeFilter.FILTER_REJECT;
+        if (hidden && cl.contains("ssr-variant") && getComputedStyle(n).display === "none") { hidden.push(n); return NodeFilter.FILTER_REJECT; }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    while (w.nextNode()) list.push(w.currentNode);
+  }
+  var lazy = 0;
   function processTree(node) {
-    if (node.nodeType !== 1) return;
-    processEl(node);
-    var all = node.getElementsByTagName("*");
-    for (var i = 0; i < all.length; i++) processEl(all[i]);
+    if (node.nodeType !== 1 || skip(node)) return;
+    var list = [node], hidden = [];
+    collect(node, list, hidden);
+    processList(list);
+    if (!hidden.length) return;
+    // the hidden variants only show after a resize; theme them in small chunks once the swap has painted
+    var run = ++lazy, i = 0;
+    (function next() {
+      if (run !== lazy || !isDark()) return;
+      var end = performance.now() + 12;
+      while (i < hidden.length && performance.now() < end) {
+        var sub = [hidden[i]]; collect(hidden[i], sub, null); processList(sub); i++;
+      }
+      if (i < hidden.length) setTimeout(next, 16);
+    })();
   }
   function restoreAll() {
     touched.forEach(function (rec, el) {
@@ -214,15 +260,6 @@ export function initDarkMode() {
     paint();
   }
 
-  /* ---------- yellow-blue sweep (matches the hero's first-load .h0-sweep) ---------- */
-  function sweep() {
-    var w = document.createElement("div"); w.className = "cy-sweep cy-ui";
-    document.body.appendChild(w);
-    if (!w.animate) { w.remove(); return; }
-    w.animate([{ transform: "translateX(-100%)" }, { transform: "translateX(100%)" }],
-      { duration: 1300, easing: "cubic-bezier(.65,0,.35,1)", fill: "forwards" }).onfinish = function () { w.remove(); };
-  }
-
   /* ---------- white flash ---------- */
   var busy = false;
   btn.addEventListener("click", function () {
@@ -243,12 +280,11 @@ export function initDarkMode() {
     f.animate(
       [{ clipPath: "circle(0px at " + x + "px " + y + "px)", opacity: 1 },
        { clipPath: "circle(150vmax at " + x + "px " + y + "px)", opacity: 1 }],
-      { duration: 420, easing: "cubic-bezier(.6,.05,.2,1)", fill: "forwards" }
+      { duration: 200, easing: "cubic-bezier(.6,.05,.2,1)", fill: "forwards" }
     ).onfinish = function () {
       setTheme(next); // swap happens under full white
-      sweep(); // same yellow-blue sweep as the landing hero intro
       f.animate([{ opacity: 1, filter: "brightness(1.15)" }, { opacity: 0, filter: "brightness(1)" }],
-        { duration: 520, easing: "ease-out", fill: "forwards" }).onfinish = end;
+        { duration: 240, easing: "ease-out", fill: "forwards" }).onfinish = end;
     };
   });
 

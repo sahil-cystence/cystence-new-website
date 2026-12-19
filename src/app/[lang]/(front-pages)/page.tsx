@@ -7,8 +7,8 @@ import LandingPageView from "@/views/front-pages/LandingPageView";
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
   const seo = await getPageSeo(lang, "home", {
-    title: "Cystence | AI-powered ERP and FBR digital invoicing",
-    description: "Cystence builds AI-powered ERP, POS and FBR, PRA and SRB compliant digital invoicing for businesses in Pakistan.",
+    title: "Cystence | AI-powered business software",
+    description: "Cystence builds AI-powered ERP, POS, digital invoicing and enterprise software for growing businesses.",
   });
   return { ...seo, alternates: buildAlternates(lang) };
 }

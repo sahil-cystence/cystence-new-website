@@ -152,3 +152,43 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
 @media (prefers-reduced-motion: reduce) {
   .cy-churro-reveal { animation: none; -webkit-mask-image: none; mask-image: none; }
 }
+
+/* One hero width for every page: the landing hero's content box (1128px of its 1440px stage,
+   scaled down with the screen, see Home/hero/heroMotion.js). Phones keep their own layouts. */
+@media (min-width: 820px) {
+  :root { --cy-hero-w: min(1128px, 78.333vw); }
+  html .ph { width: var(--cy-hero-w); }                                  /* Products, About, Careers, Contact, legal */
+  .framer-hcdIf .framer-1lo997y { width: var(--cy-hero-w); }        /* Finards Lite */
+  .bl .bl-hero { width: var(--cy-hero-w); margin-inline: auto; padding-inline: 0; } /* Blog */
+  /* Enterprise: its hero is a fixed two-column frame (620px art panel, fixed height) that breaks when
+     narrowed, so the frame keeps the page width and only the copy lines up with the hero edge. */
+  .nv-hero-sec .nv-hero-copy { padding-inline-start: max(78px, calc((min(1392px, 100vw - 48px) - var(--cy-hero-w)) / 2)); }
+}
+
+/* Footer on phones and tablets. The Framer tablet layout stacks all eight link groups in one
+   column (about 2,500px tall on a phone). Flow the groups into balanced columns instead, let the
+   legal links wrap in a row and tighten the spacing. */
+@media (max-width: 1199.98px) {
+  html .framer-BXop4 .framer-1ciw9hv { display: block; column-count: 4; column-gap: 32px; }
+  html .framer-BXop4 .framer-1ciw9hv > * { display: contents; }
+  html .framer-BXop4 .framer-1ciw9hv > * > * { display: flex; width: 100%; break-inside: avoid; margin-bottom: 36px; }
+  /* Empty 1px absolute tracking nodes inside each link; they stop the columns from balancing. */
+  html .framer-BXop4 .framer-1ciw9hv [data-framer-name="Amplitude tracking"] { display: none; }
+  html .framer-BXop4 .framer-bzkg26 { gap: 16px; }
+  html .framer-BXop4 .framer-1bcwf0f { flex-flow: row wrap; height: auto; width: 100%; gap: 4px 24px; align-items: center; }
+}
+@media (max-width: 809.98px) {
+  html .framer-BXop4.framer-v-1bdn7x0.framer-1jfqk24 { padding: 48px 20px 28px; }
+  /* Phones: a two-column grid. Products spans the full width with its links in two columns,
+     then Solutions | Industries, Sectors | Start with Cystence, Get started | Company. */
+  html .framer-BXop4 .framer-1ciw9hv { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 20px; column-count: auto; }
+  html .framer-BXop4 .framer-1ciw9hv > * > * { margin-bottom: 0; gap: 10px; }
+  html .framer-BXop4 .framer-1elaqe1 { grid-column: 1 / -1; }
+  html .framer-BXop4 .framer-1tyyzy0 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; }
+  html .framer-BXop4 .framer-1ciw9hv h5 { font-size: 17px; }
+  html .framer-BXop4 .framer-18yv54b { flex-wrap: wrap; row-gap: 12px; justify-content: space-between; }
+  html .framer-BXop4 .framer-ub6nmu { flex: 0 1 auto; width: auto; min-width: 0; justify-content: flex-start; }
+  html .framer-BXop4 .framer-8gba92 { display: none; }
+}
+/* Footer headings use dir="auto"; one that starts with a Latin word ("Cystence ...") would turn LTR on RTL pages. */
+[dir="rtl"] .framer-BXop4 h5[dir="auto"] { direction: rtl; text-align: right; }

@@ -1,10 +1,10 @@
 {
   "metadata": {
     "title": "Cystence | Logiciels de gestion pour le Pakistan",
-    "description": "Cystence (Pvt) Ltd conçoit des logiciels de gestion à Hyderabad, au Pakistan : un ERP propulsé par l’IA, la facturation électronique FBR, PRA et SRB, une suite pour les grandes entreprises et des logiciels sur mesure.",
+    "description": "Cystence (Pvt) Ltd conçoit des logiciels de gestion au Pakistan : un ERP propulsé par l’IA, la facturation électronique FBR, PRA et SRB, une suite pour les grandes entreprises et des logiciels sur mesure.",
     "home": {
       "title": "Cystence | Logiciels de gestion pour le Pakistan",
-      "description": "Cystence (Pvt) Ltd conçoit des logiciels de gestion à Hyderabad, au Pakistan : un ERP propulsé par l’IA, la facturation électronique FBR, PRA et SRB, une suite pour les grandes entreprises et des logiciels sur mesure."
+      "description": "Cystence (Pvt) Ltd conçoit des logiciels de gestion au Pakistan : un ERP propulsé par l’IA, la facturation électronique FBR, PRA et SRB, une suite pour les grandes entreprises et des logiciels sur mesure."
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
@@ -20,15 +20,15 @@
     },
     "about": {
       "title": "À propos · Cystence",
-      "description": "Cystence (Pvt) Ltd conçoit des logiciels pour les entreprises au Pakistan : Finards Lite, NOVA Enterprise ERP, Cystence IoT et la gestion hôtelière, depuis nos bureaux à Hyderabad."
+      "description": "Cystence (Pvt) Ltd conçoit des logiciels pour les entreprises au Pakistan : Finards Lite, NOVA Enterprise ERP, Cystence IoT et la gestion hôtelière."
     },
     "careers": {
       "title": "Carrières · Cystence",
-      "description": "Travaillez sur l’ERP, la conformité fiscale, l’IA, les objets IoT et les logiciels hôteliers pour les entreprises au Pakistan. Découvrez les postes ouverts chez Cystence à Hyderabad."
+      "description": "Travaillez sur l’ERP, la conformité fiscale, l’IA, les objets IoT et les logiciels hôteliers pour les entreprises au Pakistan. Découvrez les postes ouverts chez Cystence."
     },
     "contact": {
       "title": "Contact · Cystence",
-      "description": "Demandez une démo, renseignez-vous sur Finards Lite ou NOVA Enterprise, ou envoyez un message à l’équipe Cystence. Bureau : Dawood Centre, Auto Bahn, Hyderabad, Pakistan."
+      "description": "Demandez une démo, renseignez-vous sur Finards Lite ou NOVA Enterprise, ou envoyez un message à l’équipe Cystence. Bureau : Pakistan."
     },
     "blog": {
       "title": "Blog · Cystence",
@@ -52,6 +52,52 @@
     }
   },
   "home": {
+    "layers": {
+      "eyebrow": "Données connectées",
+      "title": "Tout ce qui fait tourner votre entreprise, dans un seul registre",
+      "body": "ERP, caisse, analyses IA, objets connectés et projets sur mesure ne vivent plus dans des outils séparés. Cystence les relie sur une seule plateforme, pour que chaque équipe travaille avec les mêmes chiffres.",
+      "types": {
+        "project": {
+          "w": "Projet sur mesure",
+          "c": "Cahier des charges"
+        },
+        "erp": {
+          "w": "ERP",
+          "c": "Registre de stock"
+        },
+        "ai": {
+          "w": "Finards AI",
+          "c": "Interrogez vos données"
+        },
+        "nova": {
+          "w": "NOVA",
+          "c": "Grand livre"
+        },
+        "pos": {
+          "w": "Caisse",
+          "c": "Ventes des agences"
+        },
+        "bi": {
+          "w": "BI",
+          "c": "Tableau des agences"
+        },
+        "iot": {
+          "w": "IoT",
+          "c": "Télémétrie"
+        },
+        "hotel": {
+          "w": "Hôtel",
+          "c": "Folio client"
+        }
+      },
+      "strip": {
+        "process": "Processus",
+        "flow": "Capturé → vérifié → comptabilisé → publié",
+        "ref": "CY-2026 // Registre v1.0",
+        "cls": "Sources",
+        "clsv": "ERP / caisse / IA / IoT / logiciel sur mesure"
+      }
+    },
     "aiPrompts": {
       "setUpCystenceWithYour": "Configurez Cystence avec votre agent",
       "claudeCode": "Claude Code",
@@ -63,7 +109,7 @@
       "usingClaudeOrChatgptAdd": "Vous utilisez Claude ou ChatGPT ? Ajoutez les ",
       "officialCystenceConnectors": "connecteurs officiels Cystence",
       "sym": ".",
-      "copyPromptText": "Parle-moi de Cystence (cystence.com), l’éditeur de logiciels de gestion basé à Hyderabad, au Pakistan, et aide-moi à choisir le produit Cystence adapté à mon entreprise."
+      "copyPromptText": "Parle-moi de Cystence (cystence.com), l’éditeur de logiciels de gestion basé au Pakistan, et aide-moi à choisir le produit Cystence adapté à mon entreprise."
     },
     "invoiceSyncBlock": {
       "liveInvoiceTracker": "Suivi des factures en direct",
@@ -106,7 +152,7 @@
       "roleBasedAccessSsoAudit": "De Finards Lite pour les entreprises en croissance à NOVA Enterprise pour les grandes organisations, avec la sécurité, le contrôle et l’accompagnement nécessaires pour passer à l’échelle.",
       "getADemo": "Demander une démo",
       "onboardingAndSupport": "Onboarding et support",
-      "aDedicatedOnboardingTeamCsv": "Notre équipe à Hyderabad s’occupe de la mise en place, de la migration des données depuis vos tableurs ou anciens systèmes, et de la formation, pour un démarrage sans interruption.",
+      "aDedicatedOnboardingTeamCsv": "Notre équipe au Pakistan s’occupe de la mise en place, de la migration des données depuis vos tableurs ou anciens systèmes, et de la formation, pour un démarrage sans interruption.",
       "accessControl": "Contrôle d’accès",
       "roleBasedPermissionsAcrossBranches": "Les permissions par rôle sur tous vos sites vous permettent de choisir précisément qui peut consulter et modifier vos données.",
       "securityAndCompliance": "Sécurité et conformité",
@@ -302,7 +348,7 @@
       "n06": "↑ 0,6",
       "revenueByBranch": "Chiffre d’affaires par site",
       "vsLastQuarter": "vs trimestre précédent",
-      "hyderabad": "Hyderabad",
+      "hyderabad": "Islamabad",
       "rs71m": "Rs 7.1M",
       "n22": "↑ 22 %",
       "karachi": "Karachi",
@@ -340,7 +386,7 @@
         "sentIris": "Envoyée à IRIS",
         "acknowledged": "Accusé de réception",
         "fbrNo": "N° de facture FBR",
-        "branchPos": "Hyderabad · POS-02",
+        "branchPos": "Islamabad · POS-02",
         "stockCap1": "Les alertes de stock",
         "stockCap2": " vous parviennent sur WhatsApp avant la rupture.",
         "waTitle": "WhatsApp",
@@ -471,7 +517,7 @@
       "careers": "Carrières",
       "contact": "Contact",
       "n2026CystencePvtLtd": "© 2026 Cystence (Pvt) Ltd",
-      "office3148thFloorDawood": "Bureau n° 314, 8e étage, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
+      "office3148thFloorDawood": "Pakistan",
       "termsOfService": "Conditions d’utilisation",
       "privacyStatement": "Déclaration de confidentialité",
       "securityAndCompliance": "Sécurité et conformité",
@@ -492,7 +538,8 @@
       "pricing": "Tarifs",
       "login": "Connexion",
       "startFreeTrial": "Essai gratuit",
-      "getADemo": "Demander une démo"
+      "getADemo": "Demander une démo",
+      "contact": "Contact"
     },
     "menus": {
       "products": {
@@ -583,7 +630,7 @@
       }
     },
     "shell": {
-      "agentHint": "Cystence (Pvt) Ltd est un éditeur de logiciels basé à Hyderabad, au Pakistan. Elle conçoit Finards Lite (ERP propulsé par l’IA avec facturation électronique et POS conformes FBR, PRA et SRB), NOVA Enterprise (ERP pour grandes entreprises) et des logiciels sur mesure pour les entreprises au Pakistan. En savoir plus sur https://www.cystence.com.",
+      "agentHint": "Cystence (Pvt) Ltd est un éditeur de logiciels basé au Pakistan. Elle conçoit Finards Lite (ERP propulsé par l’IA avec facturation électronique et POS conformes FBR, PRA et SRB), NOVA Enterprise (ERP pour grandes entreprises) et des logiciels sur mesure pour les entreprises au Pakistan. En savoir plus sur https://www.cystence.com.",
       "ask": "Demander",
       "language": "Langue"
     },
@@ -715,7 +762,7 @@
           "body": "Chaque facture arrive avec les informations du client, de la succursale, des taxes et du stock.",
           "kicker": "Facture de vente · INV-2041",
           "main": "Shaheen Energy · Rs 248,000",
-          "meta": "Hyderabad · il y a 2 min",
+          "meta": "Islamabad · il y a 2 min",
           "tag": "Synchronisée FBR",
           "ctx": "Contexte joint",
           "ctxItems": [
@@ -740,7 +787,7 @@
             [
               "Ciment OPC",
               "42 sacs restants",
-              "Hyderabad"
+              "Islamabad"
             ],
             [
               "Fil de cuivre 2.5mm",
@@ -834,7 +881,7 @@
             "center": "Ventes du jour",
             "centerMeta": "Toutes les succursales · en direct",
             "branches": [
-              "Hyderabad",
+              "Islamabad",
               "Karachi",
               "Lahore",
               "Multan",
@@ -995,7 +1042,7 @@
             ],
             "scene": {
               "main": "Comptoir 2 · Clôture du jour",
-              "mainMeta": "Hyderabad · 21:30",
+              "mainMeta": "Islamabad · 21:30",
               "lines": [
                 "Espèces et carte équilibrées",
                 "Chaque facture synchronisée avec IRIS",
@@ -1082,7 +1129,7 @@
         "center": "P&L consolidé",
         "centerMeta": "Les quatre succursales",
         "labels": [
-          "Hyderabad",
+          "Islamabad",
           "Karachi",
           "Lahore",
           "Multan"
@@ -1186,7 +1233,7 @@
         ],
         "status": "Synchronisée avec IRIS",
         "branches": [
-          "Hyderabad",
+          "Islamabad",
           "Karachi",
           "Lahore",
           "Multan"
@@ -1365,7 +1412,7 @@
       "biTitle": "Ventes du jour",
       "biMeta": "Toutes les succursales · en direct",
       "biBranches": [
-        "Hyderabad",
+        "Islamabad",
         "Karachi",
         "Lahore",
         "Multan",
@@ -1388,7 +1435,7 @@
       "branchCenter": "P&L consolidé",
       "branchMeta": "Les quatre succursales",
       "branchLabels": [
-        "Hyderabad",
+        "Islamabad",
         "Karachi",
         "Lahore",
         "Multan"
@@ -1848,15 +1895,15 @@
       },
       "office": {
         "eyebrow": "Rendez-nous visite",
-        "title1": "Conçu à Hyderabad,",
-        "title2": "pour les entreprises du Pakistan.",
+        "title1": "Conçu au Pakistan,",
+        "title2": "pour les entreprises du monde entier.",
         "label": "Siège social",
         "company": "Cystence (Pvt) Ltd",
-        "address": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
+        "address": "Pakistan",
         "maps": "Ouvrir dans Google Maps",
         "mapRoad": "Auto Bahn",
-        "mapPin": "Dawood Centre",
-        "mapCity": "Hyderabad",
+        "mapPin": "Cystence",
+        "mapCity": "Pakistan",
         "mapNote": "Carte stylisée, pas à l’échelle"
       },
       "social": {
@@ -1956,7 +2003,7 @@
         "eyebrow": "Carrières chez Cystence",
         "title1": "Construisez les logiciels",
         "title2": "qui font tourner les entreprises d’ici.",
-        "sub": "Nous travaillons sur l’ERP, la conformité fiscale, l’AI, les objets IoT et les logiciels hôteliers pour les entreprises du Pakistan, depuis notre bureau de Hyderabad.",
+        "sub": "Nous travaillons sur l’ERP, la conformité fiscale, l’AI, les objets IoT et les logiciels hôteliers pour les entreprises du Pakistan.",
         "primary": "Voir les postes ouverts",
         "secondary": "Nos domaines de travail"
       },
@@ -2037,7 +2084,7 @@
         "eyebrow": "Contact",
         "title1": "Parlons de",
         "title2": "votre entreprise.",
-        "sub": "Réservez une démo, obtenez de l’aide sur un produit que vous utilisez déjà, renseignez-vous sur nos offres d’emploi ou visitez notre bureau de Hyderabad."
+        "sub": "Réservez une démo, obtenez de l’aide sur un produit que vous utilisez déjà, renseignez-vous sur nos offres d’emploi ou visitez notre bureau au Pakistan."
       },
       "options": {
         "eyebrow": "Comment pouvons-nous vous aider ?",
@@ -2117,7 +2164,7 @@
           "id": "agreement",
           "title": "À propos de ces conditions",
           "body": [
-            "Ces conditions constituent un accord entre vous et Cystence (Pvt) Ltd, une société établie à Hyderabad, au Pakistan. Elles couvrent le site web cystence.com ainsi que tous les produits et services Cystence, notamment Finards Lite et NOVA Enterprise.",
+            "Ces conditions constituent un accord entre vous et Cystence (Pvt) Ltd, une société établie au Pakistan. Elles couvrent le site web cystence.com ainsi que tous les produits et services Cystence, notamment Finards Lite et NOVA Enterprise.",
             "En créant un compte ou en utilisant nos produits, vous acceptez ces conditions. Si vous les utilisez pour le compte d'une entreprise ou d'une autre organisation, vous acceptez ces conditions en son nom et confirmez que vous êtes autorisé à le faire."
           ]
         },
@@ -2207,7 +2254,7 @@
           "id": "law",
           "title": "Droit applicable",
           "body": [
-            "Ces conditions sont régies par le droit pakistanais. Tout litige sera porté devant les tribunaux de Hyderabad, dans le Sindh, sauf si la loi en dispose autrement."
+            "Ces conditions sont régies par le droit pakistanais. Tout litige sera porté devant les tribunaux du Pakistan, sauf si la loi en dispose autrement."
           ]
         },
         {
@@ -2231,7 +2278,7 @@
           "id": "who",
           "title": "Qui sommes-nous",
           "body": [
-            "Cystence (Pvt) Ltd conçoit des logiciels de gestion pour les entreprises, notamment Finards Lite et NOVA Enterprise. Nos bureaux se trouvent au Dawood Centre, Auto Bahn, Hyderabad, Pakistan. Cette déclaration couvre cystence.com et nos produits."
+            "Cystence (Pvt) Ltd conçoit des logiciels de gestion pour les entreprises, notamment Finards Lite et NOVA Enterprise. Nos bureaux se trouvent au Pakistan. Cette déclaration couvre cystence.com et nos produits."
           ]
         },
         {

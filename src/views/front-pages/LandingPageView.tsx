@@ -2,7 +2,7 @@ import type { Dictionary } from "@/utils/getDictionary";
 import { i18n, type Locale } from "@/config/i18n";
 import FramerShell from "@/components/Front-Pages/FramerShell";
 import HeroSection from "@/components/Front-Pages/Home/HeroSection";
-import AiPrompts from "@/components/Front-Pages/Home/AiPrompts";
+import SourceLayers from "@/components/Front-Pages/Home/SourceLayers";
 import InvoiceSyncBlock from "@/components/Front-Pages/Home/InvoiceSyncBlock";
 import BranchNumbersBlock from "@/components/Front-Pages/Home/BranchNumbersBlock";
 import SystemSection from "@/components/Front-Pages/Home/SystemSection";
@@ -11,7 +11,6 @@ import EnterpriseSection from "@/components/Front-Pages/Home/EnterpriseSection";
 import TestimonialSection from "@/components/Front-Pages/Home/TestimonialSection";
 import CustomerStories from "@/components/Front-Pages/Home/CustomerStories";
 import CarouselController from "@/components/Front-Pages/Home/CarouselController";
-import CopyPrompt from "@/components/Front-Pages/Home/CopyPrompt";
 
 type Props = { dictionary: Dictionary; lang: string };
 
@@ -24,7 +23,7 @@ export default function LandingPageView({ dictionary, lang }: Props) {
       </div>
       <FramerShell {...p}>
         <div className="framer-1qnlgjv" data-framer-name="Sections">
-          <AiPrompts {...p} />
+          <SourceLayers {...p} />
           <InvoiceSyncBlock {...p} />
           <BranchNumbersBlock {...p} />
           <SystemSection {...p} />
@@ -34,7 +33,6 @@ export default function LandingPageView({ dictionary, lang }: Props) {
           <CustomerStories {...p} />
         </div>
         <CarouselController />
-        <CopyPrompt text={dictionary.home.aiPrompts.copyPromptText} />
       </FramerShell>
     </>
   );

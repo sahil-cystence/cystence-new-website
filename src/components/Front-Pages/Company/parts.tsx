@@ -6,12 +6,12 @@ export type CP = Dictionary["companyPages"];
 /* Stagger delay for [data-rv] blocks. */
 export const d = (n: number) => ({ "--d": `${n * 0.08}s` }) as CSSProperties;
 
-export const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Dawood+Centre+Auto+Bahn+Hyderabad";
+export const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Pakistan";
 
 export const SOCIAL = [
-  { key: "linkedin", href: "https://www.linkedin.com/company/cystence" },
-  { key: "facebook", href: "https://www.facebook.com/cystence" },
-  { key: "instagram", href: "https://www.instagram.com/cystence_" },
+  { key: "linkedin", href: "https://www.linkedin.com/company/cystence/" },
+  { key: "facebook", href: "https://www.facebook.com/share/1L6DjtgqXj/?mibextid=wwXIfr" },
+  { key: "instagram", href: "https://www.instagram.com/cystence_?fqnt=Z2hvaHRtazdvdHox" },
   { key: "x", href: "https://x.com/Cystence" },
 ] as const;
 
@@ -89,8 +89,8 @@ export function SocialLinks({ t }: { t: CP["common"]["social"] }) {
   );
 }
 
-/* Real Google Map of the office (keyless embed), lazy-loaded. */
-export const MAP_EMBED = "https://www.google.com/maps?q=Dawood+Centre+Auto+Bahn+Hyderabad&z=16&output=embed";
+/* Google Map of the country the office is in (keyless embed), lazy-loaded. */
+export const MAP_EMBED = "https://www.google.com/maps?q=Pakistan&z=5&output=embed";
 export function OfficeMap({ t }: { t: CP["common"]["office"] }) {
   return (
     <div className="co-map co-map-live">

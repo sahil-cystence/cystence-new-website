@@ -9,7 +9,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/careers">)
   const seo = await getPageSeo(lang, "careers", {
     title: "Careers · Cystence",
     description:
-      "Work on ERP, tax compliance, AI, IoT and hotel software for businesses in Pakistan at Cystence in Hyderabad. Open roles are posted here.",
+      "Work on ERP, tax compliance, AI, IoT and hotel software for businesses in Pakistan at Cystence. Open roles are posted here.",
   });
   return { ...seo, alternates: buildAlternates(lang, "/careers") };
 }

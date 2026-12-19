@@ -322,7 +322,7 @@ export function initHero(root) {
 
   /* ---- data ---- */
   var CUSTOMERS = ["Ahsan Autos", "Millat Tractors", "Seven Star Agro", "Sanitrol", "Shaheen Energy", "RK Agro", "Mehran Industries", "VTR Gases", "Raja & Company", "Al-Noor Electronics"];
-  var BRANCHES = ["Hyderabad", "Karachi", "Lahore", "Sukkur", "Multan"];
+  var BRANCHES = ["Islamabad", "Karachi", "Lahore", "Sukkur", "Multan"];
   var invNo = 2040;
   function rowHTML(no, cust, br, items, amt, synced) {
     return '<span>INV-' + no + '</span><span>' + cust + '</span><span>' + br + '</span><span>' + items + '</span><b>Rs ' + fmt(amt) + '</b>' +
@@ -514,7 +514,7 @@ export function initHero(root) {
       later(function () {
         btn.classList.remove("press"); btn.classList.add("done");
         invNo++; var no = invNo;
-        var row = addRow(rows, no, cust.dataset.text, "Hyderabad", 3, 48200, true);
+        var row = addRow(rows, no, cust.dataset.text, "Islamabad", 3, 48200, true);
         sideNo.textContent = "INV-" + no; fbrNo.textContent = "1129847ZXQ" + no;
         sideSt.className = "ui-st wait js-side-st"; sideSt.textContent = "Syncing";
         tickSteps(set, 150, 260);

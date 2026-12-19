@@ -114,7 +114,7 @@ function Chip({ tone = "gray", tile, children, h = 28.6, fs = 16, gap = 8.25, pr
   return (
     <span className={`sy-tasks-chip ${tone}`} style={{ height: h, fontSize: fs, gap, paddingRight: pr }}>
       <i style={{ width: h - 4.5, height: h - 4.5 }}>{tile}</i>
-      {children}
+      <span className="sy-tasks-chip-t">{children}</span>
     </span>
   );
 }
@@ -126,7 +126,7 @@ function TaskBody({ title, chips }: { title: string; chips: ReactNode }) {
       <Txt x={15} b={28.6} s={18}>
         {title}
       </Txt>
-      <div className="sy-tasks-chips" style={{ left: 14.3, top: 45.6 }}>
+      <div className="sy-tasks-chips" style={{ left: 14.3, right: 14.3, top: 45.6 }}>
         <span className="sy-tasks-prio" style={{ width: 29, height: 28.6 }}>
           <Bars />
         </span>

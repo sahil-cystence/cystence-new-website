@@ -25,6 +25,13 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   };
 }
 
+/* General Sans Variable Bold (Finards Lite hero), General Sans Variable, General Sans 500 (home and page heroes). */
+const HERO_FONTS = [
+  "/framer/assets/e1k37xkXdS9Q44MSWSRA9disQ.woff2",
+  "/framer/third-party-assets/fontshare/wf/LHQJ5KSAL7VGAEIDSTEXCCOIUKFLT2I6/GW57XUEG4ZBVMLZZTQZTGYPROITRRQ5W/JA3IZUEMJ2J6WWT2OQVJOAWDXO3YL4YG.woff2",
+  "/framer/third-party-assets/fontshare/wf/3RZHWSNONLLWJK3RLPEKUZOMM56GO4LJ/BPDRY7AHVI3MCDXXVXTQQ76H3UXA63S3/SB2OEB6IKZPRR6JT4GFJ2TFT6HBB6AZN.woff2",
+];
+
 export default async function RootLayout({ children, params }: LayoutProps<"/[lang]">) {
   const { lang } = await params;
 
@@ -36,6 +43,11 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html lang={lang} dir={i18n.langDirection[lang as Locale]} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
+        {/* Hero headline fonts (fonts.css, font-display: swap). Fetched with the HTML so headlines don't
+            render in the Arial fallback first and then visibly swap (the Finards Lite hero "glitch"). */}
+        {HERO_FONTS.map((href) => (
+          <link key={href} rel="preload" href={href} as="font" type="font/woff2" crossOrigin="" />
+        ))}
       </head>
       <body>{children}</body>
     </html>

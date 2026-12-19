@@ -193,7 +193,7 @@ export const TOPIC_POSTS: BlogPost[] = [
       { t: "h2", text: "Room to grow" },
       {
         t: "p",
-        text: "When you open a second branch, it posts to the same books. Our team in Hyderabad handles setup, moving your data from spreadsheets or an old system, and training.",
+        text: "When you open a second branch, it posts to the same books. Our team in Pakistan handles setup, moving your data from spreadsheets or an old system, and training.",
       },
       { t: "callout", title: "Try it", text: TRIAL },
     ],
@@ -415,7 +415,7 @@ export const TOPIC_POSTS: BlogPost[] = [
       { t: "h2", text: "What we work on" },
       {
         t: "p",
-        text: "The same team that builds Finards Lite and NOVA works on ERP, tax compliance, AI and IoT devices from our office in Hyderabad. Our IoT work already takes Cystence software onto physical hardware: we are building a digital lock for PSO under the Asaan Safar scheme.",
+        text: "The same team that builds Finards Lite and NOVA works on ERP, tax compliance, AI and IoT devices from our office in Pakistan. Our IoT work already takes Cystence software onto physical hardware: we are building a digital lock for PSO under the Asaan Safar scheme.",
       },
       { t: "h2", text: "How we work" },
       {
@@ -450,7 +450,7 @@ export const TOPIC_POSTS: BlogPost[] = [
       {
         t: "ol",
         items: [
-          "**Setup.** Our team in Hyderabad sets up Finards Lite for your branches, products, taxes and roles.",
+          "**Setup.** Our team in Pakistan sets up Finards Lite for your branches, products, taxes and roles.",
           "**Data migration.** We move your data from spreadsheets or your old system.",
           "**Training.** Each role learns its own view: the counter, inventory, finance and owners.",
           "**Go live.** You switch over without downtime.",

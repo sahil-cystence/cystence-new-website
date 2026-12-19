@@ -20,7 +20,9 @@ const CHIP = ["#004d77", "#f5b800", "#6aa9cf"];
 /*
  * Auto-advancing process tabs. The active tab fills with a dark bar over its 9 s (its label is
  * duplicated in white inside the bar so the text inverts as the bar passes); the panel's big code
- * rolls in letter by letter. Hover, focus or scrolling away pauses the bar; its end advances the tab.
+ * rolls in letter by letter. Hover, keyboard focus or scrolling away pauses the bar; its end advances the tab.
+ * A mouse click also focuses the tab, but only keyboard focus (:focus-visible) pauses: otherwise the
+ * focus a click leaves behind kept the bar frozen until the user clicked somewhere else.
  */
 export default function Processes({ t, lang }: { t: Copy; lang: string }) {
   const [cur, setCur] = useState(0);
@@ -33,7 +35,7 @@ export default function Processes({ t, lang }: { t: Copy; lang: string }) {
 
   const it = t.items[cur];
   return (
-    <div className="nv-proc" ref={ref} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={() => setPaused(true)} onBlur={() => setPaused(false)}>
+    <div className="nv-proc" ref={ref} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={(e) => e.target.matches(":focus-visible") && setPaused(true)} onBlur={() => setPaused(false)}>
       <div className="nv-frame nv-proc-tabs" role="tablist" data-nv-rv="">
         <button type="button" className="nv-proc-arrow" aria-label="Previous" onClick={() => setCur((cur + n - 1) % n)}>
           <Icon name="chev" size={18} style={{ transform: "scaleX(-1)" }} />

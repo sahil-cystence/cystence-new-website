@@ -281,7 +281,8 @@
 .bl-cta:hover .bl-cta-sh3 { transform: translate(8px, -8px); }
 
 /* ---------- post page ---------- */
-.bl-post { --col: 720px; --rail: 220px; --gap: 64px; }
+/* 800 + 72 + 256 = 1128px, the same width as the page heroes (site.css, --cy-hero-w) */
+.bl-post { --col: 800px; --rail: 256px; --gap: 72px; }
 .bl-post-head,
 .bl-post-cover,
 .bl-post-grid { width: min(calc(var(--col) + var(--gap) + var(--rail)), 100%); margin-left: auto; margin-right: auto; }
@@ -449,12 +450,12 @@
 .bl-rail-cta:hover .bl-rail-cta-corner { transform: scale(1.2); }
 
 /* related */
-.bl-related { width: min(1004px, 100%); margin: 120px auto 0; }
+.bl-related { width: min(calc(var(--col) + var(--gap) + var(--rail)), 100%); margin: 120px auto 0; }
 .bl-related-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
 .bl-related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 36px; }
 .bl-related .bl-card-body { padding: 22px 24px 24px; }
 .bl .bl-card-sm .bl-card-title { font-size: 20px; margin-top: 16px; }
-.bl-post .bl-cta { width: min(1004px, 100%); margin-left: auto; margin-right: auto; }
+.bl-post .bl-cta { width: min(calc(var(--col) + var(--gap) + var(--rail)), 100%); margin-left: auto; margin-right: auto; }
 .bl-post .bl-cta-copy { padding: 64px 0 64px 44px; }
 .bl-post .bl-cta-title { font-size: 44px; }
 

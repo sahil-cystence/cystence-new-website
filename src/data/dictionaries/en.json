@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "title": "Cystence | Business software for Pakistan",
-    "description": "Cystence (Pvt) Ltd builds business software in Hyderabad, Pakistan: AI-powered ERP, FBR, PRA and SRB digital invoicing, an enterprise suite and custom software.",
+    "title": "Cystence | AI-powered business software",
+    "description": "Cystence (Pvt) Ltd builds AI-powered business software in Pakistan: ERP, digital invoicing, an enterprise suite and custom software.",
     "home": {
-      "title": "Cystence | Business software for Pakistan",
-      "description": "Cystence (Pvt) Ltd builds business software in Hyderabad, Pakistan: AI-powered ERP, FBR, PRA and SRB digital invoicing, an enterprise suite and custom software."
+      "title": "Cystence | AI-powered business software",
+      "description": "Cystence (Pvt) Ltd builds AI-powered business software in Pakistan: ERP, digital invoicing, an enterprise suite and custom software."
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
@@ -20,15 +20,15 @@
     },
     "about": {
       "title": "About · Cystence",
-      "description": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: Finards Lite, NOVA Enterprise ERP, Cystence IoT and hotel management, from our office in Hyderabad."
+      "description": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: Finards Lite, NOVA Enterprise ERP, Cystence IoT and hotel management."
     },
     "careers": {
       "title": "Careers · Cystence",
-      "description": "Work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan. See open roles at Cystence in Hyderabad."
+      "description": "Work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan. See open roles at Cystence."
     },
     "contact": {
       "title": "Contact · Cystence",
-      "description": "Get a demo, ask about Finards Lite or NOVA Enterprise, or send the Cystence team a message. Office: Dawood Centre, Auto Bahn, Hyderabad, Pakistan."
+      "description": "Get a demo, ask about Finards Lite or NOVA Enterprise, or send the Cystence team a message. Office: Pakistan."
     },
     "blog": {
       "title": "Blog · Cystence",
@@ -52,6 +52,52 @@
     }
   },
   "home": {
+    "layers": {
+      "eyebrow": "Connected data",
+      "title": "Everything your business runs on, in one ledger",
+      "body": "ERP, POS, AI insights, IoT devices and custom projects no longer live in separate tools. Cystence connects them on one platform, so every team works from the same numbers.",
+      "types": {
+        "project": {
+          "w": "Custom project",
+          "c": "Client brief"
+        },
+        "erp": {
+          "w": "ERP",
+          "c": "Inventory ledger"
+        },
+        "ai": {
+          "w": "Finards AI",
+          "c": "Ask your data"
+        },
+        "nova": {
+          "w": "NOVA",
+          "c": "Enterprise GL"
+        },
+        "pos": {
+          "w": "POS",
+          "c": "Branch sales"
+        },
+        "bi": {
+          "w": "BI",
+          "c": "Branch dashboard"
+        },
+        "iot": {
+          "w": "IoT",
+          "c": "Device telemetry"
+        },
+        "hotel": {
+          "w": "Hotel",
+          "c": "Guest folio"
+        }
+      },
+      "strip": {
+        "process": "Process",
+        "flow": "Captured → checked → posted → reported",
+        "ref": "CY-2026 // Ledger v1.0",
+        "cls": "Sources",
+        "clsv": "ERP / POS / AI / IoT / custom software"
+      }
+    },
     "aiPrompts": {
       "setUpCystenceWithYour": "Set up Cystence with your agent",
       "claudeCode": "Claude Code",
@@ -63,12 +109,12 @@
       "usingClaudeOrChatgptAdd": "Using Claude or ChatGPT? Add the ",
       "officialCystenceConnectors": "official Cystence connectors",
       "sym": ".",
-      "copyPromptText": "Tell me about Cystence (cystence.com), the business software company in Hyderabad, Pakistan, and help me choose the right Cystence product for my business."
+      "copyPromptText": "Tell me about Cystence (cystence.com), the business software company based in Pakistan, and help me choose the right Cystence product for my business."
     },
     "invoiceSyncBlock": {
       "liveInvoiceTracker": "Live invoice tracker",
-      "smallInvoiceErrorsTurnInto": "Local tax rules, built into the software",
-      "whenASaleChangesYour": "Most business software is made elsewhere and patched for Pakistan. Cystence builds FBR, PRA and SRB digital invoicing in from day one and checks every invoice before it is submitted.",
+      "smallInvoiceErrorsTurnInto": "Tax rules, built into the software",
+      "whenASaleChangesYour": "Most business software treats tax compliance as an add-on. Cystence builds digital invoicing in from day one and checks every invoice before it is submitted.",
       "invoicesThatStayInSync": "Compliance built in, not bolted on"
     },
     "branchNumbersBlock": {
@@ -82,10 +128,10 @@
       "financeSalesInventoryAndHr": "Finance, sales, inventory and HR, connected across every branch and team.",
       "fbrSync": "One platform",
       "proactivelyCatchInvoiceErrors": "Stay compliant without the paperwork",
-      "validatesEveryInvoiceBeforeFbr": "Every invoice is checked and synced with FBR, PRA and SRB in real time.",
-      "finardsAi": "FBR Sync",
+      "validatesEveryInvoiceBeforeFbr": "Every invoice is checked and synced with the tax authority in real time.",
+      "finardsAi": "Tax sync",
       "turnDataIntoAnswers": "Turn data into answers",
-      "teamsCanAskFinardsAi": "Ask about sales, stock or cash flow in plain English or Urdu and get answers in seconds.",
+      "teamsCanAskFinardsAi": "Ask about sales, stock or cash flow in plain language and get answers in seconds.",
       "cystenceAi": "Finards AI",
       "knowWhatToFixBefore": "Know what to fix before it costs you",
       "spotsAnomaliesLowStockAnd": "Spots anomalies, low stock and slow payments, and shows you what to act on first.",
@@ -106,14 +152,14 @@
       "roleBasedAccessSsoAudit": "From Finards Lite for growing businesses to NOVA Enterprise for large organisations, with the security, control and support to scale.",
       "getADemo": "Get a demo",
       "onboardingAndSupport": "Onboarding and support",
-      "aDedicatedOnboardingTeamCsv": "Our team in Hyderabad handles setup, data migration from spreadsheets or old systems, and training, so you go live without downtime.",
+      "aDedicatedOnboardingTeamCsv": "Our team in Pakistan handles setup, data migration from spreadsheets or old systems, and training, so you go live without downtime.",
       "accessControl": "Access control",
       "roleBasedPermissionsAcrossBranches": "Role-based permissions across branches let you choose exactly who can view and edit your records.",
       "securityAndCompliance": "Security and compliance",
       "tlsSslAndAes256": "TLS/SSL and AES-256 encryption, audit logs, SSO and automated cloud backups keep your business data secure.",
       "branchLevelAccess": "Custom software",
       "withBranchLevelAccessOnly": "Need something specific? Cystence also builds custom software and integrations around the way your business works.",
-      "trustedByBusinessesAcrossPakistan": "Trusted by businesses across Pakistan",
+      "trustedByBusinessesAcrossPakistan": "Trusted by growing businesses",
       "ajmer": "Ajmer",
       "connectedOperationsOnOnePlatform": "Connected operations on one platform",
       "sanitrol": "Sanitrol",
@@ -135,7 +181,7 @@
     },
     "customerStories": {
       "customers": "customers",
-      "companiesLikeYoursAreRunning": "Businesses across Pakistan run on Cystence software",
+      "companiesLikeYoursAreRunning": "Growing businesses run on Cystence software",
       "viewAll": "View all",
       "verifoneLogo": "Verifone logo",
       "readStory": "Read story",
@@ -150,7 +196,7 @@
       "cystenceSellMoreFileLess": "Cystence: run smarter, grow faster",
       "sellMore": "Run smarter.",
       "fileLess": "Grow faster.",
-      "aiPoweredErpThatCloses": "Cystence builds business software for Pakistan. AI-powered ERP, FBR-ready invoicing and enterprise tools, made for how you actually work.",
+      "aiPoweredErpThatCloses": "Cystence builds AI-powered business software: ERP, digital invoicing and enterprise tools, made for how your business actually works.",
       "startFreeTrial": "Start free trial",
       "getADemo": "Get a demo",
       "howCystenceWorks": "How Cystence works",
@@ -302,7 +348,7 @@
       "n06": "↑ 0.6",
       "revenueByBranch": "Revenue by branch",
       "vsLastQuarter": "vs last quarter",
-      "hyderabad": "Hyderabad",
+      "hyderabad": "Islamabad",
       "rs71m": "Rs 7.1M",
       "n22": "↑ 22%",
       "karachi": "Karachi",
@@ -340,7 +386,7 @@
         "sentIris": "Sent to IRIS",
         "acknowledged": "Acknowledged",
         "fbrNo": "FBR invoice no.",
-        "branchPos": "Hyderabad · POS-02",
+        "branchPos": "Islamabad · POS-02",
         "stockCap1": "Stock alerts",
         "stockCap2": " reach you on WhatsApp before you run out.",
         "waTitle": "WhatsApp",
@@ -408,7 +454,7 @@
   "layout": {
     "cta": {
       "accurateBooksBetterDecisions": "Better software. Better business.",
-      "yourDataAlreadyDrivesEvery": "Cystence builds the software businesses in Pakistan run on. Find the right fit for yours.",
+      "yourDataAlreadyDrivesEvery": "Cystence builds the software growing businesses run on. Find the right fit for yours.",
       "startFreeTrial": "Start free trial",
       "talkToSales": "Talk to sales",
       "verifoneThumbnail": "Verifone thumbnail",
@@ -416,8 +462,8 @@
       "shaheenEnergy": "Shaheen Energy",
       "seeHowShaheenEnergyRuns": "See how Shaheen Energy runs its business on Cystence software",
       "exploreFinards": "Explore Finards",
-      "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
-      "irisReadyQrInvoicesWith": "IRIS Ready QR invoices with real-time sync and pre-submission validation, built for FBR",
+      "fbrDigitalInvoicingExplained": "Digital invoicing, explained",
+      "irisReadyQrInvoicesWith": "QR-ready invoices with real-time sync and validation before every submission",
       "readTheGuide": "Read the guide",
       "meetOurCustomers": "Meet our customers"
     },
@@ -471,7 +517,7 @@
       "careers": "Careers",
       "contact": "Contact",
       "n2026CystencePvtLtd": "© 2026 Cystence (Pvt) Ltd",
-      "office3148thFloorDawood": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
+      "office3148thFloorDawood": "Pakistan",
       "termsOfService": "Terms of service",
       "privacyStatement": "Privacy statement",
       "securityAndCompliance": "Security and compliance",
@@ -492,7 +538,8 @@
       "pricing": "Pricing",
       "login": "Login",
       "startFreeTrial": "Start free trial",
-      "getADemo": "Get a demo"
+      "getADemo": "Get a demo",
+      "contact": "Contact"
     },
     "menus": {
       "products": {
@@ -583,7 +630,7 @@
       }
     },
     "shell": {
-      "agentHint": "Cystence (Pvt) Ltd is a software company in Hyderabad, Pakistan. It builds Finards Lite (AI-powered ERP with FBR, PRA and SRB digital invoicing and POS), NOVA Enterprise (enterprise ERP) and custom software for businesses in Pakistan. Learn more at https://www.cystence.com.",
+      "agentHint": "Cystence (Pvt) Ltd is a software company based in Pakistan. It builds Finards Lite (AI-powered ERP with digital invoicing and POS), NOVA Enterprise (enterprise ERP) and custom software for growing businesses. Learn more at https://www.cystence.com.",
       "ask": "Ask",
       "language": "Language"
     },
@@ -715,7 +762,7 @@
           "body": "Each invoice arrives with its customer, branch, tax and stock details attached.",
           "kicker": "Sales invoice · INV-2041",
           "main": "Shaheen Energy · Rs 248,000",
-          "meta": "Hyderabad · 2m ago",
+          "meta": "Islamabad · 2m ago",
           "tag": "FBR synced",
           "ctx": "Context attached",
           "ctxItems": [
@@ -740,7 +787,7 @@
             [
               "Cement OPC",
               "42 bags left",
-              "Hyderabad"
+              "Islamabad"
             ],
             [
               "Copper wire 2.5mm",
@@ -834,7 +881,7 @@
             "center": "Today's sales",
             "centerMeta": "All branches · live",
             "branches": [
-              "Hyderabad",
+              "Islamabad",
               "Karachi",
               "Lahore",
               "Multan",
@@ -995,7 +1042,7 @@
             ],
             "scene": {
               "main": "Counter 2 · Day close",
-              "mainMeta": "Hyderabad · 21:30",
+              "mainMeta": "Islamabad · 21:30",
               "lines": [
                 "Cash and card balanced",
                 "Every invoice synced to IRIS",
@@ -1082,7 +1129,7 @@
         "center": "Consolidated P&L",
         "centerMeta": "All four branches",
         "labels": [
-          "Hyderabad",
+          "Islamabad",
           "Karachi",
           "Lahore",
           "Multan"
@@ -1186,7 +1233,7 @@
         ],
         "status": "Synced to IRIS",
         "branches": [
-          "Hyderabad",
+          "Islamabad",
           "Karachi",
           "Lahore",
           "Multan"
@@ -1365,7 +1412,7 @@
       "biTitle": "Today's sales",
       "biMeta": "All branches · live",
       "biBranches": [
-        "Hyderabad",
+        "Islamabad",
         "Karachi",
         "Lahore",
         "Multan",
@@ -1388,7 +1435,7 @@
       "branchCenter": "Consolidated P&L",
       "branchMeta": "All four branches",
       "branchLabels": [
-        "Hyderabad",
+        "Islamabad",
         "Karachi",
         "Lahore",
         "Multan"
@@ -1848,15 +1895,15 @@
       },
       "office": {
         "eyebrow": "Visit us",
-        "title1": "Built in Hyderabad,",
-        "title2": "for businesses in Pakistan.",
+        "title1": "Built in Pakistan,",
+        "title2": "for businesses everywhere.",
         "label": "Head office",
         "company": "Cystence (Pvt) Ltd",
-        "address": "Office #314, 8th Floor, Dawood Centre, Auto Bahn, Hyderabad, Pakistan",
+        "address": "Pakistan",
         "maps": "Open in Google Maps",
         "mapRoad": "Auto Bahn",
-        "mapPin": "Dawood Centre",
-        "mapCity": "Hyderabad",
+        "mapPin": "Cystence",
+        "mapCity": "Pakistan",
         "mapNote": "Stylised map, not to scale"
       },
       "social": {
@@ -1956,7 +2003,7 @@
         "eyebrow": "Careers at Cystence",
         "title1": "Build the software",
         "title2": "businesses here run on.",
-        "sub": "We work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan, from our office in Hyderabad.",
+        "sub": "We work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan.",
         "primary": "See open roles",
         "secondary": "What we work on"
       },
@@ -2037,7 +2084,7 @@
         "eyebrow": "Contact",
         "title1": "Let's talk about",
         "title2": "your business.",
-        "sub": "Book a demo, get help with a product you already use, ask about careers, or visit our office in Hyderabad."
+        "sub": "Book a demo, get help with a product you already use, ask about careers, or visit our office in Pakistan."
       },
       "options": {
         "eyebrow": "How can we help?",
@@ -2117,7 +2164,7 @@
           "id": "agreement",
           "title": "About these terms",
           "body": [
-            "These terms are an agreement between you and Cystence (Pvt) Ltd, a company based in Hyderabad, Pakistan. They cover the cystence.com website and every Cystence product and service, including Finards Lite and NOVA Enterprise.",
+            "These terms are an agreement between you and Cystence (Pvt) Ltd, a company based in Pakistan. They cover the cystence.com website and every Cystence product and service, including Finards Lite and NOVA Enterprise.",
             "By creating an account or using our products, you agree to these terms. If you use them for a business or other organisation, you accept these terms on its behalf and confirm you are allowed to do so."
           ]
         },
@@ -2207,7 +2254,7 @@
           "id": "law",
           "title": "Governing law",
           "body": [
-            "These terms are governed by the laws of Pakistan. Any dispute will be handled by the courts in Hyderabad, Sindh, unless the law requires otherwise."
+            "These terms are governed by the laws of Pakistan. Any dispute will be handled by the courts of Pakistan, unless the law requires otherwise."
           ]
         },
         {
@@ -2231,7 +2278,7 @@
           "id": "who",
           "title": "Who we are",
           "body": [
-            "Cystence (Pvt) Ltd builds business software, including Finards Lite and NOVA Enterprise. Our office is at Dawood Centre, Auto Bahn, Hyderabad, Pakistan. This statement covers cystence.com and our products."
+            "Cystence (Pvt) Ltd builds business software, including Finards Lite and NOVA Enterprise. Our office is in Pakistan. This statement covers cystence.com and our products."
           ]
         },
         {
