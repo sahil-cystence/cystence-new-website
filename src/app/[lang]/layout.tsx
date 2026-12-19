@@ -4,6 +4,7 @@ import { i18n, type Locale } from "@/config/i18n";
 import { getDictionary } from "@/utils/getDictionary";
 import { SITE_URL } from "@/lib/seo";
 import { themeBootScript } from "@/components/common/theme/ThemeToggle";
+import ThemeBoot from "@/components/common/theme/ThemeBoot";
 import "../globals.css";
 
 export async function generateStaticParams() {
@@ -42,7 +43,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   return (
     <html lang={lang} dir={i18n.langDirection[lang as Locale]} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
+        {/* ThemeBoot, not a raw <script>: this layout re-renders on the client when the language changes. */}
+        <ThemeBoot code={themeBootScript} />
         {/* Hero headline fonts (fonts.css, font-display: swap). Fetched with the HTML so headlines don't
             render in the Arial fallback first and then visibly swap (the Finards Lite hero "glitch"). */}
         {HERO_FONTS.map((href) => (

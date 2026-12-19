@@ -160,9 +160,6 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
   html .ph { width: var(--cy-hero-w); }                                  /* Products, About, Careers, Contact, legal */
   .framer-hcdIf .framer-1lo997y { width: var(--cy-hero-w); }        /* Finards Lite */
   .bl .bl-hero { width: var(--cy-hero-w); margin-inline: auto; padding-inline: 0; } /* Blog */
-  /* Enterprise: its hero is a fixed two-column frame (620px art panel, fixed height) that breaks when
-     narrowed, so the frame keeps the page width and only the copy lines up with the hero edge. */
-  .nv-hero-sec .nv-hero-copy { padding-inline-start: max(78px, calc((min(1392px, 100vw - 48px) - var(--cy-hero-w)) / 2)); }
 }
 
 /* Footer on phones and tablets. The Framer tablet layout stacks all eight link groups in one
@@ -192,3 +189,65 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
 }
 /* Footer headings use dir="auto"; one that starts with a Latin word ("Cystence ...") would turn LTR on RTL pages. */
 [dir="rtl"] .framer-BXop4 h5[dir="auto"] { direction: rtl; text-align: right; }
+
+/* Phone/tablet menu as a drawer sliding in from the left (from the right on RTL pages).
+   MobileNav renders .cy-drawer-bg + .cy-drawer inside the open nav; both are fixed to the viewport. */
+.cy-drawer-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(10, 14, 18, 0.45);
+  animation: cy-drawer-fade 0.25s ease both;
+}
+.cy-drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 51;
+  width: min(86vw, 380px);
+  padding: 60px 12px 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #fff;
+  border-radius: 0 16px 16px 0;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.18);
+  animation: cy-drawer-in 0.32s cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+[dir="rtl"] .cy-drawer { left: auto; right: 0; border-radius: 16px 0 0 16px; animation-name: cy-drawer-in-rtl; }
+/* the Framer menu panel inside the drawer: no card frame of its own */
+.cy-drawer > .framer-1yaglq4 { width: 100% !important; height: auto !important; min-height: 0 !important; box-shadow: none !important; border-radius: 0 !important; }
+.cy-drawer-x {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: rgb(28, 25, 23);
+  cursor: pointer;
+}
+[dir="rtl"] .cy-drawer-x { right: auto; left: 12px; }
+.cy-drawer-x:hover { background: rgba(0, 0, 0, 0.05); }
+.cy-drawer-x:focus-visible { outline: 2px solid #0a6aa1; outline-offset: 2px; }
+html.cy-dark .cy-drawer { background: rgb(17, 24, 30); }
+html.cy-dark .cy-drawer-x { color: rgb(245, 245, 244); }
+@keyframes cy-drawer-in { from { transform: translateX(-100%); } to { transform: none; } }
+@keyframes cy-drawer-in-rtl { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes cy-drawer-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .cy-drawer, .cy-drawer-bg { animation: none; } }
+/* the floating theme toggle sits over the nav; hide it while the drawer covers the nav */
+html:has(.cy-drawer) .cy-theme-toggle { visibility: hidden; }
+/* phone menu: the language switcher sits under the links */
+/* beats the phone-open variant rule that puts the switcher first (order: 0) */
+.framer-m2sj7 .cy-drawer .framer-1yaglq4 > .cy-menu-lang { order: 99; margin-top: 16px; }
+
+/* Phone and tablet nav: hamburger first (left; right on RTL pages), then the logo, "Get a demo" at the end. */
+.framer-m2sj7:is(.framer-v-vybw7x, .framer-v-sd3rbj, .framer-v-w38sys, .framer-v-ojn0pp) .framer-hfw223 { gap: 8px; }
+.framer-m2sj7:is(.framer-v-vybw7x, .framer-v-sd3rbj, .framer-v-w38sys, .framer-v-ojn0pp) .framer-wp7aoo { display: contents; }
+.framer-m2sj7:is(.framer-v-vybw7x, .framer-v-sd3rbj, .framer-v-w38sys, .framer-v-ojn0pp) .framer-42p6a { order: -1; padding: 11px 4px 11px 0; }
+.framer-m2sj7:is(.framer-v-vybw7x, .framer-v-sd3rbj, .framer-v-w38sys, .framer-v-ojn0pp) .framer-9cprw0 { margin-inline-end: auto; }

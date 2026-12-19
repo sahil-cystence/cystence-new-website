@@ -152,7 +152,7 @@
 /* ===================== HERO ===================== */
 .nv-hero-sec { padding-top: 76px; }
 .nv-hero { display: grid; grid-template-columns: minmax(0, 1fr) 620px; height: 653px; }
-.nv-hero-copy { position: relative; padding: 82px 40px 0 78px; }
+.nv-hero-copy { position: relative; padding: 82px 40px 0 48px; }
 .nv .nv-pill {
   display: inline-flex;
   align-items: center;
@@ -164,8 +164,8 @@
   font-weight: 500;
 }
 .nv .nv-pill b { padding: 3px 8px; background: var(--surface); font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: 0.08em; }
-.nv-hero .nv-h1 { margin-top: 28px; }
-.nv .nv-hero-sub { max-width: 456px; margin-top: 30px; font-size: 20px; line-height: 1.45; letter-spacing: 0.01em; color: var(--ink2); text-wrap: pretty; }
+.nv-hero .nv-h1 { margin-top: 28px; max-width: 720px; }
+.nv .nv-hero-sub { max-width: 620px; margin-top: 30px; font-size: 20px; line-height: 1.45; letter-spacing: 0.01em; color: var(--ink2); text-wrap: pretty; }
 .nv-hero .nv-btns { margin-top: 40px; }
 .nv-mosaic { display: grid; }
 .nv-tile { display: block; min-width: 0; }
@@ -798,3 +798,22 @@ html.cy-dark .nv-hero-art { background: linear-gradient(160deg, #b5611f 0%, #8f4
 /* real brand logos */
 .nv-logo { display: block; width: 40px; height: 40px; object-fit: contain; user-select: none; }
 .nv-logo-sm { width: 30px; height: 30px; padding: 3px; border-radius: 8px; background: #fff; box-sizing: content-box; }
+
+/* hero: short list of what NOVA covers, under the description */
+.nv .nv-hero-points { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 10px; max-width: 620px; }
+.nv .nv-hero-points li { position: relative; padding-inline-start: 28px; font-size: 16px; line-height: 1.45; color: var(--ink2); }
+.nv .nv-hero-points li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  background: #ee7a1f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+.nv .nv-hero-points + .nv-btns { margin-top: 32px; }
+@media (max-width: 700px) {
+  .nv .nv-hero-points { margin-top: 18px; }
+  .nv .nv-hero-points li { font-size: 15px; }
+}

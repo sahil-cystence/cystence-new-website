@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
+import { usePathname } from "next/navigation";
 import PhoneMenu from "./mobile/PhoneMenu";
 import TabletMenu from "./mobile/TabletMenu";
 import type { Dictionary } from "@/utils/getDictionary";
@@ -21,6 +22,11 @@ type Host = { size: Size; el: HTMLElement };
 export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: string }) {
   const [hosts, setHosts] = useState<Host[]>([]);
   const [open, setOpen] = useState(false);
+  // close the menu when the route changes (e.g. switching language from inside it); otherwise it stays
+  // open on the new page and keeps the floating dark-mode toggle hidden
+  const pathname = usePathname();
+  const [shownPath, setShownPath] = useState(pathname);
+  if (pathname !== shownPath) { setShownPath(pathname); setOpen(false); }
 
   useEffect(() => {
     const found: Host[] = [];
@@ -47,14 +53,42 @@ export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: 
       el.dataset.framerName = to[1];
       el.style.borderRadius = open ? "8px 8px 16px 16px" : "8px";
       el.toggleAttribute("data-open", open);
+      // the bar blurs what is behind it; backdrop-filter would make it the frame for the fixed drawer,
+      // so drop it while open (set inline: the !important CSS version of this rule was lost in the CSS build)
+      el.style.backdropFilter = open ? "none" : "blur(10px)";
     });
   }, [open, hosts]);
 
+  // drawer: lock page scroll while open, close on Escape
+  useEffect(() => {
+    if (!open) return;
+    const root = document.documentElement;
+    const prev = root.style.overflow;
+    root.style.overflow = "hidden";
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    window.addEventListener("keydown", onKey);
+    return () => { root.style.overflow = prev; window.removeEventListener("keydown", onKey); };
+  }, [open]);
+
   if (!open) return null;
+  const close = () => setOpen(false);
   return (
     <>
       {hosts.map(({ size, el }) =>
-        createPortal(size === "Phone" ? <PhoneMenu dict={dict} lang={lang} /> : <TabletMenu dict={dict} lang={lang} />, el, size),
+        createPortal(
+          /* the menu panel is shown as a drawer that slides in from the side (see .cy-drawer in site.css) */
+          <>
+            <div className="cy-drawer-bg" onClick={close} aria-hidden="true" />
+            <div className="cy-drawer" role="dialog" aria-modal="true">
+              <button type="button" className="cy-drawer-x" onClick={close} aria-label="Close menu">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+              </button>
+              {size === "Phone" ? <PhoneMenu dict={dict} lang={lang} /> : <TabletMenu dict={dict} lang={lang} />}
+            </div>
+          </>,
+          el,
+          size,
+        ),
       )}
     </>
   );

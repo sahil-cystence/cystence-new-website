@@ -233,7 +233,9 @@ export function initDarkMode() {
       if (r.top < 0 || r.bottom > 90 || r.width === 0 || r.height === 0) continue;
       var t = (el.textContent || "").trim();
       if (t === "Login") return el;
-      if (t === "Get a demo" && (!best || r.left < best.getBoundingClientRect().left)) best = el;
+      /* match the demo link by its href, not its text, so translated navs (ur, ar, fr) still find it */
+      var demo = t === "Get a demo" || /\/demo\/?$/.test(el.getAttribute("href") || "");
+      if (demo && (!best || r.left < best.getBoundingClientRect().left)) best = el;
     }
     return best;
   }
@@ -295,9 +297,20 @@ export function initDarkMode() {
     timers.push(setTimeout(go, 50));
     timers.push(setTimeout(function () { keepArt(); processTree(document.body); }, 1500)); // after hydration
   }
+  /* Switching language re-renders <html lang dir> in the [lang] root layout, and React
+     resets its className, dropping cy-dark. Put the saved choice back when that happens. */
+  var htmlMo = new MutationObserver(function () {
+    var want = false;
+    try { want = localStorage.getItem(KEY) === "dark"; } catch (e) {}
+    if (!want || isDark()) return;
+    root.classList.add("cy-dark", "cy-ready");
+    keepArt(); processTree(document.body); watch(true); paint();
+    timers.push(setTimeout(function () { if (isDark()) { keepArt(); processTree(document.body); } }, 600));
+  });
+  htmlMo.observe(root, { attributes: true, attributeFilter: ["class"] });
   return function () {
     // undo everything so a re-init (React dev double effect) starts from the light colours
-    timers.forEach(clearTimeout); clearInterval(tickId); watch(false); restoreAll();
+    timers.forEach(clearTimeout); clearInterval(tickId); htmlMo.disconnect(); watch(false); restoreAll();
     removeEventListener("resize", schedule); removeEventListener("scroll", schedule);
     btn.remove();
   };

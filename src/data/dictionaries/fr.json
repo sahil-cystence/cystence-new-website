@@ -694,7 +694,8 @@
       "contactSupport": "Contact et support",
       "fbrDigitalInvoicingExplained": "La facturation électronique FBR expliquée",
       "readTheGuide": "Lire le guide",
-      "insightsOnErpAiAnd": "Analyses sur l’ERP, l’IA et la conformité"
+      "insightsOnErpAiAnd": "Analyses sur l’ERP, l’IA et la conformité",
+      "contact": "Contact"
     }
   },
   "finardsLite": {
@@ -1564,6 +1565,11 @@
       "badgeText": "L’ERP d’entreprise de Cystence",
       "title": "Un seul système pour toute l’entreprise",
       "sub": "NOVA est l’ERP d’entreprise complet de Cystence : finance, chaîne d’approvisionnement, opérations et ressources humaines sur un seul grand livre, avec l’audit intégré.",
+      "points": [
+        "Finance, chaîne logistique, opérations et RH dans un seul système",
+        "Validations et piste d’audit complète sur chaque transaction",
+        "Installé, migré et accompagné par l’équipe Cystence"
+      ],
       "primary": "Contactez-nous",
       "secondary": "Tous les produits",
       "flow": {

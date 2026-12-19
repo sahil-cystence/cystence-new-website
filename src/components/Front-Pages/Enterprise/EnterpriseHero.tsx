@@ -26,6 +26,11 @@ export default function EnterpriseHero({ dict, lang }: { dict: Dictionary; lang:
           <p className="nv-hero-sub nv-in" style={{ "--d": ".16s" } as CSSProperties} dir="auto">
             {t.sub}
           </p>
+          <ul className="nv-hero-points nv-in" style={{ "--d": ".2s" } as CSSProperties}>
+            {t.points.map((p) => (
+              <li key={p} dir="auto">{p}</li>
+            ))}
+          </ul>
           <div className="nv-btns nv-in" style={{ "--d": ".24s" } as CSSProperties}>
             <a className="nv-btn nv-btn-dark" href={`/${lang}/demo`}>
               {t.primary}

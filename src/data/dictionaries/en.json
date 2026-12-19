@@ -8,11 +8,11 @@
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
-      "description": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time."
+      "description": "Finards Lite by Cystence: AI-powered finance, invoicing and tax collection software that tracks stock, sales and taxes and files with the tax authority in real time."
     },
     "products": {
       "title": "Products · Cystence",
-      "description": "Cystence products: Finards Lite (AI-powered ERP with FBR, PRA and SRB digital invoicing and POS), NOVA Enterprise ERP, Cystence IoT and hotel management software."
+      "description": "Cystence builds business software: Finards Lite (AI-powered ERP with digital invoicing, tax collection and POS), NOVA Enterprise ERP, Cystence IoT and hotel management."
     },
     "enterprise": {
       "title": "NOVA Enterprise ERP · Cystence",
@@ -32,7 +32,7 @@
     },
     "blog": {
       "title": "Blog · Cystence",
-      "description": "Notes from the Cystence team on FBR digital invoicing, Finards Lite, NOVA Enterprise ERP, multi-branch businesses and IoT."
+      "description": "Notes from the Cystence team on digital invoicing, tax collection, Finards Lite, NOVA Enterprise, multi-branch businesses and IoT."
     },
     "terms": {
       "title": "Terms of service · Cystence",
@@ -44,7 +44,7 @@
     },
     "security": {
       "title": "Security and compliance · Cystence",
-      "description": "How Cystence protects your business data: role-based access, encryption, audit logs, automatic backups and FBR, PRA and SRB digital invoicing."
+      "description": "How Cystence protects your business data: role-based access, encryption, audit logs, automatic backups and tax-ready digital invoicing."
     },
     "status": {
       "title": "Status · Cystence",
@@ -471,7 +471,7 @@
       "products": "Products",
       "pricing": "Pricing",
       "finance": "Finance",
-      "fbrSync": "FBR Sync",
+      "fbrSync": "Tax Sync",
       "finardsAi": "Finards AI",
       "biDashboards": "BI dashboards",
       "auditLogs": "Audit logs",
@@ -549,8 +549,8 @@
         "aiPoweredErpForGrowing": "AI-powered ERP for growing teams",
         "finance": "Finance",
         "ledgerAccountsAndReports": "Ledger, accounts and reports",
-        "fbrSync": "FBR Sync",
-        "realTimeSyncWithFbr": "Real-time sync with FBR IRIS",
+        "fbrSync": "Tax Sync",
+        "realTimeSyncWithFbr": "Real-time tax authority sync",
         "finardsAi": "Finards AI",
         "aiThatFlagsAnomaliesEarly": "AI that flags anomalies early",
         "stayCompliant": "Stay compliant",
@@ -595,7 +595,7 @@
         "verifoneThumbnail": "Verifone thumbnail",
         "verifoneLogoWhite": "Verifone logo - white",
         "verifone": "Verifone",
-        "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and FBR invoicing on Finards Lite",
+        "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and tax invoicing on Cystence",
         "exploreFinards": "Explore Finards"
       },
       "resources": {
@@ -644,7 +644,7 @@
       "manage": "Manage",
       "finardsLite": "Finards Lite",
       "finance": "Finance",
-      "fbrSync": "FBR Sync",
+      "fbrSync": "Tax Sync",
       "finardsAi": "Finards AI",
       "stayCompliant": "Stay compliant",
       "biDashboards": "BI dashboards",
@@ -674,7 +674,7 @@
       "verifoneThumbnail": "Verifone thumbnail",
       "verifoneLogoWhite": "Verifone logo - white",
       "verifone": "Verifone",
-      "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and FBR invoicing on Finards Lite",
+      "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and tax invoicing on Cystence",
       "exploreFinards": "Explore Finards",
       "discover": "Discover",
       "customerStories": "Customer stories",
@@ -694,21 +694,22 @@
       "contactSupport": "Contact & support",
       "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
       "readTheGuide": "Read the guide",
-      "insightsOnErpAiAnd": "Insights on ERP, AI and compliance"
+      "insightsOnErpAiAnd": "Insights on ERP, AI and compliance",
+      "contact": "Contact"
     }
   },
   "finardsLite": {
     "hero": {
       "new": "New",
-      "finardsLiteNowFilesEvery": "Finards Lite now files every invoice to FBR in real time",
+      "finardsLiteNowFilesEvery": "From Cystence: tax collection and invoicing in real time",
       "runYourBooksAsFast": "Run your books as fast as you sell",
-      "finardsLiteIsCystenceS": "Finards Lite is Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time",
+      "finardsLiteIsCystenceS": "Finards Lite is Cystence’s AI-powered finance app. It tracks stock, sales and taxes, collects the right tax on every invoice and files it with the tax authority in real time.",
       "startFreeTrial": "Start free trial",
       "getADemo": "Get a demo"
     },
     "tabs": {
       "tab1": "ERP setup",
-      "tab2": "FBR sync",
+      "tab2": "Tax sync",
       "tab3": "AI-ready",
       "tab4": "Analytics"
     },
@@ -717,13 +718,13 @@
         "meet": "Meet",
         "name": "Finards Lite",
         "headline": "Your back office, on autopilot",
-        "body": "Sales, stock, bills and payroll come at you from every branch. Keeping them straight is a job of its own. Finards Lite records it all and keeps your books and tax filings in order."
+        "body": "Sales, stock, bills and payroll come at you from every branch. Keeping them straight is a job of its own. Finards Lite, built by Cystence, records it all and keeps your books, tax collection and filings in order."
       },
       "every": {
         "title1": "Every sale,",
         "title2": "from every counter.",
-        "body": "Finards Lite captures every sale, bill, payment and stock move across your branches and lands it in one ledger, with the details behind it, so nothing slips.",
-        "center": "Finards Lite",
+        "body": "Cystence captures every sale, bill, payment and stock move across your branches and lands it in one ledger, with the details behind it, so nothing slips.",
+        "center": "Cystence",
         "sources": [
           {
             "label": "POS counter",
@@ -750,8 +751,8 @@
             "chip": "Stock count updated"
           },
           {
-            "label": "FBR IRIS",
-            "chip": "Invoice synced to IRIS"
+            "label": "Tax portal",
+            "chip": "Invoice synced with tax portal"
           }
         ]
       },
@@ -763,11 +764,11 @@
           "kicker": "Sales invoice · INV-2041",
           "main": "Shaheen Energy · Rs 248,000",
           "meta": "Islamabad · 2m ago",
-          "tag": "FBR synced",
+          "tag": "Tax synced",
           "ctx": "Context attached",
           "ctxItems": [
             "QR code generated",
-            "IRIS reference received",
+            "Tax reference received",
             "Stock deducted · 12 items",
             "Ledger posted"
           ],
@@ -775,7 +776,7 @@
             "POS",
             "Stock",
             "Ledger",
-            "FBR"
+            "Tax"
           ]
         },
         "c2": {
@@ -844,13 +845,13 @@
         }
       },
       "work": {
-        "title1": "Finards does the work,",
+        "title1": "Cystence does the work,",
         "title2": "the way you would.",
         "body": "It learns how your business runs, knows the story behind every number and chases what's missing. You approve, and it finishes the job across your branches.",
         "cards": [
           {
-            "title": "Files every invoice to FBR.",
-            "body": "Each invoice is checked before it leaves the counter, signed with a QR code and synced with FBR IRIS in real time. PRA and SRB work the same way.",
+            "title": "Collects and files tax on every invoice.",
+            "body": "Each invoice is checked before it leaves the counter, the right sales tax is applied, and it is signed with a QR code and synced with the tax authority in real time. Works with FBR, PRA and SRB.",
             "invoice": "Sales invoice INV-2041",
             "invoiceMeta": "Counter 2",
             "checks": "Pre-submission checks",
@@ -859,19 +860,19 @@
               "Sales tax applied",
               "Quantities match stock"
             ],
-            "status": "Synced to IRIS",
+            "status": "Synced with tax authority",
             "badge": "New",
             "notes": [
               "QR code signed",
-              "IRIS reference received",
+              "Tax reference received",
               "Buyer copy sent"
             ],
             "checking": "Checking",
             "needsRef": "Missing ref",
             "filing": "Filing",
             "filed": "Filed",
-            "rulesMeta": "FBR · PRA · SRB rules",
-            "noRef": "No IRIS reference yet",
+            "rulesMeta": "Local tax rules",
+            "noRef": "No tax reference yet",
             "preparing": "Preparing invoice",
             "ready": "Signed and ready"
           },
@@ -926,11 +927,11 @@
         ]
       },
       "tools": {
-        "name": "Finards Lite",
+        "name": "Cystence",
         "line1": "connects",
         "line2": "your bank, tax portal",
-        "line3": "and 100+ tools.",
-        "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Finards Lite can see, the more it can finish.",
+        "line3": "and the tools you already use.",
+        "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Cystence can see, the more it can finish.",
         "tiles": [
           "Google Sheets",
           "Gmail",
@@ -952,7 +953,7 @@
       "roles": {
         "title1": "Built for how your",
         "title2": "business actually runs.",
-        "body": "Whatever your role, one missed number can cost you. Pick yours and see what Finards Lite tracks for you and what it takes off your plate.",
+        "body": "Whatever your role, one missed number can cost you. Pick yours and see what Cystence tracks for you and what it takes off your plate.",
         "list": [
           {
             "name": "Owner",
@@ -1000,7 +1001,7 @@
               ],
               [
                 "Tax filings",
-                "FBR, PRA and SRB records kept ready."
+                "Tax collection records kept ready for filing."
               ],
               [
                 "Month-end close",
@@ -1025,7 +1026,7 @@
             "items": [
               [
                 "QR invoices",
-                "Printed at the counter, synced with FBR."
+                "Printed at the counter, tax applied and synced."
               ],
               [
                 "Customer credit",
@@ -1045,7 +1046,7 @@
               "mainMeta": "Islamabad · 21:30",
               "lines": [
                 "Cash and card balanced",
-                "Every invoice synced to IRIS",
+                "Every invoice synced with the tax portal",
                 "One return processed"
               ],
               "action": "Close the day",
@@ -1124,7 +1125,7 @@
       "branches": {
         "title1": "Your whole business,",
         "title2": "in one ledger.",
-        "body": "Give every branch Finards Lite and your company moves as one. Branches share stock, books and reports, catch mismatches early and answer to one set of numbers.",
+        "body": "Put every branch on Cystence and your company moves as one. Branches share stock, books and reports, catch mismatches early and answer to one set of numbers.",
         "badge": "Multi-branch",
         "center": "Consolidated P&L",
         "centerMeta": "All four branches",
@@ -1145,7 +1146,7 @@
           ],
           [
             "Mismatches get caught",
-            "Finards flags differences before they reach your reports."
+            "Cystence flags differences before they reach your reports."
           ],
           [
             "Ask about any branch",
@@ -1155,7 +1156,7 @@
       },
       "security": {
         "title": "Private and secure.",
-        "sub": "Built so you can trust Finards Lite with your books.",
+        "sub": "Built so you can trust Cystence with your books.",
         "points": [
           [
             "Your data stays yours",
@@ -1182,7 +1183,7 @@
       "eyebrow": "Products",
       "title1": "Software that runs",
       "title2": "the whole business.",
-      "sub": "From Finards Lite at the counter to Nova Enterprise across the company, with IoT and hotel management in the works.",
+      "sub": "Cystence builds software for every stage of a business: Finards Lite at the counter, NOVA Enterprise across the company, with IoT and hotel management in the works.",
       "primary": "See our products",
       "secondary": "Get a demo",
       "jump": "Jump to"
@@ -1191,11 +1192,11 @@
       "badge": "Flagship",
       "name": "Finards Lite",
       "tagline": "AI-powered ERP for growing teams",
-      "body": "Cystence’s AI-powered finance and digital invoicing app that tracks stock, sales and taxes and syncs with FBR in real time.",
+      "body": "Cystence’s AI-powered finance app. It tracks stock, sales and taxes, collects the right tax on every invoice and files it in real time.",
       "points": [
         [
-          "FBR, PRA and SRB invoicing",
-          "Each invoice is checked, signed with a QR code and synced with FBR IRIS in real time."
+          "Tax collection and invoicing",
+          "Each invoice gets the right tax, a QR code and real-time sync with the tax authority."
         ],
         [
           "POS at the counter",
@@ -1219,7 +1220,7 @@
           "Sales",
           "Stock",
           "Ledger",
-          "FBR",
+          "Tax",
           "Branches"
         ],
         "salesTitle": "Today's sales",
@@ -1231,7 +1232,7 @@
           "Sales tax applied",
           "Quantities match stock"
         ],
-        "status": "Synced to IRIS",
+        "status": "Synced with tax authority",
         "branches": [
           "Islamabad",
           "Karachi",
@@ -1244,10 +1245,10 @@
       }
     },
     "modules": {
-      "eyebrow": "Inside Finards Lite",
+      "eyebrow": "Inside the Cystence platform",
       "title1": "Pick what you need,",
       "title2": "it all shares one ledger.",
-      "body": "Every module in Finards Lite and the Cystence platform, grouped the way you work.",
+      "body": "Every module in the Cystence platform, including Finards Lite, grouped the way you work.",
       "more": "Learn more",
       "soon": "Soon"
     },
@@ -1255,13 +1256,13 @@
       {
         "id": "manage",
         "name": "Manage",
-        "blurb": "Finance, FBR sync and AI on the same books.",
+        "blurb": "Finance, tax sync and AI on the same books.",
         "items": [
           {
             "id": "fbr",
-            "name": "FBR Sync",
-            "line": "Real-time sync with FBR IRIS",
-            "body": "Each invoice is checked before it leaves the counter, signed with a QR code and synced with FBR IRIS in real time. PRA and SRB work the same way.",
+            "name": "Tax Sync",
+            "line": "Real-time sync with the tax authority",
+            "body": "Each invoice is checked before it leaves the counter, the right tax is applied, and it is signed with a QR code and synced in real time. Works with FBR, PRA and SRB.",
             "icon": "receipt",
             "href": "/finards-lite#fbr-sync",
             "size": "wide",
@@ -1335,7 +1336,7 @@
             "id": "pos",
             "name": "POS",
             "line": "QR invoices at the counter",
-            "body": "QR invoices printed at the counter and synced with FBR. Daily close in minutes.",
+            "body": "QR invoices printed at the counter, tax applied and synced. Daily close in minutes.",
             "icon": "barcode",
             "href": "/finards-lite#fbr-sync",
             "size": "",
@@ -1381,8 +1382,8 @@
           {
             "id": "rest",
             "name": "REST API",
-            "line": "Programmatic access to Finards",
-            "body": "Read and write Finards data from your own systems.",
+            "line": "Programmatic access to Cystence",
+            "body": "Read and write your Cystence data from your own systems.",
             "icon": "code",
             "href": "/finards-lite#integrations",
             "size": "",
@@ -1407,8 +1408,8 @@
         "Filing",
         "Filed"
       ],
-      "fbrRules": "FBR · PRA · SRB rules",
-      "fbrRef": "IRIS reference received",
+      "fbrRules": "Local tax rules",
+      "fbrRef": "Tax reference received",
       "biTitle": "Today's sales",
       "biMeta": "All branches · live",
       "biBranches": [
@@ -1443,13 +1444,13 @@
     },
     "integrations": {
       "eyebrow": "Integrations & API",
-      "title1": "Finards Lite connects your bank,",
+      "title1": "Cystence connects your bank,",
       "title2": "tax portal and 100+ tools.",
-      "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Finards Lite can see, the more it can finish.",
-      "hub": "Finards Lite",
+      "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Cystence can see, the more it can finish.",
+      "hub": "Cystence",
       "nodes": [
         "Bank feeds",
-        "FBR IRIS",
+        "Tax portal",
         "POS hardware",
         "Spreadsheets",
         "AI tools",
@@ -1477,7 +1478,7 @@
     "closing": {
       "eyebrow": "Start with Cystence",
       "title": "Run your books as fast as you sell.",
-      "body": "Try Finards Lite free for 14 days.",
+      "body": "Talk to the Cystence team, or try Finards Lite free for 14 days.",
       "primary": "Start free trial",
       "secondary": "Get a demo"
     },
@@ -1485,7 +1486,7 @@
       "eyebrow": "Our products",
       "title1": "One company,",
       "title2": "software for every part of the business.",
-      "body": "Finards Lite is live today. Nova Enterprise runs the whole organisation. Our IoT and hotel teams are building what comes next.",
+      "body": "Cystence builds for every size of business. Finards Lite is live today, NOVA Enterprise runs whole organisations, and our IoT and hotel teams are building what comes next.",
       "status": {
         "live": "Live",
         "enterprise": "Enterprise suite",
@@ -1498,10 +1499,10 @@
           "status": "live",
           "name": "Finards Lite",
           "tagline": "Our running product.",
-          "body": "AI-powered ERP and digital invoicing for growing businesses. It tracks stock, sales and taxes and files every invoice with FBR, PRA and SRB in real time.",
+          "body": "AI-powered ERP and digital invoicing from Cystence for growing businesses. It tracks stock, sales and taxes and collects and files the right tax on every invoice in real time.",
           "chips": [
             "ERP",
-            "FBR · PRA · SRB invoicing",
+            "Tax-ready invoicing",
             "POS",
             "Multi-branch"
           ],
@@ -1564,6 +1565,11 @@
       "badgeText": "Enterprise ERP from Cystence",
       "title": "One system for the whole enterprise",
       "sub": "NOVA is Cystence’s complete enterprise ERP: finance, supply chain, operations and people on one ledger, with audit built in.",
+      "points": [
+        "Finance, supply chain, operations and HR in one system",
+        "Approvals and a full audit trail on every transaction",
+        "Set up, migrated and supported by the Cystence team"
+      ],
       "primary": "Talk to us",
       "secondary": "All products",
       "flow": {
@@ -1935,7 +1941,7 @@
             "kind": "finards",
             "status": "live",
             "name": "Finards Lite",
-            "body": "AI-powered ERP with FBR, PRA and SRB digital invoicing and POS.",
+            "body": "AI-powered ERP with digital invoicing, tax collection and POS.",
             "cta": "Explore Finards Lite",
             "href": "/finards-lite"
           },
@@ -1993,7 +1999,7 @@
       },
       "closing": {
         "title": "See how Cystence can run your business.",
-        "body": "Book a walkthrough with our team, or try Finards Lite yourself.",
+        "body": "Book a walkthrough with the Cystence team, or try Finards Lite yourself.",
         "primary": "Get a demo",
         "secondary": "Start free trial"
       }
@@ -2019,7 +2025,7 @@
           },
           {
             "title": "Rules that matter",
-            "body": "FBR, PRA and SRB digital invoicing means getting the details right."
+            "body": "Tax collection and digital invoicing mean getting the details right."
           },
           {
             "title": "Screen to device",
@@ -2040,12 +2046,12 @@
           {
             "icon": "shield",
             "title": "Tax compliance",
-            "body": "Real-time FBR, PRA and SRB digital invoicing built into the product."
+            "body": "Real-time tax collection and digital invoicing built into Cystence products, for authorities like FBR, PRA and SRB."
           },
           {
             "icon": "chat",
             "title": "AI",
-            "body": "The AI features that make Finards Lite an AI-powered ERP."
+            "body": "The AI features across Cystence products, from Finards AI to forecasting."
           },
           {
             "icon": "people",
@@ -2536,7 +2542,7 @@
   },
   "blogPage": {
     "title": "The Cystence Blog",
-    "sub": "Notes from the team building Finards Lite, NOVA and Cystence IoT: product, compliance and engineering for businesses in Pakistan.",
+    "sub": "Notes from the Cystence team on the product, compliance and engineering behind Finards Lite, NOVA Enterprise and Cystence IoT.",
     "articlesNote": "",
     "featured": "Featured posts",
     "all": "All",

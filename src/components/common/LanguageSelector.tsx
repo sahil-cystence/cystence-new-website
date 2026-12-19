@@ -14,7 +14,7 @@ const languages: Record<Locale, { name: string; flag: string }> = {
 /**
  * Language switcher (navbar and phone menu): sets the locale cookie, swaps the first path segment.
  * Names are written in English letters and all align left; flags sit in a column on the right.
- * The menu opens centred under the button.
+ * The menu opens centred under the button (in the phone menu: as wide as the button).
  * The menu renders in a portal with fixed positioning: the Framer navbar wrappers clip overflow,
  * so an absolutely positioned menu inside them would be cut off.
  */
@@ -31,6 +31,15 @@ export default function LanguageSelector({ label, className = "" }: { label: str
   const toggle = () => {
     if (open) return setPos(null);
     const r = btnRef.current!.getBoundingClientRect();
+    if (className.includes("cy-lang-full")) {
+      // phone menu: the list is exactly as wide as the switcher pill; it opens upward when there is no room below
+      const p = btnRef.current!.parentElement!.getBoundingClientRect();
+      const h = i18n.locales.length * 40 + 12;
+      const below = window.innerHeight - r.bottom - 8 >= h;
+      return setPos(below
+        ? { top: p.bottom + 8, left: p.left, width: p.width }
+        : { bottom: window.innerHeight - p.top + 8, left: p.left, width: p.width });
+    }
     // centre the menu under the button, kept 8px inside the viewport (the menu is ~220px wide)
     const half = 110;
     const center = Math.min(Math.max(r.left + r.width / 2, 8 + half), window.innerWidth - 8 - half);
