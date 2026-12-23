@@ -6,10 +6,11 @@ import { animate, createTimeline, stagger, svg, utils, type AnimationParams } fr
 /*
  * Navbar wordmark: the CY mark + "CYSTENCE", animated with anime.js
  * (modelled on the anime.js logo intro and line-drawing examples in Motion Design/anime/examples).
- *   - Page opens at the top: the four strokes of the CY mark draw in one after another while the
+ *   - On page load: the four strokes of the CY mark draw in one after another while the
  *     mark springs up to size, then the letters splash in left to right (rise, overshoot, squash, settle).
- *   - Scrolling down: the letters hop and drop away from the last E back to the C, and the mark
- *     gives a small elastic squeeze. Back at the top the letters splash in again.
+ *   - After that the full wordmark always stays visible. A wave runs through the letters and the
+ *     mark turns once when the page scrolls down past the top (backwards when it comes back up),
+ *     and again when the pointer moves onto the logo.
  * Same 112x22 drawing as the #svg-1132801315_6857 symbol, with one <text> per letter.
  */
 const LETTERS: [string, number][] = [
@@ -59,8 +60,9 @@ export default function CyLogo() {
     const mark = el.querySelector<SVGGElement>(".cy-logo-mark")!;
     const strokes = svg.createDrawable(Array.from(el.querySelectorAll<SVGPathElement>(".cy-logo-stroke")));
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.removeAttribute("data-hidden");
+    if (still) return;
 
-    let collapsed = window.scrollY > 40;
     const running: { revert: () => unknown }[] = [];
     const track = <A extends { revert: () => unknown }>(a: A) => {
       running.push(a);
@@ -68,62 +70,64 @@ export default function CyLogo() {
       return a;
     };
 
-    if (collapsed || still) {
-      utils.set(letters, collapsed ? { opacity: 0, translateY: 10 } : { opacity: 1 });
-    } else {
-      utils.set(letters, { opacity: 0, translateY: 12 });
-      utils.set(strokes, { draw: "0 0" });
-      utils.set(mark, { scale: 0.55 });
-      track(
-        createTimeline()
-          .add(strokes, { draw: ["0 0", "0 1"], duration: 520, ease: "inOutQuad" }, stagger(110))
-          .add(mark, { scale: [0.55, 1], duration: 900, ease: "outElastic(1, .6)" }, 0)
-          .add(letters, splashIn, stagger(45, { start: 560 }))
-      );
-    }
-    el.removeAttribute("data-hidden");
+    // load: strokes draw in, mark springs up, letters splash in
+    utils.set(letters, { opacity: 0, translateY: 12 });
+    utils.set(strokes, { draw: "0 0" });
+    utils.set(mark, { scale: 0.55 });
+    track(
+      createTimeline()
+        .add(strokes, { draw: ["0 0", "0 1"], duration: 520, ease: "inOutQuad" }, stagger(110))
+        .add(mark, { scale: [0.55, 1], duration: 900, ease: "outElastic(1, .6)" }, 0)
+        .add(letters, splashIn, stagger(45, { start: 560 }))
+    );
 
-    const toggle = (down: boolean) => {
-      if (down === collapsed) return;
-      collapsed = down;
-      if (still) {
-        utils.set(letters, { opacity: down ? 0 : 1 });
-        return;
-      }
-      if (down) {
-        track(
-          animate(letters, {
-            opacity: { to: 0, duration: 200, ease: "inQuad" },
-            translateY: { to: 10, duration: 300, ease: "inBack(2)" },
-            scaleY: { to: 0.6, duration: 300, ease: "inQuad" },
-            delay: stagger(30, { from: "last" }),
-          })
-        );
-      } else {
-        track(animate(letters, { ...splashIn, delay: stagger(40) }));
-      }
+    // later: a wave runs through the letters (they stay visible) and the mark turns once,
+    // forwards when the page scrolls down past the top, backwards when it comes back, and on hover
+    let busy = false;
+    const wave = (dir: 1 | -1) => {
+      if (busy) return;
+      busy = true;
+      track(
+        animate(letters, {
+          translateY: [
+            { to: -5, duration: 160, ease: "outQuad" },
+            { to: 0, duration: 520, ease: "outElastic(1, .5)" },
+          ],
+          scaleY: [
+            { to: 1.15, duration: 160, ease: "outQuad" },
+            { to: 0.9, duration: 120, ease: "inOutSine" },
+            { to: 1, duration: 300, ease: "outQuad" },
+          ],
+          delay: stagger(35, { from: dir === 1 ? "first" : "last" }),
+        })
+      );
       track(
         animate(mark, {
-          scale: [
-            { to: 0.82, duration: 120, ease: "outQuad" },
-            { to: 1, duration: 650, ease: "outElastic(1, .45)" },
-          ],
-          delay: down ? 120 : 0,
+          rotate: { to: [0, dir * 360], duration: 900, ease: "inOutBack(1.4)" },
+          onComplete: () => {
+            utils.set(mark, { rotate: 0 });
+            busy = false;
+          },
         })
       );
     };
 
-    let raf = 0;
+    let down = window.scrollY > 40, raf = 0;
     const onScroll = () => {
-      if (!raf)
-        raf = requestAnimationFrame(() => {
-          raf = 0;
-          toggle(window.scrollY > 40);
-        });
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        const d = window.scrollY > 40;
+        if (d !== down) { down = d; wave(d ? 1 : -1); }
+      });
     };
+    const link = el.closest("a") ?? el;
+    const onEnter = () => wave(1);
     window.addEventListener("scroll", onScroll, { passive: true });
+    link.addEventListener("pointerenter", onEnter);
     return () => {
       window.removeEventListener("scroll", onScroll);
+      link.removeEventListener("pointerenter", onEnter);
       cancelAnimationFrame(raf);
       running.forEach((a) => a.revert());
     };

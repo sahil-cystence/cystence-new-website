@@ -84,6 +84,8 @@ html.cy-dark .tf {
 .tf-card[data-on="1"] { border-color: var(--tf-lit); box-shadow: var(--tf-lit-shadow); }
 .tf-card[data-on="1"] .tf-txt { opacity: 1; }
 .tf-dot { display: block; width: 5px; height: 5px; background: var(--tf-lit); }
+.tf-head { display: flex; align-items: center; gap: 9px; }
+.tf-head .tf-dot { flex: none; width: 6px; height: 6px; }
 .tf-ct { font-weight: 300; line-height: 1.1; letter-spacing: -0.035em; color: var(--tf-ink); }
 .tf-cs { font-size: 10px; line-height: 1.35; letter-spacing: -0.01em; color: var(--tf-sub); }
 

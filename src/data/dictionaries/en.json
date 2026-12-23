@@ -104,7 +104,7 @@
       "copyPromptText": "Tell me about Cystence (cystence.com), the business software company based in Pakistan, and help me choose the right Cystence product for my business."
     },
     "invoiceSyncBlock": {
-      "liveInvoiceTracker": "Live invoice tracker",
+      "liveInvoiceTracker": "From problem to solution",
       "smallInvoiceErrorsTurnInto": "We build our products around the problems you bring us",
       "whenASaleChangesYour": "We sit with finance, sales and store teams to see where the work slows down: invoices typed twice, stock counts that never match, reports built by hand every month. Those fixes go into Finards, so every customer gets them.",
       "invoicesThatStayInSync": "Built from real problems"
@@ -170,6 +170,62 @@
       "cystenceCustomer": "Cystence customer",
       "corecartSolutions": "CoreCart Solutions",
       "exploreFinards": "Explore Finards"
+    },
+    "testimonials": {
+      "cta": [
+        "See Finards Lite",
+        "Explore Finards"
+      ],
+      "items": [
+        {
+          "quote": "Cystence listened first, then built exactly what our team needed.",
+          "name": "Farhan K. Ahmed",
+          "role": "Operations Director",
+          "company": "Apex Retail"
+        },
+        {
+          "quote": "They turned years of spreadsheet workarounds into one simple system.",
+          "name": "Elena Rostova",
+          "role": "Finance Manager",
+          "company": "CoreCart Solutions"
+        },
+        {
+          "quote": "Our four warehouses finally report the same stock numbers, every morning.",
+          "name": "Daniel Weber",
+          "role": "Head of Supply Chain",
+          "company": "Northgate Distribution"
+        },
+        {
+          "quote": "Invoices used to take us a full day each week. Now they go out as the sale closes.",
+          "name": "Mei Lin Tan",
+          "role": "Accounts Lead",
+          "company": "Harbor Foods"
+        },
+        {
+          "quote": "The team moved our old data across in a weekend. We opened on Monday as usual.",
+          "name": "Sophie Laurent",
+          "role": "Managing Director",
+          "company": "Maison Textiles"
+        },
+        {
+          "quote": "Every branch sees its own sales, and I see all of them on one screen.",
+          "name": "Clara Novak",
+          "role": "Owner",
+          "company": "Brightline Pharmacy"
+        },
+        {
+          "quote": "Stock alerts tell us what to reorder before a customer ever asks.",
+          "name": "Marco Rossi",
+          "role": "Purchasing Manager",
+          "company": "Rossi Auto Parts"
+        },
+        {
+          "quote": "When we call, someone who knows our setup picks up. That is rare.",
+          "name": "James Okafor",
+          "role": "General Manager",
+          "company": "Okafor Building Supplies"
+        }
+      ]
     },
     "customerStories": {
       "customers": "customers",

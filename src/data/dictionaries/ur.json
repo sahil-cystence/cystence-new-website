@@ -104,7 +104,7 @@
       "copyPromptText": "مجھے Cystence (cystence.com) کے بارے میں بتائیں، جو پاکستان کی بزنس سافٹ ویئر کمپنی ہے، اور میرے کاروبار کے لیے Cystence کی درست پروڈکٹ چننے میں میری مدد کریں۔"
     },
     "invoiceSyncBlock": {
-      "liveInvoiceTracker": "لائیو انوائس ٹریکر",
+      "liveInvoiceTracker": "مسئلے سے حل تک",
       "smallInvoiceErrorsTurnInto": "ہم اپنی پروڈکٹس ان مسائل کے گرد بناتے ہیں جو آپ ہمارے پاس لاتے ہیں",
       "whenASaleChangesYour": "ہم فنانس، سیلز اور اسٹور ٹیموں کے ساتھ بیٹھ کر دیکھتے ہیں کہ کام کہاں رکتا ہے: دو بار ٹائپ ہونے والی انوائسز، کبھی نہ ملنے والا اسٹاک، ہر مہینے ہاتھ سے بننے والی رپورٹس۔ یہ حل فنارڈز میں شامل ہوتے ہیں، تاکہ ہر کسٹمر کو ملیں۔",
       "invoicesThatStayInSync": "حقیقی مسائل سے بنا"
@@ -170,6 +170,62 @@
       "cystenceCustomer": "Cystence کسٹمر",
       "corecartSolutions": "CoreCart Solutions",
       "exploreFinards": "Finards دیکھیں"
+    },
+    "testimonials": {
+      "cta": [
+        "فنارڈز لائٹ دیکھیں",
+        "فنارڈز دریافت کریں"
+      ],
+      "items": [
+        {
+          "quote": "Cystence نے پہلے ہماری بات سنی، پھر بالکل وہی بنایا جو ہماری ٹیم کو چاہیے تھا۔",
+          "name": "Farhan K. Ahmed",
+          "role": "آپریشنز ڈائریکٹر",
+          "company": "Apex Retail"
+        },
+        {
+          "quote": "انہوں نے برسوں کے اسپریڈشیٹ جگاڑ کو ایک سادہ سسٹم میں بدل دیا۔",
+          "name": "Elena Rostova",
+          "role": "فنانس مینیجر",
+          "company": "CoreCart Solutions"
+        },
+        {
+          "quote": "ہمارے چاروں گودام آخرکار ہر صبح ایک جیسا اسٹاک دکھاتے ہیں۔",
+          "name": "Daniel Weber",
+          "role": "ہیڈ آف سپلائی چین",
+          "company": "Northgate Distribution"
+        },
+        {
+          "quote": "انوائسز میں ہر ہفتے پورا دن لگتا تھا، اب سیل ہوتے ہی نکل جاتی ہیں۔",
+          "name": "Mei Lin Tan",
+          "role": "اکاؤنٹس لیڈ",
+          "company": "Harbor Foods"
+        },
+        {
+          "quote": "ٹیم نے ہمارا پرانا ڈیٹا ایک ویک اینڈ میں منتقل کر دیا، اور ہم پیر کو معمول کے مطابق کھلے۔",
+          "name": "Sophie Laurent",
+          "role": "منیجنگ ڈائریکٹر",
+          "company": "Maison Textiles"
+        },
+        {
+          "quote": "ہر برانچ اپنی سیلز دیکھتی ہے، اور میں سب کو ایک اسکرین پر دیکھتی ہوں۔",
+          "name": "Clara Novak",
+          "role": "مالک",
+          "company": "Brightline Pharmacy"
+        },
+        {
+          "quote": "اسٹاک الرٹس بتا دیتے ہیں کہ کیا دوبارہ منگوانا ہے، اس سے پہلے کہ کوئی کسٹمر پوچھے۔",
+          "name": "Marco Rossi",
+          "role": "پرچیزنگ مینیجر",
+          "company": "Rossi Auto Parts"
+        },
+        {
+          "quote": "جب ہم کال کرتے ہیں تو وہ شخص اٹھاتا ہے جو ہمارا سیٹ اپ جانتا ہے۔ ایسا کم ہی ہوتا ہے۔",
+          "name": "James Okafor",
+          "role": "جنرل مینیجر",
+          "company": "Okafor Building Supplies"
+        }
+      ]
     },
     "customerStories": {
       "customers": "کسٹمرز",

@@ -104,7 +104,7 @@
       "copyPromptText": "عرّفني على Cystence (cystence.com)، شركة برمجيات الأعمال في باكستان، وساعدني في اختيار منتج Cystence المناسب لعملي."
     },
     "invoiceSyncBlock": {
-      "liveInvoiceTracker": "متتبّع الفواتير المباشر",
+      "liveInvoiceTracker": "من المشكلة إلى الحل",
       "smallInvoiceErrorsTurnInto": "نبني منتجاتنا حول المشكلات التي تأتينا بها",
       "whenASaleChangesYour": "نجلس مع فرق المالية والمبيعات والمتاجر لنرى أين يتباطأ العمل: فواتير تُكتب مرتين، وجرد لا يتطابق أبداً، وتقارير تُعدّ يدوياً كل شهر. تدخل هذه الحلول في Finards ليستفيد منها كل عملائنا.",
       "invoicesThatStayInSync": "من مشكلات حقيقية"
@@ -170,6 +170,62 @@
       "cystenceCustomer": "عميل Cystence",
       "corecartSolutions": "CoreCart Solutions",
       "exploreFinards": "استكشف Finards"
+    },
+    "testimonials": {
+      "cta": [
+        "شاهد Finards Lite",
+        "استكشف Finards"
+      ],
+      "items": [
+        {
+          "quote": "استمعت إلينا Cystence أولاً، ثم بنت تماماً ما احتاجه فريقنا.",
+          "name": "Farhan K. Ahmed",
+          "role": "مدير العمليات",
+          "company": "Apex Retail"
+        },
+        {
+          "quote": "حوّلوا سنوات من الحلول المؤقتة في جداول البيانات إلى نظام واحد بسيط.",
+          "name": "Elena Rostova",
+          "role": "مديرة المالية",
+          "company": "CoreCart Solutions"
+        },
+        {
+          "quote": "أصبحت مستودعاتنا الأربعة تعرض أرقام المخزون نفسها كل صباح.",
+          "name": "Daniel Weber",
+          "role": "رئيس سلسلة الإمداد",
+          "company": "Northgate Distribution"
+        },
+        {
+          "quote": "كانت الفواتير تستغرق يوماً كاملاً كل أسبوع، والآن تصدر لحظة إتمام البيع.",
+          "name": "Mei Lin Tan",
+          "role": "مسؤولة الحسابات",
+          "company": "Harbor Foods"
+        },
+        {
+          "quote": "نقل الفريق بياناتنا القديمة في عطلة نهاية أسبوع، وفتحنا يوم الاثنين كالمعتاد.",
+          "name": "Sophie Laurent",
+          "role": "المديرة التنفيذية",
+          "company": "Maison Textiles"
+        },
+        {
+          "quote": "يرى كل فرع مبيعاته، وأرى أنا جميع الفروع على شاشة واحدة.",
+          "name": "Clara Novak",
+          "role": "المالكة",
+          "company": "Brightline Pharmacy"
+        },
+        {
+          "quote": "تنبهنا تنبيهات المخزون إلى ما يجب طلبه قبل أن يسأل أي عميل.",
+          "name": "Marco Rossi",
+          "role": "مدير المشتريات",
+          "company": "Rossi Auto Parts"
+        },
+        {
+          "quote": "عندما نتصل، يرد شخص يعرف إعداداتنا. وهذا نادر.",
+          "name": "James Okafor",
+          "role": "المدير العام",
+          "company": "Okafor Building Supplies"
+        }
+      ]
     },
     "customerStories": {
       "customers": "العملاء",

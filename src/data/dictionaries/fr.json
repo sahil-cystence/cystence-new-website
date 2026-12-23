@@ -104,7 +104,7 @@
       "copyPromptText": "Parle-moi de Cystence (cystence.com), l’éditeur de logiciels de gestion basé au Pakistan, et aide-moi à choisir le produit Cystence adapté à mon entreprise."
     },
     "invoiceSyncBlock": {
-      "liveInvoiceTracker": "Suivi des factures en direct",
+      "liveInvoiceTracker": "Du problème à la solution",
       "smallInvoiceErrorsTurnInto": "Nous construisons nos produits autour des problèmes que vous nous confiez",
       "whenASaleChangesYour": "Nous passons du temps avec les équipes finance, vente et magasin pour voir où le travail ralentit : factures saisies deux fois, stocks qui ne concordent jamais, rapports refaits à la main chaque mois. Ces corrections entrent dans Finards, pour tous nos clients.",
       "invoicesThatStayInSync": "Né de vrais problèmes"
@@ -170,6 +170,62 @@
       "cystenceCustomer": "Client Cystence",
       "corecartSolutions": "CoreCart Solutions",
       "exploreFinards": "Découvrir Finards"
+    },
+    "testimonials": {
+      "cta": [
+        "Voir Finards Lite",
+        "Découvrir Finards"
+      ],
+      "items": [
+        {
+          "quote": "Cystence nous a d’abord écoutés, puis a construit exactement ce dont notre équipe avait besoin.",
+          "name": "Farhan K. Ahmed",
+          "role": "Directeur des opérations",
+          "company": "Apex Retail"
+        },
+        {
+          "quote": "Ils ont transformé des années de bricolage sur tableur en un système simple.",
+          "name": "Elena Rostova",
+          "role": "Responsable financière",
+          "company": "CoreCart Solutions"
+        },
+        {
+          "quote": "Nos quatre entrepôts affichent enfin les mêmes stocks, chaque matin.",
+          "name": "Daniel Weber",
+          "role": "Responsable supply chain",
+          "company": "Northgate Distribution"
+        },
+        {
+          "quote": "Les factures nous prenaient une journée par semaine. Elles partent maintenant dès la vente conclue.",
+          "name": "Mei Lin Tan",
+          "role": "Responsable comptable",
+          "company": "Harbor Foods"
+        },
+        {
+          "quote": "L’équipe a migré nos anciennes données en un week-end. Nous avons ouvert lundi comme d’habitude.",
+          "name": "Sophie Laurent",
+          "role": "Directrice générale",
+          "company": "Maison Textiles"
+        },
+        {
+          "quote": "Chaque agence voit ses propres ventes, et je les vois toutes sur un seul écran.",
+          "name": "Clara Novak",
+          "role": "Propriétaire",
+          "company": "Brightline Pharmacy"
+        },
+        {
+          "quote": "Les alertes de stock nous disent quoi recommander avant qu’un client ne le demande.",
+          "name": "Marco Rossi",
+          "role": "Responsable des achats",
+          "company": "Rossi Auto Parts"
+        },
+        {
+          "quote": "Quand nous appelons, quelqu’un qui connaît notre configuration répond. C’est rare.",
+          "name": "James Okafor",
+          "role": "Directeur général",
+          "company": "Okafor Building Supplies"
+        }
+      ]
     },
     "customerStories": {
       "customers": "clients",

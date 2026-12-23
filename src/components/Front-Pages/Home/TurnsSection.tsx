@@ -44,6 +44,7 @@ const BG: [number, number, number] = [0, 0, 0]; // pure black in dark mode
 const BG_LIGHT: [number, number, number] = [255, 255, 255];
 const CELL = 4; // halftone cell, CSS px
 const R = 16; // pipe corner radius, stage px
+const MOUSE_R = 140; // how far the pointer pushes particles, screen px
 
 type Pt = [number, number];
 
@@ -170,8 +171,16 @@ export default function TurnsSection({ dict, lang }: { dict: { home: { turns: T 
     let lens = { A: 1, chain: [1, 1, 1], down: [1, 1, 1, 1] };
 
     // particles of the swirl under the closing line, in screen px
-    const NP = g.mobile ? 650 : 1400;
+    const NP = g.mobile ? 800 : 2200;
     const px = new Float32Array(NP), py = new Float32Array(NP), life = new Float32Array(NP);
+    // velocity from the burst and the pointer, and where each particle sat when the burst hit
+    const vx = new Float32Array(NP), vy = new Float32Array(NP), hx = new Float32Array(NP), hy = new Float32Array(NP);
+    // burst: near the end of the scroll the swirl blows apart, then springs back into the same shape.
+    // burstAt is the time it fired (-1 = idle); it re-arms once the reader scrolls back up.
+    const BURST_AT = 0.9, BURST_REARM = 0.8, BLOW = 0.75, REFORM = 1.6;
+    let burstAt = -1, armed = true;
+    // pointer over the scene, in screen px (relative to the sticky viewport); null when away
+    let mouse: { x: number; y: number } | null = null;
     let swirl = { cx: 0, cy: 0, rx: 1, ry: 1, top: 0 };
     const respawn = (i: number) => {
       for (let k = 0; k < 8; k++) {
@@ -196,6 +205,9 @@ export default function TurnsSection({ dict, lang }: { dict: { home: { turns: T 
     const resize = () => {
       wrap.style.setProperty("--tf-vw", `${document.documentElement.clientWidth}px`);
       vw = sticky.clientWidth; vh = sticky.clientHeight;
+      // the scene can have no size yet (hidden, or not laid out); the ResizeObserver calls this
+      // again once it does, and frame() skips drawing while img is null
+      if (vw < 1 || vh < 1) { img = null; return; }
       dpr = Math.min(2, window.devicePixelRatio || 1);
       s = g.mobile ? Math.min(1.15, vw / g.W) : Math.min(1.25, (vw - 96) / g.W);
       ox = (vw - g.W * s) / 2;
@@ -208,7 +220,8 @@ export default function TurnsSection({ dict, lang }: { dict: { home: { turns: T 
       stage.style.transform = `translate3d(${ox}px,0,0) scale(${s})`;
       measure();
       swirl = {
-        cx: ox + (g.W / 2) * s, cy: 0, rx: (g.mobile ? 230 : 520) * s, ry: (g.mobile ? 260 : 330) * s, top: 0,
+        // as wide as the screen (a little past it, so the swirl reaches the edges)
+        cx: ox + (g.W / 2) * s, cy: 0, rx: vw * 0.62, ry: (g.mobile ? 260 : 330) * s, top: 0,
       };
       for (let i = 0; i < NP; i++) life[i] = 0;
     };
@@ -263,14 +276,49 @@ export default function TurnsSection({ dict, lang }: { dict: { home: { turns: T 
       const fp = seg(p, g.down[1] - 0.04, g.revOn + 0.08);
       swirl.top = ty + (g.rev + 34) * s;
       swirl.cy = swirl.top + swirl.ry * 0.95;
+      if (p < BURST_REARM) armed = true;
+      if (armed && p >= BURST_AT && fp > 0 && !reduce) {
+        armed = false; burstAt = time;
+        for (let i = 0; i < NP; i++) {
+          if (life[i] <= 0) respawn(i);
+          hx[i] = px[i]; hy[i] = py[i];
+          // blow outward from the centre of the swirl, faster for particles nearer the middle
+          const dx = px[i] - swirl.cx, dy = py[i] - swirl.cy, l = Math.hypot(dx, dy) || 1;
+          const f = 9 + Math.random() * 14;
+          vx[i] = (dx / l) * f + (Math.random() - 0.5) * 4; vy[i] = (dy / l) * f + (Math.random() - 0.5) * 4;
+        }
+      }
+      const bt = burstAt < 0 ? -1 : time - burstAt;
+      if (bt > BLOW + REFORM) burstAt = -1;
       if (fp > 0) {
         for (let i = 0; i < trail.length; i++) trail[i] *= 0.9;
         for (let i = 0; i < NP; i++) {
-          if (life[i] <= 0) respawn(i);
-          const a = fbm(px[i] * 0.006 + time * 0.05, py[i] * 0.006 - time * 0.03) * Math.PI * 4;
-          px[i] += Math.cos(a) * 0.9; py[i] += Math.sin(a) * 0.9; life[i]--;
+          if (bt >= 0) {
+            if (bt < BLOW) {
+              // flying apart, slowing down
+              vx[i] *= 0.93; vy[i] *= 0.93;
+            } else {
+              // reform: a spring that tightens as the phase runs, so every particle lands home
+              const k = 0.04 + 0.2 * Math.min(1, (bt - BLOW) / REFORM);
+              vx[i] = (vx[i] + (hx[i] - px[i]) * k) * 0.72; vy[i] = (vy[i] + (hy[i] - py[i]) * k) * 0.72;
+            }
+            px[i] += vx[i]; py[i] += vy[i];
+          } else {
+            if (life[i] <= 0) respawn(i);
+            const a = fbm(px[i] * 0.006 + time * 0.05, py[i] * 0.006 - time * 0.03) * Math.PI * 4;
+            px[i] += Math.cos(a) * 0.9 + vx[i]; py[i] += Math.sin(a) * 0.9 + vy[i]; life[i]--;
+            vx[i] *= 0.9; vy[i] *= 0.9;
+          }
+          // the pointer pushes nearby particles away with a slight swirl
+          if (mouse) {
+            const dx = px[i] - mouse.x, dy = py[i] - mouse.y, d2 = dx * dx + dy * dy;
+            if (d2 < MOUSE_R * MOUSE_R && d2 > 0.01) {
+              const d = Math.sqrt(d2), f = (1 - d / MOUSE_R) * 3.4;
+              vx[i] += (dx / d) * f - (dy / d) * f * 0.5; vy[i] += (dy / d) * f + (dx / d) * f * 0.5;
+            }
+          }
           const ex = (px[i] - swirl.cx) / swirl.rx, ey = (py[i] - swirl.cy) / swirl.ry;
-          if (py[i] < swirl.top || ex * ex + ey * ey > 1) { life[i] = 0; continue; }
+          if (bt < 0 && (py[i] < swirl.top || ex * ex + ey * ey > 1)) { life[i] = 0; vx[i] = vy[i] = 0; continue; }
           const ci = (py[i] / CELL) | 0, cj = (px[i] / CELL) | 0;
           if (ci >= 0 && ci < ch && cj >= 0 && cj < cw) trail[ci * cw + cj] = Math.min(1, trail[ci * cw + cj] + 0.45);
         }
@@ -336,7 +384,17 @@ export default function TurnsSection({ dict, lang }: { dict: { home: { turns: T 
     io.observe(wrap);
     const onScroll = () => kick();
     window.addEventListener("scroll", onScroll, { passive: true });
+    const onMove = (e: PointerEvent) => {
+      const r = sticky.getBoundingClientRect();
+      mouse = { x: e.clientX - r.left, y: e.clientY - r.top };
+      kick();
+    };
+    const onLeave = () => { mouse = null; };
+    sticky.addEventListener("pointermove", onMove, { passive: true });
+    sticky.addEventListener("pointerleave", onLeave);
     return () => {
+      sticky.removeEventListener("pointermove", onMove);
+      sticky.removeEventListener("pointerleave", onLeave);
       cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); themeMo.disconnect();
       window.removeEventListener("resize", resize);
       window.removeEventListener("scroll", onScroll);
@@ -363,8 +421,18 @@ export default function TurnsSection({ dict, lang }: { dict: { home: { turns: T 
                   <li key={i} ref={(el) => { cardRefs.current[i] = el; }} className="tf-card" data-on="0"
                     style={{ left: b.l, top: b.t, width: b.w, height: b.h, padding: g.pad }}>
                     <div className="tf-txt">
-                      <span className="tf-dot" />
-                      <div className="tf-ct" style={{ fontSize: g.cardSize, marginTop: g.gap[0] }}>{c.t}</div>
+                      {mobile ? (
+                        /* phone: the dot sits on the title's line, before the text */
+                        <div className="tf-head">
+                          <span className="tf-dot" />
+                          <div className="tf-ct" style={{ fontSize: g.cardSize }}>{c.t}</div>
+                        </div>
+                      ) : (
+                        <Fragment>
+                          <span className="tf-dot" />
+                          <div className="tf-ct" style={{ fontSize: g.cardSize, marginTop: g.gap[0] }}>{c.t}</div>
+                        </Fragment>
+                      )}
                       <div className="tf-cs" style={{ marginTop: g.gap[1] }}>
                         {mobile ? `${c.s[0]} ${c.s[1]}` : <Fragment>{c.s[0]}<br />{c.s[1]}</Fragment>}
                       </div>
