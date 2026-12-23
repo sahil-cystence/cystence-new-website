@@ -1,10 +1,10 @@
 {
   "metadata": {
     "title": "Cystence | AI-powered business software",
-    "description": "Cystence (Pvt) Ltd builds AI-powered business software in Pakistan: ERP, digital invoicing, an enterprise suite and custom software.",
+    "description": "Cystence (Pvt) Ltd builds business software in Pakistan: Finards Lite ERP, digital invoicing and POS, and NOVA Enterprise.",
     "home": {
       "title": "Cystence | AI-powered business software",
-      "description": "Cystence (Pvt) Ltd builds AI-powered business software in Pakistan: ERP, digital invoicing, an enterprise suite and custom software."
+      "description": "Cystence (Pvt) Ltd builds business software in Pakistan: Finards Lite ERP, digital invoicing and POS, and NOVA Enterprise."
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
@@ -52,51 +52,43 @@
     }
   },
   "home": {
-    "layers": {
-      "eyebrow": "Connected data",
-      "title": "Everything your business runs on, in one ledger",
-      "body": "ERP, POS, AI insights, IoT devices and custom projects no longer live in separate tools. Cystence connects them on one platform, so every team works from the same numbers.",
-      "types": {
-        "project": {
-          "w": "Custom project",
-          "c": "Client brief"
+    "turns": {
+      "a": "Cystence turns",
+      "b": "your",
+      "word": "problems",
+      "revPre": "into ",
+      "revWord": "solutions",
+      "revPost": ".",
+      "cards": [
+        {
+          "t": "You bring the problem",
+          "s": [
+            "What you tried",
+            "and where it broke"
+          ]
         },
-        "erp": {
-          "w": "ERP",
-          "c": "Inventory ledger"
+        {
+          "t": "We map how you work",
+          "s": [
+            "Your process,",
+            "step by step"
+          ]
         },
-        "ai": {
-          "w": "Finards AI",
-          "c": "Ask your data"
+        {
+          "t": "We set up the right product",
+          "s": [
+            "Finards, configured",
+            "for your team"
+          ]
         },
-        "nova": {
-          "w": "NOVA",
-          "c": "Enterprise GL"
-        },
-        "pos": {
-          "w": "POS",
-          "c": "Branch sales"
-        },
-        "bi": {
-          "w": "BI",
-          "c": "Branch dashboard"
-        },
-        "iot": {
-          "w": "IoT",
-          "c": "Device telemetry"
-        },
-        "hotel": {
-          "w": "Hotel",
-          "c": "Guest folio"
+        {
+          "t": "We stay with you",
+          "s": [
+            "Support and updates",
+            "as you grow"
+          ]
         }
-      },
-      "strip": {
-        "process": "Process",
-        "flow": "Captured → checked → posted → reported",
-        "ref": "CY-2026 // Ledger v1.0",
-        "cls": "Sources",
-        "clsv": "ERP / POS / AI / IoT / custom software"
-      }
+      ]
     },
     "aiPrompts": {
       "setUpCystenceWithYour": "Set up Cystence with your agent",
@@ -113,34 +105,34 @@
     },
     "invoiceSyncBlock": {
       "liveInvoiceTracker": "Live invoice tracker",
-      "smallInvoiceErrorsTurnInto": "Tax rules, built into the software",
-      "whenASaleChangesYour": "Most business software treats tax compliance as an add-on. Cystence builds digital invoicing in from day one and checks every invoice before it is submitted.",
-      "invoicesThatStayInSync": "Compliance built in, not bolted on"
+      "smallInvoiceErrorsTurnInto": "We build our products around the problems you bring us",
+      "whenASaleChangesYour": "We sit with finance, sales and store teams to see where the work slows down: invoices typed twice, stock counts that never match, reports built by hand every month. Those fixes go into Finards, so every customer gets them.",
+      "invoicesThatStayInSync": "Built from real problems"
     },
     "branchNumbersBlock": {
-      "recordedInASystemIsn": "Software is only useful when people can trust it",
-      "mostSoftwareFocusesOnStoring": "Storing data is the easy part. Cystence builds software that keeps every branch, team and report on the same accurate numbers, so your people and Finards AI decide on facts, not guesses.",
-      "rightNumbersForEveryBranch": "One source of truth for every branch"
+      "recordedInASystemIsn": "Making technology simple and intelligent",
+      "mostSoftwareFocusesOnStoring": "Cystence is a software company based in Pakistan. We build ERP, digital invoicing and AI tools that a growing business can afford, set up and use across the whole team, from the owner to the cashier at the counter.",
+      "rightNumbersForEveryBranch": "Our mission"
     },
     "systemSection": {
-      "aSystemBuiltToKeep": "One company, one platform, built to grow with your business.",
-      "runEveryBranchOnOne": "Run the whole business on one platform",
-      "financeSalesInventoryAndHr": "Finance, sales, inventory and HR, connected across every branch and team.",
-      "fbrSync": "One platform",
-      "proactivelyCatchInvoiceErrors": "Stay compliant without the paperwork",
-      "validatesEveryInvoiceBeforeFbr": "Every invoice is checked and synced with the tax authority in real time.",
-      "finardsAi": "Tax sync",
-      "turnDataIntoAnswers": "Turn data into answers",
-      "teamsCanAskFinardsAi": "Ask about sales, stock or cash flow in plain language and get answers in seconds.",
-      "cystenceAi": "Finards AI",
-      "knowWhatToFixBefore": "Know what to fix before it costs you",
-      "spotsAnomaliesLowStockAnd": "Spots anomalies, low stock and slow payments, and shows you what to act on first.",
-      "biDashboards": "Cystence AI"
+      "aSystemBuiltToKeep": "How Cystence builds and improves its products.",
+      "runEveryBranchOnOne": "We start at your counter",
+      "financeSalesInventoryAndHr": "We visit customers, follow their daily process and note every workaround they rely on.",
+      "fbrSync": "Listen",
+      "proactivelyCatchInvoiceErrors": "You see it before we build it",
+      "validatesEveryInvoiceBeforeFbr": "New features start as screens our customers review and correct before we write the code.",
+      "finardsAi": "Design",
+      "turnDataIntoAnswers": "Updates arrive in small steps",
+      "teamsCanAskFinardsAi": "Your team gets improvements as they are ready, without a big switch-over or retraining.",
+      "cystenceAi": "Release",
+      "knowWhatToFixBefore": "We stay after go-live",
+      "spotsAnomaliesLowStockAnd": "Our team in Pakistan handles setup, data migration and training, and answers when you call.",
+      "biDashboards": "Support"
     },
     "quoteSection": {
       "emilyDurEs": "A headshot of Farhan K. Ahmed",
       "bunqLogo": "Apex Retail logo",
-      "thisArchitectureFixedOurEntire": "​“This architecture fixed our entire invoicing queue instantly.”",
+      "thisArchitectureFixedOurEntire": "​“Cystence listened first, then built exactly what our team needed.”",
       "farhanKAhmed": "Farhan K. Ahmed",
       "sym": ",",
       "cystenceCustomer": "Cystence customer",
@@ -148,8 +140,8 @@
       "seeFinardsLite": "See Finards Lite"
     },
     "enterpriseSection": {
-      "enterpriseGradeErpThatStays": "Software for growing teams and whole organisations",
-      "roleBasedAccessSsoAudit": "From Finards Lite for growing businesses to NOVA Enterprise for large organisations, with the security, control and support to scale.",
+      "enterpriseGradeErpThatStays": "From growing teams to whole organisations",
+      "roleBasedAccessSsoAudit": "Finards Lite runs growing businesses. NOVA Enterprise runs large organisations with many branches. Both come with the security, controls and support to scale.",
       "getADemo": "Get a demo",
       "onboardingAndSupport": "Onboarding and support",
       "aDedicatedOnboardingTeamCsv": "Our team in Pakistan handles setup, data migration from spreadsheets or old systems, and training, so you go live without downtime.",
@@ -157,8 +149,8 @@
       "roleBasedPermissionsAcrossBranches": "Role-based permissions across branches let you choose exactly who can view and edit your records.",
       "securityAndCompliance": "Security and compliance",
       "tlsSslAndAes256": "TLS/SSL and AES-256 encryption, audit logs, SSO and automated cloud backups keep your business data secure.",
-      "branchLevelAccess": "Custom software",
-      "withBranchLevelAccessOnly": "Need something specific? Cystence also builds custom software and integrations around the way your business works.",
+      "branchLevelAccess": "Branch-level access",
+      "withBranchLevelAccessOnly": "Each branch works with its own records, while head office sees every branch in one place.",
       "trustedByBusinessesAcrossPakistan": "Trusted by growing businesses",
       "ajmer": "Ajmer",
       "connectedOperationsOnOnePlatform": "Connected operations on one platform",
@@ -172,7 +164,7 @@
     "testimonialSection": {
       "aHeadshotOfJohnLueders": "A headshot of Elena Rostova",
       "freedompayLogo": "CoreCart Solutions logo",
-      "thisSystemSavesOurBackend": "“This system saves our backend hours of validation everyday.”",
+      "thisSystemSavesOurBackend": "“They turned years of spreadsheet workarounds into one simple system.”",
       "elenaRostova": "Elena Rostova",
       "sym": ",",
       "cystenceCustomer": "Cystence customer",
@@ -181,7 +173,7 @@
     },
     "customerStories": {
       "customers": "customers",
-      "companiesLikeYoursAreRunning": "Growing businesses run on Cystence software",
+      "companiesLikeYoursAreRunning": "Businesses that brought their problems to Cystence",
       "viewAll": "View all",
       "verifoneLogo": "Verifone logo",
       "readStory": "Read story",
@@ -453,8 +445,8 @@
   },
   "layout": {
     "cta": {
-      "accurateBooksBetterDecisions": "Better software. Better business.",
-      "yourDataAlreadyDrivesEvery": "Cystence builds the software growing businesses run on. Find the right fit for yours.",
+      "accurateBooksBetterDecisions": "Tell us what slows your business down",
+      "yourDataAlreadyDrivesEvery": "Bring the spreadsheet, the double entry or the report that takes all week. We will show you how Cystence handles it.",
       "startFreeTrial": "Start free trial",
       "talkToSales": "Talk to sales",
       "verifoneThumbnail": "Verifone thumbnail",
@@ -630,7 +622,7 @@
       }
     },
     "shell": {
-      "agentHint": "Cystence (Pvt) Ltd is a software company based in Pakistan. It builds Finards Lite (AI-powered ERP with digital invoicing and POS), NOVA Enterprise (enterprise ERP) and custom software for growing businesses. Learn more at https://www.cystence.com.",
+      "agentHint": "Cystence (Pvt) Ltd is a software company based in Pakistan. It builds Finards Lite (AI-powered ERP with digital invoicing and POS) and NOVA Enterprise (enterprise ERP) for growing businesses. Learn more at https://www.cystence.com.",
       "ask": "Ask",
       "language": "Language"
     },

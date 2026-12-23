@@ -1,13 +1,15 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { animate, createTimeline, stagger, svg, utils, type AnimationParams } from "animejs";
 
 /*
- * Navbar wordmark: the CY mark + "CYSTENCE". Scrolling down, the letters drop away and fade one
- * after another in a wave, from the last E back to the C, leaving only the CY mark (which stays
- * still). Back at the top they rise back in one by one, C first.
- * The CY mark flips over each time the word drops away or comes back, and it rolls with the page:
- * its rotation follows scrollY (--roll), clockwise as you scroll down, back as you scroll up.
+ * Navbar wordmark: the CY mark + "CYSTENCE", animated with anime.js
+ * (modelled on the anime.js logo intro and line-drawing examples in Motion Design/anime/examples).
+ *   - Page opens at the top: the four strokes of the CY mark draw in one after another while the
+ *     mark springs up to size, then the letters splash in left to right (rise, overshoot, squash, settle).
+ *   - Scrolling down: the letters hop and drop away from the last E back to the C, and the mark
+ *     gives a small elastic squeeze. Back at the top the letters splash in again.
  * Same 112x22 drawing as the #svg-1132801315_6857 symbol, with one <text> per letter.
  */
 const LETTERS: [string, number][] = [
@@ -21,43 +23,127 @@ const LETTERS: [string, number][] = [
   ["E", 103.55],
 ];
 
+const STROKES = [
+  "M758.8 367.8 A262 262 0 1 0 543.4 840.6",
+  "M709.6 836.2 A262 262 0 0 0 867.7 675.3",
+  "M505 470 L632 640 L632 908",
+  "M632 640 L872 352",
+];
+
+/* letters rise past their line, squash as they land, then settle */
+const splashIn: AnimationParams = {
+  opacity: { to: [0, 1], duration: 160, ease: "outQuad" },
+  translateY: [
+    { to: [12, -4], duration: 220, ease: "outQuad" },
+    { to: 0, duration: 420, ease: "outElastic(1, .55)" },
+  ],
+  scaleY: [
+    { to: [0.5, 1.2], duration: 180, ease: "outSine" },
+    { to: 0.88, duration: 120, ease: "inOutSine" },
+    { to: 1, duration: 260, ease: "outQuad" },
+  ],
+  scaleX: [
+    { to: [0.8, 0.95], duration: 180, ease: "outSine" },
+    { to: 1.08, duration: 120, ease: "inOutSine" },
+    { to: 1, duration: 260, ease: "outQuad" },
+  ],
+};
+
 export default function CyLogo() {
   const ref = useRef<SVGSVGElement>(null);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+    const letters = Array.from(el.querySelectorAll<SVGTextElement>(".cy-logo-letter"));
+    const mark = el.querySelector<SVGGElement>(".cy-logo-mark")!;
+    const strokes = svg.createDrawable(Array.from(el.querySelectorAll<SVGPathElement>(".cy-logo-stroke")));
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    let collapsed = window.scrollY > 40;
+    const running: { revert: () => unknown }[] = [];
+    const track = <A extends { revert: () => unknown }>(a: A) => {
+      running.push(a);
+      if (running.length > 8) running.shift(); // only recent ones can still be playing
+      return a;
+    };
+
+    if (collapsed || still) {
+      utils.set(letters, collapsed ? { opacity: 0, translateY: 10 } : { opacity: 1 });
+    } else {
+      utils.set(letters, { opacity: 0, translateY: 12 });
+      utils.set(strokes, { draw: "0 0" });
+      utils.set(mark, { scale: 0.55 });
+      track(
+        createTimeline()
+          .add(strokes, { draw: ["0 0", "0 1"], duration: 520, ease: "inOutQuad" }, stagger(110))
+          .add(mark, { scale: [0.55, 1], duration: 900, ease: "outElastic(1, .6)" }, 0)
+          .add(letters, splashIn, stagger(45, { start: 560 }))
+      );
+    }
+    el.removeAttribute("data-hidden");
+
+    const toggle = (down: boolean) => {
+      if (down === collapsed) return;
+      collapsed = down;
+      if (still) {
+        utils.set(letters, { opacity: down ? 0 : 1 });
+        return;
+      }
+      if (down) {
+        track(
+          animate(letters, {
+            opacity: { to: 0, duration: 200, ease: "inQuad" },
+            translateY: { to: 10, duration: 300, ease: "inBack(2)" },
+            scaleY: { to: 0.6, duration: 300, ease: "inQuad" },
+            delay: stagger(30, { from: "last" }),
+          })
+        );
+      } else {
+        track(animate(letters, { ...splashIn, delay: stagger(40) }));
+      }
+      track(
+        animate(mark, {
+          scale: [
+            { to: 0.82, duration: 120, ease: "outQuad" },
+            { to: 1, duration: 650, ease: "outElastic(1, .45)" },
+          ],
+          delay: down ? 120 : 0,
+        })
+      );
+    };
+
     let raf = 0;
-    const set = () => {
-      raf = 0;
-      el.toggleAttribute("data-collapsed", window.scrollY > 40);
-      el.style.setProperty("--roll", `${(window.scrollY * 0.25).toFixed(1)}deg`);
-    };
-    // first state is set without animating (page loaded mid-scroll); transitions switch on a frame later
-    const ready = requestAnimationFrame(() => el.setAttribute("data-ready", ""));
     const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(set);
+      if (!raf)
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          toggle(window.scrollY > 40);
+        });
     };
-    set();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
       window.removeEventListener("scroll", onScroll);
       cancelAnimationFrame(raf);
-      cancelAnimationFrame(ready);
+      running.forEach((a) => a.revert());
     };
   }, []);
 
   return (
-    <svg ref={ref} className="cy-logo" direction="ltr" style={{ width: "100%", height: "100%", overflow: "visible" }} viewBox="0 0 112 22">
+    <svg
+      ref={ref}
+      className="cy-logo"
+      data-hidden=""
+      direction="ltr"
+      style={{ width: "100%", height: "100%", overflow: "visible" }}
+      viewBox="0 0 112 22"
+    >
       <g className="cy-logo-mark">
-      <g className="cy-logo-flip">
-      <g transform="scale(0.03235) translate(-290 -250)" fill="none" stroke="#002233" strokeWidth="112">
-        <path d="M758.8 367.8 A262 262 0 1 0 543.4 840.6" />
-        <path d="M709.6 836.2 A262 262 0 0 0 867.7 675.3" />
-        <path d="M505 470 L632 640 L632 908" />
-        <path d="M632 640 L872 352" />
-      </g>
-      </g>
+        <g transform="scale(0.03235) translate(-290 -250)" fill="none" stroke="#002233" strokeWidth="112">
+          {STROKES.map((d, i) => (
+            <path key={i} className="cy-logo-stroke" d={d} />
+          ))}
+        </g>
       </g>
       {LETTERS.map(([ch, x], i) => (
         <text
@@ -69,7 +155,6 @@ export default function CyLogo() {
           fontFamily="Inter, General Sans, Arial, sans-serif"
           fontSize="13.2"
           fontWeight="700"
-          style={{ ["--i" as string]: i }}
         >
           {ch}
         </text>

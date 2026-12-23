@@ -66,35 +66,11 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
 .framer-eXeis:hover .cy-hv { display: block; }
 .framer-eXeis:hover .framer-97ghmz { display: none; }
 
-/* Navbar wordmark (see Header/CyLogo.tsx). Scrolling down, the letters drop and fade in a wave from
-   the last E back to the C; the CY mark stays still. Back at the top they rise back in, C first,
-   with a small overshoot. --i is the letter index, 0 (C) to 7 (E). */
+/* Navbar wordmark (see Header/CyLogo.tsx). The motion is driven by anime.js; CSS only sets the
+   pivots and hides the parts until the script has put them in their start pose. */
 .cy-logo-letter { transform-box: fill-box; transform-origin: 50% 100%; }
-.cy-logo[data-ready] .cy-logo-letter {
-  transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i) * 45ms),
-    opacity 0.35s ease calc(var(--i) * 45ms);
-}
-.cy-logo[data-collapsed] .cy-logo-letter { opacity: 0; transform: translateY(9px) rotate(8deg); }
-.cy-logo[data-ready][data-collapsed] .cy-logo-letter {
-  transition: transform 0.38s cubic-bezier(0.55, 0, 1, 0.45) calc((7 - var(--i)) * 40ms),
-    opacity 0.3s ease calc((7 - var(--i)) * 40ms + 60ms);
-}
-/* CY mark: rolls with the page (--roll is set from scrollY in CyLogo.tsx) and flips over when the
-   word drops away (after the first letters have gone) or comes back. */
-.cy-logo-mark, .cy-logo-flip { transform-box: view-box; transform-origin: 9.85px 11px; }
-.cy-logo-mark { transform: rotate(var(--roll, 0deg)); }
-.cy-logo[data-ready] .cy-logo-mark { transition: transform 0.18s linear; }
-.cy-logo[data-ready][data-collapsed] .cy-logo-flip { animation: cy-logo-flip-out 0.7s linear 0.2s both; }
-.cy-logo[data-ready]:not([data-collapsed]) .cy-logo-flip { animation: cy-logo-flip-in 0.7s linear both; }
-/* a flip drawn in 2D (scaleX follows cos of the turn angle): Chrome ignores rotateY on SVG groups */
-@keyframes cy-logo-flip-out { 0.0% { transform: scale(1.000, 1.000); } 12.5% { transform: scale(0.707, 1.046); } 25.0% { transform: scale(0.000, 1.085); } 37.5% { transform: scale(-0.707, 1.111); } 50.0% { transform: scale(-1.000, 1.120); } 62.5% { transform: scale(-0.707, 1.111); } 75.0% { transform: scale(-0.000, 1.085); } 87.5% { transform: scale(0.707, 1.046); } 100.0% { transform: scale(1.000, 1.000); } }
-@keyframes cy-logo-flip-in { 0.0% { transform: scale(1.000, 1.000); } 12.5% { transform: scale(0.707, 1.046); } 25.0% { transform: scale(0.000, 1.085); } 37.5% { transform: scale(-0.707, 1.111); } 50.0% { transform: scale(-1.000, 1.120); } 62.5% { transform: scale(-0.707, 1.111); } 75.0% { transform: scale(-0.000, 1.085); } 87.5% { transform: scale(0.707, 1.046); } 100.0% { transform: scale(1.000, 1.000); } }
-@media (prefers-reduced-motion: reduce) {
-  .cy-logo[data-ready] .cy-logo-letter, .cy-logo[data-ready][data-collapsed] .cy-logo-letter { transition: opacity 0.2s linear; }
-  .cy-logo[data-collapsed] .cy-logo-letter { transform: none; }
-  .cy-logo-mark { transform: none; }
-  .cy-logo-flip { animation: none !important; }
-}
+.cy-logo-mark { transform-box: view-box; transform-origin: 9.85px 11px; }
+.cy-logo[data-hidden] .cy-logo-letter, .cy-logo[data-hidden] .cy-logo-mark { opacity: 0; }
 
 /* RTL (Arabic, Urdu): Framer CSS pads columns on a physical side. Once a row mirrors, that
    padding lands on the outer edge and the text runs into the centre art, so swap it. */

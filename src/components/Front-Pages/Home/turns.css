@@ -1,0 +1,105 @@
+/* "Cystence turns your problems... into solutions." section on the landing page (TurnsSection.tsx).
+   A tall block (white in light mode, near-black in dark mode) whose inner viewport is sticky. The scene is a fixed stage (desktop 1000x1130,
+   phone 390x1070) scaled and panned by the component as the page scrolls; the halftone clouds,
+   pipes and particle swirl are drawn on one canvas behind it. */
+
+/* light mode: white scene, dark ink; dark mode (html.cy-dark): the near-black scene */
+.tf {
+  --tf-bg: #fff;
+  --tf-ink: rgb(28, 25, 23);
+  --tf-dim: #a3a8ab;
+  --tf-on: #0c0f11;
+  --tf-glow: 0 0 10px rgba(12, 15, 17, 0.22), 0 0 26px rgba(12, 15, 17, 0.12);
+  --tf-card: #fff;
+  --tf-line: rgba(0, 0, 0, 0.09);
+  --tf-lit: #1f2326;
+  --tf-lit-shadow: 0 0 22px rgba(31, 35, 38, 0.22), inset 0 0 0 1px #1f2326;
+  --tf-sub: rgba(28, 25, 23, 0.55);
+  --tf-rail: rgba(0, 0, 0, 0.12);
+  width: 100%;
+  align-self: stretch;
+}
+html.cy-dark .tf {
+  --tf-bg: #000; /* pure black in dark mode */
+  --tf-ink: rgb(236, 239, 234);
+  --tf-dim: #7e868a;
+  --tf-on: #f4fbf6;
+  --tf-glow: 0 0 8px rgba(230, 244, 234, 0.95), 0 0 22px rgba(230, 244, 234, 0.8), 0 0 48px rgba(230, 244, 234, 0.55), 0 0 90px rgba(230, 244, 234, 0.35);
+  --tf-card: rgba(14, 16, 18, 0.94);
+  --tf-line: rgba(255, 255, 255, 0.08);
+  --tf-lit: #e6f4ea;
+  --tf-lit-shadow: 0 0 22px #e6f4ea, inset 0 0 0 1px #e6f4ea;
+  --tf-sub: rgba(230, 233, 228, 0.55);
+  --tf-rail: rgba(255, 255, 255, 0.14);
+}
+.tf-wrap {
+  position: relative;
+  width: var(--tf-vw, 100vw);
+  margin-inline: calc(50% - var(--tf-vw, 100vw) / 2);
+  background: var(--tf-bg);
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.tf-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--tf-bg);
+}
+/* fade the dots in at the top and out at the bottom so the scene blends into the sections around it */
+.tf-canvas {
+  position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 15%, #000 85%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 15%, #000 85%, transparent 100%);
+}
+.tf-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+
+.tf-h, .tf-rev {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  transform: translateY(-50%);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: var(--tf-ink);
+  white-space: nowrap;
+}
+.tf-h { font-weight: 400; }
+.tf-rev { font-weight: 300; }
+.tf-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.tf-cards { margin: 0; padding: 0; list-style: none; }
+.tf-card {
+  position: absolute;
+  box-sizing: border-box;
+  border-radius: 9px;
+  background: var(--tf-card);
+  border: 1px solid var(--tf-line);
+  transition: border-color 0.45s ease, box-shadow 0.45s ease;
+}
+.tf-txt { opacity: 0.35; transition: opacity 0.45s ease; }
+.tf-card[data-on="1"] { border-color: var(--tf-lit); box-shadow: var(--tf-lit-shadow); }
+.tf-card[data-on="1"] .tf-txt { opacity: 1; }
+.tf-dot { display: block; width: 5px; height: 5px; background: var(--tf-lit); }
+.tf-ct { font-weight: 300; line-height: 1.1; letter-spacing: -0.035em; color: var(--tf-ink); }
+.tf-cs { font-size: 10px; line-height: 1.35; letter-spacing: -0.01em; color: var(--tf-sub); }
+
+.tf-hl { color: var(--tf-dim); text-shadow: none; transition: color 0.5s ease, text-shadow 0.7s ease; }
+.tf-hl[data-on="1"], .tf-rev[data-on="1"] .tf-hl {
+  color: var(--tf-on);
+  text-shadow: var(--tf-glow);
+}
+.tf-rev { opacity: 0.3; transition: opacity 0.6s ease; }
+.tf-rev[data-on="1"] { opacity: 1; }
+
+/* scroll progress rail, desktop only */
+.tf-rail { position: absolute; left: 27px; bottom: 112px; width: 1px; height: 126px; background: var(--tf-rail); }
+.tf-rail i { position: absolute; left: -0.5px; top: 0; width: 2px; height: 24px; background: var(--tf-lit); }
+@media (max-width: 767.98px) { .tf-rail { display: none; } }
+
+/* Before hydration --tf-vw falls back to 100vw, which includes the scrollbar on Windows;
+   clip so that first paint never shows a horizontal scrollbar. */
+body:has(.tf) { overflow-x: clip; }

@@ -1,10 +1,10 @@
 {
   "metadata": {
     "title": "Cystence | برمجيات الأعمال في باكستان",
-    "description": "تطوّر Cystence (Pvt) Ltd برمجيات الأعمال في باكستان: نظام ERP مدعوم بالذكاء الاصطناعي، وفوترة رقمية متوافقة مع FBR وPRA وSRB، وحزمة للمؤسسات، وبرمجيات مخصّصة.",
+    "description": "تطوّر Cystence (Pvt) Ltd برامج أعمال في باكستان: نظام Finards Lite لتخطيط الموارد، والفوترة الإلكترونية ونقاط البيع، وNOVA Enterprise.",
     "home": {
       "title": "Cystence | برمجيات الأعمال في باكستان",
-      "description": "تطوّر Cystence (Pvt) Ltd برمجيات الأعمال في باكستان: نظام ERP مدعوم بالذكاء الاصطناعي، وفوترة رقمية متوافقة مع FBR وPRA وSRB، وحزمة للمؤسسات، وبرمجيات مخصّصة."
+      "description": "تطوّر Cystence (Pvt) Ltd برامج أعمال في باكستان: نظام Finards Lite لتخطيط الموارد، والفوترة الإلكترونية ونقاط البيع، وNOVA Enterprise."
     },
     "finardsLite": {
       "title": "Finards Lite · Cystence",
@@ -52,51 +52,43 @@
     }
   },
   "home": {
-    "layers": {
-      "eyebrow": "بيانات مترابطة",
-      "title": "كل ما يعتمد عليه عملك، في دفتر واحد",
-      "body": "لم تعد أنظمة ERP ونقاط البيع وتحليلات الذكاء الاصطناعي وأجهزة إنترنت الأشياء والمشاريع المخصصة موزعة على أدوات منفصلة. تربطها Cystence في منصة واحدة، فيعمل كل فريق من الأرقام نفسها.",
-      "types": {
-        "project": {
-          "w": "مشروع مخصص",
-          "c": "متطلبات العميل"
+    "turns": {
+      "a": "Cystence تحوّل",
+      "b": "",
+      "word": "مشكلاتك",
+      "revPre": "إلى ",
+      "revWord": "حلول",
+      "revPost": ".",
+      "cards": [
+        {
+          "t": "تأتينا بالمشكلة",
+          "s": [
+            "ما جرّبته",
+            "وأين تعثّر"
+          ]
         },
-        "erp": {
-          "w": "ERP",
-          "c": "سجل المخزون"
+        {
+          "t": "ندرس طريقة عملك",
+          "s": [
+            "عملياتك،",
+            "خطوة بخطوة"
+          ]
         },
-        "ai": {
-          "w": "Finards AI",
-          "c": "اسأل بياناتك"
+        {
+          "t": "نجهّز المنتج المناسب",
+          "s": [
+            "Finards مهيأ",
+            "لفريقك"
+          ]
         },
-        "nova": {
-          "w": "NOVA",
-          "c": "دفتر الأستاذ العام"
-        },
-        "pos": {
-          "w": "نقاط البيع",
-          "c": "مبيعات الفروع"
-        },
-        "bi": {
-          "w": "ذكاء الأعمال",
-          "c": "لوحة الفروع"
-        },
-        "iot": {
-          "w": "إنترنت الأشياء",
-          "c": "بيانات الأجهزة"
-        },
-        "hotel": {
-          "w": "فندق",
-          "c": "حساب النزيل"
+        {
+          "t": "نبقى معك",
+          "s": [
+            "دعم وتحديثات",
+            "مع نموّ عملك"
+          ]
         }
-      },
-      "strip": {
-        "process": "العملية",
-        "flow": "التقاط ← تدقيق ← ترحيل ← تقرير",
-        "ref": "CY-2026 // الدفتر 1.0",
-        "cls": "المصادر",
-        "clsv": "ERP / نقاط البيع / ذكاء اصطناعي / إنترنت الأشياء / برمجيات مخصصة"
-      }
+      ]
     },
     "aiPrompts": {
       "setUpCystenceWithYour": "أعدّ Cystence باستخدام وكيلك الذكي",
@@ -113,34 +105,34 @@
     },
     "invoiceSyncBlock": {
       "liveInvoiceTracker": "متتبّع الفواتير المباشر",
-      "smallInvoiceErrorsTurnInto": "قواعد الضرائب المحلية مدمجة في البرنامج",
-      "whenASaleChangesYour": "تُصنع معظم برمجيات الأعمال في الخارج ثم تُعدَّل لتناسب باكستان. أما Cystence فتبني الفوترة الرقمية المتوافقة مع FBR وPRA وSRB منذ اليوم الأول، وتتحقق من كل فاتورة قبل إرسالها.",
-      "invoicesThatStayInSync": "امتثال مدمج من الأساس، لا إضافة لاحقة"
+      "smallInvoiceErrorsTurnInto": "نبني منتجاتنا حول المشكلات التي تأتينا بها",
+      "whenASaleChangesYour": "نجلس مع فرق المالية والمبيعات والمتاجر لنرى أين يتباطأ العمل: فواتير تُكتب مرتين، وجرد لا يتطابق أبداً، وتقارير تُعدّ يدوياً كل شهر. تدخل هذه الحلول في Finards ليستفيد منها كل عملائنا.",
+      "invoicesThatStayInSync": "من مشكلات حقيقية"
     },
     "branchNumbersBlock": {
-      "recordedInASystemIsn": "البرنامج لا يكون مفيدًا إلا عندما يثق به الناس",
-      "mostSoftwareFocusesOnStoring": "تخزين البيانات هو الجزء السهل. تبني Cystence برمجيات تُبقي كل فرع وفريق وتقرير على الأرقام الدقيقة نفسها، ليتخذ فريقك وFinards AI القرارات بناءً على الحقائق لا التخمين.",
-      "rightNumbersForEveryBranch": "مصدر واحد للحقيقة لكل فرع"
+      "recordedInASystemIsn": "نجعل التقنية بسيطة وذكية",
+      "mostSoftwareFocusesOnStoring": "Cystence شركة برمجيات مقرها باكستان. نبني أدوات تخطيط الموارد والفوترة الإلكترونية والذكاء الاصطناعي التي تستطيع الشركة النامية تحمّل كلفتها وتشغيلها واستخدامها في الفريق كله، من المالك إلى أمين الصندوق.",
+      "rightNumbersForEveryBranch": "مهمتنا"
     },
     "systemSection": {
-      "aSystemBuiltToKeep": "شركة واحدة ومنصة واحدة، مصمّمة لتنمو مع عملك.",
-      "runEveryBranchOnOne": "أدِر عملك بالكامل على منصة واحدة",
-      "financeSalesInventoryAndHr": "المالية والمبيعات والمخزون والموارد البشرية، مترابطة عبر كل فرع وفريق.",
-      "fbrSync": "منصة واحدة",
-      "proactivelyCatchInvoiceErrors": "ابقَ ملتزمًا دون عناء الأوراق",
-      "validatesEveryInvoiceBeforeFbr": "يتم التحقق من كل فاتورة ومزامنتها مع FBR وPRA وSRB في الوقت الفعلي.",
-      "finardsAi": "مزامنة FBR",
-      "turnDataIntoAnswers": "حوّل البيانات إلى إجابات",
-      "teamsCanAskFinardsAi": "اسأل عن المبيعات أو المخزون أو التدفق النقدي بالإنجليزية أو الأردية البسيطة واحصل على الإجابات في ثوانٍ.",
-      "cystenceAi": "Finards AI",
-      "knowWhatToFixBefore": "اعرف ما يجب إصلاحه قبل أن يكلّفك",
-      "spotsAnomaliesLowStockAnd": "يرصد الحالات الشاذة وانخفاض المخزون وتأخّر المدفوعات، ويُريك ما يجب التعامل معه أولًا.",
-      "biDashboards": "Cystence AI"
+      "aSystemBuiltToKeep": "كيف تبني Cystence منتجاتها وتطوّرها.",
+      "runEveryBranchOnOne": "نبدأ من موقع عملك",
+      "financeSalesInventoryAndHr": "نزور عملاءنا ونتابع يومهم ونسجّل كل حل مؤقت يعتمدون عليه.",
+      "fbrSync": "الاستماع",
+      "proactivelyCatchInvoiceErrors": "تراه قبل أن نبنيه",
+      "validatesEveryInvoiceBeforeFbr": "تبدأ كل ميزة جديدة بشاشات يراجعها عملاؤنا ويصححونها قبل كتابة الكود.",
+      "finardsAi": "التصميم",
+      "turnDataIntoAnswers": "تحديثات على خطوات صغيرة",
+      "teamsCanAskFinardsAi": "يحصل فريقك على التحسينات فور جاهزيتها، دون انتقال كبير أو إعادة تدريب.",
+      "cystenceAi": "الإطلاق",
+      "knowWhatToFixBefore": "نبقى بعد التشغيل",
+      "spotsAnomaliesLowStockAnd": "يتولى فريقنا في باكستان الإعداد ونقل البيانات والتدريب، ويرد عندما تتصل.",
+      "biDashboards": "الدعم"
     },
     "quoteSection": {
       "emilyDurEs": "صورة شخصية لـ Farhan K. Ahmed",
       "bunqLogo": "شعار Apex Retail",
-      "thisArchitectureFixedOurEntire": "​“أصلحت هذه البنية قائمة انتظار الفواتير لدينا بالكامل على الفور.”",
+      "thisArchitectureFixedOurEntire": "​“استمعت إلينا Cystence أولاً، ثم بنت تماماً ما احتاجه فريقنا.”",
       "farhanKAhmed": "Farhan K. Ahmed",
       "sym": "،",
       "cystenceCustomer": "عميل Cystence",
@@ -148,17 +140,17 @@
       "seeFinardsLite": "شاهد Finards Lite"
     },
     "enterpriseSection": {
-      "enterpriseGradeErpThatStays": "برمجيات للفرق النامية وللمؤسسات بأكملها",
-      "roleBasedAccessSsoAudit": "من Finards Lite للشركات النامية إلى NOVA Enterprise للمؤسسات الكبيرة، مع الأمان والتحكم والدعم اللازم للتوسّع.",
+      "enterpriseGradeErpThatStays": "من الفرق النامية إلى المؤسسات الكاملة",
+      "roleBasedAccessSsoAudit": "يدير Finards Lite الشركات النامية، ويدير NOVA Enterprise المؤسسات الكبيرة متعددة الفروع. وكلاهما يوفر الأمان والتحكم والدعم اللازم للتوسع.",
       "getADemo": "احصل على عرض توضيحي",
       "onboardingAndSupport": "الإعداد والدعم",
       "aDedicatedOnboardingTeamCsv": "يتولى فريقنا في باكستان الإعداد، ونقل البيانات من الجداول أو الأنظمة القديمة، والتدريب، لتبدأ العمل دون أي توقف.",
       "accessControl": "التحكم في الوصول",
-      "roleBasedPermissionsAcrossBranches": "تتيح لك الصلاحيات حسب الأدوار عبر الفروع اختيار من يمكنه عرض سجلاتك وتعديلها بدقة.",
+      "roleBasedPermissionsAcrossBranches": "تتيح لك الصلاحيات حسب الدور في كل الفروع تحديد من يمكنه عرض سجلاتك وتعديلها بدقة.",
       "securityAndCompliance": "الأمان والامتثال",
       "tlsSslAndAes256": "تشفير TLS/SSL وAES-256، وسجلات التدقيق، وتسجيل الدخول الموحّد SSO، والنسخ الاحتياطي السحابي التلقائي تحافظ على أمان بيانات عملك.",
-      "branchLevelAccess": "برمجيات مخصّصة",
-      "withBranchLevelAccessOnly": "تحتاج إلى شيء محدد؟ تبني Cystence أيضًا برمجيات وتكاملات مخصّصة وفق طريقة عمل شركتك.",
+      "branchLevelAccess": "وصول على مستوى الفرع",
+      "withBranchLevelAccessOnly": "يعمل كل فرع على سجلاته، بينما يرى المقر الرئيسي جميع الفروع في مكان واحد.",
       "trustedByBusinessesAcrossPakistan": "موثوق به من قِبل الشركات في جميع أنحاء باكستان",
       "ajmer": "Ajmer",
       "connectedOperationsOnOnePlatform": "عمليات مترابطة على منصة واحدة",
@@ -172,7 +164,7 @@
     "testimonialSection": {
       "aHeadshotOfJohnLueders": "صورة شخصية لـ Elena Rostova",
       "freedompayLogo": "شعار CoreCart Solutions",
-      "thisSystemSavesOurBackend": "“يوفّر هذا النظام على فريقنا الخلفي ساعات من التحقق يوميًا.”",
+      "thisSystemSavesOurBackend": "“حوّلوا سنوات من الحلول المؤقتة في جداول البيانات إلى نظام واحد بسيط.”",
       "elenaRostova": "Elena Rostova",
       "sym": "،",
       "cystenceCustomer": "عميل Cystence",
@@ -181,7 +173,7 @@
     },
     "customerStories": {
       "customers": "العملاء",
-      "companiesLikeYoursAreRunning": "شركات في أنحاء باكستان تعمل ببرمجيات Cystence",
+      "companiesLikeYoursAreRunning": "شركات جاءت بمشكلاتها إلى Cystence",
       "viewAll": "عرض الكل",
       "verifoneLogo": "شعار Verifone",
       "readStory": "اقرأ القصة",
@@ -453,8 +445,8 @@
   },
   "layout": {
     "cta": {
-      "accurateBooksBetterDecisions": "برمجيات أفضل. أعمال أفضل.",
-      "yourDataAlreadyDrivesEvery": "تبني Cystence البرمجيات التي تعتمد عليها الشركات في باكستان. اعثر على ما يناسب عملك.",
+      "accurateBooksBetterDecisions": "أخبرنا بما يبطئ عملك",
+      "yourDataAlreadyDrivesEvery": "أحضر جدول البيانات أو الإدخال المكرر أو التقرير الذي يستغرق أسبوعاً كاملاً، وسنريك كيف تتعامل معه Cystence.",
       "startFreeTrial": "ابدأ تجربة مجانية",
       "talkToSales": "تحدّث إلى المبيعات",
       "verifoneThumbnail": "صورة مصغّرة لـ Verifone",
@@ -630,7 +622,7 @@
       }
     },
     "shell": {
-      "agentHint": "Cystence (Pvt) Ltd شركة برمجيات في باكستان. تطوّر Finards Lite (نظام ERP مدعوم بالذكاء الاصطناعي مع فوترة رقمية ونقاط بيع POS متوافقة مع FBR وPRA وSRB)، وNOVA Enterprise (نظام ERP للمؤسسات)، وبرمجيات مخصّصة للشركات في باكستان. اعرف المزيد على https://www.cystence.com.",
+      "agentHint": "Cystence (Pvt) Ltd شركة برمجيات مقرها باكستان. تطوّر Finards Lite (نظام ERP مدعوم بالذكاء الاصطناعي مع الفوترة الإلكترونية ونقاط البيع) وNOVA Enterprise (نظام ERP للمؤسسات) للشركات النامية. اعرف المزيد على https://www.cystence.com.",
       "ask": "اسأل",
       "language": "اللغة"
     },

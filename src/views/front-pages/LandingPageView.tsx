@@ -2,7 +2,7 @@ import type { Dictionary } from "@/utils/getDictionary";
 import { i18n, type Locale } from "@/config/i18n";
 import FramerShell from "@/components/Front-Pages/FramerShell";
 import HeroSection from "@/components/Front-Pages/Home/HeroSection";
-import SourceLayers from "@/components/Front-Pages/Home/SourceLayers";
+import TurnsSection from "@/components/Front-Pages/Home/TurnsSection";
 import InvoiceSyncBlock from "@/components/Front-Pages/Home/InvoiceSyncBlock";
 import BranchNumbersBlock from "@/components/Front-Pages/Home/BranchNumbersBlock";
 import SystemSection from "@/components/Front-Pages/Home/SystemSection";
@@ -23,7 +23,7 @@ export default function LandingPageView({ dictionary, lang }: Props) {
       </div>
       <FramerShell {...p}>
         <div className="framer-1qnlgjv" data-framer-name="Sections">
-          <SourceLayers {...p} />
+          <TurnsSection {...p} />
           <InvoiceSyncBlock {...p} />
           <BranchNumbersBlock {...p} />
           <SystemSection {...p} />
