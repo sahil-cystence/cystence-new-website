@@ -1,5 +1,5 @@
 "use client";
-import { Fragment, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import "./turns.css";
 
 /* "Cystence turns your problems... into solutions." A tall dark block with a sticky viewport.
@@ -34,7 +34,7 @@ const DESK: Geo = {
 };
 const MOB: Geo = {
   mobile: true, W: 390, H: 1070, vh: 340, headTop: 92, size: 36, rev: 870,
-  cards: [0, 1, 2, 3].map((i) => ({ l: 36, t: 250 + 136 * i, w: 318, h: 82 })),
+  cards: [0, 1, 2, 3].map((i) => ({ l: 36, t: 250 + 136 * i, w: 318, h: 100 })),
   cardSize: 19, pad: "12px 14px", gap: [8, 6],
   a: [0.04, 0.3], chain: [0.3, 0.51], down: [0.52, 0.66], revOn: 0.68,
 };
@@ -421,20 +421,14 @@ export default function TurnsSection({ dict, lang }: { dict: { home: { turns: T 
                   <li key={i} ref={(el) => { cardRefs.current[i] = el; }} className="tf-card" data-on="0"
                     style={{ left: b.l, top: b.t, width: b.w, height: b.h, padding: g.pad }}>
                     <div className="tf-txt">
-                      {mobile ? (
-                        /* phone: the dot sits on the title's line, before the text */
-                        <div className="tf-head">
-                          <span className="tf-dot" />
-                          <div className="tf-ct" style={{ fontSize: g.cardSize }}>{c.t}</div>
-                        </div>
-                      ) : (
-                        <Fragment>
-                          <span className="tf-dot" />
-                          <div className="tf-ct" style={{ fontSize: g.cardSize, marginTop: g.gap[0] }}>{c.t}</div>
-                        </Fragment>
-                      )}
-                      <div className="tf-cs" style={{ marginTop: g.gap[1] }}>
-                        {mobile ? `${c.s[0]} ${c.s[1]}` : <Fragment>{c.s[0]}<br />{c.s[1]}</Fragment>}
+                      {/* the dot sits on the title's line, before the text (on the right in RTL); the step number closes the line */}
+                      <div className="tf-head">
+                        <span className="tf-dot" />
+                        <div className="tf-ct" style={{ fontSize: g.cardSize }}>{c.t}</div>
+                        <span className="tf-no">{String(i + 1).padStart(2, "0")}</span>
+                      </div>
+                      <div className="tf-cs" style={{ marginTop: mobile ? g.gap[1] : undefined }}>
+                        {`${c.s[0]} ${c.s[1]}`}
                       </div>
                     </div>
                   </li>

@@ -7,7 +7,7 @@ import InvoiceSyncBlock from "@/components/Front-Pages/Home/InvoiceSyncBlock";
 import BranchNumbersBlock from "@/components/Front-Pages/Home/BranchNumbersBlock";
 import SystemSection from "@/components/Front-Pages/Home/SystemSection";
 import EnterpriseSection from "@/components/Front-Pages/Home/EnterpriseSection";
-import TestimonialMarquee from "@/components/Front-Pages/Home/TestimonialMarquee";
+import TestimonialSlider from "@/components/Front-Pages/Home/TestimonialSlider";
 import CustomerStories from "@/components/Front-Pages/Home/CustomerStories";
 import CarouselController from "@/components/Front-Pages/Home/CarouselController";
 
@@ -27,7 +27,7 @@ export default function LandingPageView({ dictionary, lang }: Props) {
           <BranchNumbersBlock {...p} />
           <SystemSection {...p} />
           <EnterpriseSection {...p} />
-          <TestimonialMarquee {...p} />
+          <TestimonialSlider {...p} />
           <CustomerStories {...p} />
         </div>
         <CarouselController />

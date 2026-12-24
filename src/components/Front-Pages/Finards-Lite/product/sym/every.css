@@ -45,9 +45,9 @@
 /* description sits under the heading; the scene below is pushed down 110px to make room */
 .sy-every-copy {
   position: absolute;
-  left: 370px;
+  left: 260px;
   top: 122px;
-  width: 560px;
+  width: 780px; /* wide enough for a two-line description */
   text-align: center;
   opacity: 0;
   transform: translateY(24px);

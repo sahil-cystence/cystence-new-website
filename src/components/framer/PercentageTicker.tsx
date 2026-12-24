@@ -49,8 +49,9 @@ export default function PercentageTicker({ value = 56.002 }: { value?: number })
   }, [inView, value]);
 
   const text = `${val.toFixed(3)}%`;
+  // numbers always read left to right, also on RTL pages
   return (
-    <div ref={ref} style={{ display: "inline-flex", alignItems: "center", verticalAlign: "middle" }}>
+    <div ref={ref} dir="ltr" style={{ display: "inline-flex", alignItems: "center", verticalAlign: "middle" }}>
       <span style={{ display: "inline-block", verticalAlign: "middle" }}>
         <span style={{ display: "inline-flex", alignItems: "baseline", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", lineHeight: 1.15, minWidth: "8.5ch" }}>
           {text.split("").map((c, i) => (

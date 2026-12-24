@@ -53,39 +53,39 @@
   },
   "home": {
     "turns": {
-      "a": "Cystence transforme",
-      "b": "vos",
-      "word": "problèmes",
-      "revPre": "en ",
-      "revWord": "solutions",
+      "a": "Apportez-nous",
+      "b": "votre",
+      "word": "chaos",
+      "revPre": "Nous apportons la ",
+      "revWord": "clarté",
       "revPost": ".",
       "cards": [
         {
-          "t": "Vous apportez le problème",
+          "t": "Vous expliquez",
           "s": [
-            "Ce que vous avez essayé",
-            "et où ça a bloqué"
+            "Expliquez-nous ce qui ralentit votre équipe,",
+            "ce que vous avez essayé et où ça a bloqué."
           ]
         },
         {
-          "t": "Nous analysons votre travail",
+          "t": "Nous analysons",
           "s": [
-            "Votre fonctionnement,",
-            "étape par étape"
+            "Nous observons votre équipe et cartographions",
+            "chaque étape, de la saisie au rapport final."
           ]
         },
         {
-          "t": "Nous mettons en place le bon produit",
+          "t": "Nous installons",
           "s": [
-            "Finards, configuré",
-            "pour votre équipe"
+            "Nous configurons Finards selon vos processus,",
+            "migrons vos données et formons votre équipe."
           ]
         },
         {
-          "t": "Nous restons à vos côtés",
+          "t": "Nous restons",
           "s": [
-            "Support et mises à jour",
-            "au fil de votre croissance"
+            "Après le lancement, nous restons disponibles :",
+            "support, mises à jour et évolutions."
           ]
         }
       ]
@@ -112,21 +112,22 @@
     "branchNumbersBlock": {
       "recordedInASystemIsn": "Rendre la technologie simple et intelligente",
       "mostSoftwareFocusesOnStoring": "Cystence est un éditeur de logiciels basé au Pakistan. Nous créons des outils d’ERP, de facturation électronique et d’IA qu’une entreprise en croissance peut s’offrir, mettre en place et utiliser dans toute l’équipe, du dirigeant au caissier.",
-      "rightNumbersForEveryBranch": "Notre mission"
+      "rightNumbersForEveryBranch": "Notre mission",
+      "liveBadge": "Disponibilité"
     },
     "systemSection": {
       "aSystemBuiltToKeep": "Comment Cystence construit et améliore ses produits.",
-      "runEveryBranchOnOne": "Nous partons du terrain",
-      "financeSalesInventoryAndHr": "Nous rendons visite à nos clients, suivons leur journée et notons chaque contournement dont ils dépendent.",
+      "runEveryBranchOnOne": "Nous venons sur place",
+      "financeSalesInventoryAndHr": "Nous suivons la journée de nos clients et notons chaque contournement de l’équipe.",
       "fbrSync": "Écoute",
-      "proactivelyCatchInvoiceErrors": "Vous le voyez avant qu’on le construise",
-      "validatesEveryInvoiceBeforeFbr": "Chaque nouvelle fonction commence par des écrans que nos clients relisent et corrigent avant le code.",
+      "proactivelyCatchInvoiceErrors": "Vous validez d’abord",
+      "validatesEveryInvoiceBeforeFbr": "Chaque fonction commence par des écrans que nos clients corrigent avant le code.",
       "finardsAi": "Conception",
-      "turnDataIntoAnswers": "Des mises à jour par petites étapes",
-      "teamsCanAskFinardsAi": "Votre équipe reçoit les améliorations dès qu’elles sont prêtes, sans grande bascule ni nouvelle formation.",
+      "turnDataIntoAnswers": "Des mises à jour douces",
+      "teamsCanAskFinardsAi": "Les améliorations arrivent dès qu’elles sont prêtes, sans bascule ni formation.",
       "cystenceAi": "Livraison",
-      "knowWhatToFixBefore": "Nous restons après la mise en service",
-      "spotsAnomaliesLowStockAnd": "Notre équipe au Pakistan gère l’installation, la migration des données et la formation, et répond quand vous appelez.",
+      "knowWhatToFixBefore": "Nous restons après",
+      "spotsAnomaliesLowStockAnd": "Notre équipe gère l’installation, la migration et la formation, et vous répond.",
       "biDashboards": "Support"
     },
     "quoteSection": {
@@ -141,7 +142,7 @@
     },
     "enterpriseSection": {
       "enterpriseGradeErpThatStays": "Des équipes en croissance aux grandes organisations",
-      "roleBasedAccessSsoAudit": "Finards Lite fait tourner les entreprises en croissance. NOVA Enterprise fait tourner les grandes organisations multi-sites. Les deux offrent la sécurité, le contrôle et le support pour grandir.",
+      "roleBasedAccessSsoAudit": "Finards Lite équipe les entreprises en croissance, NOVA Enterprise les organisations multi-sites. Les deux apportent sécurité, contrôle et support.",
       "getADemo": "Demander une démo",
       "onboardingAndSupport": "Onboarding et support",
       "aDedicatedOnboardingTeamCsv": "Notre équipe au Pakistan s’occupe de la mise en place, de la migration des données depuis vos tableurs ou anciens systèmes, et de la formation, pour un démarrage sans interruption.",
@@ -225,7 +226,10 @@
           "role": "Directeur général",
           "company": "Okafor Building Supplies"
         }
-      ]
+      ],
+      "prev": "Témoignage précédent",
+      "next": "Témoignage suivant",
+      "goTo": "Afficher le témoignage"
     },
     "customerStories": {
       "customers": "clients",
@@ -300,7 +304,7 @@
       "n50Units": "50 unités",
       "createPurchaseOrder": "Créer un bon de commande",
       "everyInvoice": "Chaque facture",
-      "syncsWith": " se synchronise avec ",
+      "syncsWith": " se synchronise dans ",
       "fbrIris": "FBR IRIS",
       "inRealTime": "en temps réel. ",
       "praAndSrb": "PRA et SRB",
@@ -308,13 +312,13 @@
       "signedAndSent": "Signée et envoyée",
       "theMoment": " dès l’instant",
       "youPressIssue": "où vous cliquez sur émettre.",
-      "postFbrIrisInvoices": "POST /fbr/iris/invoices ",
+      "postFbrIrisInvoices": "POST /sync/invoices ",
       "n200Ok412Ms": "200 OK · 412 ms",
       "invoicenumber": "\"InvoiceNumber\"",
       "sym2": ": ",
       "inv2041": "\"INV-2041\"",
       "sym3": ",",
-      "buyerntn": "\"BuyerNTN\"",
+      "buyerntn": "\"CustomerId\"",
       "n42177531": "\"4217753-1\"",
       "items2": "\"Items\"",
       "n3": "3",
@@ -323,11 +327,11 @@
       "n40847": "40847",
       "taxcharged": "\"TaxCharged\"",
       "n7353": "7353",
-      "fbrinvoicenumber": "\"FBRInvoiceNumber\"",
+      "fbrinvoicenumber": "\"SyncId\"",
       "n1129847zxq2041": "\"1129847ZXQ2041\"",
       "status": "\"Status\"",
       "synced": "\"Synced\"",
-      "taxSync": "Synchro fiscale",
+      "taxSync": "Synchro des agences",
       "last30Minutes": "30 dernières minutes",
       "syncedToday": "synchronisées aujourd’hui",
       "pra": "PRA",
@@ -346,8 +350,8 @@
       "flagsWhat": "signale ce qui ",
       "needsAttention": "demande votre attention.",
       "askYourData": "Interrogez vos données",
-      "inPlainEnglish": " en anglais courant",
-      "orUrdu": "ou en ourdou.",
+      "inPlainEnglish": " avec vos mots,",
+      "orUrdu": "dans n’importe quelle langue.",
       "whyDidMarginDropIn": "Pourquoi la marge a-t-elle baissé à Karachi la semaine dernière ?",
       "fuelSurchargeFrom3Suppliers": "Une surcharge carburant de 3 fournisseurs a augmenté le coût des marchandises de 4,1 %. Les ventes sont restées stables.",
       "showThe3Suppliers": "Afficher les 3 fournisseurs",
@@ -431,10 +435,10 @@
         "fbrSync": "Synchro FBR",
         "created": "Créée",
         "signed": "Signée",
-        "sentIris": "Envoyée à IRIS",
+        "sentIris": "Envoyée aux agences",
         "acknowledged": "Accusé de réception",
-        "fbrNo": "N° de facture FBR",
-        "branchPos": "Islamabad · POS-02",
+        "fbrNo": "ID de synchro",
+        "branchPos": "Islamabad · Magasin 02",
         "stockCap1": "Les alertes de stock",
         "stockCap2": " vous parviennent sur WhatsApp avant la rupture.",
         "waTitle": "WhatsApp",
@@ -448,19 +452,19 @@
         "snooze": "Reporter",
         "openFinards": "Ouvrir dans Finards",
         "latency": "Latence de synchro · p95",
-        "irisSlow": "IRIS lent · relance auto",
-        "lanes": "Factures par autorité",
+        "irisSlow": "Agence hors ligne · relance auto",
+        "lanes": "Factures par agence",
         "ok": "OK",
         "retried": "Relancée",
         "syncLog": "Journal de synchro",
         "live": "En direct",
-        "authority": "Autorité",
-        "buyerNtn": "NTN acheteur",
+        "authority": "Agence",
+        "buyerNtn": "ID client",
         "latencyF": "Latence",
         "attempts": "Tentatives",
         "request": "Requête",
         "menuHead": "INV-2046",
-        "viewReceipt": "Voir le reçu FBR",
+        "viewReceipt": "Voir l’enregistrement",
         "resend": "Renvoyer à l’acheteur",
         "retry": "Relancer la synchro",
         "grossMargin": "Marge brute",
@@ -496,7 +500,12 @@
         "p2": "Huile moteur 5W-30",
         "p3": "Filtre à air · AF-12",
         "trend": "Tendance"
-      }
+      },
+      "syncTarget": "chaque agence",
+      "syncAlso": "Stock et comptes",
+      "brA": "Karachi",
+      "brB": "Lahore",
+      "brC": "Islamabad"
     }
   },
   "layout": {
@@ -587,7 +596,8 @@
       "login": "Connexion",
       "startFreeTrial": "Essai gratuit",
       "getADemo": "Demander une démo",
-      "contact": "Contact"
+      "contact": "Contact",
+      "about": "À propos"
     },
     "menus": {
       "products": {
@@ -743,7 +753,8 @@
       "fbrDigitalInvoicingExplained": "La facturation électronique FBR expliquée",
       "readTheGuide": "Lire le guide",
       "insightsOnErpAiAnd": "Analyses sur l’ERP, l’IA et la conformité",
-      "contact": "Contact"
+      "contact": "Contact",
+      "about": "À propos"
     }
   },
   "finardsLite": {
@@ -751,7 +762,7 @@
       "new": "Nouveau",
       "finardsLiteNowFilesEvery": "Finards Lite transmet désormais chaque facture à la FBR en temps réel",
       "runYourBooksAsFast": "Tenez vos comptes aussi vite que vous vendez",
-      "finardsLiteIsCystenceS": "Finards Lite est l’application de finance et de facturation électronique de Cystence, propulsée par l’AI, qui suit le stock, les ventes et les taxes et se synchronise avec la FBR en temps réel",
+      "finardsLiteIsCystenceS": "Finards Lite est l’application financière de Cystence, propulsée par l’IA. Elle suit stock, ventes et taxes, et déclare chaque facture en temps réel.",
       "startFreeTrial": "Commencer l’essai gratuit",
       "getADemo": "Demander une démo"
     },
@@ -771,7 +782,7 @@
       "every": {
         "title1": "Chaque vente,",
         "title2": "de chaque comptoir.",
-        "body": "Finards Lite capture chaque vente, facture, paiement et mouvement de stock dans toutes vos succursales et les regroupe dans un seul grand livre, avec tous leurs détails, pour que rien ne vous échappe.",
+        "body": "Finards Lite capture chaque vente, facture, paiement et mouvement de stock de vos succursales dans un seul grand livre, avec leurs détails.",
         "center": "Finards Lite",
         "sources": [
           {
@@ -1173,7 +1184,7 @@
       "branches": {
         "title1": "Toute votre entreprise,",
         "title2": "dans un seul grand livre.",
-        "body": "Équipez chaque succursale de Finards Lite et votre entreprise avance d’un même pas. Les succursales partagent stock, comptabilité et rapports, détectent tôt les écarts et s’appuient sur les mêmes chiffres.",
+        "body": "Équipez chaque succursale de Finards Lite et votre entreprise avance d’un même pas : stock, comptes et rapports partagés, sur les mêmes chiffres.",
         "badge": "Multi-succursales",
         "center": "P&L consolidé",
         "centerMeta": "Les quatre succursales",
@@ -1974,7 +1985,7 @@
         "eyebrow": "À propos de Cystence",
         "title1": "Des logiciels qui font tourner",
         "title2": "les entreprises du Pakistan.",
-        "sub": "Cystence (Pvt) Ltd conçoit des logiciels pour les entreprises du Pakistan : un ERP propulsé par l’AI et la facturation électronique aujourd’hui, une suite entreprise, et des logiciels IoT et hôteliers en préparation.",
+        "sub": "Cystence (Pvt) Ltd conçoit des logiciels pour les entreprises du Pakistan : ERP et facturation par l’IA aujourd’hui, entreprise, IoT et hôtellerie ensuite.",
         "primary": "Découvrir nos produits",
         "secondary": "Demander une démo"
       },
@@ -2187,6 +2198,75 @@
         "again": "Envoyer un autre message",
         "error": "Une erreur s’est produite. Veuillez réessayer.",
         "invalid": "Veuillez indiquer votre nom, une adresse e-mail valide et un court message."
+      }
+    },
+    "aboutStory": {
+      "hero": {
+        "pre": "Notre mission",
+        "title": "Rendre la technologie simple et intelligente pour chaque entreprise."
+      },
+      "letter": {
+        "title": "Nous avons créé Cystence parce que les logiciels de gestion d'ici ne convenaient jamais vraiment.",
+        "paras": [
+          "Nous sommes un éditeur de logiciels basé au Pakistan. Nous créons des produits ERP, de facturation numérique, d'IA et d'IoT pour les entreprises qui ont dépassé les registres papier et les tableurs.",
+          "Nous savons à quoi ressemble la journée de ces entreprises. Les ventes sont notées sur papier, saisies dans un tableur, puis ressaisies sur le portail fiscal. Les inventaires s'éloignent des comptes. Quelqu'un perd la première semaine de chaque mois à faire des rapports à la main, et le siège attend que chaque agence envoie ses chiffres.",
+          "La plupart des logiciels n'ont pas été faits pour cela. Ils ont été conçus pour d'autres marchés, d'autres règles fiscales et d'autres façons de travailler, puis vendus ici avec une longue mise en place et un épais manuel.",
+          "Alors nous créons les logiciels que ces entreprises méritent : faciles à utiliser dès le premier jour, intelligents là où ça compte et pensés pour les règles fiscales locales. Finards Lite est en ligne, NOVA Enterprise gère des organisations entières, et Cystence IoT ainsi que notre logiciel hôtelier arrivent bientôt."
+        ],
+        "sign": "L'équipe Cystence",
+        "signSub": "Pakistan"
+      },
+      "products": {
+        "title": "Nos produits",
+        "sub": "Un en ligne, un pour les grandes organisations et deux en préparation."
+      },
+      "how": {
+        "title": "D'accord, mais comment travaillez-vous ?",
+        "paras": [
+          "Nous commençons à votre comptoir, pas dans une salle de réunion. Nous suivons le travail quotidien, notons chaque contournement et demandons pourquoi les choses se font ainsi.",
+          "Ensuite, vous voyez les écrans avant que nous écrivions la moindre ligne de code, et vous les corrigez. Quand tout convient, nous installons le produit, migrons vos données et formons votre équipe.",
+          "Et nous restons. Le support et des mises à jour régulières continuent bien après la mise en service, car c'est là que les vraies questions commencent."
+        ],
+        "note": {
+          "invoice": "Facture",
+          "synced": "Envoyée à la compta et au fisc",
+          "total": "Total",
+          "steps": [
+            "Visite de votre comptoir",
+            "Revue des écrans",
+            "Installation et formation",
+            "Présence après le lancement"
+          ]
+        }
+      },
+      "principles": {
+        "title": "Nos principes",
+        "items": [
+          {
+            "t": "Pensé pour les règles locales",
+            "b": "Les autorités fiscales, les formats de facture et le fonctionnement réel des entreprises d'ici passent en premier."
+          },
+          {
+            "t": "Simple à utiliser",
+            "b": "Des écrans qu'un commerçant ou un comptable comprend dès le premier jour, avec plus de profondeur quand il le faut."
+          },
+          {
+            "t": "Saisir une seule fois",
+            "b": "Une vente saisie une fois doit atteindre le stock, la comptabilité et le fisc sans être ressaisie."
+          },
+          {
+            "t": "Livrer, écouter, améliorer",
+            "b": "Nous montrons notre travail à ceux qui l'utilisent, apprenons d'eux et continuons à l'améliorer."
+          },
+          {
+            "t": "Soigner les détails",
+            "b": "D'une ligne de facture à une serrure de station-service, nous veillons au comportement réel de chaque élément."
+          },
+          {
+            "t": "Rester après le lancement",
+            "b": "L'installation n'est qu'un début. Nous continuons à répondre et à livrer des mises à jour à mesure que vous grandissez."
+          }
+        ]
       }
     }
   },

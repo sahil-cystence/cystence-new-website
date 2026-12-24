@@ -81,11 +81,16 @@ html.cy-dark .tf {
   transition: border-color 0.45s ease, box-shadow 0.45s ease;
 }
 .tf-txt { opacity: 0.35; transition: opacity 0.45s ease; }
+/* desktop: title row at the top, the two-line note pinned to the bottom, so every card reads the same */
+@media (min-width: 810px) { .tf-txt { display: flex; flex-direction: column; height: 100%; } .tf-txt .tf-cs { margin-top: auto; } }
 .tf-card[data-on="1"] { border-color: var(--tf-lit); box-shadow: var(--tf-lit-shadow); }
 .tf-card[data-on="1"] .tf-txt { opacity: 1; }
 .tf-dot { display: block; width: 5px; height: 5px; background: var(--tf-lit); }
 .tf-head { display: flex; align-items: center; gap: 9px; }
 .tf-head .tf-dot { flex: none; width: 6px; height: 6px; }
+.tf-head .tf-ct { flex: 1; min-width: 0; }
+.tf-no { flex: none; align-self: flex-start; font-size: 9px; line-height: 1; letter-spacing: 0.08em; color: var(--tf-sub); font-variant-numeric: tabular-nums; }
+.tf-card[data-on="1"] .tf-no { color: var(--tf-lit); }
 .tf-ct { font-weight: 300; line-height: 1.1; letter-spacing: -0.035em; color: var(--tf-ink); }
 .tf-cs { font-size: 10px; line-height: 1.35; letter-spacing: -0.01em; color: var(--tf-sub); }
 

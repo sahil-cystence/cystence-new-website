@@ -134,16 +134,16 @@ export default function HeroSets({ t }) {
 
       {/* ---------------- 1 · Sync ---------------- */}
       <div className="h0-set" data-i="1">
-        <p className="h0-cap" style={{ left: "536px" }}><b>{t.everyInvoice}</b>{t.syncsWith}<b>{t.fbrIris}</b><br />{t.inRealTime}<b>{t.praAndSrb}</b>{t.too}</p>
+        <p className="h0-cap" style={{ left: "536px" }}><b>{t.everyInvoice}</b>{t.syncsWith}<b>{t.syncTarget}</b><br />{t.inRealTime}<b>{t.syncAlso}</b>{t.too}</p>
         <div className="ui ui-app" style={{ left: "536px", top: "680px", width: "856px" }}>
           <Bar crumbs={[t.finardsLite, t.taxSync]} right={<><span className="ui-chip">‹ {t.last30Minutes} ›</span>{live}</>} />
           <div className="ua-body">
             <Rail on={2} />
             <div className="ua-main">
               <div className="ua-kpis ua-kpis--s">
-                <div><span>{t.fbrIris}</span><b className="js-count js-fbr" data-to="1284">{t.n0}</b><em className="ok">{t.syncedToday}</em></div>
-                <div><span>{t.pra}</span><b className="js-count" data-to="212">{t.n0}</b><em className="ok">{t.syncedToday}</em></div>
-                <div><span>{t.srb}</span><b className="js-count" data-to="188">{t.n0}</b><em className="ok">{t.syncedToday}</em></div>
+                <div><span>{t.brA}</span><b className="js-count js-fbr" data-to="1284">{t.n0}</b><em className="ok">{t.syncedToday}</em></div>
+                <div><span>{t.brB}</span><b className="js-count" data-to="212">{t.n0}</b><em className="ok">{t.syncedToday}</em></div>
+                <div><span>{t.brC}</span><b className="js-count" data-to="188">{t.n0}</b><em className="ok">{t.syncedToday}</em></div>
                 <div><span>{t.avgSyncTime}</span><b>{t.n041S}</b><em className="up">{t.n02S}</em></div>
               </div>
               <section className="ua-p">
@@ -161,10 +161,10 @@ export default function HeroSets({ t }) {
             </div>
             <aside className="ua-side js-side">
               <div className="ua-sh"><span className="ua-mono js-side-no">INV-2041</span><span className="ui-st ok">{t.synced.replace(/"/g, "")}</span></div>
-              <div className="ua-st2 ua-mono ua-req"><em>POST</em> /fbr/iris/invoices<small>{t.n200Ok412Ms}</small></div>
+              <div className="ua-st2 ua-mono ua-req"><em>POST</em> /sync/invoices<small>{t.n200Ok412Ms}</small></div>
               <div className="ua-tabs"><b>{s.overview}</b><span>{s.request}</span><span>{s.activity}</span></div>
               <div className="ua-box">
-                <div className="ua-f"><span>{s.authority}</span><b>{t.fbrIris}</b></div>
+                <div className="ua-f"><span>{s.authority}</span><b>{t.brA}</b></div>
                 <div className="ua-f"><span>{s.buyerNtn}</span><b className="ua-mono">4217753-1</b></div>
                 <div className="ua-f"><span>{s.latencyF}</span><b className="ua-mono">412 ms</b></div>
                 <div className="ua-f"><span>{s.attempts}</span><b className="ua-mono">1</b></div>

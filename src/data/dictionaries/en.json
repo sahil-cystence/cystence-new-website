@@ -53,39 +53,39 @@
   },
   "home": {
     "turns": {
-      "a": "Cystence turns",
+      "a": "Bring us",
       "b": "your",
-      "word": "problems",
-      "revPre": "into ",
-      "revWord": "solutions",
+      "word": "chaos",
+      "revPre": "We'll bring ",
+      "revWord": "clarity",
       "revPost": ".",
       "cards": [
         {
-          "t": "You bring the problem",
+          "t": "You tell us",
           "s": [
-            "What you tried",
-            "and where it broke"
+            "Walk us through what slows your team down,",
+            "what you've already tried and where it broke."
           ]
         },
         {
-          "t": "We map how you work",
+          "t": "We map it",
           "s": [
-            "Your process,",
-            "step by step"
+            "We sit with your team and map every step,",
+            "from the first entry to the final report."
           ]
         },
         {
-          "t": "We set up the right product",
+          "t": "We set it up",
           "s": [
-            "Finards, configured",
-            "for your team"
+            "We configure Finards around your process,",
+            "move your data and train your team on it."
           ]
         },
         {
-          "t": "We stay with you",
+          "t": "We stay close",
           "s": [
-            "Support and updates",
-            "as you grow"
+            "After go-live we stay on call with support,",
+            "updates and changes as your business grows."
           ]
         }
       ]
@@ -112,21 +112,22 @@
     "branchNumbersBlock": {
       "recordedInASystemIsn": "Making technology simple and intelligent",
       "mostSoftwareFocusesOnStoring": "Cystence is a software company based in Pakistan. We build ERP, digital invoicing and AI tools that a growing business can afford, set up and use across the whole team, from the owner to the cashier at the counter.",
-      "rightNumbersForEveryBranch": "Our mission"
+      "rightNumbersForEveryBranch": "Our mission",
+      "liveBadge": "System uptime"
     },
     "systemSection": {
       "aSystemBuiltToKeep": "How Cystence builds and improves its products.",
-      "runEveryBranchOnOne": "We start at your counter",
-      "financeSalesInventoryAndHr": "We visit customers, follow their daily process and note every workaround they rely on.",
+      "runEveryBranchOnOne": "We visit your counter",
+      "financeSalesInventoryAndHr": "We visit customers, follow their day and note every workaround they rely on.",
       "fbrSync": "Listen",
-      "proactivelyCatchInvoiceErrors": "You see it before we build it",
-      "validatesEveryInvoiceBeforeFbr": "New features start as screens our customers review and correct before we write the code.",
+      "proactivelyCatchInvoiceErrors": "You review it first",
+      "validatesEveryInvoiceBeforeFbr": "New features start as screens that customers check and correct before we write code.",
       "finardsAi": "Design",
-      "turnDataIntoAnswers": "Updates arrive in small steps",
-      "teamsCanAskFinardsAi": "Your team gets improvements as they are ready, without a big switch-over or retraining.",
+      "turnDataIntoAnswers": "Small, steady updates",
+      "teamsCanAskFinardsAi": "Improvements reach your team when ready, with no big switch-over and no retraining.",
       "cystenceAi": "Release",
       "knowWhatToFixBefore": "We stay after go-live",
-      "spotsAnomaliesLowStockAnd": "Our team in Pakistan handles setup, data migration and training, and answers when you call.",
+      "spotsAnomaliesLowStockAnd": "Our Pakistan team handles setup, migration and training, and answers your calls.",
       "biDashboards": "Support"
     },
     "quoteSection": {
@@ -141,7 +142,7 @@
     },
     "enterpriseSection": {
       "enterpriseGradeErpThatStays": "From growing teams to whole organisations",
-      "roleBasedAccessSsoAudit": "Finards Lite runs growing businesses. NOVA Enterprise runs large organisations with many branches. Both come with the security, controls and support to scale.",
+      "roleBasedAccessSsoAudit": "Finards Lite runs growing businesses and NOVA Enterprise runs organisations with many branches. Both bring the security, controls and support to scale.",
       "getADemo": "Get a demo",
       "onboardingAndSupport": "Onboarding and support",
       "aDedicatedOnboardingTeamCsv": "Our team in Pakistan handles setup, data migration from spreadsheets or old systems, and training, so you go live without downtime.",
@@ -225,7 +226,10 @@
           "role": "General Manager",
           "company": "Okafor Building Supplies"
         }
-      ]
+      ],
+      "prev": "Previous testimonial",
+      "next": "Next testimonial",
+      "goTo": "Show testimonial"
     },
     "customerStories": {
       "customers": "customers",
@@ -300,7 +304,7 @@
       "n50Units": "50 units",
       "createPurchaseOrder": "Create purchase order",
       "everyInvoice": "Every invoice",
-      "syncsWith": " syncs with ",
+      "syncsWith": " syncs across ",
       "fbrIris": "FBR IRIS",
       "inRealTime": "in real time. ",
       "praAndSrb": "PRA and SRB",
@@ -308,13 +312,13 @@
       "signedAndSent": "Signed and sent",
       "theMoment": " the moment",
       "youPressIssue": "you press issue.",
-      "postFbrIrisInvoices": "POST /fbr/iris/invoices ",
+      "postFbrIrisInvoices": "POST /sync/invoices ",
       "n200Ok412Ms": "200 OK · 412 ms",
       "invoicenumber": "\"InvoiceNumber\"",
       "sym2": ": ",
       "inv2041": "\"INV-2041\"",
       "sym3": ",",
-      "buyerntn": "\"BuyerNTN\"",
+      "buyerntn": "\"CustomerId\"",
       "n42177531": "\"4217753-1\"",
       "items2": "\"Items\"",
       "n3": "3",
@@ -323,11 +327,11 @@
       "n40847": "40847",
       "taxcharged": "\"TaxCharged\"",
       "n7353": "7353",
-      "fbrinvoicenumber": "\"FBRInvoiceNumber\"",
+      "fbrinvoicenumber": "\"SyncId\"",
       "n1129847zxq2041": "\"1129847ZXQ2041\"",
       "status": "\"Status\"",
       "synced": "\"Synced\"",
-      "taxSync": "Tax sync",
+      "taxSync": "Branch sync",
       "last30Minutes": "Last 30 minutes",
       "syncedToday": "synced today",
       "pra": "PRA",
@@ -346,8 +350,8 @@
       "flagsWhat": "flags what ",
       "needsAttention": "needs attention.",
       "askYourData": "Ask your data",
-      "inPlainEnglish": " in plain English",
-      "orUrdu": "or Urdu.",
+      "inPlainEnglish": " in plain words,",
+      "orUrdu": "in any language.",
       "whyDidMarginDropIn": "Why did margin drop in Karachi last week?",
       "fuelSurchargeFrom3Suppliers": "Fuel surcharge from 3 suppliers raised cost of goods by 4.1%. Sales held steady.",
       "showThe3Suppliers": "Show the 3 suppliers",
@@ -431,10 +435,10 @@
         "fbrSync": "FBR sync",
         "created": "Created",
         "signed": "Signed",
-        "sentIris": "Sent to IRIS",
+        "sentIris": "Sent to branches",
         "acknowledged": "Acknowledged",
-        "fbrNo": "FBR invoice no.",
-        "branchPos": "Islamabad · POS-02",
+        "fbrNo": "Sync ID",
+        "branchPos": "Islamabad · Store 02",
         "stockCap1": "Stock alerts",
         "stockCap2": " reach you on WhatsApp before you run out.",
         "waTitle": "WhatsApp",
@@ -448,19 +452,19 @@
         "snooze": "Snooze",
         "openFinards": "Open in Finards",
         "latency": "Sync latency · p95",
-        "irisSlow": "IRIS slow · auto-retried",
-        "lanes": "Invoices by authority",
+        "irisSlow": "Branch offline · auto-retried",
+        "lanes": "Invoices by branch",
         "ok": "OK",
         "retried": "Retried",
         "syncLog": "Sync log",
         "live": "Live",
-        "authority": "Authority",
-        "buyerNtn": "Buyer NTN",
+        "authority": "Branch",
+        "buyerNtn": "Customer ID",
         "latencyF": "Latency",
         "attempts": "Attempts",
         "request": "Request",
         "menuHead": "INV-2046",
-        "viewReceipt": "View FBR receipt",
+        "viewReceipt": "View sync record",
         "resend": "Resend to buyer",
         "retry": "Retry sync",
         "grossMargin": "Gross margin",
@@ -496,7 +500,12 @@
         "p2": "Engine oil 5W-30",
         "p3": "Air filter · AF-12",
         "trend": "Trend"
-      }
+      },
+      "syncTarget": "every branch",
+      "syncAlso": "Stock and accounts",
+      "brA": "Karachi",
+      "brB": "Lahore",
+      "brC": "Islamabad"
     }
   },
   "layout": {
@@ -587,7 +596,8 @@
       "login": "Login",
       "startFreeTrial": "Start free trial",
       "getADemo": "Get a demo",
-      "contact": "Contact"
+      "contact": "Contact",
+      "about": "About"
     },
     "menus": {
       "products": {
@@ -743,7 +753,8 @@
       "fbrDigitalInvoicingExplained": "FBR Digital Invoicing, explained",
       "readTheGuide": "Read the guide",
       "insightsOnErpAiAnd": "Insights on ERP, AI and compliance",
-      "contact": "Contact"
+      "contact": "Contact",
+      "about": "About"
     }
   },
   "finardsLite": {
@@ -751,7 +762,7 @@
       "new": "New",
       "finardsLiteNowFilesEvery": "From Cystence: tax collection and invoicing in real time",
       "runYourBooksAsFast": "Run your books as fast as you sell",
-      "finardsLiteIsCystenceS": "Finards Lite is Cystence’s AI-powered finance app. It tracks stock, sales and taxes, collects the right tax on every invoice and files it with the tax authority in real time.",
+      "finardsLiteIsCystenceS": "Finards Lite is Cystence’s AI-powered finance app. It tracks stock, sales and taxes, and files every invoice with the tax authority in real time.",
       "startFreeTrial": "Start free trial",
       "getADemo": "Get a demo"
     },
@@ -771,7 +782,7 @@
       "every": {
         "title1": "Every sale,",
         "title2": "from every counter.",
-        "body": "Cystence captures every sale, bill, payment and stock move across your branches and lands it in one ledger, with the details behind it, so nothing slips.",
+        "body": "Cystence captures every sale, bill, payment and stock move across your branches and lands it in one ledger, with the details behind it.",
         "center": "Cystence",
         "sources": [
           {
@@ -1173,7 +1184,7 @@
       "branches": {
         "title1": "Your whole business,",
         "title2": "in one ledger.",
-        "body": "Put every branch on Cystence and your company moves as one. Branches share stock, books and reports, catch mismatches early and answer to one set of numbers.",
+        "body": "Put every branch on Cystence and your company moves as one. Branches share stock, books and reports and answer to one set of numbers.",
         "badge": "Multi-branch",
         "center": "Consolidated P&L",
         "centerMeta": "All four branches",
@@ -1231,7 +1242,7 @@
       "eyebrow": "Products",
       "title1": "Software that runs",
       "title2": "the whole business.",
-      "sub": "Cystence builds software for every stage of a business: Finards Lite at the counter, NOVA Enterprise across the company, with IoT and hotel management in the works.",
+      "sub": "Cystence builds software for every stage of a business: Finards Lite at the counter, NOVA Enterprise across the company, and more in the works.",
       "primary": "See our products",
       "secondary": "Get a demo",
       "jump": "Jump to"
@@ -1974,7 +1985,7 @@
         "eyebrow": "About Cystence",
         "title1": "Software that runs",
         "title2": "businesses in Pakistan.",
-        "sub": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: AI-powered ERP and digital invoicing today, an enterprise suite, and IoT and hotel software on the way.",
+        "sub": "Cystence (Pvt) Ltd builds software for Pakistani businesses: AI-powered ERP and invoicing today, with enterprise, IoT and hotel software next.",
         "primary": "See what we build",
         "secondary": "Get a demo"
       },
@@ -2057,7 +2068,7 @@
         "eyebrow": "Careers at Cystence",
         "title1": "Build the software",
         "title2": "businesses here run on.",
-        "sub": "We work on ERP, tax compliance, AI, IoT devices and hotel software for businesses in Pakistan.",
+        "sub": "We build ERP, tax, AI, IoT and hotel software for businesses in Pakistan.",
         "primary": "See open roles",
         "secondary": "What we work on"
       },
@@ -2138,7 +2149,7 @@
         "eyebrow": "Contact",
         "title1": "Let's talk about",
         "title2": "your business.",
-        "sub": "Book a demo, get help with a product you already use, ask about careers, or visit our office in Pakistan."
+        "sub": "Book a demo, get product help, ask about careers or visit our office in Pakistan."
       },
       "options": {
         "eyebrow": "How can we help?",
@@ -2187,6 +2198,75 @@
         "again": "Send another message",
         "error": "Something went wrong. Please try again.",
         "invalid": "Please add your name, a valid email and a short message."
+      }
+    },
+    "aboutStory": {
+      "hero": {
+        "pre": "Our mission",
+        "title": "Make technology simple and intelligent for every business."
+      },
+      "letter": {
+        "title": "We started Cystence because business software here never quite fit.",
+        "paras": [
+          "We are a software company based in Pakistan. We build ERP, digital invoicing, AI and IoT products for businesses that have outgrown paper ledgers and spreadsheets.",
+          "We know what the day looks like for these businesses. Sales are written on paper, typed into a sheet, then typed again into the tax portal. Stock counts drift away from the books. Someone loses the first week of every month building reports by hand, and head office waits for every branch to send its numbers.",
+          "Most software was not made for that. It was built for other markets, other tax rules and other ways of working, then sold here with a long setup and a thick manual.",
+          "So we build the software we think these businesses deserve: easy to use on day one, smart where it counts and shaped around local tax rules. Finards Lite is live today, NOVA Enterprise runs whole organisations, and Cystence IoT and our hotel software are on the way."
+        ],
+        "sign": "The Cystence team",
+        "signSub": "Pakistan"
+      },
+      "products": {
+        "title": "Our products",
+        "sub": "One live, one for large organisations and two on the way."
+      },
+      "how": {
+        "title": "Hey, but how do you actually work?",
+        "paras": [
+          "We start at your counter, not in a meeting room. We follow the daily work, note every workaround and ask why things are done the way they are.",
+          "Then you see the screens before we write any code, and you correct them. When it fits, we set the product up, move your data and train your team.",
+          "And we stay. Support and small, steady updates keep coming long after go-live, because that is when the real questions start."
+        ],
+        "note": {
+          "invoice": "Invoice",
+          "synced": "Sent to accounts and tax",
+          "total": "Total",
+          "steps": [
+            "Visit your counter",
+            "Review the screens",
+            "Set up and train",
+            "Stay after go-live"
+          ]
+        }
+      },
+      "principles": {
+        "title": "Our guiding principles",
+        "items": [
+          {
+            "t": "Built for local rules",
+            "b": "Tax authorities, invoicing formats and the way businesses here really operate come first, not as an afterthought."
+          },
+          {
+            "t": "Plain to use",
+            "b": "Screens a shop owner or an accountant can understand on day one, with more depth there when they need it."
+          },
+          {
+            "t": "Enter it once",
+            "b": "A sale typed once should reach stock, accounts and the tax authority without anyone typing it again."
+          },
+          {
+            "t": "Ship, listen, improve",
+            "b": "We put work in front of the people who use it, learn from them and keep making it better."
+          },
+          {
+            "t": "Own the details",
+            "b": "From an invoice line to a lock on a fuel station, we care how every part behaves in the real world."
+          },
+          {
+            "t": "Stay after go-live",
+            "b": "Setting up is the start. We keep answering questions and shipping updates as your business grows."
+          }
+        ]
       }
     }
   },

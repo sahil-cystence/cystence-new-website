@@ -357,7 +357,7 @@ export function initHero(root) {
     latency: function (svg) {
       var d = [0.42, 0.45, 0.4, 0.47, 0.44, 0.5, 0.46, 0.43, 0.48, 0.45, 0.52, 0.47, 0.44, 0.49, 0.46, 0.55, 0.72, 1.18, 1.46, 1.38, 1.12, 0.64, 0.5, 0.46, 0.43, 0.47, 0.42, 0.45, 0.41, 0.44];
       var c = frame(svg, { y0: 0, y1: 2.2, yt: [0, 0.5, 1, 1.5, 2], yf: function (v) { return v ? v + "s" : "0"; }, xt: [[0, "14:00"], [1 / 3, "14:10"], [2 / 3, "14:20"], [1, "14:30"]] });
-      band(c, 16 / 29, 21 / 29, "IRIS slow · auto-retried", true);
+      band(c, 16 / 29, 21 / 29, "Branch offline · auto-retried", true);
       threshold(c, 1, "a"); threshold(c, 2, "r");
       var p = pts(c, d); area(c, p, "#004d77"); line(c, p, "", true);
       return c;
@@ -442,13 +442,13 @@ export function initHero(root) {
       return c;
     }
   };
-  // lanes: three authority rows of small squares that keep streaming in from the right
+  // lanes: three branch rows of small squares that keep streaming in from the right
   function lanes(svg) {
     svg.innerHTML = "";
-    var W = +svg.getAttribute("width"), H = +svg.getAttribute("height"), L = 48, step = 6, cols = Math.ceil((W - L) / step) + 1;
+    var W = +svg.getAttribute("width"), H = +svg.getAttribute("height"), L = 64, step = 6, cols = Math.ceil((W - L) / step) + 1;
     var id = "h0c" + (++uid), defs = mk("defs", {}, svg);
     var clip = mk("rect", { x: L - 1, y: 0, width: 0, height: H }, mk("clipPath", { id: id }, defs));
-    var names = ["FBR IRIS", "PRA", "SRB"], ys = [8, 26, 44];
+    var names = ["Karachi", "Lahore", "Islamabad"], ys = [8, 26, 44];
     names.forEach(function (n, i) { txt(svg, 0, ys[i] + 3, n, "start"); mk("line", { x1: L, x2: W, y1: ys[i] + 0.5, y2: ys[i] + 0.5, stroke: "#eff2f5" }, svg); });
     var plot = mk("g", { "clip-path": "url(#" + id + ")" }, svg), g = mk("g", { class: "ux-scroll" }, plot);
     var s = 31, data = [];
@@ -545,19 +545,19 @@ export function initHero(root) {
       tickSteps(set, 700, 180);
       var log = set.querySelector(".js-log"); log.innerHTML = "";
       var fbr = set.querySelector(".js-fbr"), n = 1284, sec = 8, inv = 2041, paused = false;
-      var AUTH = ["FBR IRIS", "FBR IRIS", "FBR IRIS", "PRA", "SRB"], SRC = ["POS", "Web", "Mobile"];
+      var AUTH = ["Karachi", "Karachi", "Karachi", "Lahore", "Islamabad"], SRC = ["Store", "Web", "Mobile"];
       function addLog(delay) {
         sec = (sec + 1 + ((rnd() * 9) | 0)) % 60; inv++;
         var a = AUTH[(rnd() * AUTH.length) | 0], r = document.createElement("div");
         r.className = "in"; if (delay) r.style.animationDelay = delay + "s";
-        r.innerHTML = "<em>14:27:" + (sec < 10 ? "0" : "") + sec + "." + (100 + ((rnd() * 899) | 0)) + "</em><b>" + (rnd() < 0.6 ? "INV-" : "POS-") + inv + "</b><span>" + SRC[(rnd() * 3) | 0] + "</span><span>" + a + '</span><span class="ui-st ok">Synced · ' + (200 + ((rnd() * 500) | 0)) + " ms</span>";
+        r.innerHTML = "<em>14:27:" + (sec < 10 ? "0" : "") + sec + "." + (100 + ((rnd() * 899) | 0)) + "</em><b>" + (rnd() < 0.6 ? "INV-" : "ORD-") + inv + "</b><span>" + SRC[(rnd() * 3) | 0] + "</span><span>" + a + '</span><span class="ui-st ok">Synced · ' + (200 + ((rnd() * 500) | 0)) + " ms</span>";
         log.insertBefore(r, log.firstChild);
         while (log.children.length > 9) log.removeChild(log.lastChild);
-        if (a === "FBR IRIS") { n++; countUp(fbr, n, 400); }
+        if (a === "Karachi") { n++; countUp(fbr, n, 400); }
       }
       for (var i = 0; i < 7; i++) addLog(0.75 - i * 0.04);
       every(function () { if (!paused) addLog(); }, 1150);
-      // cursor opens the row menu and pulls up the FBR receipt
+      // cursor opens the row menu and pulls up the sync record
       var menu = set.querySelector(".js-menu"), mi = menu.querySelector(".js-mi"), sideNo = set.querySelector(".js-side-no"), app = set.querySelector(".ui-app");
       menu.classList.remove("open"); mi.classList.remove("hover", "press");
       var target = null;

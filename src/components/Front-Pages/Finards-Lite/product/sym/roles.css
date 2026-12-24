@@ -36,9 +36,9 @@
 /* description sits under the heading; the accordion below is pushed down 110px to make room */
 .sy-roles-copy {
   position: absolute;
-  left: 370px;
+  left: 260px;
   top: 119px;
-  width: 560px;
+  width: 780px; /* wide enough for a two-line description */
   text-align: center;
   opacity: 0;
   transform: translateY(24px);
