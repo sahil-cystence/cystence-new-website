@@ -2202,71 +2202,122 @@
     },
     "aboutStory": {
       "hero": {
-        "pre": "Our mission",
-        "title": "Make technology simple and intelligent for every business."
+        "eyebrow": "About Cystence",
+        "title1": "Building the intelligent backbone",
+        "title2": "for business in Pakistan.",
+        "sub": "Cystence (Pvt) Ltd is a Pakistani technology company. We build AI-powered ERP, digital invoicing, enterprise and IoT products that connect sales, stock, people, accounts and the tax authority in one system.",
+        "primary": "Get a demo",
+        "secondary": "Read our story"
+      },
+      "system": {
+        "core": "AI core",
+        "caption": "One connected system. Every product shares the same AI core and connects to FBR, PRA and SRB."
       },
       "letter": {
-        "title": "We started Cystence because business software here never quite fit.",
+        "label": "What is Cystence",
+        "greeting": "Dear business owner,",
         "paras": [
-          "We are a software company based in Pakistan. We build ERP, digital invoicing, AI and IoT products for businesses that have outgrown paper ledgers and spreadsheets.",
-          "We know what the day looks like for these businesses. Sales are written on paper, typed into a sheet, then typed again into the tax portal. Stock counts drift away from the books. Someone loses the first week of every month building reports by hand, and head office waits for every branch to send its numbers.",
-          "Most software was not made for that. It was built for other markets, other tax rules and other ways of working, then sold here with a long setup and a thick manual.",
-          "So we build the software we think these businesses deserve: easy to use on day one, smart where it counts and shaped around local tax rules. Finards Lite is live today, NOVA Enterprise runs whole organisations, and Cystence IoT and our hotel software are on the way."
+          "You run your business on more effort than anyone sees. A sale is written in a register, typed into a spreadsheet, then typed again into the tax portal. Stock is counted by hand. Reports take the first week of every month.",
+          "Most software sold here was built for other markets and other tax rules. It arrives with a long setup, a thick manual and screens nobody on your team asked for. So the real work stays on paper.",
+          "Cystence exists to change that. We are a software company from Pakistan, and we build our products around how business really works here: the counters, the branches, the accountants and the rules you already follow.",
+          "Our idea is simple. Enter something once and let the system do the rest: update the stock, post the accounts, send the invoice to FBR, PRA or SRB and show you what it means. With AI in the core, the software handles the routine work, so your people can do the work that matters.",
+          "We are only getting started, and we would love to build the next part with you."
         ],
-        "sign": "The Cystence team",
-        "signSub": "Pakistan"
+        "sign": "Team Cystence"
       },
-      "products": {
-        "title": "Our products",
-        "sub": "One live, one for large organisations and two on the way."
-      },
-      "how": {
-        "title": "Hey, but how do you actually work?",
-        "paras": [
-          "We start at your counter, not in a meeting room. We follow the daily work, note every workaround and ask why things are done the way they are.",
-          "Then you see the screens before we write any code, and you correct them. When it fits, we set the product up, move your data and train your team.",
-          "And we stay. Support and small, steady updates keep coming long after go-live, because that is when the real questions start."
-        ],
-        "note": {
-          "invoice": "Invoice",
-          "synced": "Sent to accounts and tax",
-          "total": "Total",
-          "steps": [
-            "Visit your counter",
-            "Review the screens",
-            "Set up and train",
-            "Stay after go-live"
-          ]
-        }
-      },
-      "principles": {
-        "title": "Our guiding principles",
+      "who": {
+        "label": "Who we are",
+        "title": "A product company from Pakistan, building for the businesses around us.",
+        "body": "We are engineers, designers and problem solvers who would rather sit at your counter than in a meeting room. We study the daily work first, then build software that fits it, and we stay after go-live.",
         "items": [
           {
-            "t": "Built for local rules",
-            "b": "Tax authorities, invoicing formats and the way businesses here really operate come first, not as an afterthought."
+            "t": "Product builders",
+            "b": "We design, build and support our own products, end to end."
           },
           {
-            "t": "Plain to use",
-            "b": "Screens a shop owner or an accountant can understand on day one, with more depth there when they need it."
+            "t": "Local by design",
+            "b": "Tax rules, invoice formats, languages and the way teams here work shape every screen."
           },
           {
-            "t": "Enter it once",
-            "b": "A sale typed once should reach stock, accounts and the tax authority without anyone typing it again."
+            "t": "AI-first",
+            "b": "AI is part of the foundation of every product, not a feature added at the end."
+          }
+        ],
+        "stats": [
+          {
+            "v": "4",
+            "k": "Products, designed and built in-house"
           },
           {
-            "t": "Ship, listen, improve",
-            "b": "We put work in front of the people who use it, learn from them and keep making it better."
+            "v": "3",
+            "k": "Tax authorities supported: FBR, PRA and SRB"
           },
           {
-            "t": "Own the details",
-            "b": "From an invoice line to a lock on a fuel station, we care how every part behaves in the real world."
+            "v": "1×",
+            "k": "Enter a sale once. It reaches stock, accounts and tax."
           },
           {
-            "t": "Stay after go-live",
-            "b": "Setting up is the start. We keep answering questions and shipping updates as your business grows."
+            "v": "Live",
+            "k": "Finards Lite, in use today"
           }
         ]
+      },
+      "products": {
+        "label": "What we do",
+        "title1": "Four products.",
+        "title2": "One connected platform.",
+        "sub": "From the shop counter to the head office: one product is live, one runs whole organisations and two are being built right now."
+      },
+      "mission": {
+        "label": "Our mission",
+        "text": "To make powerful technology simple for every business in Pakistan, so running a company takes less paperwork and more of what you are good at.",
+        "visionLabel": "Our vision",
+        "vision": "A Pakistan where every shop, factory and hotel runs on software that understands it: connected, compliant and intelligent from the first day."
+      },
+      "shift": {
+        "label": "How we're changing business tech",
+        "title1": "Business software has changed three times.",
+        "title2": "We're building the fourth.",
+        "eras": [
+          {
+            "t": "Paper registers",
+            "b": "Everything written by hand, checked by hand."
+          },
+          {
+            "t": "Spreadsheets",
+            "b": "Faster to type, still disconnected."
+          },
+          {
+            "t": "Imported software",
+            "b": "Powerful, but built for other markets and rules."
+          },
+          {
+            "t": "Cystence",
+            "b": "One AI-native system, built for here."
+          }
+        ],
+        "items": [
+          {
+            "t": "AI in the core",
+            "b": "AI takes on the routine work, like preparing reports and flagging what needs attention, so your people can focus on decisions."
+          },
+          {
+            "t": "Compliance built in",
+            "b": "FBR, PRA and SRB invoicing is part of the product, not an add-on you pay a consultant for."
+          },
+          {
+            "t": "One connected system",
+            "b": "Sales, stock, people, accounts and devices share one source of truth, so nothing is typed twice."
+          },
+          {
+            "t": "Simple from day one",
+            "b": "Screens a shop owner understands in minutes, with the depth an accountant needs."
+          }
+        ]
+      },
+      "close": {
+        "text1": "Every business, one intelligent system.",
+        "text2": "That's what we're building."
       }
     }
   },

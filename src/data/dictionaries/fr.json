@@ -2202,71 +2202,122 @@
     },
     "aboutStory": {
       "hero": {
-        "pre": "Notre mission",
-        "title": "Rendre la technologie simple et intelligente pour chaque entreprise."
+        "eyebrow": "À propos de Cystence",
+        "title1": "Nous bâtissons le socle intelligent",
+        "title2": "des entreprises au Pakistan.",
+        "sub": "Cystence (Pvt) Ltd est une entreprise technologique pakistanaise. Nous créons des produits d'ERP, de facturation électronique, d'entreprise et d'IoT dotés d'IA, qui relient ventes, stock, équipes, comptabilité et administration fiscale dans un seul système.",
+        "primary": "Demander une démo",
+        "secondary": "Lire notre histoire"
+      },
+      "system": {
+        "core": "Cœur d'IA",
+        "caption": "Un seul système connecté. Chaque produit partage le même cœur d'IA et se connecte à FBR, PRA et SRB."
       },
       "letter": {
-        "title": "Nous avons créé Cystence parce que les logiciels de gestion d'ici ne convenaient jamais vraiment.",
+        "label": "Qu'est-ce que Cystence",
+        "greeting": "À vous qui dirigez une entreprise,",
         "paras": [
-          "Nous sommes un éditeur de logiciels basé au Pakistan. Nous créons des produits ERP, de facturation numérique, d'IA et d'IoT pour les entreprises qui ont dépassé les registres papier et les tableurs.",
-          "Nous savons à quoi ressemble la journée de ces entreprises. Les ventes sont notées sur papier, saisies dans un tableur, puis ressaisies sur le portail fiscal. Les inventaires s'éloignent des comptes. Quelqu'un perd la première semaine de chaque mois à faire des rapports à la main, et le siège attend que chaque agence envoie ses chiffres.",
-          "La plupart des logiciels n'ont pas été faits pour cela. Ils ont été conçus pour d'autres marchés, d'autres règles fiscales et d'autres façons de travailler, puis vendus ici avec une longue mise en place et un épais manuel.",
-          "Alors nous créons les logiciels que ces entreprises méritent : faciles à utiliser dès le premier jour, intelligents là où ça compte et pensés pour les règles fiscales locales. Finards Lite est en ligne, NOVA Enterprise gère des organisations entières, et Cystence IoT ainsi que notre logiciel hôtelier arrivent bientôt."
+          "Vous faites tourner votre entreprise avec plus d'efforts que quiconque ne le voit. Une vente est notée dans un registre, saisie dans un tableur, puis saisie à nouveau sur le portail fiscal. Le stock se compte à la main. Les rapports prennent la première semaine de chaque mois.",
+          "La plupart des logiciels vendus ici ont été conçus pour d'autres marchés et d'autres règles fiscales. Ils arrivent avec une longue installation, un manuel épais et des écrans que personne n'a demandés. Alors le vrai travail reste sur papier.",
+          "Cystence existe pour changer cela. Nous sommes une entreprise de logiciels pakistanaise, et nous concevons nos produits autour de la façon dont les affaires fonctionnent vraiment ici : les comptoirs, les succursales, les comptables et les règles que vous suivez déjà.",
+          "Notre idée est simple. Saisissez une information une seule fois et laissez le système faire le reste : mettre à jour le stock, passer les écritures, envoyer la facture à FBR, PRA ou SRB et vous montrer ce que cela signifie. Avec l'IA au cœur, le logiciel s'occupe de la routine, pour que vos équipes se consacrent à ce qui compte.",
+          "Nous ne faisons que commencer, et nous aimerions construire la suite avec vous."
         ],
-        "sign": "L'équipe Cystence",
-        "signSub": "Pakistan"
+        "sign": "L'équipe Cystence"
       },
-      "products": {
-        "title": "Nos produits",
-        "sub": "Un en ligne, un pour les grandes organisations et deux en préparation."
-      },
-      "how": {
-        "title": "D'accord, mais comment travaillez-vous ?",
-        "paras": [
-          "Nous commençons à votre comptoir, pas dans une salle de réunion. Nous suivons le travail quotidien, notons chaque contournement et demandons pourquoi les choses se font ainsi.",
-          "Ensuite, vous voyez les écrans avant que nous écrivions la moindre ligne de code, et vous les corrigez. Quand tout convient, nous installons le produit, migrons vos données et formons votre équipe.",
-          "Et nous restons. Le support et des mises à jour régulières continuent bien après la mise en service, car c'est là que les vraies questions commencent."
-        ],
-        "note": {
-          "invoice": "Facture",
-          "synced": "Envoyée à la compta et au fisc",
-          "total": "Total",
-          "steps": [
-            "Visite de votre comptoir",
-            "Revue des écrans",
-            "Installation et formation",
-            "Présence après le lancement"
-          ]
-        }
-      },
-      "principles": {
-        "title": "Nos principes",
+      "who": {
+        "label": "Qui nous sommes",
+        "title": "Une entreprise de produits pakistanaise, qui construit pour les entreprises qui l'entourent.",
+        "body": "Nous sommes des ingénieurs, des designers et des esprits pratiques qui préfèrent s'asseoir à votre comptoir plutôt que dans une salle de réunion. Nous étudions d'abord le travail quotidien, puis nous construisons un logiciel qui s'y adapte, et nous restons après la mise en service.",
         "items": [
           {
-            "t": "Pensé pour les règles locales",
-            "b": "Les autorités fiscales, les formats de facture et le fonctionnement réel des entreprises d'ici passent en premier."
+            "t": "Bâtisseurs de produits",
+            "b": "Nous concevons, développons et accompagnons nos propres produits, de bout en bout."
           },
           {
-            "t": "Simple à utiliser",
-            "b": "Des écrans qu'un commerçant ou un comptable comprend dès le premier jour, avec plus de profondeur quand il le faut."
+            "t": "Local par conception",
+            "b": "Les règles fiscales, les formats de facture, les langues et la façon de travailler des équipes d'ici façonnent chaque écran."
           },
           {
-            "t": "Saisir une seule fois",
-            "b": "Une vente saisie une fois doit atteindre le stock, la comptabilité et le fisc sans être ressaisie."
+            "t": "L'IA d'abord",
+            "b": "L'IA fait partie des fondations de chaque produit, ce n'est pas une fonction ajoutée à la fin."
+          }
+        ],
+        "stats": [
+          {
+            "v": "4",
+            "k": "Produits, conçus et développés en interne"
           },
           {
-            "t": "Livrer, écouter, améliorer",
-            "b": "Nous montrons notre travail à ceux qui l'utilisent, apprenons d'eux et continuons à l'améliorer."
+            "v": "3",
+            "k": "Administrations fiscales prises en charge : FBR, PRA et SRB"
           },
           {
-            "t": "Soigner les détails",
-            "b": "D'une ligne de facture à une serrure de station-service, nous veillons au comportement réel de chaque élément."
+            "v": "1×",
+            "k": "Saisissez une vente une fois. Elle atteint le stock, la comptabilité et le fisc."
           },
           {
-            "t": "Rester après le lancement",
-            "b": "L'installation n'est qu'un début. Nous continuons à répondre et à livrer des mises à jour à mesure que vous grandissez."
+            "v": "En ligne",
+            "k": "Finards Lite, utilisé aujourd'hui"
           }
         ]
+      },
+      "products": {
+        "label": "Ce que nous faisons",
+        "title1": "Quatre produits.",
+        "title2": "Une plateforme connectée.",
+        "sub": "Du comptoir au siège : un produit est en ligne, un autre gère des organisations entières et deux sont en cours de développement."
+      },
+      "mission": {
+        "label": "Notre mission",
+        "text": "Rendre la technologie puissante simple pour chaque entreprise au Pakistan, pour que diriger une société demande moins de paperasse et plus de ce que vous faites de mieux.",
+        "visionLabel": "Notre vision",
+        "vision": "Un Pakistan où chaque boutique, usine et hôtel fonctionne avec un logiciel qui le comprend : connecté, conforme et intelligent dès le premier jour."
+      },
+      "shift": {
+        "label": "Comment nous changeons la tech d'entreprise",
+        "title1": "Le logiciel d'entreprise a changé trois fois.",
+        "title2": "Nous construisons la quatrième étape.",
+        "eras": [
+          {
+            "t": "Registres papier",
+            "b": "Tout est écrit et vérifié à la main."
+          },
+          {
+            "t": "Tableurs",
+            "b": "Plus rapide à saisir, toujours déconnecté."
+          },
+          {
+            "t": "Logiciels importés",
+            "b": "Puissants, mais conçus pour d'autres marchés et d'autres règles."
+          },
+          {
+            "t": "Cystence",
+            "b": "Un seul système natif d'IA, conçu pour ici."
+          }
+        ],
+        "items": [
+          {
+            "t": "L'IA au cœur",
+            "b": "L'IA prend en charge la routine, comme préparer les rapports et signaler ce qui demande votre attention, pour que vos équipes se concentrent sur les décisions."
+          },
+          {
+            "t": "Conformité intégrée",
+            "b": "La facturation FBR, PRA et SRB fait partie du produit, ce n'est pas un module payé à un consultant."
+          },
+          {
+            "t": "Un système connecté",
+            "b": "Ventes, stock, équipes, comptabilité et appareils partagent une seule source de vérité : rien n'est saisi deux fois."
+          },
+          {
+            "t": "Simple dès le premier jour",
+            "b": "Des écrans qu'un commerçant comprend en quelques minutes, avec la profondeur dont le comptable a besoin."
+          }
+        ]
+      },
+      "close": {
+        "text1": "Chaque entreprise, un système intelligent.",
+        "text2": "C'est ce que nous construisons."
       }
     }
   },
