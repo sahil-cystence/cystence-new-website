@@ -20,7 +20,7 @@
     },
     "about": {
       "title": "À propos · Cystence",
-      "description": "Cystence (Pvt) Ltd conçoit des logiciels pour les entreprises au Pakistan : Finards Lite, NOVA Enterprise ERP, Cystence IoT et la gestion hôtelière."
+      "description": "Cystence est une entreprise de technologie qui crée des logiciels de gestion avec IA : Finards Lite, NOVA Enterprise, Cystence IoT et gestion hôtelière."
     },
     "careers": {
       "title": "Carrières · Cystence",
@@ -2199,6 +2199,116 @@
         "error": "Une erreur s’est produite. Veuillez réessayer.",
         "invalid": "Veuillez indiquer votre nom, une adresse e-mail valide et un court message."
       }
+    },
+    "aboutOrbit": {
+      "hero": {
+        "kicker": "À propos de Cystence",
+        "title": "Un seul système intelligent pour chaque entreprise."
+      },
+      "offer": {
+        "tag": "Ce que nous faisons",
+        "title": "Des logiciels pour toutes les tailles",
+        "cards": [
+          {
+            "title": "Finards Lite",
+            "body": "ERP avec IA : ventes, stock, comptes, caisse et factures conformes dans une seule application. Déjà disponible."
+          },
+          {
+            "title": "NOVA Enterprise",
+            "body": "Une plateforme pour les grandes organisations : les RH et chaque service sur les mêmes données."
+          },
+          {
+            "title": "IoT et hôtels",
+            "body": "Une serrure numérique pour stations-service et un logiciel de gestion hôtelière. En développement."
+          }
+        ]
+      },
+      "who": "Cystence est une entreprise de technologie. Nous créons des logiciels avec IA qui relient ventes, stock, équipes, comptes et appareils dans un seul système.",
+      "whoCta": "Voir nos produits",
+      "vision": {
+        "title": "Notre vision",
+        "body": "Un monde où chaque entreprise, de la boutique de quartier au groupe international, fonctionne avec un logiciel qui la comprend."
+      },
+      "team": {
+        "tag": "Qui nous sommes",
+        "title": "L’équipe derrière Cystence",
+        "cards": [
+          {
+            "title": "Votre métier d’abord",
+            "role": "Étudier, puis créer",
+            "quote": "Avant de dessiner un écran, nous étudions le travail : qui fait la facture, qui compte le stock, qui clôture le mois."
+          },
+          {
+            "title": "Tout est fait chez nous",
+            "role": "Conception, création, support",
+            "quote": "Nous sommes ingénieurs, designers et passionnés de solutions. Chaque produit est réalisé par notre propre équipe."
+          },
+          {
+            "title": "Toujours à vos côtés",
+            "role": "Un suivi après le lancement",
+            "quote": "Le lancement marque le début de notre travail avec vous. Nous continuons d’écouter et d’améliorer."
+          }
+        ]
+      },
+      "values": {
+        "tag": "Ce en quoi nous croyons",
+        "title": "Tout réunir",
+        "items": [
+          {
+            "letter": "U",
+            "text": "Une vente, une saisie"
+          },
+          {
+            "letter": "N",
+            "text": "Normes fiscales intégrées"
+          },
+          {
+            "letter": "I",
+            "text": "Intelligence au cœur"
+          },
+          {
+            "letter": "R",
+            "text": "Rien à recopier"
+          }
+        ]
+      },
+      "how": {
+        "tag": "Ce que nous changeons",
+        "title1": "De trois saisies",
+        "title2": "à une seule.",
+        "sub": "Trop souvent, une vente est écrite à la main, saisie dans un tableur, puis ressaisie pour les taxes. Avec Cystence, une seule fois suffit.",
+        "items": [
+          {
+            "title": "Votre stock se met à jour seul",
+            "body": "Chaque vente et chaque achat ajuste le stock aussitôt, dans toutes vos agences. Vous voyez ce qui va manquer avant qu’un client ne le demande."
+          },
+          {
+            "title": "Votre facture est prête avec la vente",
+            "body": "La taxe est calculée et la facture préparée au moment de la vente. Plus de pile de papiers en fin de mois."
+          },
+          {
+            "title": "Vos chiffres vous disent quoi faire",
+            "body": "Finards AI surveille les chiffres et signale ce qui demande votre attention. Vous prenez la décision."
+          }
+        ]
+      },
+      "mission": "Rendre la technologie puissante simple pour chaque entreprise, partout, afin de consacrer moins de temps à la paperasse et plus à ce que l’on fait de mieux.",
+      "fit": {
+        "tag": "Est-ce vous ?",
+        "title1": "Découvrez une journée",
+        "title2": "sans paperasse.",
+        "cta": "Demander une démo",
+        "listTitle": "Cystence est fait pour vous si",
+        "list": [
+          "Vous notez les ventes dans un registre avant l’ordinateur.",
+          "Vous saisissez la même facture plusieurs fois.",
+          "Vous attendez des jours vos chiffres de fin de mois.",
+          "Vous ne voyez pas toutes vos agences au même endroit.",
+          "Vous dépendez d’une seule personne pour chaque réponse."
+        ]
+      },
+      "whoLabel": "Qu’est-ce que Cystence ?",
+      "missionLabel": "Notre mission"
     },
     "aboutLetter": {
       "title": "Notre mission : libérer les entreprises de la paperasse",

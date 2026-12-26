@@ -20,7 +20,7 @@
     },
     "about": {
       "title": "About · Cystence",
-      "description": "Cystence (Pvt) Ltd builds software for businesses in Pakistan: Finards Lite, NOVA Enterprise ERP, Cystence IoT and hotel management."
+      "description": "Cystence is a technology company building AI-powered business software: Finards Lite, NOVA Enterprise ERP, Cystence IoT and hotel management."
     },
     "careers": {
       "title": "Careers · Cystence",
@@ -2199,6 +2199,116 @@
         "error": "Something went wrong. Please try again.",
         "invalid": "Please add your name, a valid email and a short message."
       }
+    },
+    "aboutOrbit": {
+      "hero": {
+        "kicker": "About Cystence",
+        "title": "One intelligent system for every business."
+      },
+      "offer": {
+        "tag": "What we do",
+        "title": "Software for every size of business",
+        "cards": [
+          {
+            "title": "Finards Lite",
+            "body": "AI-powered ERP: sales, stock, accounts, POS and tax-ready invoices in one app. Live today."
+          },
+          {
+            "title": "NOVA Enterprise",
+            "body": "One platform for large organisations, with HRM and every department on the same data."
+          },
+          {
+            "title": "IoT and hotels",
+            "body": "A digital lock for fuel stations, and hotel management software. Both in development."
+          }
+        ]
+      },
+      "who": "Cystence is a technology company. We build AI-powered software that connects sales, stock, people, accounts and devices in one system.",
+      "whoCta": "See our products",
+      "vision": {
+        "title": "Our vision",
+        "body": "A world where every business, from a corner shop to a global group, runs on software that understands it."
+      },
+      "team": {
+        "tag": "Who we are",
+        "title": "The people behind Cystence",
+        "cards": [
+          {
+            "title": "Your work comes first",
+            "role": "Study first, then build",
+            "quote": "Before we design a screen, we study the job: who writes the bill, who counts the stock, who closes the month."
+          },
+          {
+            "title": "We build it ourselves",
+            "role": "Design, build and support",
+            "quote": "We are engineers, designers and problem solvers. Every product is made by our own team, from start to finish."
+          },
+          {
+            "title": "We stay with you",
+            "role": "Support after go-live",
+            "quote": "Going live is where our work with you begins. We keep listening and keep improving."
+          }
+        ]
+      },
+      "values": {
+        "tag": "What we believe",
+        "title": "Enter it once",
+        "items": [
+          {
+            "letter": "O",
+            "text": "One sale, one entry"
+          },
+          {
+            "letter": "N",
+            "text": "No copying between tools"
+          },
+          {
+            "letter": "C",
+            "text": "Compliance built in"
+          },
+          {
+            "letter": "E",
+            "text": "Easy on day one"
+          }
+        ]
+      },
+      "how": {
+        "tag": "How we’re changing business",
+        "title1": "From three entries",
+        "title2": "to one.",
+        "sub": "Too often a sale is written by hand, typed into a spreadsheet, then typed again for tax. With Cystence, it goes in once.",
+        "items": [
+          {
+            "title": "Your stock updates itself",
+            "body": "Every sale and purchase moves the stock count straight away, in every branch. You see what is running low before a customer asks for it."
+          },
+          {
+            "title": "Your tax invoice is ready with the sale",
+            "body": "The tax is worked out and the invoice prepared as you sell. There is no pile of paperwork at the end of the month."
+          },
+          {
+            "title": "Your numbers tell you what to do next",
+            "body": "Finards AI watches the figures and points out what needs attention. You make the decision."
+          }
+        ]
+      },
+      "mission": "To make powerful technology simple for every business, everywhere, so people spend less time on paperwork and more on what they do best.",
+      "fit": {
+        "tag": "Is this you?",
+        "title1": "See a working day",
+        "title2": "without paperwork.",
+        "cta": "Get a demo",
+        "listTitle": "Cystence is for you if",
+        "list": [
+          "You write sales in a register before they reach a computer.",
+          "You type the same invoice more than once.",
+          "You wait days for your month-end figures.",
+          "You can’t see all your branches in one place.",
+          "You depend on one person for every answer."
+        ]
+      },
+      "whoLabel": "What is Cystence?",
+      "missionLabel": "Our mission"
     },
     "aboutLetter": {
       "title": "On a mission to free business from paperwork",

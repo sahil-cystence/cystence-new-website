@@ -1,0 +1,91 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+
+/* Hero of the About page: a logo zoom over rings of dots. `z` is the zoom level: 0 = small badge above the headline,
+   1 = the logo fills the screen (first scroll), 2 = the camera has flown through the opening of the logo (second scroll).
+   The scroll position only picks the level; a spring moves `z` there, so each step plays smoothly on any mouse or trackpad.
+   `z` is published as --z on [data-pin] for the titles. The logo is drawn here, not scaled in the DOM, to stay sharp at any
+   size; at rest the `.ao-badge` element shows instead. Positions match `.ao-badge` and `.ao-title` in about-orbit.css.
+   With reduced motion it is drawn once, at level 0. */
+const GAP = 27, STEP_1 = 30, STEP_2 = 340; // px scrolled
+const MARK = ["M758.8 367.8A262 262 0 1 0 543.4 840.6", "M709.6 836.2A262 262 0 0 0 867.7 675.3", "M505 470L632 640V908", "M632 640L872 352"];
+const MID = [620, 610], HOLE = [640, 480], HOLE_R = 55; // logo units: its centre, and the open space the camera flies through
+const clamp = (n: number) => Math.min(1, Math.max(0, n));
+const mix = (a: number, b: number, t: number) => a + (b - a) * t;
+
+export default function HeroWaves() {
+  const ref = useRef<HTMLCanvasElement>(null);
+  useEffect(() => {
+    const cv = ref.current, g = cv?.getContext("2d"), pin = cv?.closest<HTMLElement>("[data-pin]");
+    if (!cv || !g || !pin) return;
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const mark = MARK.map((d) => new Path2D(d));
+    let W = 0, H = 0, dpr = 1, raf = 0, seen = false, mx = -999, my = -999, frame = 0, last = 0, z = -1, v = 0, col: string[] = [];
+    const paint = () => { const s = getComputedStyle(cv); col = ["--d0", "--d1", "--d2", "--ink", "--badge"].map((k) => s.getPropertyValue(k).trim()); };
+    const size = () => {
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr;
+    };
+    const step = (ms: number) => {
+      const y = still ? 0 : -pin.getBoundingClientRect().top;
+      const to = y < STEP_1 ? 0 : y < STEP_2 ? 1 + 0.1 * ((y - STEP_1) / (STEP_2 - STEP_1)) : 2;
+      if (z < 0) z = to; // opened part way down the page
+      let dt = Math.min(0.1, (ms - last) / 1000); last = ms;
+      for (; dt > 0; dt -= 0.016) { const h = Math.min(dt, 0.016); v += (30 * (to - z) - 11 * v) * h; z += v * h; }
+      if (Math.abs(to - z) < 0.001 && Math.abs(v) < 0.001) { z = to; v = 0; }
+      z = Math.min(2, Math.max(0, z));
+      pin.style.setProperty("--z", z.toFixed(4));
+      pin.classList.toggle("ao-zoom", z > 0);
+    };
+    const draw = (ms: number) => {
+      if (frame++ % 30 === 0) paint(); // picks up a light/dark switch
+      const t = ms / 1000, a1 = clamp(z), a2 = clamp(z - 1);
+      const cx = W / 2, cy = H * mix(mix(0.32, 0.5, a1), 0.42, a2);
+      g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      g.clearRect(0, 0, W, H);
+
+      const spread = 1 + z * 0.45, r0 = Math.min(84, H * 0.095) + 26, far = Math.hypot(W / 2, H * 0.68);
+      const tx = Math.min(360, W * 0.5), titleY = H * (z < 1 ? 0.57 : 0.42), clear = Math.max(clamp(1 - z * 2), clamp((z - 1.5) * 2));
+      for (let k = 0, r = r0; r * spread < far; k++, r += GAP) {
+        const R = r * spread, n = Math.round((2 * Math.PI * r) / GAP), spin = (k % 2 ? 1 : -1) * t * (6 / r) + k * 0.4;
+        const phase = k * 0.62 - t * 1.5 - z * 4, wave = Math.pow(0.5 + 0.5 * Math.sin(phase), 3), fade = 1 - (R / far) * 0.62;
+        g.beginPath();
+        for (let i = 0; i < n; i++) {
+          const a = (i / n) * 6.2832 + spin, x = cx + Math.cos(a) * R, y = cy + Math.sin(a) * R;
+          if (x < -6 || x > W + 6 || y < -6 || y > H + 6) continue;
+          const text = clamp((Math.hypot((x - cx) / tx, (y - titleY) / 128) - 0.85) * 2.2);
+          const near = Math.max(0, 1 - Math.hypot(x - mx, y - my) / 170);
+          const s = (1.15 + wave * 2.5 * (0.7 + 0.3 * Math.sin(a * 3 + t)) + near * near * 4) * (1 + z * 0.15) * mix(1, text, clear);
+          if (s < 0.25) continue;
+          g.moveTo(x + s, y); g.arc(x, y, s, 0, 6.2832);
+        }
+        g.globalAlpha = (0.3 + wave * 0.7) * fade;
+        g.fillStyle = wave < 0.22 ? col[0] : Math.floor(phase / 6.2832 + 0.25) % 3 === 0 ? col[2] : col[1];
+        g.fill();
+      }
+
+      if (z > 0 && z < 1.98) {
+        const s0 = (0.6 * Math.min(W < 810 ? 120 : 168, W < 810 ? 120 : H * 0.19)) / 640;
+        const s1 = Math.min(H * 0.64, W * 0.8) / 680, s2 = (Math.hypot(W / 2, H * 0.58) * 1.25) / HOLE_R;
+        const s = z < 1 ? s0 * Math.pow(s1 / s0, a1) : s1 * Math.pow(s2 / s1, a2), aim = 1 - Math.pow(1 - a2, 3);
+        const k = s * dpr;
+        g.setTransform(k, 0, 0, k, cx * dpr - mix(MID[0], HOLE[0], aim) * k, cy * dpr - mix(MID[1], HOLE[1], aim) * k);
+        g.globalAlpha = clamp(1 - z * 1.5);
+        g.fillStyle = col[4]; g.beginPath(); g.arc(MID[0], MID[1], 533, 0, 6.2832); g.fill();
+        g.globalAlpha = 1; g.lineWidth = 78;
+        mark.forEach((d, i) => { g.strokeStyle = i === 3 ? "#f5b800" : col[3]; g.stroke(d); });
+      }
+      g.globalAlpha = 1;
+    };
+    const loop = (ms: number) => { step(ms); draw(ms); raf = requestAnimationFrame(loop); };
+    const run = () => { cancelAnimationFrame(raf); if (seen && !still) { last = performance.now(); raf = requestAnimationFrame(loop); } };
+    const move = (e: PointerEvent) => { const b = cv.getBoundingClientRect(); mx = e.clientX - b.left; my = e.clientY - b.top; };
+    const ro = new ResizeObserver(() => { size(); frame = 0; const now = performance.now(); step(now); draw(still ? 2000 : now); });
+    const io = new IntersectionObserver(([e]) => { seen = e.isIntersecting; run(); });
+    ro.observe(cv); io.observe(cv);
+    window.addEventListener("pointermove", move, { passive: true });
+    return () => { cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); window.removeEventListener("pointermove", move); };
+  }, []);
+  return <canvas ref={ref} className="ao-waves" aria-hidden="true" />;
+}
