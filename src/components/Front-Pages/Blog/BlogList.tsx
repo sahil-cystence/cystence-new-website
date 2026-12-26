@@ -1,13 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { BLOG_CATEGORIES, readingTime, type BlogCategory, type BlogPost, type BlogUI } from "@/data/blog/posts";
+import { BLOG_CATEGORIES, type BlogCategory, type BlogPost, type BlogUI } from "@/data/blog/posts";
 import { Arrow, Cat, DatePill } from "./parts";
 
+export type BlogRow = Pick<BlogPost, "slug" | "title" | "excerpt" | "category" | "date"> & { minutes: number };
 type Filter = "All" | BlogCategory;
 
 /* Category tabs + search over the post rows. Filtering is client-side only. */
-export default function BlogList({ posts, lang, ui }: { posts: BlogPost[]; lang: string; ui: BlogUI }) {
+export default function BlogList({ posts, lang, ui }: { posts: BlogRow[]; lang: string; ui: BlogUI }) {
   const [cat, setCat] = useState<Filter>("All");
   const [q, setQ] = useState("");
   const tabs: Filter[] = ["All", ...BLOG_CATEGORIES.filter((c) => posts.some((p) => p.category === c))];
@@ -44,12 +45,12 @@ export default function BlogList({ posts, lang, ui }: { posts: BlogPost[]; lang:
           <li key={p.slug}>
             <a className="bl-row" href={`/${lang}/blog/${p.slug}`}>
               <Cat>{ui.categories[p.category]}</Cat>
-              <DatePill iso={p.date} />
-              <span className="bl-row-title" dir="auto">
+              <DatePill iso={p.date} lang={lang} />
+              <span className="bl-row-title">
                 {p.title}
               </span>
               <span className="bl-row-time">
-                {readingTime(p)} {ui.minRead}
+                {p.minutes} {ui.minRead}
                 <Arrow />
               </span>
             </a>

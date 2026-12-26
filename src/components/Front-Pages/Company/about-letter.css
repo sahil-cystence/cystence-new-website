@@ -1,0 +1,86 @@
+/* About page (AboutLetter.tsx). Serif: Libre Caslon Condensed (SIL Open Font License), self-hosted in
+   /public/fonts/libre-caslon-condensed. Dark mode is themed here; the wrapper is cy-keep. */
+@font-face { font-family: "Libre Caslon Condensed"; src: url("/fonts/libre-caslon-condensed/latin-ext.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C4, U+2113; }
+@font-face { font-family: "Libre Caslon Condensed"; src: url("/fonts/libre-caslon-condensed/latin.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+
+.al { --bg: #faf9f5; --ink: #000; --mute: rgba(0, 0, 0, 0.6); --link: #004d77; --card: #fff; --hair: rgba(0, 0, 0, 0.1); --end: #bcd8e8; --btn: #002233; --btn-ink: #fff;
+  --serif: "Libre Caslon Condensed", Georgia, "Times New Roman", serif; --sans: Inter, "Inter Placeholder", sans-serif;
+  width: 100%; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; }
+.al :is(h1, h2, h3, p, ul) { margin: 0; padding: 0; list-style: none; }
+.al-wrap { position: relative; width: min(1300px, calc(100% - 140px)); margin-inline: auto; }
+.al-px { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.al-px-hero { height: 958px; }
+
+.al-hero { position: relative; overflow: hidden; padding: 144px 0 64px; }
+.al .al-h1 { max-width: 834px; font: 400 110px/110px var(--serif); letter-spacing: -0.4px; }
+.al-letter { display: grid; gap: 44px; max-width: 834px; margin-top: 64px; font: 400 40px/44px var(--serif); }
+.al .al-letter p { font: inherit; }
+.al-letter a { color: var(--link); text-decoration: none; }
+.al-letter a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+
+.al-vision { padding: 64px 0 80px; }
+.al .al-h2 { font: 400 48px/50px var(--serif); }
+.al .al-vision-t { max-width: 834px; margin-top: 32px; font: 400 40px/44px var(--serif); color: var(--mute); }
+.al-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.al .al-cards { margin-top: 64px; }
+.al-card { position: relative; display: flex; flex-direction: column; overflow: hidden; border-radius: 12px; background: var(--card); box-shadow: 0 0 0 0.5px var(--hair), 0 2px 8px -2px rgba(0, 0, 0, 0.05), 0 12px 32px -16px rgba(0, 0, 0, 0.14); transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.al-card:hover { transform: translateY(-6px); }
+.al-px-card { position: static; height: 256px; }
+.al-card-copy { display: grid; gap: 14px; padding: 28px 28px 36px; }
+.al .al-card h3 { font: 400 36px/38px var(--serif); }
+.al .al-card p { font: 400 17px/26px var(--sans); letter-spacing: -0.09px; color: var(--mute); }
+
+.al-news { position: relative; overflow: hidden; padding: 144px 0 176px; text-align: center; background: linear-gradient(var(--bg), var(--end)); }
+.al-form { position: relative; display: flex; width: min(400px, 100%); height: 56px; margin: 32px auto 0; padding: 6px; border-radius: 50px; background: var(--card); box-shadow: 0 0 0 0.5px var(--hair), 0 2px 8px -2px rgba(0, 0, 0, 0.05), 0 4px 16px -4px rgba(0, 0, 0, 0.14); }
+.al-form:focus-within { box-shadow: 0 0 0 2px var(--link); }
+.al-form input { flex: 1; min-width: 0; padding: 0 20px; border: 0; outline: 0; background: none; color: var(--ink); font: 400 16px/20px var(--sans); }
+.al-form input::placeholder { color: var(--mute); }
+.al-form .al-hp { position: absolute; width: 1px; height: 1px; padding: 0; opacity: 0; pointer-events: none; }
+.al-form button { flex: none; padding: 0 20px; border: 0; border-radius: 60px; background: var(--btn); color: var(--btn-ink); font: 500 16px/20px var(--sans); cursor: pointer; transition: background 0.2s; }
+.al-form button:hover { background: #004d77; color: #fff; }
+.al-form button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.al .al-note { min-height: 24px; margin-top: 16px; font: 500 16px/24px var(--sans); }
+
+html.cy-dark .al { --bg: #07090b; --ink: #f3f1ee; --mute: rgba(243, 241, 238, 0.68); --link: #8cc4e4; --card: #10171d; --hair: rgba(255, 255, 255, 0.16); --end: #06324a; --btn: #f3f1ee; --btn-ink: #002233; }
+
+/* The dark footer keeps its own colour, so the dark gradient settles into it. */
+html.cy-dark .al-news { background: linear-gradient(var(--bg), var(--end) 58%, #0c1115); }
+
+/* Light mode: the shared nav and footer take this page's cream and gradient (their white is inline, hence !important). */
+html:not(.cy-dark) #main:has(.al) [data-framer-name="CTA + Footer"] ~ div :is(.framer-m2sj7, .framer-5RK92) { background-color: transparent !important; }
+html:not(.cy-dark) #main:has(.al) [data-framer-name="CTA + Footer"] ~ div .framer-m2sj7 { background-color: rgba(250, 249, 245, 0.9) !important; }
+html:not(.cy-dark) #main:has(.al) .framer-BXop4 { background: linear-gradient(#bcd8e8, #93bfd9) !important; }
+html:not(.cy-dark) #main:has(.al) .framer-BXop4 :is(p, a) { --framer-text-color: #22343f !important; }
+
+/* Arabic script: no tracking, taller lines, the site's sans */
+[dir="rtl"] .al { --serif: Inter, "Inter Placeholder", sans-serif; }
+[dir="rtl"] .al .al-h1 { font-size: 84px; line-height: 1.4; letter-spacing: 0; }
+[dir="rtl"] .al .al-letter, [dir="rtl"] .al .al-vision-t { font-size: 32px; line-height: 1.75; }
+[dir="rtl"] .al .al-h2 { font-size: 42px; line-height: 1.5; }
+[dir="rtl"] .al .al-card h3 { font-size: 28px; line-height: 1.5; }
+[dir="rtl"] .al .al-card p { letter-spacing: 0; line-height: 1.85; }
+
+@media (max-width: 1199.98px) {
+  .al-px-hero { display: none; }
+  .al-wrap { width: calc(100% - 80px); }
+  .al .al-h1 { font-size: 88px; line-height: 88px; }
+  .al-cards { gap: 16px; }
+}
+@media (max-width: 809.98px) {
+  .al-wrap { width: calc(100% - 32px); }
+  .al-hero { padding: 112px 0 32px; }
+  .al .al-h1 { font-size: 48px; line-height: 48px; }
+  .al-letter { gap: 28px; margin-top: 32px; font-size: 24px; line-height: 28px; }
+  .al .al-h2 { font-size: 32px; line-height: 36px; }
+  .al .al-vision-t { margin-top: 20px; font-size: 24px; line-height: 28px; }
+  .al-cards { grid-template-columns: minmax(0, 1fr); }
+  .al .al-cards { margin-top: 32px; }
+  .al-px-card { height: 192px; }
+  .al .al-card h3 { font-size: 30px; line-height: 32px; }
+  .al-vision { padding: 32px 0 48px; }
+  .al-news { padding: 88px 0 112px; }
+  [dir="rtl"] .al .al-h1 { font-size: 40px; }
+  [dir="rtl"] .al .al-letter, [dir="rtl"] .al .al-vision-t { font-size: 21px; }
+  [dir="rtl"] .al .al-h2 { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) { .al-card { transition: none; } .al-card:hover { transform: none; } }

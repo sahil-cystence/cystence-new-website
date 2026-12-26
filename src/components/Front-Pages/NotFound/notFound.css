@@ -8,3 +8,4 @@
 html.cy-dark .nf { --ink: #e9eef1; --link: #8cc0e0; }
 @media (max-width: 1199.98px) { .nf .nf-copy { width: calc(100% - 80px); padding: 0; font-size: 40px; } .nf-art { height: 480px; } }
 @media (max-width: 809.98px) { .nf { padding: 56px 0 80px; } .nf .nf-copy { width: calc(100% - 40px); margin-top: 32px; font-size: 28px; } .nf-art { height: 380px; } }
+[dir="rtl"] .nf .nf-copy { letter-spacing: 0; line-height: 1.5; }

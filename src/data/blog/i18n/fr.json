@@ -1,0 +1,523 @@
+{
+ "fbr-digital-invoicing-explained": {
+  "title": "La facturation électronique FBR expliquée",
+  "excerpt": "Ce que la facturation électronique demande à une entreprise au Pakistan, en termes simples, et comment Finards Lite traite chaque facture, du comptoir jusqu’à FBR IRIS.",
+  "body": [
+   "Si vous vendez au Pakistan, vous avez sans doute entendu dire que les factures doivent désormais « parler à la FBR ». L’expression recouvre une idée simple, mais avec beaucoup de détails derrière. Ce guide présente l’idée en termes simples, puis montre comment Finards Lite la met en œuvre au comptoir. Il s’agit d’un aperçu général, pas d’un conseil fiscal : les règles sont fixées par les autorités, elles évoluent avec le temps, et il vaut la peine de confirmer avec votre conseiller fiscal ce qui s’applique précisément à votre entreprise.",
+   "Ce que signifie la facturation électronique",
+   "Traditionnellement, une facture était un document entre un vendeur et un acheteur. L’administration fiscale n’en voyait qu’une synthèse, plus tard, dans une déclaration. La facturation électronique change le calendrier. Chaque facture est transmise par voie électronique au Federal Board of Revenue (FBR) au moment de son émission, et l’exemplaire de l’acheteur porte la preuve de cette transmission.",
+   "En pratique, cette preuve est généralement un QR code et une référence imprimés sur la facture. Toute personne qui détient la facture peut constater qu’elle existe dans les registres de la FBR, et pas seulement dans la comptabilité du vendeur.",
+   "Qui est concerné",
+   [
+    "**La FBR**, qui administre la taxe fédérale sur les ventes et gère IRIS, son système en ligne destiné aux contribuables.",
+    "**Les autorités fiscales provinciales**, comme la Punjab Revenue Authority (PRA) et le Sindh Revenue Board (SRB), qui administrent la taxe sur les services dans leur province.",
+    "**Le vendeur**, qui émet la facture et répond de son contenu.",
+    "**L’acheteur**, qui reçoit un exemplaire vérifiable."
+   ],
+   "Quelles entreprises doivent transmettre leurs factures, par quel canal et à partir de quelle date : ce sont ces autorités qui le décident et l’annoncent dans leurs propres avis officiels. Le périmètre peut s’élargir avec le temps, si bien qu’une entreprise non concernée une année peut l’être la suivante. Vérifiez la situation actuelle de votre secteur plutôt que de vous fier à ce qui s’appliquait à quelqu’un d’autre.",
+   {
+    "title": "Ceci n’est pas un conseil fiscal",
+    "text": "Cet article explique le principe général de la facturation électronique. Il ne dit pas si une règle précise s’applique à votre entreprise. Pour le savoir, consultez les derniers avis de la FBR, de la PRA ou du SRB, ou interrogez votre conseiller fiscal."
+   },
+   "Ce qui change au comptoir",
+   "Le plus grand changement pratique, c’est que les erreurs se voient plus tôt. Quand les factures sont transmises une par une, un taux de taxe erroné, un numéro d’immatriculation de l’acheteur manquant ou une quantité qui ne correspond pas au stock ne sont plus des détails à régler en fin de mois. L’erreur est enregistrée dès que la facture part.",
+   "Tout repose donc sur le point de vente. La personne au comptoir a besoin d’un logiciel qui saisit les bonnes informations du premier coup, sans qu’elle doive devenir fiscaliste.",
+   "Comment Finards Lite s’en charge",
+   "Finards Lite est l’application d’ERP et de facturation électronique de Cystence, propulsée par l’IA. La facturation électronique fait partie intégrante de l’enregistrement d’une vente ; ce n’est pas une étape séparée ajoutée en fin de journée.",
+   [
+    "**Vérification.** Chaque facture est vérifiée avant de quitter le comptoir : par exemple, que le NTN de l’acheteur est valide, que la taxe sur les ventes a été appliquée et que les quantités correspondent au stock.",
+    "**Signature.** La facture est signée d’un QR code.",
+    "**Synchronisation.** Elle est synchronisée avec FBR IRIS en temps réel, et la référence IRIS revient sur la facture.",
+    "**Comptabilisation.** Le stock est déduit et l’écriture passée au grand livre à partir de la même vente : les comptes et le registre fiscal racontent la même histoire."
+   ],
+   "La facturation PRA et SRB fonctionne de la même manière : une entreprise soumise à la fois à la taxe fédérale et aux taxes provinciales suit un seul processus au lieu de trois.",
+   "Une facture doit être juste avant d’être imprimée, et non corrigée après avoir été déclarée.",
+   "Garder des registres prêts",
+   "Transmettre chaque facture, c’est la moitié du travail. L’autre moitié consiste à pouvoir présenter vos registres quand on vous les demande. Dans Finards Lite, les registres FBR, PRA et SRB sont tenus prêts à côté du grand livre, et les journaux d’audit indiquent qui a modifié quoi, et quand. S’il faut préparer une déclaration ou répondre à une question d’une autorité, la piste qui va de la vente à la facture, puis à l’écriture comptable, est déjà là.",
+   "Les questions à poser à tout système de facturation",
+   "Que vous utilisiez Finards Lite ou non, ces questions vous aideront à comparer les solutions :",
+   [
+    "Le système vérifie-t-il la facture avant son émission, ou se contente-t-il de la transmettre après coup ?",
+    "La référence IRIS revient-elle et reste-t-elle rattachée à la facture ?",
+    "Les factures fédérales et provinciales sont-elles traitées au même endroit ?",
+    "Le stock et le grand livre se mettent-ils à jour à partir de la même vente, ou quelqu’un doit-il la ressaisir ?",
+    "Pouvez-vous voir qui a modifié une facture, et quand ?"
+   ],
+   "Par où commencer",
+   "Si vous voulez voir la facturation électronique fonctionner avec vos propres produits et succursales, vous pouvez essayer Finards Lite gratuitement pendant 14 jours, ou demander une démo : l’équipe Cystence vous guidera pas à pas."
+  ]
+ },
+ "inside-finards-lite": {
+  "title": "Au cœur de Finards Lite",
+  "excerpt": "Visite guidée du produit de Cystence déjà en service : comment une vente passe du comptoir au stock, au grand livre et à la FBR, et ce que fait Finards AI en chemin.",
+  "body": [
+   "Finards Lite est le produit que Cystence exploite aujourd’hui. C’est un ERP propulsé par l’IA, avec facturation électronique FBR, PRA et SRB et point de vente intégrés, conçu pour les entreprises en croissance au Pakistan. Cet article vous montre ce que cela signifie au quotidien.",
+   "Le problème auquel il répond",
+   "Dans une entreprise en croissance, ventes, stock, factures et paie arrivent de toutes les succursales. Tout garder en ordre devient un travail à part entière : une personne fait le rapprochement bancaire, une autre compte le stock, une troisième relance les paiements, et le propriétaire attend la fin du mois pour savoir si tout concorde.",
+   "Finards Lite enregistre tout au fil de l’eau et tient les comptes et les déclarations fiscales en ordre : les chiffres sont prêts quand vous en avez besoin, et non des semaines plus tard.",
+   "Une vente, suivie de bout en bout",
+   "Le plus simple pour comprendre Finards Lite est de suivre une seule vente.",
+   [
+    "Un client achète au comptoir. La facture est vérifiée avant de quitter le comptoir, signée d’un QR code et synchronisée avec FBR IRIS en temps réel.",
+    "Le stock des articles vendus est déduit dans cette succursale.",
+    "L’écriture est passée au grand livre, avec les informations du client, de la succursale, des taxes et du stock.",
+    "Quand le paiement apparaît dans le flux bancaire, le dépôt est rapproché et la facture est clôturée."
+   ],
+   "Personne ne ressaisit la vente dans un second système. Chaque étape s’appuie sur le même enregistrement.",
+   "Les modules",
+   "Autour de ce parcours se trouvent les modules dont une entreprise en croissance se sert chaque semaine :",
+   [
+    "**Finance :** grand livre, comptes et rapports, avec rapprochement bancaire et clôture mensuelle.",
+    "**Ventes et POS :** factures QR au comptoir, crédit client, retours et clôture quotidienne.",
+    "**Stock :** niveaux de stock par article et par succursale, alertes de réapprovisionnement, transferts entre succursales et inventaires.",
+    "**RH et paie :** salaires, présences, congés et dossiers du personnel.",
+    "**Tableaux de bord BI :** analyses des ventes et du stock pour toute l’entreprise."
+   ],
+   {
+    "title": "Essayez-le avec vos propres chiffres",
+    "text": "Finards Lite est proposé avec un **essai gratuit de 14 jours** : vous pouvez le voir fonctionner avec vos produits et vos succursales avant de vous décider."
+   },
+   "Le rôle de Finards AI",
+   "Finards AI est la partie du produit qui surveille les chiffres pour que personne n’ait à le faire. Il signale tôt les anomalies et suit les factures en retard, le stock faible et les tâches de fin de mois. Quand quelque chose demande de l’attention, il alerte la bonne personne et assure le suivi.",
+   "Le mot important est « signale ». Finards AI prépare le travail et explique pourquoi ; la décision vous appartient. Les approbations attendent la décision d’une personne, avec les chiffres et l’historique à côté : une décision prend quelques secondes, sans avoir à fouiller dans les dossiers.",
+   "Finards fait le travail comme vous le feriez. Vous approuvez, et il le termine dans toutes vos succursales.",
+   "Conçu pour des rôles différents",
+   "Chacun a besoin d’une partie différente des mêmes données. Un propriétaire veut une synthèse quotidienne des ventes, un compte de résultat en temps réel, la position de trésorerie et les approbations qui l’attendent. L’équipe finance veut des écritures passées au fil des ventes et des factures, et des registres fiscaux tenus prêts. Le comptoir veut des factures QR rapides et une clôture quotidienne sans perte de temps. L’équipe stock veut des alertes de réapprovisionnement avant qu’un rayon ne se vide.",
+   "Finards Lite donne à chaque rôle sa propre vue, et les rôles et les droits déterminent qui peut voir et modifier quoi.",
+   "Connecté à ce que vous utilisez déjà",
+   "Une entreprise part rarement de zéro. Finards Lite relie les flux bancaires, les tableurs, le matériel de caisse et les outils que vos équipes utilisent déjà. Plus il voit de choses, plus il peut en mener à bien.",
+   "Confidentiel et sécurisé",
+   "La comptabilité est une matière sensible. Finards Lite s’appuie sur l’accès par rôle et le SSO pour que chacun ne voie que ce dont son travail a besoin, chiffre les données avec TLS/SSL en transit et AES-256 au repos, conserve un journal d’audit de chaque modification et se sauvegarde automatiquement dans le cloud.",
+   "Pour commencer",
+   "Commencez l’essai gratuit de 14 jours, ou demandez une démo : l’équipe Cystence vous présentera Finards Lite en tenant compte de votre propre organisation."
+  ]
+ },
+ "running-every-branch-from-one-place": {
+  "title": "Gérer toutes vos succursales depuis un seul endroit",
+  "excerpt": "Quand une entreprise ouvre sa deuxième, troisième ou sixième succursale, le plus difficile est de garder des chiffres communs. Voici comment Finards Lite aborde le travail multi-succursales.",
+  "body": [
+   "Ouvrir une nouvelle succursale, c’est un problème que l’on aime avoir. Mais cela change aussi la façon de diriger l’entreprise. Avec un seul magasin, le propriétaire voit le stock et compte la caisse. Avec plusieurs, l’image arrive par morceaux : un appel d’un responsable, un tableur d’un autre, un ticket de clôture d’un troisième.",
+   "Cet article examine ce qui se dérègle quand les succursales se multiplient, et comment Finards Lite les maintient sur une seule comptabilité, pour que l’entreprise puisse grandir sans que l’administratif grossisse au même rythme.",
+   "Les difficultés des entreprises multi-succursales",
+   [
+    "**Des chiffres qui ne concordent pas.** Chaque succursale tient ses propres registres, et les totaux ne se rejoignent qu’en fin de mois, quand ils se rejoignent.",
+    "**Du stock au mauvais endroit.** Une succursale est à court d’un article qui dort dans les rayons d’une autre.",
+    "**Des transferts qui disparaissent.** Les marchandises quittent une succursale et arrivent dans une autre, mais les enregistrements ne suivent pas.",
+    "**Des réponses lentes.** Une question simple, comme les ventes du jour de toute l’entreprise, mobilise plusieurs personnes."
+   ],
+   "Un seul grand livre, plusieurs succursales",
+   "Dans Finards Lite, chaque succursale enregistre dans la même comptabilité. Une vente dans une ville et une facture fournisseur dans une autre aboutissent dans un seul grand livre, chacune rattachée à sa succursale. Comme les totaux proviennent des mêmes enregistrements, ils sont toujours justes, et un compte de résultat consolidé devient un simple rapport plutôt qu’un projet.",
+   "Les chiffres sur lesquels vous agissez doivent être ceux que voient vos responsables.",
+   "Une vue en direct des ventes, du stock et de la trésorerie",
+   "Les ventes, le stock et la trésorerie de chaque succursale sont réunis dans une vue en direct. Un propriétaire peut examiner toute l’entreprise, ou une seule succursale, sans attendre qu’on lui envoie un fichier. Les responsables de succursale voient leurs propres chiffres, et le siège les voit tous.",
+   "Un stock qui suit les marchandises",
+   "Le stock est suivi par article et par succursale, en temps réel. Quand une succursale transfère du stock à une autre, le transfert met à jour les deux succursales dès l’expédition : le système et les rayons restent en phase. Les alertes de réapprovisionnement sont émises par succursale avant qu’un rayon ne se vide, et le stock faible est trié par urgence pour que les articles les plus pressants passent en premier.",
+   {
+    "title": "Interrogez n’importe quelle succursale",
+    "text": "Comme toutes les succursales partagent un seul grand livre, vous pouvez poser une question sur les ventes, le stock ou la trésorerie, pour une succursale ou pour toutes, et obtenir la même réponse que dans les rapports."
+   },
+   "Repérer les écarts à temps",
+   "Même avec un seul grand livre, des erreurs surviennent : un inventaire saisi deux fois, ou une livraison réceptionnée dans la mauvaise succursale. Finards signale les différences avant qu’elles n’atteignent vos rapports, et Finards AI attire l’attention sur les anomalies pour que quelqu’un puisse vérifier tant que les détails sont encore frais.",
+   "Qui voit quoi",
+   "Plus de succursales, c’est plus de personnes dans le système. Les rôles et les droits permettent de garder la maîtrise. Un caissier travaille à son propre comptoir, un responsable de succursale voit sa succursale, l’équipe finance et les propriétaires voient toute l’entreprise. Les journaux d’audit enregistrent qui a modifié quoi, et quand : une question sur une écriture trouve sa réponse dans l’historique, pas dans la mémoire de quelqu’un.",
+   "Une liste de contrôle avant de passer au multi-succursales",
+   "Si vous êtes sur le point d’ouvrir une autre succursale, mieux vaut régler d’abord ces points :",
+   [
+    "Décidez de quels chiffres chaque succursale est responsable, et qui valide sa clôture quotidienne.",
+    "Convenez de la façon dont les transferts de stock sont demandés, approuvés et réceptionnés.",
+    "Définissez les rôles pour que chacun voie ce dont son travail a besoin, et rien de plus.",
+    "Choisissez les quelques chiffres que vous voulez voir chaque matin pour toutes les succursales.",
+    "Assurez-vous que toutes les succursales émettent leurs factures de la même façon, y compris la transmission à la FBR, à la PRA ou au SRB lorsqu’elle s’applique."
+   ],
+   "Essayez-le dans vos succursales",
+   "Finards Lite est conçu exactement pour cela. Vous pouvez l’essayer gratuitement pendant 14 jours, ou demander une démo pour voir comment il s’adapterait à vos succursales, à votre stock et à votre clôture quotidienne."
+  ]
+ },
+ "meet-nova-an-erp-for-the-whole-enterprise": {
+  "title": "Découvrez NOVA : un ERP pour toute l’entreprise",
+  "excerpt": "NOVA est l’ERP d’entreprise complet de Cystence, en cours de développement pour réunir finance, opérations, production et personnel sur une seule plateforme. Voici ce qu’il est conçu pour couvrir.",
+  "body": [
+   "Finards Lite a été créé pour les entreprises en croissance qui ont besoin d’une comptabilité, d’un stock et d’une facturation en ordre. Les grandes organisations ont besoin de plus : plus de services, plus de processus et plus de personnes qui dépendent des mêmes données. NOVA est l’ERP de Cystence qui leur est destiné.",
+   "NOVA est développé pour couvrir l’ensemble des fonctionnalités que les grandes organisations attendent d’une suite ERP d’entreprise complète. Cet article explique ce que recouvre ce périmètre, et pourquoi nous le construisons comme une seule plateforme.",
+   "Pourquoi une plateforme unique est importante",
+   "Dans beaucoup de grandes organisations, chaque service utilise son propre système. La finance clôture les comptes à un endroit, l’entrepôt compte le stock à un autre, les RH gèrent la paie dans un troisième. Chaque passage de l’un à l’autre est un fichier, une importation ou une personne qui ressaisit des chiffres, et chacun est une occasion pour les chiffres de diverger.",
+   "NOVA est conçu pour que ces services travaillent sur les mêmes données. Un bon de commande, les marchandises reçues au titre de cette commande, la facture du fournisseur et le paiement deviennent les étapes d’un seul processus, et non quatre enregistrements dans quatre systèmes.",
+   "Un ERP d’entreprise ne vaut que par la cohérence entre ses modules.",
+   "Ce que NOVA est conçu pour couvrir",
+   "Le périmètre est volontairement large. Les modules de NOVA sont prévus pour couvrir :",
+   [
+    "**Finance :** le grand livre, les dettes fournisseurs, les créances clients et le reporting financier.",
+    "**Contrôle de gestion :** les budgets, le suivi des coûts et la vision interne de là où l’argent se gagne et se dépense.",
+    "**Ventes et distribution :** commandes, livraisons et facturation.",
+    "**Achats et stocks :** achats, fournisseurs, marchandises reçues et stock.",
+    "**Gestion d’entrepôt :** où les marchandises sont stockées et comment elles circulent dans l’entrepôt.",
+    "**Planification de la production :** quoi fabriquer, quand et avec quelles matières.",
+    "**Gestion de la qualité :** les inspections et les enregistrements qualité, rattachés aux marchandises concernées.",
+    "**Maintenance des installations :** les équipements et le travail nécessaire pour les garder en marche.",
+    "**Projets :** planification, coûts et avancement des projets.",
+    "**Gestion du capital humain :** les RH, des dossiers du personnel à la paie."
+   ],
+   {
+    "title": "Où en est NOVA",
+    "text": "NOVA est en cours de développement actif, et nous n’annonçons pas de dates ici. Si votre organisation envisage un ERP d’entreprise, contactez-nous et nous vous dirons où en sont les modules dont vous avez besoin."
+   },
+   "Les personnes font partie du système",
+   "On traite souvent les RH comme distinctes du « vrai » ERP. Dans NOVA, elles font partie de la même plateforme. Les dossiers du personnel, les présences et la paie côtoient les budgets, les projets et la production auxquels chacun consacre ses journées : les coûts de main-d’œuvre apparaissent là où se prennent les décisions.",
+   "Fort de ce que Finards Lite nous a appris",
+   "NOVA partage la philosophie de Finards Lite. Chaque transaction doit porter son contexte. Chaque modification doit être enregistrée. Chacun doit voir ce dont son travail a besoin. Et le logiciel doit se charger des tâches courantes, signaler ce qui semble anormal et laisser les décisions aux personnes.",
+   "Finards Lite le fait déjà pour les entreprises en croissance : un seul grand livre pour toutes les succursales, des factures vérifiées avant de quitter le comptoir, des journaux d’audit et un accès par rôle. NOVA applique la même réflexion aux processus d’une grande organisation.",
+   "Finards Lite ou NOVA ?",
+   "En bref, c’est une question de taille et de périmètre.",
+   [
+    "**Finards Lite** s’adresse aux entreprises en croissance qui veulent un ERP, une facturation électronique et un POS fonctionnant ensemble dès aujourd’hui, avec un essai gratuit de 14 jours.",
+    "**NOVA** s’adresse aux organisations qui ont besoin de l’ensemble des modules d’entreprise, de la finance et du contrôle de gestion à la production, à la maintenance et à la paie, sur une seule plateforme."
+   ],
+   "Beaucoup d’entreprises commencent avec Finards Lite. Le moment où NOVA devient pertinent dépend moins de l’effectif que du nombre de services qui doivent travailler sur les mêmes chiffres, et de ce qu’il en coûte quand ce n’est pas le cas. Si vos équipes finance, opérations et RH passent leur mois à rapprocher les tableurs les unes des autres, c’est un signe.",
+   "Parlons-en",
+   "Si NOVA semble correspondre aux besoins de votre organisation, prenez rendez-vous avec l’équipe Cystence. Nous vous écouterons décrire votre fonctionnement actuel et vous dirons franchement où NOVA peut vous aider."
+  ]
+ },
+ "from-screens-to-devices-cystence-iot": {
+  "title": "Des écrans aux appareils : Cystence IoT",
+  "excerpt": "Cystence a toujours développé des logiciels pour écrans. Avec Cystence IoT, nous les portons sur des appareils physiques, en commençant par une serrure numérique pour PSO dans le cadre du programme Asaan Safar.",
+  "body": [
+   "Jusqu’ici, les logiciels Cystence ont surtout vécu sur des écrans : le comptoir où l’on imprime une facture, l’ordinateur où l’on clôture les comptes, le téléphone où un propriétaire consulte les ventes du jour. Avec Cystence IoT, cela change. Nous développons désormais des logiciels qui fonctionnent sur des appareils physiques et communiquent avec eux.",
+   "Ce que nous développons",
+   "Le premier projet de Cystence IoT est une serrure numérique pour PSO dans le cadre du programme Asaan Safar. Elle est en cours de développement, et cet article n’est pas le lieu pour des détails que nous ne pouvons pas encore partager. Ce que nous pouvons partager, c’est notre façon d’aborder le passage des écrans aux appareils, et pourquoi il s’accorde avec tout ce que nous développons par ailleurs.",
+   {
+    "title": "En développement",
+    "text": "La serrure numérique pour PSO est en cours de réalisation. Nous en dirons plus quand il y aura plus à dire."
+   },
+   "Pourquoi les appareils sont différents",
+   "Un logiciel sur écran évolue dans un environnement indulgent. Si une page ne se charge pas, l’utilisateur l’actualise. Si un rapport est faux, on peut le relancer. Les appareils n’ont pas ce luxe :",
+   [
+    "**Ils vivent dans le monde réel.** La chaleur, la poussière et les coupures de courant sont des conditions normales, pas des cas exceptionnels.",
+    "**La connexion va et vient.** Un appareil doit se comporter correctement quand le réseau est lent ou absent, et rattraper son retard quand il revient.",
+    "**Les actions sont physiques.** Quand une serrure s’ouvre ou reste fermée, il n’y a pas de bouton « annuler ».",
+    "**Ils sont difficiles d’accès.** Réparer un appareil peut obliger quelqu’un à se déplacer : les mises à jour et les diagnostics doivent donc fonctionner à distance."
+   ],
+   "Les principes que nous conservons",
+   "Les habitudes qui façonnent Finards Lite s’appliquent avec encore plus de force dès que le logiciel touche au monde physique.",
+   "Chaque action enregistrée",
+   "Dans Finards Lite, les journaux d’audit indiquent qui a modifié quoi, et quand. Un appareil qui contrôle un accès a besoin du même principe : un historique fiable des événements, conservé même lorsque l’appareil est hors ligne et transmis dès qu’il se reconnecte.",
+   "Les bonnes personnes, et elles seules",
+   "Dans Finards Lite, les rôles et les droits déterminent qui peut faire quoi. Sur un appareil physique, la même question pèse plus lourd, car l’action se produit dans le monde réel et non sur un écran.",
+   "Vérifier avant d’agir",
+   "Finards Lite vérifie chaque facture avant qu’elle ne quitte le comptoir. Les appareils doivent valider une demande avant de l’exécuter, et se mettre en sécurité quand quelque chose ne colle pas.",
+   "Quand un logiciel peut ouvrir une serrure, « vérifier avant d’agir » n’est plus une simple bonne pratique : c’est tout le travail.",
+   "Notre approche du logiciel lié au matériel",
+   "Quelques règles pratiques guident ce travail :",
+   [
+    "**Partir des cas de panne.** Décider de ce qui doit se passer quand l’alimentation, le réseau ou un composant tombe en panne, avant de concevoir le scénario idéal.",
+    "**Garder l’appareil simple.** L’appareil fait ce qui doit se faire sur place ; tout le reste se trouve dans un logiciel que l’on peut mettre à jour.",
+    "**Traiter les journaux comme une fonctionnalité.** Sans bons journaux, un appareil distant est une boîte noire.",
+    "**Respecter la personne qui l’utilise.** Quiconque se tient devant l’appareil doit comprendre ce qu’il fait et pourquoi."
+   ],
+   "Là où les appareils rejoignent le reste de Cystence",
+   "Les appareils sont surtout utiles quand ils se connectent aux systèmes dont une entreprise se sert déjà. Cystence développe aujourd’hui un ERP, la facturation électronique et un POS ; l’IoT étend cela aux lieux physiques où le travail se fait. L’intégration IoT pour le contrôle d’accès et la vidéosurveillance IA figure aussi sur la liste de nos prochaines étapes.",
+   "L’équipe qui développe Finards Lite est aussi celle qui développe Cystence IoT : les enseignements circulent donc dans les deux sens. Travailler avec des appareils nous rend plus attentifs au comportement hors ligne et à la clarté des historiques, et ces habitudes reviennent dans les logiciels que nos clients utilisent chaque jour.",
+   "À suivre",
+   "Cystence IoT prend place aux côtés de Finards Lite, de NOVA et de notre logiciel de gestion hôtelière, lui aussi en cours de développement. Si vous travaillez sur un projet où le logiciel doit rencontrer des appareils physiques, nous serions heureux d’en entendre parler."
+  ]
+ },
+ "why-audit-trails-and-roles-matter": {
+  "title": "Pourquoi la piste d’audit et les rôles sont importants",
+  "excerpt": "Deux fonctionnalités qui rendent rarement une démo passionnante, mais qui comptent le plus quand quelque chose tourne mal. Comment les journaux d’audit et l’accès par rôle protègent vos comptes.",
+  "body": [
+   "Demandez à un chef d’entreprise ce qu’il attend d’un logiciel de comptabilité : il vous parlera de factures, de stock et de rapports. La piste d’audit et les rôles utilisateurs sont rarement évoqués. Ce sont des fonctionnalités discrètes, et elles comptent surtout le jour où quelque chose tourne mal.",
+   "Une histoire familière",
+   "Un inventaire ne correspond pas. Le solde d’un client semble faux. Le total d’une facture a changé après l’impression. Dans une entreprise sans piste d’audit, l’enquête commence par des questions au personnel et se termine par une supposition. Dans une entreprise qui en a une, elle commence par l’historique.",
+   "Ce qu’est une piste d’audit",
+   "Une piste d’audit, ou journal d’audit, est un historique des modifications : qui a modifié quoi, et quand. Elle ne remplace pas les données ; elle les accompagne et raconte leur histoire. Une piste d’audit utile est :",
+   [
+    "**Complète.** Les modifications sont enregistrées au fur et à mesure, et pas seulement celles que quelqu’un a pensé à noter.",
+    "**Nominative.** Chaque modification est rattachée à une personne identifiée, pas à un compte partagé.",
+    "**Horodatée.** Vous pouvez remettre les événements dans l’ordre et voir ce qui s’est passé en premier.",
+    "**Lisible.** Une personne qui n’était pas présente peut comprendre ce qui s’est passé."
+   ],
+   "Rôles et droits",
+   "Les rôles déterminent ce que chacun peut voir et faire. Un caissier doit pouvoir émettre des factures à son comptoir. Un responsable de succursale doit voir sa succursale. L’équipe finance a besoin du grand livre. Le propriétaire a besoin d’une vue complète, approbations comprises.",
+   "Sans rôles, tout le monde voit tout et peut tout modifier. C’est pratique, jusqu’au jour où cela ne l’est plus. Avec des rôles, chacun voit ce dont son travail a besoin, les erreurs restent contenues et les chiffres sensibles restent entre les mains de ceux qui en sont responsables.",
+   "Les rôles déterminent qui peut modifier un enregistrement. La piste d’audit montre qui l’a fait.",
+   "Pourquoi ils fonctionnent mieux ensemble",
+   "Les rôles et la piste d’audit répondent à des questions différentes. Les rôles relèvent de la prévention : qui est autorisé à faire quoi. La piste d’audit relève de la preuve : ce qui s’est réellement passé. L’un sans l’autre est plus faible. Des rôles sans piste d’audit vous laissent incapable d’expliquer une modification. Une piste d’audit sans rôles enregistre des problèmes qui n’auraient jamais dû être possibles.",
+   "Ensemble, ils rendent aussi le quotidien plus serein. Chacun peut agir sans craindre qu’une erreur soit imputée à la mauvaise personne, et les propriétaires peuvent déléguer sans perdre de vue ce qui se fait en leur nom.",
+   "Pourquoi c’est encore plus important avec la facturation électronique",
+   "Quand les factures sont transmises à la FBR dès leur émission, l’enregistrement qui existe hors de votre entreprise est figé très tôt. Vos registres internes doivent être tout aussi clairs. Si une question vous est posée sur une facture, vous voulez pouvoir montrer qui l’a émise, ce qu’elle contenait et ce qu’elle est devenue ensuite.",
+   {
+    "title": "Un test simple",
+    "text": "Prenez n’importe quelle facture du mois dernier. Pouvez-vous dire qui l’a créée, qui l’a modifiée et quand, **sans demander à personne** ? Sinon, votre piste d’audit présente des lacunes."
+   },
+   "Comment Finards Lite s’en charge",
+   [
+    "**Accès par rôle et SSO**, pour que chacun ne voie que ce dont son travail a besoin.",
+    "**Journaux d’audit** qui indiquent qui a modifié quoi, et quand.",
+    "**Approbations** qui attendent la bonne personne : les gros achats attendent le feu vert du propriétaire.",
+    "**Chiffrement** TLS/SSL en transit et AES-256 au repos, avec en plus des **sauvegardes cloud automatiques**."
+   ],
+   "Mettre de l’ordre chez vous",
+   "Quel que soit votre logiciel, quelques habitudes permettent de tirer parti des rôles et de la piste d’audit :",
+   [
+    "Donnez à chacun son propre identifiant. Les comptes partagés vident la piste d’audit de son sens.",
+    "Associez les rôles aux postes, pas aux personnes, et révisez-les quand quelqu’un change de poste ou s’en va.",
+    "Décidez quelles actions exigent une approbation, et qui la donne.",
+    "Consultez régulièrement le journal d’audit, et pas seulement quand quelque chose a mal tourné."
+   ],
+   "Rien de tout cela n’exige une grande équipe informatique. Il faut décider que l’historique compte, et disposer d’un logiciel qui le tient sans effort supplémentaire pour ceux qui font le travail.",
+   "Si vous souhaitez voir comment les rôles, les approbations et les journaux d’audit fonctionnent en pratique, essayez Finards Lite gratuitement pendant 14 jours ou demandez une démo à l’équipe Cystence."
+  ]
+ },
+ "cystence-for-retail": {
+  "title": "Cystence pour le commerce de détail",
+  "excerpt": "Des factures QR rapides au comptoir, un stock qui suit chaque vente et les mêmes chiffres pour tous vos magasins.",
+  "body": [
+   "Dans le commerce de détail, tout se joue au comptoir. La file attend, la facture doit être juste et le stock en rayon doit correspondre à ce qu’affiche le système. Finards Lite est conçu précisément pour ce moment, et pour tout ce qui suit.",
+   "Au comptoir",
+   [
+    "**Les factures QR** sont vérifiées avant de quitter le comptoir et synchronisées avec la FBR, la PRA et le SRB en temps réel.",
+    "**Le crédit client, les retours et la clôture quotidienne** font partie du même module Ventes et POS.",
+    "**Le matériel de caisse** que vous utilisez déjà peut être connecté."
+   ],
+   "Derrière le comptoir",
+   "Chaque vente déduit le stock de la succursale qui l’a réalisée et passe au grand livre avec les informations du client, de la succursale, des taxes et du stock. Personne ne ressaisit les ventes dans un second système en fin de journée.",
+   "Le stock est suivi par article et par succursale et trié par urgence, pour réapprovisionner avant que les rayons ne se vident. Finards AI signale le stock faible, les paiements en retard et les variations inhabituelles de la marge, et prévient la bonne personne.",
+   "Plus d’un magasin",
+   "Chaque succursale enregistre dans la même comptabilité, et les transferts mettent à jour les deux succursales dès l’expédition. Les propriétaires voient les ventes, le stock et la trésorerie d’un magasin ou de tous, sans attendre la fin du mois.",
+   {
+    "title": "Essayez-le",
+    "text": "Finards Lite est proposé avec un **essai gratuit de 14 jours**. Commencez-le dès maintenant, ou demandez une démo : l’équipe Cystence vous le présentera en tenant compte de vos produits et de vos succursales."
+   }
+  ]
+ },
+ "cystence-for-distribution": {
+  "title": "Cystence pour la distribution",
+  "excerpt": "Le stock de tous vos entrepôts et succursales, des transferts qui mettent à jour les deux côtés et des factures justes du premier coup.",
+  "body": [
+   "Un distributeur vit entre fournisseurs et clients. Les marchandises entrent, circulent entre les sites et ressortent, et chaque mouvement est associé à un coût, une ligne de taxe et un client. Le plus difficile est de garder tout cela dans une même vue d’ensemble.",
+   "Les mêmes chiffres pour tous",
+   "Dans Finards Lite, chaque succursale et chaque site enregistrent dans la même comptabilité. Un transfert de stock met à jour les deux côtés dès l’expédition : l’expéditeur et le destinataire sont toujours d’accord sur ce qui se trouve où.",
+   [
+    "**Niveaux de stock par article et par site**, avec alertes de réapprovisionnement et inventaires.",
+    "**Factures de vente** vérifiées avant transmission et synchronisées avec la FBR, la PRA et le SRB.",
+    "**Crédit client** et paiements rapprochés des factures à mesure que les dépôts arrivent dans le flux bancaire."
+   ],
+   "Savoir où passe la marge",
+   "Pour un distributeur, une petite variation du coût fournisseur peut grignoter la marge sans bruit. Finards AI surveille le coût des marchandises et la marge dans toute l’entreprise et signale tôt les variations, avec les fournisseurs et les dates en cause, pour que vous puissiez agir avant la fin du mois.",
+   "Quand vous voyez plus grand",
+   "C’est pour les structures plus importantes, avec des entrepôts, de la planification et plusieurs sociétés, que NOVA Enterprise est développé : ventes et distribution, gestion des articles et gestion d’entrepôt sur des données de base partagées. NOVA est en cours de développement actif ; contactez-nous pour savoir où en sont les modules dont vous avez besoin.",
+   {
+    "title": "Essayez-le",
+    "text": "Finards Lite est proposé avec un **essai gratuit de 14 jours**. Commencez-le dès maintenant, ou demandez une démo : l’équipe Cystence vous le présentera en tenant compte de vos produits et de vos succursales."
+   }
+  ]
+ },
+ "cystence-for-manufacturing": {
+  "title": "Cystence pour l’industrie",
+  "excerpt": "Achats, stock et ventes dans un seul grand livre aujourd’hui, et planification de la production, qualité et maintenance dans NOVA Enterprise.",
+  "body": [
+   "Un fabricant achète des matières, les transforme en produits et les vend, souvent sur plusieurs sites. Chaque étape modifie le stock et les coûts, et chacune doit aboutir dans la comptabilité et les registres fiscaux.",
+   "Gérer l’entreprise avec Finards Lite",
+   "Finards Lite couvre aujourd’hui le volet financier de ce parcours : achats et factures fournisseurs, stock par article et par succursale, ventes avec facturation électronique FBR, PRA et SRB, paie et un seul grand livre où chaque succursale enregistre. Finards AI signale le stock faible, les paiements en retard et les variations du coût des marchandises dès qu’ils surviennent.",
+   "L’usine elle-même : NOVA Enterprise",
+   "Planifier l’usine est le rôle de NOVA Enterprise, l’ERP de Cystence pour les organisations entières. Ses modules d’opérations sont conçus pour partager postes de travail et articles avec la logistique :",
+   [
+    "**Planification de la production :** calcul des besoins en matières, nomenclatures, gammes et postes de travail, ordres de fabrication et planification des capacités.",
+    "**Gestion de la qualité :** plans d’inspection, lots et résultats d’inspection, avis qualité.",
+    "**Maintenance des installations :** équipements, plans de maintenance préventive, ordres de maintenance et suivi des coûts."
+   ],
+   {
+    "title": "Où en est NOVA",
+    "text": "NOVA est en cours de développement actif, et nous n’annonçons pas de dates ici. Contactez-nous et nous vous dirons où en sont les modules dont vous avez besoin."
+   }
+  ]
+ },
+ "cystence-for-automotive": {
+  "title": "Cystence pour les entreprises automobiles",
+  "excerpt": "Stock de pièces, ventes d’atelier et de showroom, et factures prêtes pour le fisc dans chaque succursale.",
+  "body": [
+   "Les entreprises automobiles, des vendeurs de pièces aux ateliers et aux showrooms, gèrent un stock important aux références nombreuses, vendu sur plusieurs comptoirs et succursales. Chaque vente exige une facture correcte, et chaque pièce vendue doit sortir du stock.",
+   "Pièces et stock",
+   "Finards Lite suit le stock par article et par succursale, avec alertes de réapprovisionnement, transferts entre succursales et inventaires. Quand une pièce est vendue, le stock est déduit dans cette succursale et la vente passe au grand livre avec les informations de taxe et du client.",
+   "Des factures qui passent les contrôles",
+   "Chaque facture est vérifiée avant de quitter le comptoir, signée d’un QR code et synchronisée avec la FBR en temps réel, avec prise en charge de la PRA et du SRB pour les services. Le crédit client et les paiements sont rapprochés des factures à mesure que les dépôts arrivent.",
+   "Dans toutes les succursales",
+   "Chaque succursale enregistre dans la même comptabilité, pour des totaux toujours justes. Les propriétaires peuvent interroger Finards AI sur les ventes, le stock ou la trésorerie, pour une succursale ou pour toutes, en anglais ou en ourdou courant.",
+   {
+    "title": "Essayez-le",
+    "text": "Finards Lite est proposé avec un **essai gratuit de 14 jours**. Commencez-le dès maintenant, ou demandez une démo : l’équipe Cystence vous le présentera en tenant compte de vos produits et de vos succursales."
+   }
+  ]
+ },
+ "cystence-for-smes": {
+  "title": "Cystence pour les petites entreprises et les entreprises en croissance",
+  "excerpt": "Comptabilité, facturation, stock et paie dans une seule application, sans recruter une équipe pour les tenir en ordre.",
+  "body": [
+   "Dans une petite entreprise, le propriétaire est souvent à la fois comptable, magasinier et chargé des relances de paiement. Finards Lite est fait pour cette étape : une seule application qui enregistre les ventes, le stock, les factures et la paie au fil de l’eau, et tient les comptes et les déclarations fiscales en ordre.",
+   "Ce que vous réunissez au même endroit",
+   [
+    "**Finance :** grand livre, comptes et rapports, avec rapprochement bancaire et clôture mensuelle.",
+    "**Ventes et POS :** factures QR au comptoir, crédit client, retours et clôture quotidienne.",
+    "**Stock :** stock par article et par succursale, alertes de réapprovisionnement et inventaires.",
+    "**RH et paie :** salaires, présences, congés et dossiers du personnel.",
+    "**Finards AI :** analyses des ventes et du stock, et rappels pour ce qui demande votre attention."
+   ],
+   "La conformité sans la paperasse",
+   "La facturation électronique FBR, PRA et SRB est intégrée dès le premier jour. Chaque facture est vérifiée avant d’être transmise, pour qu’un chiffre erroné n’arrive jamais jusqu’à l’administration fiscale.",
+   "De la place pour grandir",
+   "Quand vous ouvrez une deuxième succursale, elle enregistre dans la même comptabilité. Notre équipe au Pakistan se charge de la mise en place, du transfert de vos données depuis des tableurs ou un ancien système, et de la formation.",
+   {
+    "title": "Essayez-le",
+    "text": "Finards Lite est proposé avec un **essai gratuit de 14 jours**. Commencez-le dès maintenant, ou demandez une démo : l’équipe Cystence vous le présentera en tenant compte de vos produits et de vos succursales."
+   }
+  ]
+ },
+ "digital-invoicing-with-finards-lite": {
+  "title": "Facturer avec Finards Lite",
+  "excerpt": "Chaque facture est vérifiée, signée d’un QR code et synchronisée avec la FBR, la PRA et le SRB avant de quitter le comptoir.",
+  "body": [
+   "La facturation est le point de rencontre des ventes, du stock et des taxes. Dans Finards Lite, ce n’est pas une étape séparée en fin de journée : c’est la façon même dont une vente est enregistrée.",
+   "Comment une facture est traitée",
+   [
+    "**Vérification.** Avant de quitter le comptoir, la facture est vérifiée : par exemple, que le NTN de l’acheteur est valide, que la taxe sur les ventes a été appliquée et que les quantités correspondent au stock.",
+    "**Signature.** Elle est signée d’un QR code qui permet à l’acheteur de confirmer qu’elle a été transmise.",
+    "**Synchronisation.** Elle est synchronisée avec FBR IRIS en temps réel, avec prise en charge de la PRA et du SRB pour les services.",
+    "**Comptabilisation.** Le stock est déduit et l’écriture passée au grand livre, avec les informations du client, de la succursale et des taxes."
+   ],
+   "Après la vente",
+   "Quand le paiement apparaît dans le flux bancaire, le dépôt est rapproché et la facture est clôturée. Les factures en retard sont signalées par Finards AI, qui alerte la bonne personne et assure le suivi.",
+   "Pour mieux comprendre ce que la facturation électronique demande à une entreprise au Pakistan, lisez notre guide : La facturation électronique FBR expliquée.",
+   {
+    "title": "Essayez-le",
+    "text": "Finards Lite est proposé avec un **essai gratuit de 14 jours**. Commencez-le dès maintenant, ou demandez une démo : l’équipe Cystence vous le présentera en tenant compte de vos produits et de vos succursales."
+   }
+  ]
+ },
+ "retail-pos-with-finards-lite": {
+  "title": "Le POS de détail avec Finards Lite",
+  "excerpt": "Un point de vente qui est aussi votre grand livre, votre état du stock et votre registre fiscal.",
+  "body": [
+   "La plupart des systèmes de point de vente enregistrent la vente et laissent le reste pour plus tard. Le module Ventes et POS de Finards Lite enregistre la vente une seule fois, et tout le reste en découle.",
+   "Ce que le comptoir y gagne",
+   [
+    "**Des factures QR rapides**, vérifiées et synchronisées avec la FBR, la PRA et le SRB en temps réel.",
+    "**Le crédit client et les retours** gérés au comptoir.",
+    "**Une clôture quotidienne rapide**, qui correspond à ce que disent déjà les comptes.",
+    "**Le matériel de caisse** que vous utilisez déjà, connecté."
+   ],
+   "Ce que le reste de l’entreprise y gagne",
+   "Chaque vente déduit le stock de la succursale et passe au grand livre. Les propriétaires voient une synthèse quotidienne des ventes et un compte de résultat en temps réel ; l’équipe stock reçoit des alertes de réapprovisionnement avant qu’un rayon ne se vide. Les rôles et les droits déterminent qui, au comptoir, peut voir et modifier quoi.",
+   {
+    "title": "Essayez-le",
+    "text": "Finards Lite est proposé avec un **essai gratuit de 14 jours**. Commencez-le dès maintenant, ou demandez une démo : l’équipe Cystence vous le présentera en tenant compte de vos produits et de vos succursales."
+   }
+  ]
+ },
+ "inventory-with-finards-lite": {
+  "title": "La gestion du stock avec Finards Lite",
+  "excerpt": "Stock par article et par succursale, alertes de réapprovisionnement, transferts et inventaires, tous reliés à la même comptabilité.",
+  "body": [
+   "Le stock, c’est de l’argent qui dort sur une étagère. S’il est insuffisant, vous perdez des ventes ; s’il est excessif, votre trésorerie est immobilisée. Finards Lite garde le stock en phase avec les ventes et les achats, pour que vous sachiez où il se trouve et ce qu’il vaut.",
+   "Ce qu’il suit",
+   [
+    "**Les niveaux de stock par article et par succursale**, mis à jour au fil des ventes et des achats.",
+    "**Les alertes de réapprovisionnement**, triées par urgence, pour réapprovisionner avant que les rayons ne se vident.",
+    "**Les transferts entre succursales**, qui mettent à jour les deux succursales dès l’expédition.",
+    "**Les inventaires**, pour comparer le système aux rayons."
+   ],
+   "Relié à la comptabilité",
+   "Chaque mouvement de stock est enregistré dans le même grand livre que les ventes et les factures : la valeur du stock dans vos rapports est celle du stock dans vos succursales. Finards AI signale le stock faible et les variations inhabituelles, et vous pouvez l’interroger sur le stock d’une succursale ou de toutes.",
+   {
+    "title": "Essayez-le",
+    "text": "Finards Lite est proposé avec un **essai gratuit de 14 jours**. Commencez-le dès maintenant, ou demandez une démo : l’équipe Cystence vous le présentera en tenant compte de vos produits et de vos succursales."
+   }
+  ]
+ },
+ "purchasing-with-cystence": {
+  "title": "Les achats avec Cystence",
+  "excerpt": "Des factures fournisseurs et approbations dans Finards Lite au processus complet dans NOVA Enterprise, de la demande d’achat au paiement.",
+  "body": [
+   "Ce que vous achetez détermine ce que vous pouvez vendre et ce que cela vous coûte. Les achats fonctionnent mieux lorsqu’ils font partie du même système que le stock et la finance, et non d’un tableur à part.",
+   "Dans Finards Lite",
+   "Les factures fournisseurs passent au grand livre au fur et à mesure, et le stock reçu met à jour la succursale qui l’a réceptionné. Les approbations d’achat attendent la décision d’une personne, avec les chiffres et l’historique à côté : par exemple, si le budget d’achat du trimestre couvre encore une commande au tarif du mois dernier. Finards AI signale les variations de coût fournisseur qui font bouger votre marge.",
+   "Dans NOVA Enterprise",
+   "Pour les grandes organisations, NOVA est conçu pour gérer les achats du premier document à la comptabilisation finale : une demande d’achat devient une commande, la réception des marchandises met à jour le stock, le contrôle des factures rapproche les trois documents et le paiement solde le compte du fournisseur, chaque étape étant enregistrée au grand livre au fur et à mesure. L’évaluation des fournisseurs, les contrats et les programmes de livraison font partie de son module de gestion des articles.",
+   {
+    "title": "Où en est NOVA",
+    "text": "NOVA est en cours de développement actif, et nous n’annonçons pas de dates ici. Parlez-nous des modules dont vous avez besoin."
+   }
+  ]
+ },
+ "hr-and-payroll-with-cystence": {
+  "title": "RH et paie avec Cystence",
+  "excerpt": "Salaires, présences, congés et dossiers du personnel dans Finards Lite, et une gestion complète du capital humain dans NOVA.",
+  "body": [
+   "La paie est l’un des plus gros postes de dépense d’une entreprise, et l’un des plus sujets aux erreurs lorsqu’elle est tenue dans un tableur à part. Cystence garde le personnel et la paie dans le même système que la comptabilité.",
+   "Dans Finards Lite",
+   [
+    "**Les salaires**, enregistrés dans le même grand livre que les ventes et les factures.",
+    "**Les présences et les congés**, enregistrés pour chaque personne.",
+    "**Les dossiers du personnel**, réunis au même endroit, avec des rôles et des droits qui déterminent qui peut les voir."
+   ],
+   "Dans NOVA Enterprise",
+   "Le module de capital humain de NOVA est conçu pour des organisations entières : gestion de l’organisation, administration du personnel, paie, gestion des temps, recrutement et gestion de la performance, avec chaque heure travaillée rattachée à son coût.",
+   {
+    "title": "Où en est NOVA",
+    "text": "NOVA est en cours de développement actif, et nous n’annonçons pas de dates ici. Parlez-nous des modules dont vous avez besoin."
+   }
+  ]
+ },
+ "integrations": {
+  "title": "Les intégrations Cystence",
+  "excerpt": "Flux bancaires, tableurs, matériel de caisse, autorités fiscales et outils que vos équipes utilisent déjà.",
+  "body": [
+   "Une entreprise part rarement de zéro, et un logiciel qui ignore l’existant crée du travail en double. Les produits Cystence sont conçus pour se connecter.",
+   "Avec Finards Lite",
+   [
+    "**Autorités fiscales :** FBR IRIS, avec prise en charge de la PRA et du SRB pour les services.",
+    "**Flux bancaires :** les dépôts sont rapprochés des factures dès leur arrivée.",
+    "**Tableurs :** importez des données depuis Excel ou Google Sheets.",
+    "**Matériel de caisse** au comptoir.",
+    "**Assistants IA :** connecteurs Cystence officiels pour Claude et ChatGPT."
+   ],
+   "Avec NOVA Enterprise",
+   "NOVA est conçu avec des API et des intégrations pour les banques, les autorités fiscales, l’e-commerce, les points de vente et les outils existants comme Google Docs et Sheets, Gmail, Outlook, Slack et Microsoft Teams, avec une prise en charge multidevise et multi-société de bout en bout.",
+   "Autre chose ?",
+   "S’il vous faut une connexion que nous n’avons pas encore, Cystence développe aussi des intégrations sur mesure, adaptées au fonctionnement de votre entreprise. Écrivez-nous depuis notre page Contact."
+  ]
+ },
+ "custom-software-from-cystence": {
+  "title": "Les logiciels sur mesure de Cystence",
+  "excerpt": "Quand un produit ne convient pas, nous développons des logiciels et des intégrations adaptés au fonctionnement de votre entreprise.",
+  "body": [
+   "Nos produits couvrent les besoins de la plupart des entreprises. Certains besoins sont plus particuliers : un processus qu’aucun produit standard ne prend en charge, une connexion à un système que personne d’autre n’utilise, ou un appareil qui doit communiquer avec votre logiciel. Dans ces cas, Cystence développe des logiciels sur mesure.",
+   "Nos domaines de travail",
+   "L’équipe qui développe Finards Lite et NOVA travaille aussi sur l’ERP, la conformité fiscale, l’IA et les appareils IoT, depuis notre bureau au Pakistan. Nos travaux IoT portent déjà les logiciels Cystence sur du matériel physique : nous développons une serrure numérique pour PSO dans le cadre du programme Asaan Safar.",
+   "Notre façon de travailler",
+   [
+    "**Partir du processus réel.** Nous veillons au comportement de chaque élément dans le monde réel, d’une ligne de facture à une serrure de station-service.",
+    "**Vos données restent les vôtres.** Les données d’entreprise que vous saisissez vous appartiennent.",
+    "**Développer en toute sécurité.** L’accès par rôle, le chiffrement en transit et au repos et les journaux d’audit sont prévus par défaut, pas en option."
+   ],
+   {
+    "title": "Parlons-en",
+    "text": "Dites-nous ce dont vous avez besoin depuis notre page Contact, et nous vous dirons honnêtement si un produit, une intégration ou un logiciel sur mesure est la bonne solution."
+   }
+  ]
+ },
+ "switching-to-cystence": {
+  "title": "Passer à Cystence",
+  "excerpt": "Comment nous vous faisons passer de tableurs ou d’un ancien système à Finards Lite, sans interruption d’activité.",
+  "body": [
+   "Changer le système sur lequel repose votre entreprise est une décision importante, et c’est souvent la transition elle-même qui inquiète : perdre des données, former à nouveau le personnel, passer une semaine où rien ne marche. Nous planifions le changement pour que cela n’arrive pas.",
+   "Comment se déroule le changement",
+   [
+    "**Mise en place.** Notre équipe au Pakistan configure Finards Lite pour vos succursales, vos produits, vos taxes et vos rôles.",
+    "**Migration des données.** Nous transférons vos données depuis des tableurs ou votre ancien système.",
+    "**Formation.** Chaque rôle apprend à utiliser sa propre vue : le comptoir, le stock, la finance et les propriétaires.",
+    "**Mise en service.** Vous basculez sans interruption d’activité."
+   ],
+   "Essayez avant de décider",
+   "Finards Lite est proposé avec un essai gratuit de 14 jours : vous pouvez d’abord le voir fonctionner avec vos propres produits et succursales. Si vous préférez être accompagné, demandez une démo et nous vous le présenterons en tenant compte de votre organisation."
+  ]
+ }
+}

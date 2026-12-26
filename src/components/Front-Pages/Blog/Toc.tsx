@@ -36,7 +36,7 @@ export default function Toc({ items, label }: { items: { id: string; text: strin
       <ol>
         {items.map((i) => (
           <li key={i.id}>
-            <a href={`#${i.id}`} className="bl-toc-link" aria-current={active === i.id ? "location" : undefined} dir="auto">
+            <a href={`#${i.id}`} className="bl-toc-link" aria-current={active === i.id ? "location" : undefined}>
               {i.text}
             </a>
           </li>

@@ -1,0 +1,81 @@
+/* About page story (AboutTale.tsx, AboutArt.tsx). Tokens, type, buttons and dark mode come from products.css (.pp);
+   the scenes carry their own colours. */
+.at-head { display: grid; gap: 18px; justify-items: start; margin-bottom: 56px; }
+.at .at-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.at-card { overflow: hidden; border-radius: 24px; background: var(--surface); }
+.at-card:last-child { border-end-end-radius: 64px; }
+.at-card-copy { display: grid; gap: 12px; padding: 32px 36px 40px; }
+.at-art { display: block; width: 100%; height: auto; }
+.at .at-lead { font-family: var(--display); font-weight: 500; font-size: 30px; line-height: 1.12; letter-spacing: -0.03em; text-wrap: balance; }
+.at .at-p { max-width: 520px; font-size: 17px; line-height: 1.55; color: var(--mute); text-wrap: pretty; }
+
+.at-wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); align-items: center; margin-top: 16px; overflow: hidden; border-radius: 24px; background: var(--surface); }
+.at-wide-copy { display: grid; gap: 18px; justify-items: start; padding: 64px; }
+.at-wide .at-art { align-self: end; }
+.at-wide:not(.at-bleed) .at-art { padding: 48px 48px 40px 0; }
+.at-flip .at-wide-copy { order: 2; }
+.at-flip:not(.at-bleed) .at-art { padding: 48px 0 40px 48px; }
+.at-flip { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); }
+.at-bleed .at-art { height: 100%; min-height: 460px; }
+.at-navy { border-radius: 24px 24px 24px 64px; background: var(--band); }
+.at-navy .pp-h2 { color: #fff; }
+.at .at-navy .at-p { color: rgba(255, 255, 255, 0.74); }
+.at-warm.at-flip { border-start-end-radius: 24px; border-end-end-radius: 64px; }
+.at .at-cta { margin-top: 10px; }
+.at .pp-lineup, .at #products { margin-top: 128px; }
+.at .at-last { margin-top: 128px; margin-bottom: 120px; }
+
+.at-mission { display: grid; gap: 22px; justify-items: center; padding: 128px 24px; text-align: center; }
+.at .at-mission-t { max-width: 1040px; font-family: var(--display); font-weight: 500; font-size: 48px; line-height: 1.1; letter-spacing: -0.035em; text-wrap: balance; }
+
+.at-label { font: 600 14.5px/1 Inter, sans-serif; text-anchor: middle; }
+.at-ico-t { font: 700 15px/1 Inter, sans-serif; fill: #0b2230; stroke: none; text-anchor: middle; }
+.at-inv .at-ico-t { fill: #fff; }
+.at-navy .at-rays path { stroke: #f5b800; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .at-float { animation: at-float 4.2s ease-in-out infinite; animation-delay: calc(var(--i) * -0.6s); }
+  .at-wave { animation: at-wave 1.5s ease-in-out infinite; }
+  .at-sway { transform-box: fill-box; transform-origin: 50% 100%; animation: at-sway 5s ease-in-out infinite; }
+  .at-dash { animation: at-dash 1.1s linear infinite; }
+  .at-rays path { animation: at-ray 2.4s ease-in-out infinite; animation-delay: calc(var(--i) * 0.12s); }
+  .at-pulse { animation: at-pulse 3.6s ease-in-out infinite; }
+  .at-blink { animation: at-blink 1.6s steps(1) infinite; }
+  .at-write { transform-box: fill-box; transform-origin: 0 100%; animation: at-write 0.9s ease-in-out infinite; }
+  .at-print { transform-box: fill-box; transform-origin: 50% 100%; animation: at-print 3.4s ease-in-out infinite; }
+  .at-eyes { transform-box: fill-box; transform-origin: center; animation: at-eyes 4.8s infinite; }
+}
+.at-dash { stroke-dasharray: 9 9; }
+@keyframes at-float { 50% { transform: translateY(-7px) rotate(2deg); } }
+@keyframes at-wave { 50% { transform: rotate(9deg); } }
+@keyframes at-sway { 50% { transform: rotate(3deg); } }
+@keyframes at-dash { to { stroke-dashoffset: -18; } }
+@keyframes at-ray { 50% { opacity: 0.25; } }
+@keyframes at-pulse { 50% { transform: scale(1.05); } }
+@keyframes at-blink { 50% { fill: #fff; } }
+@keyframes at-write { 50% { transform: translateX(16px) rotate(8deg); } }
+@keyframes at-print { 0%, 12% { transform: scaleY(0.15); } 55%, 100% { transform: none; } }
+@keyframes at-eyes { 0%, 94%, 100% { transform: none; } 97% { transform: scaleY(0.1); } }
+
+[dir="rtl"] .at :is(.at-lead, .at-mission-t, .pp-h2) { letter-spacing: 0; line-height: 1.4; }
+[dir="rtl"] .at .at-p { line-height: 1.85; }
+
+@media (max-width: 1199.98px) {
+  .at-wide-copy { padding: 44px 40px; }
+  .at .at-lead { font-size: 26px; }
+  .at .at-mission-t { font-size: 38px; }
+}
+@media (max-width: 809.98px) {
+  .at-head { margin-bottom: 32px; }
+  .at .at-grid, .at .at-wide { grid-template-columns: minmax(0, 1fr); }
+  .at-card-copy { padding: 24px 24px 32px; }
+  .at .at-lead { font-size: 24px; }
+  .at-wide-copy { padding: 36px 24px 28px; }
+  .at-flip .at-wide-copy { order: 0; }
+  .at .at-wide .at-art { min-height: 0; height: auto; }
+  .at .at-wide:not(.at-bleed) .at-art { padding: 0 16px 20px; }
+  .at-mission { padding: 72px 4px; }
+  .at .at-mission-t { font-size: 29px; }
+  .at .pp-lineup, .at #products, .at .at-last { margin-top: 72px; }
+  .at .at-last { margin-bottom: 72px; }
+}

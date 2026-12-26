@@ -1,5 +1,6 @@
 /*
- * Blog articles for /[lang]/blog. Articles are English for every locale; the interface text is in the dictionaries (blogPage).
+ * Blog articles for /[lang]/blog. The English text is here; translations are in i18n/<lang>.json, in the same block
+ * order, and localize.ts merges them. Editing an article here means editing all three translations. Interface text is in the dictionaries (blogPage).
  * Facts come only from what the site already says about Cystence; keep it that way when editing.
  * Inline **bold** is supported in paragraphs, list items and callouts.
  */
@@ -13,7 +14,7 @@ export type CoverKind = "invoice" | "modules" | "branches" | "nova" | "lock" | "
 
 export type BlogBlock =
   | { t: "p"; text: string }
-  | { t: "h2"; text: string }
+  | { t: "h2"; text: string; id?: string } // id: set on translated posts so links to a section work in every language
   | { t: "h3"; text: string }
   | { t: "ul"; items: string[] }
   | { t: "ol"; items: string[] }
@@ -594,12 +595,20 @@ export function readingTime(post: BlogPost): number {
   return Math.max(1, Math.round(wordCount(post) / 220));
 }
 
-const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const MONTHS: Record<string, string[]> = {
+  en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  fr: ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."],
+  ar: ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
+  ur: ["جنوری", "فروری", "مارچ", "اپریل", "مئی", "جون", "جولائی", "اگست", "ستمبر", "اکتوبر", "نومبر", "دسمبر"],
+};
 
 /** "2026-12-14" -> "Dec 14, 2026" without Date/timezone so server and client agree. */
-export function formatDate(iso: string): string {
+export function formatDate(iso: string, lang = "en"): string {
   const [y, m, d] = iso.split("-").map(Number);
-  return `${MONTHS[m - 1]} ${d}, ${y}`;
+  const month = (MONTHS[lang] ?? MONTHS.en)[m - 1];
+  if (lang === "fr" || lang === "ar") return `${d} ${month} ${y}`;
+  if (lang === "ur") return `${d} ${month}، ${y}`;
+  return `${month} ${d}, ${y}`;
 }
 
 export function slugify(s: string): string {
@@ -612,11 +621,11 @@ export function slugify(s: string): string {
 
 /** h2 headings of a post, with the ids the post template gives them. */
 export function getHeadings(post: BlogPost): { id: string; text: string }[] {
-  return post.body.filter((b): b is { t: "h2"; text: string } => b.t === "h2").map((b) => ({ id: slugify(b.text), text: b.text }));
+  return post.body.filter((b): b is Extract<BlogBlock, { t: "h2" }> => b.t === "h2").map((b) => ({ id: b.id ?? slugify(b.text), text: b.text }));
 }
 
 /** Up to n other posts, same category first. */
-export function getRelated(post: BlogPost, n = 3): BlogPost[] {
-  const others = BLOG_POSTS.filter((p) => p.slug !== post.slug);
+export function getRelated(post: BlogPost, posts: BlogPost[] = BLOG_POSTS, n = 3): BlogPost[] {
+  const others = posts.filter((p) => p.slug !== post.slug);
   return [...others.filter((p) => p.category === post.category), ...others.filter((p) => p.category !== post.category)].slice(0, n);
 }

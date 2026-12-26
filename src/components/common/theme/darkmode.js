@@ -9,6 +9,8 @@
    navy/yellow brand stays exact. A MutationObserver re-maps what React changes.
    Toggle sits in the nav; switching plays a white flash burst from the button.
    Choice kept in localStorage("cy-theme"). Injected before </body>. */
+import { uiLabels } from "@/config/uiLabels";
+
 export function initDarkMode() {
   var KEY = "cy-theme", root = document.documentElement;
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -24,7 +26,7 @@ export function initDarkMode() {
   function paint() {
     var d = isDark();
     btn.innerHTML = '<span class="cy-ic">' + (d ? SUN : MOON) + "</span>";
-    btn.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to dark mode");
+    btn.setAttribute("aria-label", d ? uiLabels(root.lang).toLight : uiLabels(root.lang).toDark);
     btn.setAttribute("aria-pressed", d ? "true" : "false");
     btn.title = btn.getAttribute("aria-label");
   }

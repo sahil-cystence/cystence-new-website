@@ -4,7 +4,7 @@
  * live product window (charts revealed by a sweep, rows and points streaming, a cursor that clicks).
  * On load the loop draws itself on, the headline rises with a gleam and the panels fly in.
  * Design space is 1440 x 1211, scaled to fit. */
-export function initHero(root) {
+export function initHero(root, t, ui) {
   if (!root) return function () {};
   var disposed = false, introTimers = [];
   var html = document.documentElement;
@@ -322,11 +322,11 @@ export function initHero(root) {
 
   /* ---- data ---- */
   var CUSTOMERS = ["Ahsan Autos", "Millat Tractors", "Seven Star Agro", "Sanitrol", "Shaheen Energy", "RK Agro", "Mehran Industries", "VTR Gases", "Raja & Company", "Al-Noor Electronics"];
-  var BRANCHES = ["Islamabad", "Karachi", "Lahore", "Sukkur", "Multan"];
+  var BRANCHES = [t.hyderabad, t.karachi, t.lahore, t.sukkur, t.multan];
   var invNo = 2040;
   function rowHTML(no, cust, br, items, amt, synced) {
     return '<span>INV-' + no + '</span><span>' + cust + '</span><span>' + br + '</span><span>' + items + '</span><b>Rs ' + fmt(amt) + '</b>' +
-      (synced ? '<span class="ui-st ok">Synced</span>' : '<span class="ui-st wait">Syncing</span>');
+      (synced ? '<span class="ui-st ok">' + ui.synced + '</span>' : '<span class="ui-st wait">' + ui.syncing + '</span>');
   }
   function addRow(rows, no, cust, br, items, amt, hot) {
     var r = document.createElement("div"); r.className = "ui-row in" + (hot ? " is-new" : "");
@@ -336,7 +336,7 @@ export function initHero(root) {
     return r;
   }
   function settleRow(r, delay) {
-    later(function () { var st = r.querySelector(".ui-st"); st.className = "ui-st ok"; st.textContent = "Synced"; }, delay);
+    later(function () { var st = r.querySelector(".ui-st"); st.className = "ui-st ok"; st.textContent = ui.synced; }, delay);
     later(function () { r.classList.remove("is-new"); }, delay + 700);
   }
 
@@ -357,27 +357,27 @@ export function initHero(root) {
     latency: function (svg) {
       var d = [0.42, 0.45, 0.4, 0.47, 0.44, 0.5, 0.46, 0.43, 0.48, 0.45, 0.52, 0.47, 0.44, 0.49, 0.46, 0.55, 0.72, 1.18, 1.46, 1.38, 1.12, 0.64, 0.5, 0.46, 0.43, 0.47, 0.42, 0.45, 0.41, 0.44];
       var c = frame(svg, { y0: 0, y1: 2.2, yt: [0, 0.5, 1, 1.5, 2], yf: function (v) { return v ? v + "s" : "0"; }, xt: [[0, "14:00"], [1 / 3, "14:10"], [2 / 3, "14:20"], [1, "14:30"]] });
-      band(c, 16 / 29, 21 / 29, "Branch offline · auto-retried", true);
+      band(c, 16 / 29, 21 / 29, t.st.irisSlow, true);
       threshold(c, 1, "a"); threshold(c, 2, "r");
       var p = pts(c, d); area(c, p, "#004d77"); line(c, p, "", true);
       return c;
     },
     margin: function (svg) {
       var d = [31.2, 31.6, 31.4, 32.1, 31.8, 32.6, 32.3, 32.9, 32.7, 33.2, 33.0, 33.4, 32.1, 29.6, 29.1, 29.8, 31.4, 32.6, 33.1, 33.0, 33.5, 33.3, 33.8, 33.6, 34.0, 33.9, 34.3, 34.1, 34.5, 34.4];
-      var c = frame(svg, { y0: 26, y1: 36, yt: [26, 28, 30, 32, 34, 36], yf: function (v) { return v + "%"; }, xt: [[0, "1 Nov"], [7 / 29, "8 Nov"], [14 / 29, "15 Nov"], [21 / 29, "22 Nov"], [1, "30 Nov"]] });
-      band(c, 11.6 / 29, 16.4 / 29, "Margin dip · Karachi");
+      var c = frame(svg, { y0: 26, y1: 36, yt: [26, 28, 30, 32, 34, 36], yf: function (v) { return v + "%"; }, xt: [[0, "1 " + ui.nov], [7 / 29, "8 " + ui.nov], [14 / 29, "15 " + ui.nov], [21 / 29, "22 " + ui.nov], [1, "30 " + ui.nov]] });
+      band(c, 11.6 / 29, 16.4 / 29, t.st.marginDip);
       threshold(c, 30, "a");
       var p = pts(c, d); area(c, p, "#004d77"); line(c, p, "", true);
       // pinned crosshair on the low point
       var q = p[14], g = mk("g", { class: "ux-cross" }, c.over);
       mk("line", { x1: q[0] + 0.5, x2: q[0] + 0.5, y1: c.T, y2: c.T + c.ph }, g); mk("circle", { cx: q[0], cy: q[1], r: 3 }, g);
       var tip = mk("g", { class: "ux-tip" }, c.over);
-      mk("rect", { x: q[0] + 6, y: q[1] - 6, width: 78, height: 13, rx: 3 }, tip); txt(tip, q[0] + 11, q[1] + 3, "29.1% · 15 Nov", "start", "");
+      mk("rect", { x: q[0] + 6, y: q[1] - 6, width: 78, height: 13, rx: 3 }, tip); txt(tip, q[0] + 11, q[1] + 3, "29.1% · 15 " + ui.nov, "start", "");
       c.pin = function () { g.classList.add("on"); tip.classList.add("on"); };
       return c;
     },
     scatter: function (svg) {
-      var c = frame(svg, { y0: 0, y1: 50, yt: [0, 10, 20, 30, 40, 50], yf: function (v) { return v ? v + "%" : ""; }, xt: [[0, "1 Nov"], [7 / 29, "8 Nov"], [14 / 29, "15 Nov"], [21 / 29, "22 Nov"], [1, "30 Nov"]] });
+      var c = frame(svg, { y0: 0, y1: 50, yt: [0, 10, 20, 30, 40, 50], yf: function (v) { return v ? v + "%" : ""; }, xt: [[0, "1 " + ui.nov], [7 / 29, "8 " + ui.nov], [14 / 29, "15 " + ui.nov], [21 / 29, "22 " + ui.nov], [1, "30 " + ui.nov]] });
       var s = 77, cols = 44;
       function r() { s = (s * 16807) % 2147483647; return s / 2147483647; }
       for (var i = 0; i < cols; i++) {
@@ -433,7 +433,7 @@ export function initHero(root) {
     },
     forecast: function (svg) {
       var hist = [5.1, 5.4, 5.2, 5.9, 6.1, 5.8, 6.6, 6.9, 6.7, 7.4, 7.8], fc = [7.8, 8.1, 8.4, 8.6, 8.9, 9.1];
-      var c = frame(svg, { l: 30, y0: 4, y1: 10, yt: [4, 6, 8, 10], yf: function (v) { return v + "M"; }, xt: [[0, "1 Dec"], [0.33, "15 Dec"], [0.62, "30 Dec"], [1, "30 Jan"]] });
+      var c = frame(svg, { l: 30, y0: 4, y1: 10, yt: [4, 6, 8, 10], yf: function (v) { return v + "M"; }, xt: [[0, "1 " + ui.dec], [0.33, "15 " + ui.dec], [0.62, "30 " + ui.dec], [1, "30 " + ui.jan]] });
       var n = hist.length + fc.length - 1, ph = hist.map(function (v, i) { return [r1(c.sx(i / (n - 1))), r1(c.sy(v))]; });
       var pf = fc.map(function (v, i) { return [r1(c.sx((hist.length - 1 + i) / (n - 1))), r1(c.sy(v))]; });
       var up = fc.map(function (v, i) { return [pf[i][0], r1(c.sy(v + i * 0.18))]; }), dn = fc.map(function (v, i) { return [pf[i][0], r1(c.sy(v - i * 0.2))]; }).reverse();
@@ -448,7 +448,7 @@ export function initHero(root) {
     var W = +svg.getAttribute("width"), H = +svg.getAttribute("height"), L = 64, step = 6, cols = Math.ceil((W - L) / step) + 1;
     var id = "h0c" + (++uid), defs = mk("defs", {}, svg);
     var clip = mk("rect", { x: L - 1, y: 0, width: 0, height: H }, mk("clipPath", { id: id }, defs));
-    var names = ["Karachi", "Lahore", "Islamabad"], ys = [8, 26, 44];
+    var names = [t.karachi, t.lahore, t.hyderabad], ys = [8, 26, 44];
     names.forEach(function (n, i) { txt(svg, 0, ys[i] + 3, n, "start"); mk("line", { x1: L, x2: W, y1: ys[i] + 0.5, y2: ys[i] + 0.5, stroke: "#eff2f5" }, svg); });
     var plot = mk("g", { "clip-path": "url(#" + id + ")" }, svg), g = mk("g", { class: "ux-scroll" }, plot);
     var s = 31, data = [];
@@ -504,7 +504,7 @@ export function initHero(root) {
       var card = set.querySelector('[data-anim="invoice"]'), cust = card.querySelector(".js-type"), btn = card.querySelector(".js-issue");
       var sideNo = set.querySelector(".js-side-no"), sideSt = set.querySelector(".js-side-st"), fbrNo = set.querySelector(".js-fbrno");
       btn.classList.remove("done", "press");
-      sideSt.className = "ui-st wait js-side-st"; sideSt.textContent = "New";
+      sideSt.className = "ui-st wait js-side-st"; sideSt.textContent = t.st.newChip;
       set.querySelectorAll(".js-steps li").forEach(function (l) { l.classList.remove("done", "cur"); });
       typeText(cust, cust.dataset.text, 650, 55);
       var pBtn = cur.at(btn, 0.62, 0.62);
@@ -514,18 +514,18 @@ export function initHero(root) {
       later(function () {
         btn.classList.remove("press"); btn.classList.add("done");
         invNo++; var no = invNo;
-        var row = addRow(rows, no, cust.dataset.text, "Islamabad", 3, 48200, true);
+        var row = addRow(rows, no, cust.dataset.text, t.hyderabad, 3, 48200, true);
         sideNo.textContent = "INV-" + no; fbrNo.textContent = "1129847ZXQ" + no;
-        sideSt.className = "ui-st wait js-side-st"; sideSt.textContent = "Syncing";
+        sideSt.className = "ui-st wait js-side-st"; sideSt.textContent = ui.syncing;
         tickSteps(set, 150, 260);
-        later(function () { sideSt.className = "ui-st ok js-side-st"; sideSt.textContent = "Synced"; }, 1000);
+        later(function () { sideSt.className = "ui-st ok js-side-st"; sideSt.textContent = ui.synced; }, 1000);
         settleRow(row, 1000);
         bump(48200);
       }, 2400);
       // stock alert lands, the cursor travels over to create the purchase order
       var meter = set.querySelector(".js-meter"), stock = set.querySelector(".js-stock"), po = set.querySelector(".um-b1");
       var stockText = stock._t || (stock._t = stock.textContent);
-      meter.style.width = "24%"; meter.classList.remove("low"); stock.textContent = stockText.replace(/^\d+/, "12"); po.classList.remove("done", "press");
+      meter.style.width = "24%"; meter.classList.remove("low"); stock.textContent = stockText.replace(/\d+/, "12"); po.classList.remove("done", "press");
       later(function () { meter.style.width = "16%"; meter.classList.add("low"); stock.textContent = stockText; }, 1300);
       var pPo = cur.at(po, 0.5, 0.6);
       cur.glide(pPo, 1150, 3500);
@@ -545,15 +545,15 @@ export function initHero(root) {
       tickSteps(set, 700, 180);
       var log = set.querySelector(".js-log"); log.innerHTML = "";
       var fbr = set.querySelector(".js-fbr"), n = 1284, sec = 8, inv = 2041, paused = false;
-      var AUTH = ["Karachi", "Karachi", "Karachi", "Lahore", "Islamabad"], SRC = ["Store", "Web", "Mobile"];
+      var AUTH = [t.karachi, t.karachi, t.karachi, t.lahore, t.hyderabad], SRC = [ui.store, ui.web, ui.mobile];
       function addLog(delay) {
         sec = (sec + 1 + ((rnd() * 9) | 0)) % 60; inv++;
         var a = AUTH[(rnd() * AUTH.length) | 0], r = document.createElement("div");
         r.className = "in"; if (delay) r.style.animationDelay = delay + "s";
-        r.innerHTML = "<em>14:27:" + (sec < 10 ? "0" : "") + sec + "." + (100 + ((rnd() * 899) | 0)) + "</em><b>" + (rnd() < 0.6 ? "INV-" : "ORD-") + inv + "</b><span>" + SRC[(rnd() * 3) | 0] + "</span><span>" + a + '</span><span class="ui-st ok">Synced · ' + (200 + ((rnd() * 500) | 0)) + " ms</span>";
+        r.innerHTML = "<em>14:27:" + (sec < 10 ? "0" : "") + sec + "." + (100 + ((rnd() * 899) | 0)) + "</em><b>" + (rnd() < 0.6 ? "INV-" : "ORD-") + inv + "</b><span>" + SRC[(rnd() * 3) | 0] + "</span><span>" + a + '</span><span class="ui-st ok">' + ui.synced + ' · ' + (200 + ((rnd() * 500) | 0)) + " ms</span>";
         log.insertBefore(r, log.firstChild);
         while (log.children.length > 9) log.removeChild(log.lastChild);
-        if (a === "Karachi") { n++; countUp(fbr, n, 400); }
+        if (a === t.karachi) { n++; countUp(fbr, n, 400); }
       }
       for (var i = 0; i < 7; i++) addLog(0.75 - i * 0.04);
       every(function () { if (!paused) addLog(); }, 1150);

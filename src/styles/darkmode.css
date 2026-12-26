@@ -35,3 +35,20 @@ html.cy-dark .cy-theme-toggle:hover { background: rgba(0,77,119,.55); }
 
 /* homepage "system" diagram in dark mode: flip its light art to dark and keep the brand blues */
 html.cy-dark .ds-desk, html.cy-dark .ds-mob { filter: invert(0.92) hue-rotate(180deg) saturate(1.5) brightness(1.08); }
+
+/* Hover states: darkmode.js remaps colours only when the DOM changes, and :hover is not a DOM
+   change. Without these rules the light hover colours from site.css show through in dark mode. */
+html.cy-dark .framer-yixjca a.framer-4meJI:hover,
+html.cy-dark .framer-yixjca [data-open] a.framer-4meJI { background-color: rgba(214, 229, 238, 0.1) !important; }
+/* language switcher: carries cy-keep, so its dark colours all live here */
+html.cy-dark .cy-lang { color: rgb(218, 226, 231); }
+html.cy-dark .cy-lang:hover { color: rgb(244, 247, 249); }
+html.cy-dark .cy-lang-nav { background: rgba(214, 229, 238, 0.1); }
+html.cy-dark .cy-lang-nav:hover { background: rgba(214, 229, 238, 0.18); }
+html.cy-dark .cy-lang-menu { background: rgb(17, 24, 30); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(214, 229, 238, 0.12); }
+html.cy-dark .cy-lang-menu button { color: rgb(218, 226, 231); }
+html.cy-dark .cy-lang-menu button:hover { background: rgba(214, 229, 238, 0.08); }
+html.cy-dark .cy-lang-menu [aria-selected="true"] button { background: rgba(214, 229, 238, 0.14); }
+html.cy-dark .cy-lang-nav .cy-lang-btn { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%23e7eef2' stroke-width='1.4'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E"); }
+/* country flags are colour SVGs: keep them out of the invert filter above */
+html.cy-dark img.cy-lang-flag { filter: none !important; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12); }

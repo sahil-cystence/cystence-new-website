@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, type CSSProperties } from "react";
+import { uiLabels } from "@/config/uiLabels";
 import Icon, { type IconName } from "./Icons";
 import { useInView, usePrefersReducedMotion } from "./useStage";
 
@@ -37,7 +38,7 @@ export default function Processes({ t, lang }: { t: Copy; lang: string }) {
   return (
     <div className="nv-proc" ref={ref} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={(e) => e.target.matches(":focus-visible") && setPaused(true)} onBlur={() => setPaused(false)}>
       <div className="nv-frame nv-proc-tabs" role="tablist" data-nv-rv="">
-        <button type="button" className="nv-proc-arrow" aria-label="Previous" onClick={() => setCur((cur + n - 1) % n)}>
+        <button type="button" className="nv-proc-arrow" aria-label={uiLabels(lang).prev} onClick={() => setCur((cur + n - 1) % n)}>
           <Icon name="chev" size={18} style={{ transform: "scaleX(-1)" }} />
         </button>
         {t.items.map((x, i) => (
@@ -50,7 +51,7 @@ export default function Processes({ t, lang }: { t: Copy; lang: string }) {
             )}
           </button>
         ))}
-        <button type="button" className="nv-proc-arrow" aria-label="Next" onClick={() => setCur((cur + 1) % n)}>
+        <button type="button" className="nv-proc-arrow" aria-label={uiLabels(lang).next} onClick={() => setCur((cur + 1) % n)}>
           <Icon name="chev" size={18} />
         </button>
       </div>

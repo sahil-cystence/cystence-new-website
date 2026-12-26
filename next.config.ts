@@ -18,6 +18,7 @@ const LINK_TARGETS: Record<string, string> = {
   "/iot": "/blog/from-screens-to-devices-cystence-iot",
   "/insights": "/blog",
   "/insights/fbr-digital-invoicing": "/blog/fbr-digital-invoicing-explained",
+  "/customers": "#customer-stories",
   "/changelog": "/blog",
   "/events": "/blog",
   "/videos": "/blog",
@@ -44,8 +45,8 @@ const nextConfig: NextConfig = {
     },
   },
   // Locale list is hardcoded in these regexes; update when adding a locale.
+  // "/" is not redirected here: src/proxy.ts sends it to the visitor's saved or browser language.
   redirects: async () => [
-    { source: "/", destination: "/en", permanent: true },
     // Navbar/footer links with no page of their own go to the blog post or page that covers them.
     ...Object.entries(LINK_TARGETS).map(([from, to]) => ({
       source: `/:lang(en|fr|ar|ur)${from}`,

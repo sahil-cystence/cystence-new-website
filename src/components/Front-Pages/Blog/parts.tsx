@@ -14,10 +14,10 @@ export function Cat({ children, className }: { children: ReactNode; className?: 
   );
 }
 
-export function DatePill({ iso }: { iso: string }) {
+export function DatePill({ iso, lang }: { iso: string; lang: string }) {
   return (
     <time className="bl-date" dateTime={iso}>
-      {formatDate(iso)}
+      {formatDate(iso, lang)}
     </time>
   );
 }
@@ -53,13 +53,13 @@ export function PostCard({ post, lang, ui, cover = true, size = "md", className 
         <div className="bl-card-body">
           <div className="bl-card-meta">
             <Cat>{ui.categories[post.category]}</Cat>
-            <DatePill iso={post.date} />
+            <DatePill iso={post.date} lang={lang} />
           </div>
-          <h3 className="bl-card-title" dir="auto">
+          <h3 className="bl-card-title">
             {post.title}
           </h3>
           {size === "lg" ? (
-            <p className="bl-card-ex" dir="auto">
+            <p className="bl-card-ex">
               {post.excerpt}
             </p>
           ) : null}
@@ -79,10 +79,10 @@ export function BlogCta({ lang, ui: t }: { lang: string; ui: BlogUI }) {
     <section className="bl-cta" data-rv="">
       <div className="bl-cta-copy">
         <p className="bl-eyebrow">{t.ctaEyebrow}</p>
-        <h2 className="bl-cta-title" dir="auto">
+        <h2 className="bl-cta-title">
           {t.ctaTitle}
         </h2>
-        <p className="bl-cta-body" dir="auto">
+        <p className="bl-cta-body">
           {t.ctaBody}
         </p>
         <div className="bl-cta-btns">

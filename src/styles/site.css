@@ -227,3 +227,6 @@ html:has(.cy-drawer) .cy-theme-toggle { visibility: hidden; }
 .framer-m2sj7:is(.framer-v-vybw7x, .framer-v-sd3rbj, .framer-v-w38sys, .framer-v-ojn0pp) .framer-wp7aoo { display: contents; }
 .framer-m2sj7:is(.framer-v-vybw7x, .framer-v-sd3rbj, .framer-v-w38sys, .framer-v-ojn0pp) .framer-42p6a { order: -1; padding: 11px 4px 11px 0; }
 .framer-m2sj7:is(.framer-v-vybw7x, .framer-v-sd3rbj, .framer-v-w38sys, .framer-v-ojn0pp) .framer-9cprw0 { margin-inline-end: auto; }
+
+/* Charts in the home hero are drawn left to right; an inherited RTL direction flips their text anchors. */
+[dir="rtl"] #cy-h0 svg.js-ch { direction: ltr; }

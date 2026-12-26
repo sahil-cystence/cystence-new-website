@@ -340,21 +340,21 @@
 }
 .bl .bl-prose h2 + * { margin-top: 22px; }
 .bl-prose h2 a { color: inherit; }
-.bl-hash { margin-left: 10px; color: var(--faint); opacity: 0; transition: opacity 0.2s; }
+.bl-hash { margin-inline-start: 10px; color: var(--faint); opacity: 0; transition: opacity 0.2s; }
 .bl-prose h2:hover .bl-hash { opacity: 1; }
 .bl .bl-prose h3 { margin-top: 40px; font-family: var(--display); font-weight: 600; font-size: 22px; line-height: 1.25; letter-spacing: -0.015em; color: var(--head); }
 .bl .bl-prose h3 + p { margin-top: 10px; }
 .bl .bl-prose ul,
 .bl .bl-prose ol { display: grid; gap: 12px; }
 .bl-prose ul li,
-.bl-prose ol li { position: relative; padding-left: 30px; }
-.bl-prose ul li::before { content: ""; position: absolute; left: 6px; top: 0.66em; width: 7px; height: 7px; border-radius: 2px; background: var(--sky); }
+.bl-prose ol li { position: relative; padding-inline-start: 30px; }
+.bl-prose ul li::before { content: ""; position: absolute; inset-inline-start: 6px; top: 0.66em; width: 7px; height: 7px; border-radius: 2px; background: var(--sky); }
 .bl-prose ol { counter-reset: bl-ol; }
 .bl-prose ol li { counter-increment: bl-ol; }
 .bl-prose ol li::before {
   content: counter(bl-ol);
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 0.28em;
   display: grid;
   place-items: center;
@@ -391,7 +391,7 @@
   margin-bottom: 36px;
   padding: 22px 24px;
   border: 1px solid rgba(106, 169, 207, 0.45);
-  border-left: 3px solid var(--sky);
+  border-inline-start: 3px solid var(--sky);
   background: rgba(106, 169, 207, 0.1);
   font-size: 16px;
   line-height: 1.6;
@@ -412,13 +412,14 @@
 .bl .bl-toc-link {
   position: relative;
   display: block;
-  padding: 5px 0 5px 14px;
+  padding-block: 5px;
+  padding-inline: 14px 0;
   font-size: 14px;
   line-height: 1.3;
   color: var(--mute);
   transition: color 0.2s;
 }
-.bl-toc-link::before { content: ""; position: absolute; left: 0; top: 6px; bottom: 6px; width: 2px; background: var(--blue); transform: scaleY(0); transition: transform 0.35s var(--ease); }
+.bl-toc-link::before { content: ""; position: absolute; inset-inline-start: 0; top: 6px; bottom: 6px; width: 2px; background: var(--blue); transform: scaleY(0); transition: transform 0.35s var(--ease); }
 .bl .bl-toc-link:hover { color: var(--ink); }
 .bl .bl-toc-link[aria-current] { color: var(--head); }
 .bl-toc-link[aria-current]::before { transform: none; }
@@ -569,3 +570,8 @@ html.cy-dark .bl-toc-link::before { background: #8cc0e0; }
 html.cy-dark .bl-cta-sh1 { background: #1d4a66; }
 html.cy-dark .bl-cta-sh4 { background: #004d77; }
 html.cy-dark .bl-callout-ic { background: rgba(106, 169, 207, 0.16); }
+
+/* Arabic and Urdu: joined letters must not be spaced or squeezed, and tall scripts need looser lines. */
+[dir="rtl"] .bl, [dir="rtl"] .bl * { letter-spacing: 0; }
+[dir="rtl"] .bl :is(.bl-hero-title, .bl-post-title, .bl-h2, .bl-cta-title, .bl-card-title, .bl-row-title, .bl-rail-cta-title, .bl-toc-link, .bl-prose h2, .bl-prose h3, .bl-quote blockquote p) { line-height: 1.5; }
+[dir="rtl"] .bl .bl-prose { line-height: 1.95; }

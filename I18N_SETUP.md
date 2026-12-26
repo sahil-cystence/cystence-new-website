@@ -2,7 +2,7 @@
 
 Custom Next.js App Router i18n. No library (no next-intl / i18next). Locale in URL (`/[lang]/...`), JSON dictionaries loaded server-side.
 
-Locales: `en` (default), `fr`, `ar` (RTL).
+Locales: `en` (default), `fr`, `ar` (RTL), `ur` (RTL).
 
 Deps used: `negotiator`, `@formatjs/intl-localematcher`.
 
@@ -11,7 +11,10 @@ Deps used: `negotiator`, `@formatjs/intl-localematcher`.
 | File | Role |
 |------|------|
 | `src/config/i18n.ts` | Locale list, default, direction |
-| `src/data/dictionaries/{en,fr,ar}.json` | Translation strings |
+| `src/data/dictionaries/{en,fr,ar,ur}.json` | Translation strings |
+| `src/data/blog/i18n/{fr,ar,ur}.json` | Blog translations, same block order as `posts.ts` / `topics.ts`; merged by `src/data/blog/localize.ts` |
+| `src/config/uiLabels.ts` | Short labels for client components |
+| `src/components/framer/vendor/art-i18n.js` | Text inside the vendored animations |
 | `src/utils/getDictionary.ts` | Server-only dictionary loader |
 | `src/proxy.ts` | Locale detect + redirect (Next 16 middleware) |
 | `src/app/[lang]/layout.tsx` | Validate locale, set `<html lang dir>` |

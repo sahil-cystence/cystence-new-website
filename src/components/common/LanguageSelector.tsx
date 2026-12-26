@@ -77,7 +77,7 @@ export default function LanguageSelector({ label, className = "" }: { label: str
   const current = languages[currentLang];
 
   return (
-    <div dir="ltr" className={`cy-lang ${className}`.trim()}>
+    <div dir="ltr" className={`cy-lang cy-keep ${className}`.trim()}>
       <button ref={btnRef} type="button" className="cy-lang-btn" aria-haspopup="listbox" aria-expanded={open} aria-label={label} onClick={toggle}>
         <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden="true">
           <circle cx="8" cy="8" r="6.5" /><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" />
@@ -86,7 +86,7 @@ export default function LanguageSelector({ label, className = "" }: { label: str
         <img className="cy-lang-flag" src={current.flag} alt="" width={20} height={14} />
       </button>
       {open && createPortal(
-        <ul ref={menuRef} dir="ltr" className="cy-lang-menu" role="listbox" aria-label={label} style={pos}>
+        <ul ref={menuRef} dir="ltr" className="cy-lang-menu cy-keep" role="listbox" aria-label={label} style={pos}>
           {i18n.locales.map((l) => (
             <li key={l} role="option" aria-selected={l === currentLang}>
               <button type="button" onClick={() => handleLanguageChange(l)}>

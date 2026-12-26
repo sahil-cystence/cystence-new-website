@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Dictionary } from "@/utils/getDictionary";
+import { uiLabels } from "@/config/uiLabels";
 import "./testimonial-slider.css";
 
 /* Testimonials as a slider: one testimonial at a time, moved with the arrows, the dots, a swipe or
@@ -49,7 +50,7 @@ export default function TestimonialSlider({ dict, lang }: { dict: Dictionary; la
     <section
       className="tm cy-keep"
       aria-roledescription="carousel"
-      aria-label="Testimonials"
+      aria-label={uiLabels(lang).testimonials}
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}

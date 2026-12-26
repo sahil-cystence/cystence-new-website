@@ -4,6 +4,7 @@ import { createPortal } from "react-dom";
 import { usePathname } from "next/navigation";
 import PhoneMenu from "./mobile/PhoneMenu";
 import TabletMenu from "./mobile/TabletMenu";
+import { uiLabels } from "@/config/uiLabels";
 import type { Dictionary } from "@/utils/getDictionary";
 
 export type MobileMenuDict = { layout: { mobileMenu: Dictionary["layout"]["mobileMenu"]; shell: { language: string } } };
@@ -80,7 +81,7 @@ export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: 
           <>
             <div className="cy-drawer-bg" onClick={close} aria-hidden="true" />
             <div className="cy-drawer" role="dialog" aria-modal="true">
-              <button type="button" className="cy-drawer-x" onClick={close} aria-label="Close menu">
+              <button type="button" className="cy-drawer-x" onClick={close} aria-label={uiLabels(lang).closeMenu}>
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
               </button>
               {size === "Phone" ? <PhoneMenu dict={dict} lang={lang} /> : <TabletMenu dict={dict} lang={lang} />}

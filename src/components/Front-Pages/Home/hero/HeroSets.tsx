@@ -53,7 +53,7 @@ const Steps = ({ s }) => (
 
 const Qr = () => <i className="ua-qr" aria-hidden="true" />;
 
-export default function HeroSets({ t }) {
+export default function HeroSets({ t, ui }) {
   const s = t.st;
   const live = <span className="ui-chip live"><i />{s.live}</span>;
   return (
@@ -221,7 +221,7 @@ export default function HeroSets({ t }) {
               <div className="ua-box"><p className="ua-desc">{s.anomalyDesc}</p></div>
               <div className="ua-box">
                 <div className="ua-f"><span>{s.branch}</span><b>{t.karachi}</b></div>
-                <div className="ua-f"><span>{s.detected}</span><b className="ua-mono">15 Nov · 09:12</b></div>
+                <div className="ua-f"><span>{s.detected}</span><b className="ua-mono">15 {ui.nov} · 09:12</b></div>
                 <div className="ua-f"><span>{s.impact}</span><b className="ua-mono bad">−Rs 412k</b></div>
                 <div className="ua-f"><span>{s.confidence}</span><b className="ua-mono">94%</b></div>
               </div>

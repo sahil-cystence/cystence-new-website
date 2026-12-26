@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useMemo, useRef, useState, type CSSProperties } from "react";
+import { uiLabels } from "@/config/uiLabels";
 import Icon, { NovaMark, type IconName } from "./Icons";
 import { useFitScale, useInView, usePrefersReducedMotion, useTimeline } from "./useStage";
 
@@ -81,11 +82,11 @@ export default function PlatformTabs({ t, lang }: { t: Copy; lang: string }) {
       <div className="nv-frame nv-panel" id="nv-plat-panel" role="tabpanel" aria-labelledby={`nv-tab-${cur.id}`} data-nv-rv="">
         <div className="nv-panel-copy" key={cur.id}>
           <p className="nv-eyebrow nv-fx" style={{ "--d": "0s" } as CSSProperties}>
-            <button type="button" aria-label="Previous" onClick={() => pick((tab + t.tabs.length - 1) % t.tabs.length)}>
+            <button type="button" aria-label={uiLabels(lang).prev} onClick={() => pick((tab + t.tabs.length - 1) % t.tabs.length)}>
               ‹
             </button>
             <span dir="auto">{cur.eyebrow}</span>
-            <button type="button" aria-label="Next" onClick={() => pick((tab + 1) % t.tabs.length)}>
+            <button type="button" aria-label={uiLabels(lang).next} onClick={() => pick((tab + 1) % t.tabs.length)}>
               ›
             </button>
           </p>

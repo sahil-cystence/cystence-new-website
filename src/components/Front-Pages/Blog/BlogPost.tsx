@@ -12,14 +12,14 @@ function Block({ b }: { b: BlogBlock }) {
   switch (b.t) {
     case "p":
       return (
-        <p dir="auto">
+        <p>
           <Rich text={b.text} />
         </p>
       );
     case "h2": {
-      const id = slugify(b.text);
+      const id = b.id ?? slugify(b.text);
       return (
-        <h2 id={id} dir="auto">
+        <h2 id={id}>
           <a href={`#${id}`}>
             {b.text}
             <span className="bl-hash" aria-hidden="true">
@@ -30,14 +30,14 @@ function Block({ b }: { b: BlogBlock }) {
       );
     }
     case "h3":
-      return <h3 dir="auto">{b.text}</h3>;
+      return <h3>{b.text}</h3>;
     case "ul":
     case "ol": {
       const Tag = b.t;
       return (
         <Tag>
           {b.items.map((it, i) => (
-            <li key={i} dir="auto">
+            <li key={i}>
               <Rich text={it} />
             </li>
           ))}
@@ -47,7 +47,7 @@ function Block({ b }: { b: BlogBlock }) {
     case "quote":
       return (
         <figure className="bl-quote">
-          <blockquote dir="auto">
+          <blockquote>
             <p>{b.text}</p>
           </blockquote>
           <span className="bl-quote-sh" aria-hidden="true" />
@@ -63,10 +63,10 @@ function Block({ b }: { b: BlogBlock }) {
             </svg>
           </span>
           <div>
-            <p className="bl-callout-title" dir="auto">
+            <p className="bl-callout-title">
               {b.title}
             </p>
-            <p dir="auto">
+            <p>
               <Rich text={b.text} />
             </p>
           </div>
@@ -76,9 +76,9 @@ function Block({ b }: { b: BlogBlock }) {
 }
 
 /* /[lang]/blog/[slug]: breadcrumb, title, meta, cover, body with sticky contents rail, related posts, CTA. */
-export default function BlogPost({ post, lang, ui: t }: { post: Post; lang: string; ui: BlogUI }) {
+export default function BlogPost({ post, posts, lang, ui: t }: { post: Post; posts: Post[]; lang: string; ui: BlogUI }) {
   const headings = getHeadings(post);
-  const related = getRelated(post);
+  const related = getRelated(post, posts);
 
   return (
     <div className="bl bl-post cy-keep">
@@ -91,13 +91,13 @@ export default function BlogPost({ post, lang, ui: t }: { post: Post; lang: stri
           <span>{t.categories[post.category]}</span>
           <i aria-hidden="true">›</i>
         </nav>
-        <h1 className="bl-post-title" dir="auto" data-hero="" style={d(1)}>
+        <h1 className="bl-post-title" data-hero="" style={d(1)}>
           {post.title}
         </h1>
         <p className="bl-post-meta" data-hero="" style={d(2)}>
           <span>{post.author}</span>
           <span aria-hidden="true">·</span>
-          <time dateTime={post.date}>{formatDate(post.date)}</time>
+          <time dateTime={post.date}>{formatDate(post.date, lang)}</time>
           <span aria-hidden="true">·</span>
           <span>
             {readingTime(post)} {t.minRead}
@@ -111,7 +111,7 @@ export default function BlogPost({ post, lang, ui: t }: { post: Post; lang: stri
 
       <div className="bl-post-grid">
         <article className="bl-prose">
-          <p className="bl-lede" dir="auto">
+          <p className="bl-lede">
             {post.excerpt}
           </p>
           {post.body.map((b, i) => (

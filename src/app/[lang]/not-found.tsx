@@ -1,24 +1,29 @@
 import Link from "next/link";
+import { lang as rootLang } from "next/root-params";
+import { i18n, type Locale } from "@/config/i18n";
 import { getDictionary } from "@/utils/getDictionary";
 import FramerShell from "@/components/Front-Pages/FramerShell";
 import NotFoundArt from "@/components/Front-Pages/NotFound/NotFoundArt";
 import "@/components/Front-Pages/NotFound/notFound.css";
 
-/* 404: drifting 4/0 field + one line of copy with a link home. not-found has no params, so English. */
+/* 404: drifting 4/0 field + one line of copy with a link home. not-found gets no params, so the language comes from the root param. */
 export default async function NotFound() {
-  const dict = await getDictionary("en");
+  const param = await rootLang();
+  const lang = i18n.locales.includes(param as Locale) ? (param as Locale) : i18n.defaultLocale;
+  const dict = await getDictionary(lang);
+  const t = dict.notFound;
   return (
     <FramerShell
       dict={dict}
-      lang="en"
+      lang={lang}
       hero={
         <section className="nf cy-keep" aria-labelledby="nf-title">
-          <title>Page not found · Cystence</title>
+          <title>{`${t.title} · Cystence`}</title>
           <meta name="robots" content="noindex" />
           <NotFoundArt />
           <p id="nf-title" className="nf-copy">
-            <b>404,</b> Nothing here. You broke the internet. Or at least this page. Let&apos;s pretend this never happened and go{" "}
-            <Link href="/en">back to something better.</Link>
+            <b>{t.code}</b> {t.text}{" "}
+            <Link href={`/${lang}`}>{t.link}</Link>
           </p>
         </section>
       }

@@ -2200,6 +2200,113 @@
         "invalid": "Please add your name, a valid email and a short message."
       }
     },
+    "aboutLetter": {
+      "title": "On a mission to free business from paperwork",
+      "letter": [
+        "Every business runs on decisions. What to stock. What to charge. When to hire. Too many of them still wait on a register, a spreadsheet and someone’s memory.",
+        "We are Cystence, a software company from Pakistan. We are engineers, designers and problem solvers, and we design, build and support our own products.",
+        "We started with one question: what if you entered a sale once, and the system did the rest? Our answer is [Finards Lite](/finards-lite). One sale updates the stock, posts to the accounts and sends the invoice to FBR, PRA or SRB.",
+        "[NOVA Enterprise](/enterprise) brings a whole organisation onto one platform, HRM included. A digital lock for PSO and software for hotels are being built right now.",
+        "AI sits in the core of what we make. It prepares the reports and points out what needs attention. The decision stays with you.",
+        "Our mission is to make powerful technology simple for every business in Pakistan. So we study the daily work first, build software that fits it, and stay after go-live.",
+        "We are only getting started."
+      ],
+      "sign": "– Team Cystence",
+      "visionTitle": "Our vision",
+      "vision": "A Pakistan where every shop, factory and hotel runs on software that understands it: connected, compliant and intelligent from the first day.",
+      "cards": [
+        {
+          "title": "Who we are",
+          "body": "A product company from Pakistan. We sit at your counter, learn how the work is done, then build for it."
+        },
+        {
+          "title": "What we do",
+          "body": "ERP, digital invoicing, enterprise, IoT and hotel software, all designed and built by one team."
+        },
+        {
+          "title": "How we’re changing it",
+          "body": "From registers and spreadsheets to one AI-native system. Enter it once, and stock, accounts and tax all move together."
+        }
+      ],
+      "news": {
+        "title1": "Be the first to know",
+        "title2": "what we build next.",
+        "placeholder": "Enter your work email",
+        "button": "Subscribe",
+        "sending": "Sending…",
+        "sent": "You’re on the list. Thank you!",
+        "error": "That didn’t go through. Please check the address and try again."
+      }
+    },
+    "aboutTale": {
+      "eyebrow": "About Cystence",
+      "title1": "From paper registers",
+      "title2": "to one smart system.",
+      "sub": "Cystence builds software for businesses in Pakistan. This is the story of why we started, and what we are building.",
+      "read": "Read the story",
+      "old": {
+        "eyebrow": "Where it starts",
+        "title1": "Every sale begins at the counter.",
+        "title2": "Then the paperwork starts."
+      },
+      "labels": {
+        "register": "Register",
+        "sheet": "Spreadsheet",
+        "portal": "Tax portal",
+        "sale": "One sale",
+        "stock": "Stock",
+        "accounts": "Accounts",
+        "tax": "Tax"
+      },
+      "scenes": [
+        [
+          "Hi there! If you run a business, you know this place.",
+          "The counter, the queue, the phone that won’t stop ringing. A sale happens here every few minutes.",
+          "This is a story about what happens to that sale afterwards."
+        ],
+        [
+          "First, it goes into a register. By hand.",
+          "Registers have served shops for generations. They never crash and they need no password.",
+          "But they can’t add themselves up, and only one person can read them at a time."
+        ],
+        [
+          "Then came the spreadsheet.",
+          "The sale still goes into the register. Now someone types it into a sheet, and then types it again into the tax portal.",
+          "One sale, entered three times. That is three chances to get it wrong."
+        ],
+        [
+          "So you look for proper software.",
+          "Most of it was built for other markets and other tax rules. It arrives with a long setup, a thick manual and screens nobody on your team asked for.",
+          "So the real work goes back to paper."
+        ],
+        [
+          "That’s why we started Cystence.",
+          "We are a software company from Pakistan, and we began with one question: what if you entered a sale once, and the system did the rest?"
+        ],
+        [
+          "That is how Finards Lite works today.",
+          "One sale updates the stock, posts to the accounts and sends the invoice to FBR, PRA or SRB.",
+          "Finards AI watches the numbers and points out what needs attention. The decision stays with you."
+        ],
+        [
+          "We’re not stopping at the counter.",
+          "NOVA Enterprise is our ERP for whole organisations. Cystence IoT is building a digital lock for PSO under the Asaan Safar scheme. Hotel management software is on the way too.",
+          "All three are in development."
+        ],
+        [
+          "Thanks for reading this far.",
+          "We’d love to see how your business runs. Show us your counter, your registers, even the messy spreadsheet.",
+          "See you soon!"
+        ]
+      ],
+      "demo": "Get a demo",
+      "missionLabel": "Our mission",
+      "whoTitle": "Who we are",
+      "who": "We are engineers, designers and problem solvers in Pakistan. We design, build and support our own products. We study the daily work first, then build software that fits it, and we stay after go-live.",
+      "joinLink": "See careers",
+      "buildTitle": "What we build",
+      "mission": "To make powerful technology simple for every business in Pakistan, so running a company takes less paperwork and more of what you are good at."
+    },
     "aboutStory": {
       "hero": {
         "eyebrow": "About Cystence",
@@ -2718,6 +2825,12 @@
         "cta": "Contact support"
       }
     }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "code": "404,",
+    "text": "Nothing here. You broke the internet. Or at least this page. Let’s pretend this never happened and go",
+    "link": "back to something better."
   },
   "blogPage": {
     "title": "The Cystence Blog",

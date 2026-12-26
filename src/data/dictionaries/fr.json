@@ -2200,6 +2200,113 @@
         "invalid": "Veuillez indiquer votre nom, une adresse e-mail valide et un court message."
       }
     },
+    "aboutLetter": {
+      "title": "Notre mission : libérer les entreprises de la paperasse",
+      "letter": [
+        "Toute entreprise repose sur des décisions. Quoi stocker. Quel prix fixer. Quand embaucher. Trop d’entre elles dépendent encore d’un registre, d’un tableur et de la mémoire de quelqu’un.",
+        "Nous sommes Cystence, un éditeur de logiciels du Pakistan. Ingénieurs, designers et passionnés de solutions, nous concevons, développons et accompagnons nos propres produits.",
+        "Tout a commencé par une question : et si vous saisissiez une vente une seule fois, et que le système faisait le reste ? Notre réponse s’appelle [Finards Lite](/finards-lite). Une vente met à jour le stock, passe en comptabilité et envoie la facture à FBR, PRA ou SRB.",
+        "[NOVA Enterprise](/enterprise) réunit toute une organisation sur une seule plateforme, RH comprises. Une serrure numérique pour PSO et un logiciel pour hôtels sont en cours de développement.",
+        "L’IA est au cœur de ce que nous créons. Elle prépare les rapports et signale ce qui demande votre attention. La décision vous appartient.",
+        "Notre mission est de rendre la technologie puissante simple pour chaque entreprise au Pakistan. Nous étudions donc d’abord le travail quotidien, nous créons un logiciel qui lui convient, et nous restons après la mise en service.",
+        "Ce n’est que le début."
+      ],
+      "sign": "– L’équipe Cystence",
+      "visionTitle": "Notre vision",
+      "vision": "Un Pakistan où chaque boutique, usine et hôtel fonctionne avec un logiciel qui le comprend : connecté, conforme et intelligent dès le premier jour.",
+      "cards": [
+        {
+          "title": "Qui nous sommes",
+          "body": "Une entreprise de produits du Pakistan. Nous venons à votre comptoir, apprenons votre façon de travailler, puis créons pour elle."
+        },
+        {
+          "title": "Ce que nous faisons",
+          "body": "ERP, facturation numérique, logiciels d’entreprise, IoT et hôtellerie, conçus et développés par une seule équipe."
+        },
+        {
+          "title": "Ce que nous changeons",
+          "body": "Des registres et tableurs à un seul système natif IA. Une seule saisie, et le stock, les comptes et les taxes avancent ensemble."
+        }
+      ],
+      "news": {
+        "title1": "Soyez les premiers à savoir",
+        "title2": "ce que nous créons ensuite.",
+        "placeholder": "Votre e-mail professionnel",
+        "button": "S’abonner",
+        "sending": "Envoi…",
+        "sent": "Vous êtes inscrit. Merci !",
+        "error": "L’envoi a échoué. Vérifiez l’adresse et réessayez."
+      }
+    },
+    "aboutTale": {
+      "eyebrow": "À propos de Cystence",
+      "title1": "Des registres papier",
+      "title2": "à un seul système intelligent.",
+      "sub": "Cystence crée des logiciels pour les entreprises au Pakistan. Voici pourquoi nous avons commencé, et ce que nous construisons.",
+      "read": "Lire l’histoire",
+      "old": {
+        "eyebrow": "Là où tout commence",
+        "title1": "Chaque vente commence au comptoir.",
+        "title2": "Ensuite vient la paperasse."
+      },
+      "labels": {
+        "register": "Registre",
+        "sheet": "Tableur",
+        "portal": "Portail fiscal",
+        "sale": "Une vente",
+        "stock": "Stock",
+        "accounts": "Comptes",
+        "tax": "Taxes"
+      },
+      "scenes": [
+        [
+          "Bonjour ! Si vous dirigez une entreprise, vous connaissez cet endroit.",
+          "Le comptoir, la file d’attente, le téléphone qui n’arrête pas de sonner. Une vente s’y conclut toutes les quelques minutes.",
+          "Voici l’histoire de ce que devient cette vente ensuite."
+        ],
+        [
+          "D’abord, elle va dans un registre. À la main.",
+          "Les registres servent les commerces depuis des générations. Ils ne tombent jamais en panne et ne demandent aucun mot de passe.",
+          "Mais ils ne font pas les additions, et une seule personne peut les lire à la fois."
+        ],
+        [
+          "Puis le tableur est arrivé.",
+          "La vente va toujours dans le registre. Quelqu’un la saisit ensuite dans une feuille de calcul, puis encore une fois sur le portail fiscal.",
+          "Une vente, saisie trois fois. Trois occasions de se tromper."
+        ],
+        [
+          "Alors vous cherchez un vrai logiciel.",
+          "La plupart ont été conçus pour d’autres marchés et d’autres règles fiscales. Ils arrivent avec une longue installation, un manuel épais et des écrans que personne dans votre équipe n’a demandés.",
+          "Et le vrai travail retourne sur papier."
+        ],
+        [
+          "C’est pour cela que nous avons créé Cystence.",
+          "Nous sommes un éditeur de logiciels du Pakistan, et tout a commencé par une question : et si vous saisissiez une vente une seule fois, et que le système faisait le reste ?"
+        ],
+        [
+          "C’est ainsi que Finards Lite fonctionne aujourd’hui.",
+          "Une vente met à jour le stock, passe en comptabilité et envoie la facture à FBR, PRA ou SRB.",
+          "Finards AI surveille les chiffres et signale ce qui demande votre attention. La décision vous appartient."
+        ],
+        [
+          "Nous ne nous arrêtons pas au comptoir.",
+          "NOVA Enterprise est notre ERP pour les organisations entières. Cystence IoT développe une serrure numérique pour PSO dans le cadre du programme Asaan Safar. Un logiciel de gestion hôtelière arrive aussi.",
+          "Les trois sont en développement."
+        ],
+        [
+          "Merci d’avoir lu jusqu’ici.",
+          "Nous aimerions voir comment fonctionne votre entreprise. Montrez-nous votre comptoir, vos registres, et même le tableur en désordre.",
+          "À bientôt !"
+        ]
+      ],
+      "demo": "Obtenir une démo",
+      "missionLabel": "Notre mission",
+      "whoTitle": "Qui sommes-nous",
+      "who": "Nous sommes des ingénieurs, des designers et des gens qui aiment résoudre des problèmes, au Pakistan. Nous concevons, développons et accompagnons nos propres produits. Nous étudions d’abord le travail quotidien, puis nous créons un logiciel qui s’y adapte, et nous restons après la mise en service.",
+      "joinLink": "Voir les carrières",
+      "buildTitle": "Ce que nous construisons",
+      "mission": "Rendre la technologie puissante simple pour chaque entreprise au Pakistan, pour que diriger une société demande moins de paperasse et plus de ce que vous faites de mieux."
+    },
     "aboutStory": {
       "hero": {
         "eyebrow": "À propos de Cystence",
@@ -2719,10 +2826,16 @@
       }
     }
   },
+  "notFound": {
+    "title": "Page introuvable",
+    "code": "404,",
+    "text": "Il n’y a rien ici. Vous avez cassé Internet. Ou du moins cette page. Faisons comme si de rien n’était et",
+    "link": "revenons à quelque chose de mieux."
+  },
   "blogPage": {
     "title": "Le blog Cystence",
     "sub": "Les notes de l’équipe qui conçoit Finards Lite, NOVA et Cystence IoT : produit, conformité et ingénierie pour les entreprises au Pakistan.",
-    "articlesNote": "Les articles sont pour l’instant disponibles en anglais uniquement.",
+    "articlesNote": "",
     "featured": "Articles à la une",
     "all": "Tous",
     "filterLabel": "Filtrer les articles par catégorie",

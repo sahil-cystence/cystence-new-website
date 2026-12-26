@@ -7,15 +7,16 @@ import MobileNav from "./Header/MobileNav";
 import SvgTemplates from "./SvgTemplates";
 import { i18n, type Locale } from "@/config/i18n";
 
-type Props = { dict: Dictionary; lang: string; hero?: ReactNode; children?: ReactNode };
+type Props = { dict: Dictionary; lang: string; hero?: ReactNode; children?: ReactNode; cta?: boolean };
 
 /**
  * The Framer page frame shared by every front page: optional page hero, the page
  * sections, CTA + footer and the fixed nav, in the same order and wrappers as the
- * original page so its stylesheet applies unchanged. Direction follows the locale:
+ * original page so its stylesheet applies unchanged. `cta={false}` drops the shared CTA for
+ * pages that end with their own. Direction follows the locale:
  * Arabic and Urdu mirror the whole layout (flex/grid flip; rtl.css handles the rest).
  */
-export default function FramerShell({ dict, lang, hero, children }: Props) {
+export default function FramerShell({ dict, lang, hero, children, cta = true }: Props) {
   const t = dict.layout.shell;
   return (
     <div id="main" dir={i18n.langDirection[lang as Locale] ?? "ltr"}>
@@ -30,7 +31,7 @@ export default function FramerShell({ dict, lang, hero, children }: Props) {
         </div>
         {children}
         <div className="framer-1aazzgu" data-framer-name="CTA + Footer">
-          <CtaSection dict={dict} lang={lang} />
+          {cta ? <CtaSection dict={dict} lang={lang} /> : null}
           <Footer dict={dict} lang={lang} />
         </div>
         <Navbar dict={dict} lang={lang} />
