@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { createPortal } from "react-dom";
-import { useParams, usePathname, useRouter } from "next/navigation";
+import { useParams, usePathname } from "next/navigation";
 import { i18n, type Locale } from "@/config/i18n";
 
 const languages: Record<Locale, { name: string; flag: string }> = {
@@ -21,7 +21,6 @@ const languages: Record<Locale, { name: string; flag: string }> = {
 export default function LanguageSelector({ label, className = "" }: { label: string; className?: string }) {
   const params = useParams();
   const pathname = usePathname();
-  const router = useRouter();
   const currentLang = (params.lang as Locale) || i18n.defaultLocale;
   const [pos, setPos] = useState<CSSProperties | null>(null);
   const btnRef = useRef<HTMLButtonElement>(null);
@@ -71,7 +70,9 @@ export default function LanguageSelector({ label, className = "" }: { label: str
     if (lang === currentLang) return;
     document.cookie = `locale=${lang}; path=/; max-age=${365 * 24 * 60 * 60}; SameSite=Lax`;
     const newPathname = pathname.replace(`/${currentLang}`, `/${lang}`) || `/${lang}`;
-    router.push(newPathname);
+    // a normal page load, not router.push: every word on the page changes, and the client-side swap left the old
+    // language on screen for several seconds with no sign that anything was happening
+    window.location.assign(newPathname + window.location.search + window.location.hash);
   };
 
   const current = languages[currentLang];

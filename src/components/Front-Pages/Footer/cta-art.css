@@ -1,0 +1,105 @@
+/* Animated artwork of the shared CTA cards (CtaArt.tsx). The colours are the same in light and dark mode. */
+.ca { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; }
+.ca-iot { background: radial-gradient(60% 130% at 70% 50%, #1279b0, transparent), linear-gradient(120deg, #002a42, #004d77); }
+.ca-nova { background: radial-gradient(50% 90% at 50% 70%, #fff, transparent), linear-gradient(#a9dcf3, #dff2fb); }
+/* both cards get the same picture height */
+.framer-XZ4Hh .framer-5y6v53:has(> .ca) { box-sizing: border-box; height: auto; aspect-ratio: 3.35294; padding: 0; }
+.framer-5y6v53:has(> .ca) > .framer-5co46i { display: none; }
+.ca svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; direction: ltr; }
+.ca :is(.ca-node, .ca-press, .ca-wave, .ca-burst) { transform-box: fill-box; transform-origin: center; }
+
+/* devices */
+.ca-dev { fill: #0a0e12; stroke: #5b7382; stroke-width: 1.2; }
+.ca-sheen { fill: #fff; opacity: 0.07; }
+.ca-lens { fill: #16202a; stroke: #35507a; stroke-width: 0.9; }
+.ca-card { stroke: #b9c7d0; stroke-width: 1; }
+.ca-num { fill: #8fa8ff; font: 500 7.6px Inter, Arial, sans-serif; text-anchor: middle; }
+
+/* IoT, one 11s loop. 0-50% face terminal: 5-30% scan and mesh, 38% approved. 50-100% keypad lock: 60-74% code, 79% bolt,
+   83% lever, 86% door. The gold disc covers the panel at 0%, 50% and 100%, where the scenes swap. */
+.ca-iot * { animation-duration: 11s; animation-iteration-count: infinite; }
+.ca-a { animation-name: ca-a; } .ca-b { opacity: 0; animation-name: ca-b; }
+.ca-push { transform-origin: 160px 48px; animation-name: ca-push; animation-timing-function: linear; }
+.ca-push-b { transform-origin: 120px 48px; animation-name: ca-push-b; }
+.ca-enter { transform-origin: 73px 48px; animation-name: ca-enter; animation-timing-function: cubic-bezier(0.2, 0.9, 0.2, 1); }
+.ca-frame { stroke: #fff; stroke-width: 1.8; animation-name: ca-frame; }
+.ca-scan { stroke: #f5b800; stroke-width: 1.6; opacity: 0; animation-name: ca-scan; animation-timing-function: ease-in-out; }
+.ca-beam { fill: #9fd8f5; opacity: 0; animation-name: ca-beam; }
+.ca-track { fill: #06486c; stroke: #3c7ea3; stroke-width: 2; }
+.ca-ring { stroke: #f5b800; stroke-width: 2.6; stroke-dasharray: 1 1.1; stroke-dashoffset: 1.02; animation-name: ca-ring; }
+.ca-mesh { stroke: rgba(207, 231, 243, 0.75); stroke-width: 1; stroke-dasharray: 1 1.1; stroke-dashoffset: 1.02; animation-name: ca-mesh; }
+.ca-node { fill: #fff; transform: scale(0); animation-name: ca-node; }
+.ca-disc { fill: #f5b800; transform: scale(0); animation-name: ca-disc; animation-timing-function: cubic-bezier(0.6, 0, 0.2, 1); }
+.ca-yes { stroke: #002233; stroke-width: 6; stroke-dasharray: 1 1.2; stroke-dashoffset: 1.1; animation-name: ca-yes; }
+.ca-burst { stroke: #f5b800; stroke-width: 2.4; opacity: 0; animation-name: ca-burst; }
+.ca-night { fill: #001a29; }
+.ca-press { fill: #f5b800; opacity: 0; animation-name: ca-press; }
+.ca-led { stroke: #8fa8ff; stroke-width: 2; animation-name: ca-led; }
+.ca-digit { fill: #33434d; animation-name: ca-digit; }
+.ca-wire { stroke: rgba(207, 231, 243, 0.6); stroke-width: 1.9; stroke-dasharray: 0.1 4.6; }
+.ca-pulse { stroke: #f5b800; stroke-width: 3; stroke-dasharray: 0.3 2; stroke-dashoffset: 0.32; opacity: 0; animation-name: ca-pulse; }
+.ca-bolt { animation-name: ca-bolt; animation-timing-function: cubic-bezier(0.6, 0, 0.2, 1); }
+.ca-lever { transform-origin: 172px 52px; animation-name: ca-lever; }
+.ca-leaf { transform-origin: 326px 48px; animation-name: ca-leaf; animation-timing-function: cubic-bezier(0.5, 0, 0.2, 1); }
+.ca-rays { stroke: #fff; stroke-width: 5; opacity: 0.35; }
+@keyframes ca-a { 0%, 49.9% { opacity: 1; } 50%, 99.9% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes ca-b { 0%, 49.9% { opacity: 0; } 50%, 99.9% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes ca-push { 0% { transform: none; } 50%, 100% { transform: scale(1.06); } }
+@keyframes ca-push-b { 0%, 50% { transform: none; } 100% { transform: scale(1.07); } }
+@keyframes ca-enter { 0%, 1% { transform: translateX(-46px) skewY(-8deg) scaleX(0.7); } 9%, 100% { transform: none; } }
+@keyframes ca-frame { 0%, 30% { stroke: #fff; } 32%, 100% { stroke: #f5b800; } }
+@keyframes ca-scan { 0%, 7% { transform: none; opacity: 0; } 8% { opacity: 1; } 15% { transform: translateY(30px); } 22% { transform: none; } 29% { transform: translateY(30px); opacity: 1; } 30%, 100% { transform: translateY(30px); opacity: 0; } }
+@keyframes ca-beam { 0%, 7% { opacity: 0; } 11% { opacity: 0.22; } 17% { opacity: 0.1; } 23% { opacity: 0.22; } 30%, 100% { opacity: 0; } }
+@keyframes ca-ring { 0%, 9% { stroke-dashoffset: 1.02; } 34%, 100% { stroke-dashoffset: 0; } }
+@keyframes ca-mesh { 0%, 11% { stroke-dashoffset: 1.02; } 24%, 100% { stroke-dashoffset: 0; } }
+@keyframes ca-node { 0%, 9% { transform: scale(0); } 11% { transform: scale(1.7); } 13%, 100% { transform: none; } }
+@keyframes ca-disc { 0% { transform: translate(160px, 48px) scale(190); } 5% { transform: translate(73px, 42px) scale(0); } 5.1%, 34% { transform: translate(225px, 47.7px) scale(0); } 37% { transform: translate(225px, 47.7px) scale(39); } 39%, 44% { transform: translate(225px, 47.7px) scale(37); } 45.5% { transform: translate(225px, 47.7px) scale(31); } 49.5%, 51% { transform: translate(225px, 47.7px) scale(240); } 57% { transform: translate(56.7px, 61px) scale(0); } 57.1%, 94% { transform: translate(190px, 48px) scale(0); } 99.5%, 100% { transform: translate(160px, 48px) scale(190); } }
+@keyframes ca-yes { 0%, 37% { stroke-dashoffset: 1.1; opacity: 1; } 41%, 45% { stroke-dashoffset: 0; opacity: 1; } 47%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes ca-burst { 0%, 36% { transform: scale(0.7); opacity: 0; } 37.5% { opacity: 1; } 42%, 100% { transform: scale(1.15); opacity: 0; } }
+@keyframes ca-press { 0%, 59.9% { transform: scale(0.6); opacity: 0; } 60.5% { transform: none; opacity: 0.85; } 64%, 100% { transform: scale(1.15); opacity: 0; } }
+@keyframes ca-digit { 0%, 60% { fill: #33434d; } 61%, 95% { fill: #f5b800; } 99%, 100% { fill: #33434d; } }
+@keyframes ca-led { 0%, 74% { stroke: #8fa8ff; } 75%, 99% { stroke: #f5b800; } 100% { stroke: #8fa8ff; } }
+@keyframes ca-pulse { 0%, 74% { stroke-dashoffset: 0.32; opacity: 0; } 75%, 78% { opacity: 1; } 79%, 100% { stroke-dashoffset: -1; opacity: 0; } }
+@keyframes ca-bolt { 0%, 78% { transform: none; } 82%, 100% { transform: translateX(19px); } }
+@keyframes ca-lever { 0%, 81% { transform: none; } 84%, 87% { transform: rotate(32deg); } 90%, 100% { transform: none; } }
+@keyframes ca-leaf { 0%, 85% { transform: none; } 93%, 100% { transform: skewY(-5deg) scaleX(0.5); } }
+
+/* NOVA, one 10s loop. The departments take turns, 1.6s apart; each adds a floor (16, 32, 48, 64%), the roof lands at 72% */
+.ca-nova * { animation-duration: 10s; animation-iteration-count: infinite; animation-fill-mode: backwards; }
+.ca-d0 { --at: 0s; } .ca-d1 { --at: 1.6s; } .ca-d2 { --at: 3.2s; } .ca-d3 { --at: 4.8s; }
+.ca-n0 { --n: 0s; } .ca-n1 { --n: 0.14s; } .ca-n2 { --n: 0.28s; }
+.ca-cam { transform-origin: 160px 60px; animation-name: ca-cam; animation-timing-function: ease-in-out; }
+.ca-road { stroke: #6aa9cf; stroke-width: 2; stroke-dasharray: 0.1 5; }
+.ca-data { stroke: #f5b800; stroke-width: 4; stroke-dasharray: 0.16 2; stroke-dashoffset: 0.18; opacity: 0; animation-name: ca-data; animation-delay: var(--at); }
+.ca-slab { animation-name: ca-slab; animation-delay: var(--at); animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1); }
+.ca-rim { stroke: #f5b800; stroke-width: 1.6; opacity: 0; animation-name: ca-rim; animation-delay: var(--at); }
+.ca-grow { animation-name: ca-grow; animation-delay: var(--at); animation-timing-function: cubic-bezier(0.2, 1.3, 0.4, 1); }
+.ca-hop { animation-name: ca-hop; animation-delay: calc(var(--at) + var(--n)); }
+.ca-fall { animation-name: ca-fall; animation-delay: calc(var(--at) + var(--n)); }
+.ca-belt { animation-name: ca-belt; animation-delay: var(--at); animation-timing-function: linear; }
+.ca-made { animation-name: ca-made; animation-delay: var(--at); animation-timing-function: linear; }
+.ca-floor { animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); }
+.ca-f0 { animation-name: ca-f0; } .ca-f1 { animation-name: ca-f1; } .ca-f2 { animation-name: ca-f2; } .ca-f3 { animation-name: ca-f3; } .ca-f4 { animation-name: ca-f4; }
+.ca-wave { stroke: #f5b800; stroke-width: 1.6; opacity: 0; animation-name: ca-wave; } .ca-wave-2 { animation-delay: 0.45s; }
+@keyframes ca-cam { 0%, 100% { transform: none; } 80% { transform: scale(1.05); } }
+@keyframes ca-data { 0%, 9% { stroke-dashoffset: 0.18; opacity: 0; } 10%, 14.5% { opacity: 1; } 15.5%, 100% { stroke-dashoffset: -1; opacity: 0; } }
+@keyframes ca-slab { 0%, 14%, 100% { transform: none; } 3%, 9% { transform: translateY(-5px); } }
+@keyframes ca-rim { 0%, 16%, 100% { opacity: 0; } 3%, 10% { opacity: 1; } }
+@keyframes ca-grow { 0%, 2% { transform: scaleY(0.4); } 7%, 96% { transform: none; } 100% { transform: scaleY(0.4); } }
+@keyframes ca-hop { 0%, 2%, 6%, 10%, 100% { transform: none; } 4% { transform: translateY(-8px); } 8% { transform: translateY(-4px); } }
+@keyframes ca-fall { 0% { transform: translateY(-26px); opacity: 0; } 1.5% { opacity: 1; } 4% { transform: none; } 5% { transform: translateY(-1.5px); } 6%, 97% { transform: none; opacity: 1; } 99%, 100% { transform: none; opacity: 0; } }
+@keyframes ca-belt { 0% { transform: translate(-19px, -8px); opacity: 0; } 1% { opacity: 1; } 4.5% { transform: translate(-6px, -2px); opacity: 1; } 5%, 100% { transform: translate(-6px, -2px); opacity: 0; } }
+@keyframes ca-made { 0%, 5% { transform: translate(6px, 3px) scale(0.6); opacity: 0; } 6% { opacity: 1; } 10%, 97% { transform: translate(13px, 3px); opacity: 1; } 99%, 100% { transform: translate(13px, 3px); opacity: 0; } }
+@keyframes ca-wave { 0%, 72% { transform: scale(0.7); opacity: 0; } 73% { opacity: 1; } 84%, 100% { transform: scale(4.6); opacity: 0; } }
+@keyframes ca-f0 { 0%, 13% { transform: translateY(-34px); opacity: 0; } 14% { opacity: 1; } 16.5% { transform: none; } 17.5% { transform: translateY(-1.8px); } 18.5%, 95% { transform: none; opacity: 1; } 98%, 100% { transform: translateY(-22px); opacity: 0; } }
+@keyframes ca-f1 { 0%, 29% { transform: translateY(-34px); opacity: 0; } 30% { opacity: 1; } 32.5% { transform: none; } 33.5% { transform: translateY(-1.8px); } 34.5%, 94% { transform: none; opacity: 1; } 97%, 100% { transform: translateY(-22px); opacity: 0; } }
+@keyframes ca-f2 { 0%, 45% { transform: translateY(-34px); opacity: 0; } 46% { opacity: 1; } 48.5% { transform: none; } 49.5% { transform: translateY(-1.8px); } 50.5%, 93% { transform: none; opacity: 1; } 96%, 100% { transform: translateY(-22px); opacity: 0; } }
+@keyframes ca-f3 { 0%, 61% { transform: translateY(-34px); opacity: 0; } 62% { opacity: 1; } 64.5% { transform: none; } 65.5% { transform: translateY(-1.8px); } 66.5%, 92% { transform: none; opacity: 1; } 95%, 100% { transform: translateY(-22px); opacity: 0; } }
+@keyframes ca-f4 { 0%, 69% { transform: translateY(-34px); opacity: 0; } 70% { opacity: 1; } 72.5% { transform: none; } 73.5% { transform: translateY(-1.8px); } 74.5%, 91% { transform: none; opacity: 1; } 94%, 100% { transform: translateY(-22px); opacity: 0; } }
+
+/* still picture: the face approved, the tower complete */
+@media (prefers-reduced-motion: reduce) {
+  .ca * { animation: none !important; }
+  .ca-ring, .ca-mesh { stroke-dashoffset: 0; } .ca-node { transform: none; } .ca-frame { stroke: #f5b800; }
+  .ca-belt { opacity: 0; } .ca-made { transform: translate(13px, 3px); }
+}

@@ -514,15 +514,13 @@
       "yourDataAlreadyDrivesEvery": "Bring the spreadsheet, the double entry or the report that takes all week. We will show you how Cystence handles it.",
       "startFreeTrial": "Start free trial",
       "talkToSales": "Talk to sales",
-      "verifoneThumbnail": "Verifone thumbnail",
-      "verifoneLogoWhite": "Verifone logo - white",
-      "shaheenEnergy": "Shaheen Energy",
-      "seeHowShaheenEnergyRuns": "See how Shaheen Energy runs its business on Cystence software",
-      "exploreFinards": "Explore Finards",
-      "fbrDigitalInvoicingExplained": "Digital invoicing, explained",
-      "irisReadyQrInvoicesWith": "QR-ready invoices with real-time sync and validation before every submission",
-      "readTheGuide": "Read the guide",
-      "meetOurCustomers": "Meet our customers"
+      "meetOurCustomers": "Meet our customers",
+      "iotTitle": "Cystence IoT",
+      "iotBody": "From screens to devices: a digital lock for PSO under the Asaan Safar scheme",
+      "iotCta": "Read the story",
+      "enterpriseTitle": "NOVA Enterprise",
+      "enterpriseBody": "One ERP for the whole organisation, from finance and HR to warehouse and production",
+      "enterpriseCta": "Explore NOVA"
     },
     "footer": {
       "products": "Products",

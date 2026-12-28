@@ -28,6 +28,9 @@ const LINK_TARGETS: Record<string, string> = {
 };
 
 const nextConfig: NextConfig = {
+  // Development only: lets phones and tablets on the local network load the dev scripts. Without this the page shows
+  // but nothing on it runs (the mobile menu does not open).
+  allowedDevOrigins: ["192.168.*.*", "10.*.*.*", "*.local"],
   experimental: {
     agentFeedback: true,
   },

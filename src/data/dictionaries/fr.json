@@ -514,15 +514,13 @@
       "yourDataAlreadyDrivesEvery": "Apportez le tableur, la double saisie ou le rapport qui prend toute la semaine. Nous vous montrerons comment Cystence s’en charge.",
       "startFreeTrial": "Essai gratuit",
       "talkToSales": "Contacter les ventes",
-      "verifoneThumbnail": "Vignette Verifone",
-      "verifoneLogoWhite": "Logo Verifone - blanc",
-      "shaheenEnergy": "Shaheen Energy",
-      "seeHowShaheenEnergyRuns": "Découvrez comment Shaheen Energy gère son activité avec les logiciels Cystence",
-      "exploreFinards": "Découvrir Finards",
-      "fbrDigitalInvoicingExplained": "La facturation électronique FBR expliquée",
-      "irisReadyQrInvoicesWith": "Des factures QR compatibles IRIS avec synchronisation en temps réel et validation avant soumission, conçues pour la FBR",
-      "readTheGuide": "Lire le guide",
-      "meetOurCustomers": "Nos clients"
+      "meetOurCustomers": "Nos clients",
+      "iotTitle": "Cystence IoT",
+      "iotBody": "Des écrans aux appareils : une serrure numérique pour PSO dans le cadre du programme Asaan Safar",
+      "iotCta": "Lire l'article",
+      "enterpriseTitle": "NOVA Enterprise",
+      "enterpriseBody": "Un seul ERP pour toute l'organisation, de la finance et des RH à l'entrepôt et la production",
+      "enterpriseCta": "Découvrir NOVA"
     },
     "footer": {
       "products": "Produits",

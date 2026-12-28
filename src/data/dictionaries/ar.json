@@ -514,15 +514,13 @@
       "yourDataAlreadyDrivesEvery": "أحضر جدول البيانات أو الإدخال المكرر أو التقرير الذي يستغرق أسبوعاً كاملاً، وسنريك كيف تتعامل معه Cystence.",
       "startFreeTrial": "ابدأ تجربة مجانية",
       "talkToSales": "تحدّث إلى المبيعات",
-      "verifoneThumbnail": "صورة مصغّرة لـ Verifone",
-      "verifoneLogoWhite": "شعار Verifone - أبيض",
-      "shaheenEnergy": "Shaheen Energy",
-      "seeHowShaheenEnergyRuns": "اكتشف كيف تدير Shaheen Energy أعمالها باستخدام برمجيات Cystence",
-      "exploreFinards": "استكشف Finards",
-      "fbrDigitalInvoicingExplained": "الفوترة الرقمية لدى FBR، بشرح مبسّط",
-      "irisReadyQrInvoicesWith": "فواتير QR جاهزة لـ IRIS مع مزامنة لحظية وتحقق قبل الإرسال، مصمّمة لـ FBR",
-      "readTheGuide": "اقرأ الدليل",
-      "meetOurCustomers": "تعرّف على عملائنا"
+      "meetOurCustomers": "تعرّف على عملائنا",
+      "iotTitle": "سيستنس IoT",
+      "iotBody": "من الشاشات إلى الأجهزة: قفل رقمي لشركة PSO ضمن برنامج آسان سفر",
+      "iotCta": "اقرأ القصة",
+      "enterpriseTitle": "نوفا إنتربرايز",
+      "enterpriseBody": "نظام تخطيط موارد واحد للمؤسسة كلها، من المالية والموارد البشرية إلى المستودعات والإنتاج",
+      "enterpriseCta": "اكتشف نوفا"
     },
     "footer": {
       "products": "المنتجات",

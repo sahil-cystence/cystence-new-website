@@ -514,15 +514,13 @@
       "yourDataAlreadyDrivesEvery": "وہ اسپریڈشیٹ، دوہری انٹری یا ہفتہ بھر لینے والی رپورٹ لے آئیں۔ ہم دکھائیں گے کہ Cystence اسے کیسے سنبھالتا ہے۔",
       "startFreeTrial": "مفت ٹرائل شروع کریں",
       "talkToSales": "سیلز ٹیم سے بات کریں",
-      "verifoneThumbnail": "Verifone تھمب نیل",
-      "verifoneLogoWhite": "Verifone لوگو - سفید",
-      "shaheenEnergy": "Shaheen Energy",
-      "seeHowShaheenEnergyRuns": "دیکھیں کہ Shaheen Energy اپنا کاروبار Cystence سافٹ ویئر پر کیسے چلاتی ہے",
-      "exploreFinards": "Finards دیکھیں",
-      "fbrDigitalInvoicingExplained": "FBR ڈیجیٹل انوائسنگ کی وضاحت",
-      "irisReadyQrInvoicesWith": "IRIS کے لیے تیار QR انوائسز، ریئل ٹائم سنک اور جمع کرانے سے پہلے جانچ کے ساتھ، FBR کے لیے تیار کردہ",
-      "readTheGuide": "گائیڈ پڑھیں",
-      "meetOurCustomers": "ہمارے کسٹمرز سے ملیں"
+      "meetOurCustomers": "ہمارے کسٹمرز سے ملیں",
+      "iotTitle": "سسٹینس IoT",
+      "iotBody": "اسکرینز سے ڈیوائسز تک: آسان سفر اسکیم کے تحت PSO کے لیے ایک ڈیجیٹل لاک",
+      "iotCta": "کہانی پڑھیں",
+      "enterpriseTitle": "نووا انٹرپرائز",
+      "enterpriseBody": "پوری تنظیم کے لیے ایک ERP، فنانس اور HR سے گودام اور پروڈکشن تک",
+      "enterpriseCta": "نووا دیکھیں"
     },
     "footer": {
       "products": "پروڈکٹس",

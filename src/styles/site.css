@@ -80,6 +80,10 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
   [dir="rtl"] .framer-hcdIf .framer-16svp90 { padding: 0 64px 0 0; }
 }
 
+/* Shared CTA (CtaSection) on phones: longer translations (Urdu, Arabic, French) make the two
+   buttons wider than the screen, so let them wrap onto a second row instead of overflowing. */
+.framer-XZ4Hh.framer-v-7n7noj .framer-jx06ld { flex-wrap: wrap; }
+
 /* RTL (Arabic, Urdu): mirror direction-bearing icons (arrows, chevrons) so they point the
    way the page reads. Uses the `scale` property, which stacks with any existing transform
    (inline translate, hover nudges, the Previous button's own scaleX(-1)). Each icon is
@@ -163,6 +167,9 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
   html .framer-BXop4 .framer-ub6nmu { flex: 0 1 auto; width: auto; min-width: 0; justify-content: flex-start; }
   html .framer-BXop4 .framer-8gba92 { display: none; }
 }
+/* Translated text uses dir="auto", which reads the direction from the first letter: an Urdu or Arabic line that starts
+   with a Latin word ("Cystence ...", "ERP ...") would be laid out left to right, with its words in the wrong order. */
+[dir="rtl"] [dir="auto"] { direction: rtl; }
 /* Footer headings use dir="auto"; one that starts with a Latin word ("Cystence ...") would turn LTR on RTL pages. */
 [dir="rtl"] .framer-BXop4 h5[dir="auto"] { direction: rtl; text-align: right; }
 
