@@ -164,6 +164,7 @@ export default function Tools({ t }: { t: T }) {
             </div>
           </div>
         </div>
+        <p className="sy-tools-eyebrow">{t.eyebrow}</p>
         <h2 id="sy-tools-title" className="sy-tools-title">
           <span className="sy-tools-first">
             <span className="sy-tools-chip">

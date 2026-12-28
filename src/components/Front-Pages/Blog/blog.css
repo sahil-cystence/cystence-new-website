@@ -485,7 +485,7 @@
 }
 @media (max-width: 809.98px) {
   .bl { width: calc(100% - 32px); }
-  .bl-hero { padding: 120px 0 0; }
+  .bl-hero { padding: 64px 0 0; }
   .bl .bl-hero-title { font-size: 44px; letter-spacing: -0.035em; }
   .bl .bl-hero-sub { font-size: 16px; }
   .bl-feat { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 48px; }
@@ -514,7 +514,7 @@
   .bl-post .bl-cta-title { font-size: 34px; }
   .bl-cta-art { height: 120px; grid-template-columns: repeat(4, 1fr); grid-template-rows: 1fr; }
 
-  .bl-post-head { padding-top: 112px; }
+  .bl-post-head { padding-top: 64px; }
   .bl .bl-post-title { font-size: 34px; margin-top: 20px; }
   .bl .bl-post-meta { margin-top: 18px; font-size: 14px; }
   .bl-post-cover { margin-top: 32px; aspect-ratio: 16 / 10; }

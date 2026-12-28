@@ -345,7 +345,7 @@ html.cy-h0-intro #cy-h0 .h0-drop { animation: h0-dropin .6s cubic-bezier(.65, 0,
 
 /* phones and small tablets: stacked layout, no loop */
 @media (max-width: 819px) {
-  #cy-h0 { height: auto; padding: 108px 20px 40px; }
+  #cy-h0 { height: auto; padding: 64px 20px 40px; }
   #cy-h0 .h0-stage { position: static; width: auto; height: auto; transform: none; }
   #cy-h0 .h0-track, #cy-h0 .h0-drop, #cy-h0 .h0-call, #cy-h0 .h0-cursor, #cy-h0 .ui-menu--in, #cy-h0 .h0-sweep { display: none; }
   #cy-h0 .h0-title { position: static; font-size: clamp(56px, 16vw, 84px); line-height: 1; }

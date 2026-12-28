@@ -984,11 +984,12 @@
         ]
       },
       "tools": {
+        "eyebrow": "API-first infrastructure",
         "name": "Cystence",
         "line1": "connects",
         "line2": "your bank, tax portal",
         "line3": "and the tools you already use.",
-        "body": "Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use. The more Cystence can see, the more it can finish.",
+        "body": "Finards Lite is built on API-first infrastructure. Bring in bank feeds, spreadsheets, POS hardware and the tools your teams already use, or connect your own systems through the REST API.",
         "tiles": [
           "Google Sheets",
           "Gmail",

@@ -237,3 +237,6 @@ html:has(.cy-drawer) .cy-theme-toggle { visibility: hidden; }
 
 /* Charts in the home hero are drawn left to right; an inherited RTL direction flips their text anchors. */
 [dir="rtl"] #cy-h0 svg.js-ch { direction: ltr; }
+
+/* phones: the Finards Lite hero starts right under the 46px header, like the other pages */
+@media (max-width: 809.98px) { .framer-hcdIf .framer-e5xb5i { padding-top: 64px; } }

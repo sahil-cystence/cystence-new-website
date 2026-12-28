@@ -56,7 +56,10 @@ export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: 
       el.toggleAttribute("data-open", open);
       // the bar blurs what is behind it; backdrop-filter would make it the frame for the fixed drawer,
       // so drop it while open (set inline: the !important CSS version of this rule was lost in the CSS build)
-      el.style.backdropFilter = open ? "none" : "blur(10px)";
+      // Safari keeps the -webkit- property separately, so both must change or the drawer is cut to the bar on iPhone
+      const blur = open ? "none" : "blur(10px)";
+      el.style.setProperty("backdrop-filter", blur);
+      el.style.setProperty("-webkit-backdrop-filter", blur);
     });
   }, [open, hosts]);
 

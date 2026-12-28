@@ -4,6 +4,7 @@
 
 .sy-tools {
   --st-ink: #2e2926;
+  --st-accent: #004d77;
   --st-surface: #f5f3f2;
   --st-white: #fff;
   --st-face: #fdfcfa;
@@ -130,6 +131,20 @@
 .sy-tools-tile[data-lift] .sy-tools-shadelift { opacity: 0.72; }
 
 /* ---------- copy ---------- */
+.sy-tools .sy-tools-eyebrow {
+  position: absolute;
+  left: 160px;
+  top: 122px;
+  margin: 0;
+  font-family: var(--st-text);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--st-accent);
+  opacity: 0;
+  transition: opacity 0.6s var(--st-ease) 0.1s;
+}
+.sy-tools[data-in] .sy-tools-eyebrow { opacity: 1; }
 .sy-tools .sy-tools-title {
   position: absolute;
   left: 160px;
@@ -204,6 +219,7 @@
 @media (max-width: 1199.98px) {
   .sy-tools { height: auto; }
   .sy-tools-card { position: relative; inset: auto; display: flex; flex-direction: column; align-items: flex-start; padding: 72px 64px 0; }
+  .sy-tools .sy-tools-eyebrow { position: relative; left: auto; top: auto; margin-bottom: 12px; }
   .sy-tools .sy-tools-title { position: relative; left: auto; top: auto; width: auto; font-size: 40px; }
   .sy-tools-first { font-size: 48px; zoom: calc(40 / 48); }
   .sy-tools .sy-tools-body { position: relative; left: auto; top: auto; width: auto; max-width: 520px; margin-top: 16px; font-size: 17px; }
@@ -233,7 +249,8 @@
 }
 @media (max-width: 767.98px) {
     .sy-tools-card { align-items: center; padding: 0 24px 40px; text-align: center; }
-  .sy-tools .sy-tools-title { margin-top: -72px; font-size: 32px; line-height: 1.12; }
+  .sy-tools .sy-tools-eyebrow { margin-top: -72px; }
+  .sy-tools .sy-tools-title { font-size: 32px; line-height: 1.12; }
   .sy-tools-first { justify-content: center; zoom: calc(32 / 48); }
   .sy-tools .sy-tools-body { font-size: 16px; text-wrap: balance; }
   .sy-tools-stage { order: -1; height: calc(560px * var(--z)); margin: 0 -24px; }
@@ -242,7 +259,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sy-tools-card, .sy-tools-chip, .sy-tools-leaf, .sy-tools .sy-tools-body, .sy-tools-clip > span,
+  .sy-tools-card, .sy-tools-chip, .sy-tools-leaf, .sy-tools .sy-tools-eyebrow, .sy-tools .sy-tools-body, .sy-tools-clip > span,
   .sy-tools-grid, .sy-tools-land, .sy-tools-tile:not([data-extra]) .sy-tools-shade {
     opacity: 1 !important;
     transform: none !important;
@@ -253,6 +270,7 @@
 /* ---------- dark ---------- */
 .cy-dark .sy-tools {
   --st-ink: #e9eef1;
+  --st-accent: #8cc0de;
   --st-surface: #131b21;
   --st-white: #1b252d;
   --st-face: #1b252d;
@@ -273,7 +291,7 @@
    The frame flip mirrors the tile positions; each plane then maps x to 80 - x before the
    isometric matrix, so the two reflections cancel and logos and labels never read backwards. */
 @media (min-width: 1200px) {
-  [dir="rtl"] .sy-tools .sy-tools-title, [dir="rtl"] .sy-tools .sy-tools-body { left: auto; right: 160px; }
+  [dir="rtl"] .sy-tools .sy-tools-eyebrow, [dir="rtl"] .sy-tools .sy-tools-title, [dir="rtl"] .sy-tools .sy-tools-body { left: auto; right: 160px; }
   [dir="rtl"] .sy-tools-frame { transform: scaleX(-1); }
   [dir="rtl"] .sy-tools-plane { transform: matrix(-0.83205, 0.5547, 0.830139, 0.557556, 66.564, -44.376); }
 }

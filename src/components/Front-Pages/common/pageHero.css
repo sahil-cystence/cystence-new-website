@@ -53,7 +53,7 @@
 @keyframes ph-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
 @media (max-width: 1199.98px) { .ph { width: calc(100% - 80px); } .ph .ph-title { font-size: 64px; } }
 @media (max-width: 809.98px) {
-  .ph { width: calc(100% - 40px); padding: 132px 0 8px; }
+  .ph { width: calc(100% - 40px); padding: 64px 0 8px; }
   .ph-shapes { margin-bottom: 20px; }
   .ph .ph-title { font-size: 42px; letter-spacing: -0.04em; }
   .ph .ph-sub { font-size: 17px; margin-top: 20px; }

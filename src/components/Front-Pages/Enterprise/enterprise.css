@@ -655,7 +655,8 @@
 @media (max-width: 700px) {
   .nv { width: calc(100% - 40px); }
   .nv-frame.nv-hero { border: 0; }
-  .nv-hero-copy { min-height: 0; padding: 40px 0 40px; }
+  .nv-hero-sec { padding-top: 64px; }
+  .nv-hero-copy { min-height: 0; padding: 0 0 40px; }
   .nv .nv-h1 { font-size: 46px; line-height: 0.98; }
   .nv .nv-hero-sub { font-size: 17px; margin-top: 22px; }
   .nv-hero .nv-btns { margin-top: 28px; }

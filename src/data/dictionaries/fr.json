@@ -984,11 +984,12 @@
         ]
       },
       "tools": {
+        "eyebrow": "Infrastructure API-first",
         "name": "Finards Lite",
         "line1": "connecte",
         "line2": "votre banque, votre portail fiscal",
         "line3": "et plus de 100 outils.",
-        "body": "Intégrez flux bancaires, tableurs, matériel POS et les outils que vos équipes utilisent déjà. Plus Finards Lite en voit, plus il peut en accomplir.",
+        "body": "Finards Lite repose sur une infrastructure API-first. Intégrez flux bancaires, tableurs, matériel POS et les outils que vos équipes utilisent déjà, ou connectez vos propres systèmes via la REST API.",
         "tiles": [
           "Google Sheets",
           "Gmail",
