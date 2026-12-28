@@ -65,6 +65,21 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
 .framer-eXeis .cy-hv { display: none; }
 .framer-eXeis:hover .cy-hv { display: block; }
 .framer-eXeis:hover .framer-97ghmz { display: none; }
+/* the first card's cover picture already contains the logo, so hide the card's own one while it shows */
+.framer-eXeis .framer-6tfnte { transition: opacity 0.3s ease; }
+.framer-0jzu6 a.framer-1oziz0a:first-child .framer-eXeis:hover .framer-6tfnte { opacity: 0; }
+
+/* carousel arrows: the icon is a mask over a colour variable, which darkmode.js does not remap */
+html.cy-dark .framer-uP6Bz .framer-bwjq07 { background-color: #fff !important; }
+html.cy-dark .framer-uP6Bz { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28); }
+/* right-to-left: the card row starts at the right edge, so each step must move it from that side */
+[dir="rtl"] .framer-0jzu6.framer-v-ycn66x .framer-1yixnu4 { left: auto; right: -344px; }
+[dir="rtl"] .framer-0jzu6.framer-v-zx7mei .framer-1yixnu4 { left: auto; right: -688px; }
+[dir="rtl"] .framer-0jzu6.framer-v-1ko0wd6 .framer-1yixnu4 { left: auto; right: -1031px; }
+[dir="rtl"] .framer-0jzu6.framer-v-1qujosg .framer-1yixnu4 { left: auto; right: -284px; }
+[dir="rtl"] .framer-0jzu6.framer-v-15fivnl .framer-1yixnu4 { left: auto; right: -568px; }
+[dir="rtl"] .framer-0jzu6.framer-v-1flw88k .framer-1yixnu4 { left: auto; right: -851px; }
+[dir="rtl"] .framer-0jzu6.framer-v-ylkaan .framer-1yixnu4 { left: auto; right: -1136px; }
 
 /* Navbar wordmark (see Header/CyLogo.tsx). The motion is driven by anime.js; CSS only sets the
    pivots and hides the parts until the script has put them in their start pose. */

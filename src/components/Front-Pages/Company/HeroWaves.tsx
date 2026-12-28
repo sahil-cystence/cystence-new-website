@@ -22,7 +22,7 @@ export default function HeroWaves() {
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const mark = MARK.map((d) => new Path2D(d));
     let W = 0, H = 0, dpr = 1, raf = 0, seen = false, mx = -999, my = -999, frame = 0, last = 0, z = -1, v = 0, col: string[] = [];
-    const paint = () => { const s = getComputedStyle(cv); col = ["--d0", "--d1", "--d2", "--ink", "--badge"].map((k) => s.getPropertyValue(k).trim()); };
+    const paint = () => { const s = getComputedStyle(cv); col = ["--d0", "--d1", "--d2", "--logo", "--badge"].map((k) => s.getPropertyValue(k).trim()); };
     const size = () => {
       dpr = Math.min(2, window.devicePixelRatio || 1);
       W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr;
@@ -73,8 +73,8 @@ export default function HeroWaves() {
         g.setTransform(k, 0, 0, k, cx * dpr - mix(MID[0], HOLE[0], aim) * k, cy * dpr - mix(MID[1], HOLE[1], aim) * k);
         g.globalAlpha = clamp(1 - z * 1.5);
         g.fillStyle = col[4]; g.beginPath(); g.arc(MID[0], MID[1], 533, 0, 6.2832); g.fill();
-        g.globalAlpha = 1; g.lineWidth = 78;
-        mark.forEach((d, i) => { g.strokeStyle = i === 3 ? "#f5b800" : col[3]; g.stroke(d); });
+        g.globalAlpha = 1; g.lineWidth = 96; g.strokeStyle = col[3];
+        mark.forEach((d) => g.stroke(d));
       }
       g.globalAlpha = 1;
     };

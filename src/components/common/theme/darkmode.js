@@ -57,6 +57,8 @@ export function initDarkMode() {
       // dark surfaces (code panels, badges) stay dark and light text on them stays light
       if (kind === "bg" && l < 0.25) return hsl(205, 0.22, Math.max(l, 0.08) + 0.05, a);
       if (kind === "fg" && l > 0.85) return null;
+      // white page backgrounds become pure black, the same as the "Bring us your chaos" scene
+      if (kind === "bg" && l > 0.985) return hsl(0, 0, 0, a);
       var L = 0.045 + 0.91 * (1 - l);
       return hsl(205, L < 0.5 ? 0.28 : 0.08, L, a);
     }

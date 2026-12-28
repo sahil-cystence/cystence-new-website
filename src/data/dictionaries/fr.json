@@ -2222,76 +2222,64 @@
           }
         ]
       },
-      "who": "Cystence est une entreprise de technologie. Nous créons des logiciels avec IA qui relient ventes, stock, équipes, comptes et appareils dans un seul système.",
+      "who": [
+        "Cystence est une entreprise de technologie. Nous créons des logiciels avec IA qui relient ventes, stock, équipes, comptes et appareils dans un seul système. Lorsqu’une vente est faite, le stock, les comptes et la facture fiscale sont mis à jour à partir de cette seule saisie. Personne n’a besoin de retaper la même chose.",
+        "Finards Lite est disponible dès aujourd’hui et réunit ventes, stock, comptabilité et caisse dans une seule application. NOVA Enterprise ajoute les ressources humaines et donne les mêmes données à tous les services d’une grande organisation. Nous développons aussi une serrure numérique pour les stations-service et un logiciel pour les hôtels."
+      ],
       "whoCta": "Voir nos produits",
       "vision": {
         "title": "Notre vision",
-        "body": "Un monde où chaque entreprise, de la boutique de quartier au groupe international, fonctionne avec un logiciel qui la comprend."
+        "body": [
+          "Nous imaginons un monde où chaque entreprise, de la boutique de quartier au groupe international, fonctionne avec un logiciel qui la comprend. Les bons outils ne devraient pas être réservés aux sociétés qui ont de gros budgets et de grandes équipes informatiques.",
+          "Nous voulons qu’un dirigeant ouvre un seul écran et sache ce qui a été vendu, ce qui va manquer et ce qui reste dû, dans chaque agence. Le logiciel doit faire le travail répétitif et signaler les problèmes tôt, pour laisser plus de temps aux clients et aux projets."
+        ]
       },
       "team": {
         "tag": "Qui nous sommes",
         "title": "L’équipe derrière Cystence",
         "cards": [
           {
-            "title": "Votre métier d’abord",
-            "role": "Étudier, puis créer",
+            "title": "Syed Bhawal",
+            "role": "Directeur, Cystence",
             "quote": "Avant de dessiner un écran, nous étudions le travail : qui fait la facture, qui compte le stock, qui clôture le mois."
           },
           {
-            "title": "Tout est fait chez nous",
-            "role": "Conception, création, support",
+            "title": "Syed Anas Ali Shah",
+            "role": "Directeur et CEO, Cystence",
             "quote": "Nous sommes ingénieurs, designers et passionnés de solutions. Chaque produit est réalisé par notre propre équipe."
           },
           {
-            "title": "Toujours à vos côtés",
-            "role": "Un suivi après le lancement",
+            "title": "Ali Bazam",
+            "role": "Directeur, Cystence",
             "quote": "Le lancement marque le début de notre travail avec vous. Nous continuons d’écouter et d’améliorer."
           }
         ]
       },
-      "values": {
-        "tag": "Ce en quoi nous croyons",
-        "title": "Tout réunir",
-        "items": [
+      "goal": {
+        "title": "Rendre la technologie puissante simple pour chaque entreprise.",
+        "body": [
+          "Cystence crée des logiciels dotés d’IA qui réunissent ventes, stock, équipes, comptabilité et appareils dans un seul système. Ils conviennent à une boutique avec une seule caisse comme à un groupe aux nombreuses agences.",
+          "Notre but : que chacun consacre moins de temps à la paperasse et plus à ce qu’il fait de mieux. Le logiciel compte, enregistre et vérifie. Les décisions restent humaines."
+        ],
+        "points": [
           {
-            "letter": "U",
-            "text": "Une vente, une saisie"
+            "title": "Un seul système connecté",
+            "body": "Tous les services travaillent sur les mêmes données. Personne ne recopie de chiffres d’un outil à l’autre."
           },
           {
-            "letter": "N",
-            "text": "Normes fiscales intégrées"
+            "title": "Simple dès le premier jour",
+            "body": "Les écrans suivent votre façon de travailler, et notre équipe reste à vos côtés après le lancement."
           },
           {
-            "letter": "I",
-            "text": "Intelligence au cœur"
-          },
-          {
-            "letter": "R",
-            "text": "Rien à recopier"
+            "title": "Conformité intégrée",
+            "body": "La taxe est calculée pendant la vente et la facture est préparée en même temps."
           }
         ]
       },
-      "how": {
+      "story": {
         "tag": "Ce que nous changeons",
-        "title1": "De trois saisies",
-        "title2": "à une seule.",
-        "sub": "Trop souvent, une vente est écrite à la main, saisie dans un tableur, puis ressaisie pour les taxes. Avec Cystence, une seule fois suffit.",
-        "items": [
-          {
-            "title": "Votre stock se met à jour seul",
-            "body": "Chaque vente et chaque achat ajuste le stock aussitôt, dans toutes vos agences. Vous voyez ce qui va manquer avant qu’un client ne le demande."
-          },
-          {
-            "title": "Votre facture est prête avec la vente",
-            "body": "La taxe est calculée et la facture préparée au moment de la vente. Plus de pile de papiers en fin de mois."
-          },
-          {
-            "title": "Vos chiffres vous disent quoi faire",
-            "body": "Finards AI surveille les chiffres et signale ce qui demande votre attention. Vous prenez la décision."
-          }
-        ]
+        "body": "Cystence est une entreprise technologique qui rend simples des logiciels puissants. Nous concevons et développons nous-mêmes chaque produit, de Finards Lite pour les commerces et les entreprises en croissance à NOVA Enterprise pour les grandes organisations. Ventes, stock, équipes, comptabilité et taxes reposent sur les mêmes données : votre équipe ne saisit les choses qu’une fois. Notre IA surveille les chiffres et signale ce qui demande votre attention, pour que vous puissiez vous consacrer à votre activité."
       },
-      "mission": "Rendre la technologie puissante simple pour chaque entreprise, partout, afin de consacrer moins de temps à la paperasse et plus à ce que l’on fait de mieux.",
       "fit": {
         "tag": "Est-ce vous ?",
         "title1": "Découvrez une journée",

@@ -1,16 +1,16 @@
 import type { Dictionary } from "@/utils/getDictionary";
 import AboutOrbitMotion from "./AboutOrbitMotion";
-import { CardArt, Icon, LogoBadge, ShapeArt, Strand } from "./AboutOrbitArt";
+import { CardArt, Icon, LogoBadge } from "./AboutOrbitArt";
 import HeroWaves from "./HeroWaves";
 import "./about-orbit.css";
 
 /* About page. Order: pinned hero where scrolling zooms into the logo and through it, what we do (three cards), who we are, our vision,
-   the team in three cards, what we believe (four letter tiles spelling a word), how we are changing business software
-   (accordion), our mission and a checklist card with the demo button. Copy: `companyPages.aboutOrbit`. */
+   the team in three cards, our mission (text and three points), the whole story of Cystence as one
+   paragraph whose words flip in, and a checklist card with the demo button. Copy: `companyPages.aboutOrbit`. */
+/* photos of the team cards, in the order of `team.cards` */
+const PHOTOS = ["syed-bhawal", "syed-anas-ali-shah", "ali-bazam"];
 const Tag = ({ children }: { children: string }) => <span className="ao-tag"><i aria-hidden="true" />{children}</span>;
-const Say = ({ text }: { text: string }) => (
-  <p className="ao-say" data-say="">{text.split(" ").map((w, i) => <span key={i}><span className="ao-w">{w}</span> </span>)}</p>
-);
+const Text = ({ body }: { body: string[] }) => <div className="ao-text" data-rv="">{body.map((x) => <p key={x}>{x}</p>)}</div>;
 
 export default function AboutOrbit({ dict, lang }: { dict: Dictionary; lang: string }) {
   const t = dict.companyPages.aboutOrbit;
@@ -40,16 +40,14 @@ export default function AboutOrbit({ dict, lang }: { dict: Dictionary; lang: str
       </section>
 
       <section className="ao-mid">
-        <Strand n={0} />
-        <p className="ao-label">{t.whoLabel}</p>
-        <Say text={t.who} />
+        <h2 className="ao-h">{t.whoLabel}</h2>
+        <Text body={t.who} />
         <a className="ao-btn" href={href("/products")}>{t.whoCta}</a>
       </section>
 
       <section className="ao-mid ao-vision">
-        <Strand n={1} />
         <h2 className="ao-h">{t.vision.title}</h2>
-        <p className="ao-sub">{t.vision.body}</p>
+        <Text body={t.vision.body} />
       </section>
 
       <section className="ao-light">
@@ -59,43 +57,38 @@ export default function AboutOrbit({ dict, lang }: { dict: Dictionary; lang: str
           {t.team.cards.map((c, i) => (
             <li key={c.title} className="ao-person" data-rv="">
               <div className="ao-quote"><p>{c.quote}</p></div>
-              <div className="ao-id"><div className="ao-pic"><ShapeArt n={i} /></div><h3>{c.title}</h3><p>{c.role}</p></div>
+              <div className="ao-id">
+                <div className="ao-pic">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- already sized and compressed for this card */}
+                  <img className="ao-photo" src={`/images/team/${PHOTOS[i]}.webp`} alt={c.title} width={880} height={1158} loading="lazy" decoding="async" />
+                </div>
+                <h3>{c.title}</h3><p>{c.role}</p>
+              </div>
             </li>
           ))}
         </ul>
-        <div className="ao-head ao-head-2" data-rv=""><Tag>{t.values.tag}</Tag><h2 className="ao-h ao-h-l">{t.values.title}</h2></div>
-        <ul className="ao-tiles" data-rv="">
-          {t.values.items.map((v) => (
-            <li key={v.letter + v.text}>
-              <button type="button" className="ao-tile" aria-label={v.text}>
-                <b aria-hidden="true">{v.letter}</b><span aria-hidden="true"><em>{v.text}</em></span>
-              </button>
-            </li>
-          ))}
-        </ul>
+        <div className="ao-goal">
+          <div className="ao-goal-top" data-rv="">
+            <div><Tag>{t.missionLabel}</Tag><h2 className="ao-h">{t.goal.title}</h2></div>
+            <div className="ao-goal-text">{t.goal.body.map((x) => <p key={x}>{x}</p>)}</div>
+          </div>
+          <ul className="ao-points">
+            {t.goal.points.map((x, i) => (
+              <li key={x.title} data-rv=""><span className={`ao-ico ao-ico-${i}`}><Icon n={i} /></span><h3>{x.title}</h3><p>{x.body}</p></li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <div className="ao-deep">
         <div className="ao-dusk" aria-hidden="true" />
-        <section className="ao-how">
-          <div className="ao-head" data-rv="">
-            <Tag>{t.how.tag}</Tag>
-            <h2 className="ao-h">{t.how.title1}<br /><span className="ao-grad">{t.how.title2}</span></h2>
-            <p className="ao-sub">{t.how.sub}</p>
-          </div>
-          <div className="ao-acc" data-rv="">
-            {t.how.items.map((x, i) => (
-              <details key={x.title} name="ao-how">
-                <summary>
-                  <span className={`ao-ico ao-ico-${i}`}><Icon n={i} /></span><span>{x.title}</span>
-                  <span className="ao-arrow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M8 3V13M4 9l4 4l4-4" /></svg></span>
-                </summary>
-                <p>{x.body}</p>
-              </details>
-            ))}
+        <section className="ao-story" data-story="">
+          <div className="ao-story-in">
+            <Tag>{t.story.tag}</Tag>
+            {/* product names hold a no-break space, so they flip as one piece and keep their order in Arabic and Urdu */}
+            <p className="ao-story-text">{t.story.body.split(" ").map((w, i) => <span key={i}><span className="ao-flip">{w}</span> </span>)}</p>
           </div>
         </section>
-        <section className="ao-mid ao-mission"><Strand n={2} /><p className="ao-label">{t.missionLabel}</p><Say text={t.mission} /></section>
         <section className="ao-fit" data-rv="">
           <div className="ao-fit-copy">
             <Tag>{t.fit.tag}</Tag>

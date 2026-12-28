@@ -1,5 +1,6 @@
 "use client";
 import { useEffect } from "react";
+import { uiLabels } from "@/config/uiLabels";
 
 /*
  * Drives the "Customer stories" carousel. The Framer markup already contains the
@@ -17,10 +18,10 @@ const SETS: VariantSet[] = [
     indNames: ["1", "2", "3", "4"],
   },
   { // phone
-    root: ["framer-v-tocwq", "framer-v-1qujosg", "framer-v-15fivnl", "framer-v-1flw88k"],
-    rootNames: ["Mobile - Step 1", "Mobile - Step 2", "Mobile - Step 3", "Mobile - Step 4"],
-    ind: ["framer-v-1ulekk8", "framer-v-1y2vojx", "framer-v-1ybudas", "framer-v-1vaytx3"],
-    indNames: ["Mobile 1", "Mobile 2", "Mobile 3", "Mobile 4"],
+    root: ["framer-v-tocwq", "framer-v-1qujosg", "framer-v-15fivnl", "framer-v-1flw88k", "framer-v-ylkaan"],
+    rootNames: ["Mobile - Step 1", "Mobile - Step 2", "Mobile - Step 3", "Mobile - Step 4", "Mobile - Step 5"],
+    ind: ["framer-v-1ulekk8", "framer-v-1y2vojx", "framer-v-1ybudas", "framer-v-1vaytx3", "framer-v-1hvc2rt"],
+    indNames: ["Mobile 1", "Mobile 2", "Mobile 3", "Mobile 4", "Mobile 5"],
   },
 ];
 const LEFT = { off: ["framer-v-nll7np", "Left - Inactive"], on: ["framer-v-19de0in", "Left - Active"] };
@@ -40,6 +41,23 @@ function wire(root: HTMLElement) {
   const [left, right] = Array.from(root.querySelectorAll<HTMLElement>(".framer-uP6Bz"));
   const cards = () => Array.from(root.querySelectorAll<HTMLElement>("a.framer-1oziz0a"));
 
+  // the markup carries fixed inline opacities, so light the current dot (one dot per step) and
+  // fade the arrow that has nowhere to go from here
+  const dots = ind ? (Array.from(ind.children) as HTMLElement[]) : [];
+  const paint = () => {
+    dots.forEach((d, i) => {
+      d.style.display = i < set.root.length ? "" : "none";
+      d.style.width = i === step ? "20px" : "10px";
+      d.style.height = "4px";
+      d.style.opacity = i === step ? "1" : "0.5";
+    });
+    [[left, step > 0], [right, step < set.root.length - 1]].forEach(([b, on]) => {
+      if (!(b instanceof HTMLElement)) return;
+      b.style.opacity = on ? "1" : "0.4";
+      b.setAttribute("aria-disabled", on ? "false" : "true");
+    });
+  };
+
   const go = (next: number) => {
     next = Math.max(0, Math.min(set.root.length - 1, next));
     if (next === step) return;
@@ -50,6 +68,7 @@ function wire(root: HTMLElement) {
     if (left) { const v = next === 0 ? LEFT.off : LEFT.on; swap(left, [LEFT.off[0], LEFT.on[0]], v[0]); left.dataset.framerName = v[1]; }
     if (right) { const v = next === set.root.length - 1 ? RIGHT.off : RIGHT.on; swap(right, [RIGHT.off[0], RIGHT.on[0]], v[0]); right.dataset.framerName = v[1]; }
     step = next;
+    paint();
     // FLIP: start each card where it was, then let it glide to its new slot
     cards().forEach((c, i) => {
       const dx = (before[i] ?? 0) - c.getBoundingClientRect().left;
@@ -64,10 +83,23 @@ function wire(root: HTMLElement) {
 
   const onLeft = (e: Event) => { e.preventDefault(); go(step - 1); };
   const onRight = (e: Event) => { e.preventDefault(); go(step + 1); };
+  const onKey = (e: KeyboardEvent) => { if (e.key === "Enter" || e.key === " ") (e.currentTarget === left ? onLeft : onRight)(e); };
   left?.addEventListener("click", onLeft);
   right?.addEventListener("click", onRight);
-  [left, right].forEach((b) => b && (b.style.cursor = "pointer"));
-  return () => { left?.removeEventListener("click", onLeft); right?.removeEventListener("click", onRight); };
+  const labels = uiLabels(document.documentElement.lang);
+  [left, right].forEach((b) => {
+    if (!b) return;
+    b.style.cursor = "pointer";
+    b.setAttribute("role", "button");
+    b.setAttribute("aria-label", b === left ? labels.prev : labels.next);
+    b.addEventListener("keydown", onKey);
+  });
+  paint();
+  return () => {
+    left?.removeEventListener("click", onLeft);
+    right?.removeEventListener("click", onRight);
+    [left, right].forEach((b) => b?.removeEventListener("keydown", onKey));
+  };
 }
 
 export default function CarouselController() {
