@@ -7,8 +7,8 @@ import "./about-orbit.css";
 /* About page. Order: pinned hero where scrolling zooms into the logo and through it, what we do (three cards), who we are, our vision,
    the team in three cards, our mission (text and three points), the whole story of Cystence as one
    paragraph whose words flip in, and a checklist card with the demo button. Copy: `companyPages.aboutOrbit`. */
-/* photos of the team cards, in the order of `team.cards` */
-const PHOTOS = ["syed-bhawal", "syed-anas-ali-shah", "ali-bazam"];
+/* photos of the team cards, in the order of `team.cards`; null shows a placeholder until a photo is supplied */
+const PHOTOS = ["syed-bhawal", null, "ali-bazam"];
 const Tag = ({ children }: { children: string }) => <span className="ao-tag"><i aria-hidden="true" />{children}</span>;
 const Text = ({ body }: { body: string[] }) => <div className="ao-text" data-rv="">{body.map((x) => <p key={x}>{x}</p>)}</div>;
 
@@ -59,8 +59,14 @@ export default function AboutOrbit({ dict, lang }: { dict: Dictionary; lang: str
               <div className="ao-quote"><p>{c.quote}</p></div>
               <div className="ao-id">
                 <div className="ao-pic">
-                  {/* eslint-disable-next-line @next/next/no-img-element -- already sized and compressed for this card */}
-                  <img className="ao-photo" src={`/images/team/${PHOTOS[i]}.webp`} alt={c.title} width={880} height={1158} loading="lazy" decoding="async" />
+                  {PHOTOS[i] ? (
+                    /* eslint-disable-next-line @next/next/no-img-element -- already sized and compressed for this card */
+                    <img className="ao-photo" src={`/images/team/${PHOTOS[i]}.webp`} alt={c.title} width={880} height={1158} loading="lazy" decoding="async" />
+                  ) : (
+                    <div className="ao-photo ao-photo-ph" aria-hidden="true">
+                      <svg viewBox="0 0 100 100"><circle cx="50" cy="40" r="17" /><path d="M14 100c0-21 16-36 36-36s36 15 36 36Z" /></svg>
+                    </div>
+                  )}
                 </div>
                 <h3>{c.title}</h3><p>{c.role}</p>
               </div>

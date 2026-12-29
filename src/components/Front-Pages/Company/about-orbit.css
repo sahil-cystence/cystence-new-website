@@ -5,7 +5,7 @@
   --lt: #f3f8fb; --lt-card: #fff; --lt-ink: #002233; --lt-mute: #56707f; --pic: #e2eff7; --hair: 0 0 0 1px rgba(0, 34, 51, 0.07), 0 24px 50px -30px rgba(0, 34, 51, 0.28);
   --card: radial-gradient(circle at 50% 118%, #bfdff0, transparent 62%), linear-gradient(#f2f8fb, #eaf4f9);
   --quote: radial-gradient(circle at 100% 110%, #ffe08a, transparent 46%), radial-gradient(circle at 80% 120%, #9fd0ea, transparent 70%), #e8f3f9;
-  --d0: #8fbcd6; --d1: #1279b0; --d2: #f5b800; --glow: rgba(190, 224, 242, 0.75); --badge: #fff; --badge-line: rgba(0, 77, 119, 0.12);
+  --d0: #8fbcd6; --d1: #1279b0; --d2: #f5b800; --bloom: 0.3; --ph: #c3dcec; --ph-hi: #f6fafc; --glow: rgba(190, 224, 242, 0.4); --badge: #fff; --badge-line: rgba(0, 77, 119, 0.12);
   --arc: var(--bg) 60%, #e4f1f9 67%, #a5d0e9 74%, #5fa9d3 80%, #aed6eb 87%, #e2f0f8 94%, var(--lt) 100%;
   --dusk: var(--bg) 66%, #dceef8 78%, #9fcce6 90%, #5fa9d3 100%, #8cc3e1 110%, #6aa9cf 118%;
   --btn: linear-gradient(90deg, #004d77, #1279b0 50%, #f5b800); --grad: linear-gradient(90deg, #004d77, #1279b0 55%, #a87600);
@@ -26,18 +26,36 @@
 /* pinned hero */
 .ao-pin { --z: 0; height: calc(160vh + 500px); }
 .ao-zoom .ao-badge { visibility: hidden; }
-.ao-stage { position: sticky; top: 0; height: 100vh; min-height: 560px; overflow: hidden; }
+/* The badge, the kicker and the headline sit as one group centred in the space under the nav (48px): --bw is the
+   badge width, --badge-y its centre, --title-y the top of the kicker and headline, 44px below the badge. The offsets
+   assume a headline block about 180px tall (110px on phones). HeroWaves.tsx reads the real positions from the page. */
+.ao-stage { --bw: min(220px, 24vh); --badge-y: calc(50% - 88px); --title-y: calc(50% - 44px + var(--bw) / 2);
+  position: sticky; top: 0; height: 100vh; min-height: 560px; overflow: hidden; }
 .ao-stage::after { content: ""; position: absolute; inset: auto 0 0; height: 120px; background: linear-gradient(transparent, var(--bg)); }
-.ao-stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60vh 52vh at 50% 32%, var(--glow), transparent); }
+.ao-stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(46vh 40vh at 50% var(--badge-y), var(--glow), transparent); }
 .ao-waves { position: absolute; inset: 0; width: 100%; height: 100%; }
-.ao-badge { position: absolute; z-index: 1; top: 32%; left: 50%; display: grid; place-items: center; width: min(168px, 19vh); aspect-ratio: 1; border-radius: 50%; background: var(--badge); box-shadow: 0 0 0 1px var(--badge-line), 0 24px 60px -20px rgba(0, 77, 119, 0.4); transform: translate(-50%, -50%); animation: ao-pop 0.8s cubic-bezier(0.2, 1.3, 0.4, 1) both; }
+.ao-badge { position: absolute; z-index: 1; top: var(--badge-y); left: 50%; display: grid; place-items: center; width: var(--bw); aspect-ratio: 1; border-radius: 50%; background: var(--badge); box-shadow: 0 0 0 1px var(--badge-line), 0 24px 60px -20px rgba(0, 77, 119, 0.4); transform: translate(-50%, -50%); animation: ao-pop 0.8s cubic-bezier(0.2, 1.3, 0.4, 1) both; }
 .ao-badge svg { width: 60%; }
 .ao-badge path { stroke: var(--logo); stroke-dasharray: 1 1.1; animation: ao-draw 0.9s 0.35s cubic-bezier(0.4, 0, 0.2, 1) both; }
 .ao-badge .ao-mark-y { animation-duration: 0.6s; animation-delay: 0.95s; }
+/* The C swirls into place while it draws. From then on, every 6s the C turns once around its own centre, and as it
+   comes round the Y turns once around its stem, like a coin. Neither moves up or down, so the mark stays put.
+   Origins are in logo units (the C's circle, the Y's stem). */
+.ao-badge :is(.ao-c, .ao-y) { transform-box: view-box; }
+.ao-badge .ao-c { transform-origin: 620px 590px; animation: ao-c-in 1.3s 0.3s cubic-bezier(0.2, 0.9, 0.25, 1) both, ao-c-turn 6s 2.8s infinite; }
+.ao-badge .ao-y { transform-origin: 632px 640px; animation: ao-y-turn 6s 2.8s infinite; }
+@keyframes ao-c-in { from { transform: rotate(-160deg); } }
+@keyframes ao-c-turn { 0% { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.6, -0.2, 0.25, 1.15); } 24%, 100% { transform: rotate(360deg); } }
+@keyframes ao-y-turn {
+  0%, 12% { transform: scaleX(1); animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); }
+  23% { transform: scaleX(-1); animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); }
+  34%, 100% { transform: scaleX(1); }
+}
 .ao-title { position: absolute; z-index: 1; top: 57%; left: 50%; display: grid; justify-items: center; width: min(560px, calc(100% - 32px)); }
-.ao-title-1 { gap: 26px; opacity: calc(1 - var(--z) * 2.4); transform: translate(-50%, -50%) scale(calc(1 + var(--z) * 0.3)); }
-.ao-title-1 .ao-h { max-width: 560px; }
-.ao .ao-kicker { font-weight: 500; font-size: 20px; line-height: 25px; letter-spacing: -0.43px; }
+.ao-title-1 { top: var(--title-y); width: min(780px, calc(100% - 32px)); gap: 22px; opacity: calc(1 - var(--z) * 2.4); transform: translate(-50%, 0) scale(calc(1 + var(--z) * 0.3)); }
+.ao .ao-title-1 .ao-h { max-width: 780px; font-size: 60px; line-height: 64px; letter-spacing: -2.1px; }
+[dir="rtl"] .ao .ao-title-1 .ao-h { font-size: 52px; line-height: 1.4; }
+.ao .ao-kicker { font-weight: 500; font-size: 24px; line-height: 30px; letter-spacing: -0.5px; }
 .ao-title-2 { top: 42%; gap: 30px; opacity: calc((var(--z) - 1.6) * 3); transform: translate(-50%, -50%) scale(calc(0.7 + var(--z) * 0.15)); }
 
 .ao-cards, .ao-people { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; width: min(1195px, calc(100% - 40px)); margin-inline: auto !important; }
@@ -49,8 +67,19 @@
 .ao-line-dim { stroke: var(--line); }
 .ao-line-on { opacity: 0; transition: opacity 0.6s; }
 .ao-line-on path { stroke-width: 1.3; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.1s cubic-bezier(0.3, 0.6, 0.2, 1); }
-.ao-card:hover .ao-line-on { opacity: 1; }
+.ao-card:hover .ao-line-on, .ao-card.in .ao-line-on { opacity: 1; }
 .ao-card:hover .ao-line-on path { stroke-dashoffset: 0; }
+/* The cards rise in one after another as they come into view (`in`, set in AboutOrbitMotion.tsx); then their lines draw
+   one by one and a small light keeps running along them, with no hover needed. */
+.ao-js .ao-card { opacity: 0; transform: translateY(70px) scale(0.96); transition: opacity 0.9s, transform 1.1s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ao-js .ao-card:nth-child(2) { transition-delay: 0.14s; } .ao-js .ao-card:nth-child(3) { transition-delay: 0.28s; }
+.ao-js .ao-card.in { opacity: 1; transform: none; }
+.ao-card.in .ao-line-on path { stroke-dashoffset: 0; transition-delay: calc(0.45s + var(--i) * 0.07s); }
+.ao-line-run { opacity: 0; transition: opacity 0.8s; }
+.ao-line-run path { stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 0.1 1.3; stroke-dashoffset: 0.1; }
+.ao-card.in .ao-line-run { opacity: 1; transition-delay: 1.8s; }
+.ao-card.in .ao-line-run path { animation: ao-run 3.4s cubic-bezier(0.45, 0, 0.3, 1) infinite; animation-delay: calc(1.8s + var(--i) * 0.31s); }
+@keyframes ao-run { to { stroke-dashoffset: -1.2; } }
 
 /* centred statements */
 .ao-mid { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; width: min(792px, calc(100% - 32px)); margin-inline: auto; padding-top: 130px; }
@@ -70,6 +99,9 @@
 .ao-id { position: relative; height: 578px; padding-bottom: 0; overflow: hidden; border-radius: 30px; background: var(--lt-card); }
 .ao-pic { height: 478px; overflow: hidden; border-radius: 20px; background: var(--pic); }
 .ao-photo { display: block; width: 100%; height: 478px; object-fit: cover; object-position: 50% 10%; }
+/* stands in for a team photo that has not been supplied yet: a plain silhouette on the card's own tint */
+.ao-photo.ao-photo-ph { display: grid; place-items: end center; background: radial-gradient(circle at 50% 34%, var(--ph-hi), transparent 62%), var(--pic); }
+.ao-photo-ph svg { width: 66%; max-width: 280px; fill: var(--ph); }
 .ao .ao-id h3 { padding: 13px 30px 0; font-weight: 400; font-size: 28px; line-height: 29.4px; letter-spacing: -0.84px; }
 .ao .ao-id p { padding: 10px 30px 0; font-size: 15px; line-height: 22.5px; letter-spacing: -0.3px; color: var(--lt-mute); }
 .ao-quote { position: absolute; inset: auto 0 0; display: grid; align-items: end; height: 300px; padding: 0 34px 32px; border-radius: 31px; background: var(--quote); color: var(--ink); }
@@ -128,7 +160,7 @@ html.cy-dark .ao { --bg: #07111a; --logo: #fff; --ink: #fff; --mute: #9db8c8; --
   --lt: #0c1922; --lt-card: #132834; --lt-ink: #f1f6f9; --lt-mute: #9db8c8; --pic: #0a1a25; --hair: none;
   --card: radial-gradient(circle at 50% 118%, #17425c, transparent 62%), linear-gradient(#0e1d29, #10222f);
   --quote: radial-gradient(circle at 100% 110%, #b98a00, transparent 42%), radial-gradient(circle at 80% 120%, #1279b0, transparent 70%), #07111a;
-  --d0: #2f5f7c; --d1: #6abeeb; --d2: #f5b800; --glow: rgba(18, 121, 176, 0.4); --badge: #0e2331; --badge-line: rgba(106, 190, 235, 0.3);
+  --d0: #2f5f7c; --d1: #6abeeb; --d2: #f5b800; --bloom: 0.45; --ph: #1d3a4b; --ph-hi: #143043; --glow: rgba(18, 121, 176, 0.18); --badge: #0e2331; --badge-line: rgba(106, 190, 235, 0.3);
   --arc: var(--bg) 61%, #002f4a 69%, #0a6da3 77%, #2b6f98 83%, #143546 91%, var(--lt) 100%;
   --dusk: var(--bg) 66%, #003350 80%, #0a6da3 90%, #4d9ccb 98%, #0a6da3 108%, #004d77 118%; --grad: linear-gradient(90deg, #5fb4e6, #cfe7ee 55%, #f5b800); }
 html.cy-dark .ao-arc::after { opacity: 0.45; }
@@ -157,10 +189,11 @@ html:not(.cy-dark) #main:has(.ao) [data-framer-name="CTA + Footer"] ~ div .frame
 @media (max-width: 809.98px) {
   .ao { padding-bottom: 72px; }
   .ao .ao-h { font-size: 26px; line-height: 29px; letter-spacing: -0.8px; }
-  .ao .ao-kicker { font-size: 15px; line-height: 20px; }
-  .ao-title-1 { gap: 16px; }
-  .ao-badge { width: 120px; }
-  .ao-title-1 .ao-h { max-width: 330px; }
+  .ao .ao-kicker { font-size: 18px; line-height: 24px; }
+  .ao-stage { --bw: 150px; --badge-y: calc(50% - 50px); --title-y: calc(50% - 50px + 75px + 30px); }
+  .ao-title-1 { gap: 14px; }
+  .ao .ao-title-1 .ao-h, [dir="rtl"] .ao .ao-title-1 .ao-h { max-width: 340px; font-size: 32px; line-height: 36px; letter-spacing: -1px; }
+  [dir="rtl"] .ao .ao-title-1 .ao-h { line-height: 1.45; }
   .ao .ao-text { gap: 14px; margin-top: 18px; }
   .ao .ao-text p { font-size: 16px; line-height: 25px; }
   .ao .ao-sub { font-size: 14px; line-height: 20px; }
@@ -203,3 +236,5 @@ html:not(.cy-dark) #main:has(.ao) [data-framer-name="CTA + Footer"] ~ div .frame
   .ao .ao-cards { margin-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .ao *, .ao *::before { animation: none !important; transition: none !important; } }
+/* without motion the card lines show fully drawn and still */
+@media (prefers-reduced-motion: reduce) { .ao-line-on { opacity: 1; } .ao-line-on path { stroke-dashoffset: 0; } .ao-line-run { display: none; } }
