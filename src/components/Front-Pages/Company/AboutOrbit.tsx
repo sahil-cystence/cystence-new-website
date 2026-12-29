@@ -20,8 +20,9 @@ export default function AboutOrbit({ dict, lang }: { dict: Dictionary; lang: str
       <section>
         <div className="ao-pin" data-pin="">
           <div className="ao-stage">
-            <HeroWaves />
+            {/* the badge comes first so the zooming logo, drawn on the canvas, sits on top of its circle */}
             <LogoBadge />
+            <HeroWaves />
             <div className="ao-title ao-title-1">
               <p className="ao-kicker ao-grad">{t.hero.kicker}</p>
               <h1 className="ao-h">{t.hero.title}</h1>

@@ -5,7 +5,7 @@
   --lt: #f3f8fb; --lt-card: #fff; --lt-ink: #002233; --lt-mute: #56707f; --pic: #e2eff7; --hair: 0 0 0 1px rgba(0, 34, 51, 0.07), 0 24px 50px -30px rgba(0, 34, 51, 0.28);
   --card: radial-gradient(circle at 50% 118%, #bfdff0, transparent 62%), linear-gradient(#f2f8fb, #eaf4f9);
   --quote: radial-gradient(circle at 100% 110%, #ffe08a, transparent 46%), radial-gradient(circle at 80% 120%, #9fd0ea, transparent 70%), #e8f3f9;
-  --d0: #8fbcd6; --d1: #1279b0; --d2: #f5b800; --bloom: 0.3; --ph: #c3dcec; --ph-hi: #f6fafc; --glow: rgba(190, 224, 242, 0.4); --badge: #fff; --badge-line: rgba(0, 77, 119, 0.12);
+  --ph: #c3dcec; --ph-hi: #f6fafc; --badge: #fff; --badge-line: rgba(0, 77, 119, 0.12);
   --arc: var(--bg) 60%, #e4f1f9 67%, #a5d0e9 74%, #5fa9d3 80%, #aed6eb 87%, #e2f0f8 94%, var(--lt) 100%;
   --dusk: var(--bg) 66%, #dceef8 78%, #9fcce6 90%, #5fa9d3 100%, #8cc3e1 110%, #6aa9cf 118%;
   --btn: linear-gradient(90deg, #004d77, #1279b0 50%, #f5b800); --grad: linear-gradient(90deg, #004d77, #1279b0 55%, #a87600);
@@ -25,32 +25,22 @@
 
 /* pinned hero */
 .ao-pin { --z: 0; height: calc(160vh + 500px); }
-.ao-zoom .ao-badge { visibility: hidden; }
+/* While zooming, the logo itself is drawn by HeroWaves.tsx (sharp at any size); the badge keeps only its circle, which
+   moves, scales and fades with the drawn logo through --bdy, --bm and --ba. */
+.ao-zoom .ao-badge svg { visibility: hidden; }
 /* The badge, the kicker and the headline sit as one group centred in the space under the nav (48px): --bw is the
    badge width, --badge-y its centre, --title-y the top of the kicker and headline, 44px below the badge. The offsets
    assume a headline block about 180px tall (110px on phones). HeroWaves.tsx reads the real positions from the page. */
-.ao-stage { --bw: min(220px, 24vh); --badge-y: calc(50% - 88px); --title-y: calc(50% - 44px + var(--bw) / 2);
+.ao-stage { --bw: min(240px, 26vh); --badge-y: calc(50% - 88px); --title-y: calc(50% - 44px + var(--bw) / 2);
   position: sticky; top: 0; height: 100vh; min-height: 560px; overflow: hidden; }
 .ao-stage::after { content: ""; position: absolute; inset: auto 0 0; height: 120px; background: linear-gradient(transparent, var(--bg)); }
-.ao-stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(46vh 40vh at 50% var(--badge-y), var(--glow), transparent); }
 .ao-waves { position: absolute; inset: 0; width: 100%; height: 100%; }
-.ao-badge { position: absolute; z-index: 1; top: var(--badge-y); left: 50%; display: grid; place-items: center; width: var(--bw); aspect-ratio: 1; border-radius: 50%; background: var(--badge); box-shadow: 0 0 0 1px var(--badge-line), 0 24px 60px -20px rgba(0, 77, 119, 0.4); transform: translate(-50%, -50%); animation: ao-pop 0.8s cubic-bezier(0.2, 1.3, 0.4, 1) both; }
-.ao-badge svg { width: 60%; }
-.ao-badge path { stroke: var(--logo); stroke-dasharray: 1 1.1; animation: ao-draw 0.9s 0.35s cubic-bezier(0.4, 0, 0.2, 1) both; }
-.ao-badge .ao-mark-y { animation-duration: 0.6s; animation-delay: 0.95s; }
-/* The C swirls into place while it draws. From then on, every 6s the C turns once around its own centre, and as it
-   comes round the Y turns once around its stem, like a coin. Neither moves up or down, so the mark stays put.
-   Origins are in logo units (the C's circle, the Y's stem). */
-.ao-badge :is(.ao-c, .ao-y) { transform-box: view-box; }
-.ao-badge .ao-c { transform-origin: 620px 590px; animation: ao-c-in 1.3s 0.3s cubic-bezier(0.2, 0.9, 0.25, 1) both, ao-c-turn 6s 2.8s infinite; }
-.ao-badge .ao-y { transform-origin: 632px 640px; animation: ao-y-turn 6s 2.8s infinite; }
-@keyframes ao-c-in { from { transform: rotate(-160deg); } }
-@keyframes ao-c-turn { 0% { transform: rotate(0deg); animation-timing-function: cubic-bezier(0.6, -0.2, 0.25, 1.15); } 24%, 100% { transform: rotate(360deg); } }
-@keyframes ao-y-turn {
-  0%, 12% { transform: scaleX(1); animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); }
-  23% { transform: scaleX(-1); animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1); }
-  34%, 100% { transform: scaleX(1); }
-}
+.ao-badge { position: absolute; top: var(--badge-y); left: 50%; display: grid; place-items: center; width: var(--bw); aspect-ratio: 1; border-radius: 50%; background: var(--badge); box-shadow: 0 0 0 1px var(--badge-line), 0 24px 60px -20px rgba(0, 77, 119, 0.4);
+  opacity: var(--ba, 1); transform: translate(-50%, -50%) translateY(var(--bdy, 0px)) scale(var(--bm, 1)); }
+/* The logo stays still (no draw-in or loop). Its drawing box is centred on the mark's ink, so it sits in the middle of
+   the badge, and it fills 72% of the badge width. HeroWaves.tsx uses the same centre and share for the zoom. */
+.ao-badge svg { width: 72%; }
+.ao-badge path { stroke: var(--logo); }
 .ao-title { position: absolute; z-index: 1; top: 57%; left: 50%; display: grid; justify-items: center; width: min(560px, calc(100% - 32px)); }
 .ao-title-1 { top: var(--title-y); width: min(780px, calc(100% - 32px)); gap: 22px; opacity: calc(1 - var(--z) * 2.4); transform: translate(-50%, 0) scale(calc(1 + var(--z) * 0.3)); }
 .ao .ao-title-1 .ao-h { max-width: 780px; font-size: 60px; line-height: 64px; letter-spacing: -2.1px; }
@@ -151,8 +141,6 @@
 .ao-js [data-rv].in { opacity: 1; transform: none; }
 .ao-js .ao-person:nth-child(2) { transition-delay: 0.1s; } .ao-js .ao-person:nth-child(3) { transition-delay: 0.2s; }
 .ao-star { animation: ao-twinkle 3.6s ease-in-out infinite; }
-@keyframes ao-draw { from { stroke-dashoffset: 1.02; } to { stroke-dashoffset: 0; } }
-@keyframes ao-pop { from { opacity: 0; scale: 0.6; } }
 @keyframes ao-twinkle { 50% { opacity: 0.35; } }
 
 /* dark mode */
@@ -160,7 +148,7 @@ html.cy-dark .ao { --bg: #07111a; --logo: #fff; --ink: #fff; --mute: #9db8c8; --
   --lt: #0c1922; --lt-card: #132834; --lt-ink: #f1f6f9; --lt-mute: #9db8c8; --pic: #0a1a25; --hair: none;
   --card: radial-gradient(circle at 50% 118%, #17425c, transparent 62%), linear-gradient(#0e1d29, #10222f);
   --quote: radial-gradient(circle at 100% 110%, #b98a00, transparent 42%), radial-gradient(circle at 80% 120%, #1279b0, transparent 70%), #07111a;
-  --d0: #2f5f7c; --d1: #6abeeb; --d2: #f5b800; --bloom: 0.45; --ph: #1d3a4b; --ph-hi: #143043; --glow: rgba(18, 121, 176, 0.18); --badge: #0e2331; --badge-line: rgba(106, 190, 235, 0.3);
+  --ph: #1d3a4b; --ph-hi: #143043; --badge: #0e2331; --badge-line: rgba(106, 190, 235, 0.3);
   --arc: var(--bg) 61%, #002f4a 69%, #0a6da3 77%, #2b6f98 83%, #143546 91%, var(--lt) 100%;
   --dusk: var(--bg) 66%, #003350 80%, #0a6da3 90%, #4d9ccb 98%, #0a6da3 108%, #004d77 118%; --grad: linear-gradient(90deg, #5fb4e6, #cfe7ee 55%, #f5b800); }
 html.cy-dark .ao-arc::after { opacity: 0.45; }
@@ -190,7 +178,7 @@ html:not(.cy-dark) #main:has(.ao) [data-framer-name="CTA + Footer"] ~ div .frame
   .ao { padding-bottom: 72px; }
   .ao .ao-h { font-size: 26px; line-height: 29px; letter-spacing: -0.8px; }
   .ao .ao-kicker { font-size: 18px; line-height: 24px; }
-  .ao-stage { --bw: 150px; --badge-y: calc(50% - 50px); --title-y: calc(50% - 50px + 75px + 30px); }
+  .ao-stage { --bw: 164px; --badge-y: calc(50% - 50px); --title-y: calc(50% - 50px + 82px + 30px); }
   .ao-title-1 { gap: 14px; }
   .ao .ao-title-1 .ao-h, [dir="rtl"] .ao .ao-title-1 .ao-h { max-width: 340px; font-size: 32px; line-height: 36px; letter-spacing: -1px; }
   [dir="rtl"] .ao .ao-title-1 .ao-h { line-height: 1.45; }

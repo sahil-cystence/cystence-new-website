@@ -39,20 +39,16 @@ const ICONS = [
 ];
 export const Icon = ({ n }: { n: number }) => <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{ICONS[n]}</svg>;
 
-/** The Cystence logo in a round badge; it draws itself on load, then the C and the Y keep moving on their own
-    (`.ao-c` and `.ao-y` in about-orbit.css). */
+/** The Cystence logo in a round badge, still. The view box is a 680 square centred on the mark's ink (612, 594.5),
+    so the mark sits in the middle of the circle; MID in HeroWaves.tsx is the same point. */
 export function LogoBadge() {
   return (
     <span className="ao-badge" aria-hidden="true">
-      <svg viewBox="300 270 640 680" fill="none" strokeWidth="96">
-        <g className="ao-c">
-          <path className="ao-mark-c" d="M758.8 367.8A262 262 0 1 0 543.4 840.6" pathLength={1} />
-          <path className="ao-mark-c" d="M709.6 836.2A262 262 0 0 0 867.7 675.3" pathLength={1} />
-        </g>
-        <g className="ao-y">
-          <path className="ao-mark-y" d="M505 470L632 640V908" pathLength={1} />
-          <path className="ao-mark-y" d="M632 640L872 352" pathLength={1} />
-        </g>
+      <svg viewBox="272 254.5 680 680" fill="none" strokeWidth="96">
+        <path d="M758.8 367.8A262 262 0 1 0 543.4 840.6" />
+        <path d="M709.6 836.2A262 262 0 0 0 867.7 675.3" />
+        <path d="M505 470L632 640V908" />
+        <path d="M632 640L872 352" />
       </svg>
     </span>
   );
