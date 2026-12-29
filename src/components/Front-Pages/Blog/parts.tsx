@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { formatDate, readingTime, type BlogPost, type BlogUI } from "@/data/blog/posts";
+import { formatDate, type BlogPost, type BlogUI } from "@/data/blog/posts";
 import Cover from "./Cover";
 
 /* Small pieces shared by the index and the post page. */
@@ -64,7 +64,6 @@ export function PostCard({ post, lang, ui, cover = true, size = "md", className 
             </p>
           ) : null}
           <span className="bl-card-more">
-            {readingTime(post)} {ui.minRead}
             <Arrow />
           </span>
         </div>

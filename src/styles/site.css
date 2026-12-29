@@ -2,6 +2,21 @@
 
 /* nav links: hover / open state of the Framer "Default -> hover" variant */
 .framer-yixjca a.framer-4meJI { transition: background-color 0.2s ease; }
+/* Desktop and laptop: the navbar runs the full width of the screen instead of the fixed 1176px box. */
+@media (min-width: 1200px) {
+  .framer-hcdIf .framer-13766uc { width: 100%; }
+  .framer-hcdIf .framer-7oqhzf-container { width: 100%; }
+  .framer-m2sj7.framer-g2a58m:is(.framer-v-g2a58m, .framer-v-16z950k) { width: 100%; padding: 8px 40px; border-radius: 0 !important; }
+}
+/* The footer content follows the navbar out to the full screen width (40px side padding comes from the footer frame). */
+@media (min-width: 1200px) {
+  .framer-BXop4.framer-1jfqk24 { width: 100%; }
+  .framer-BXop4.framer-1jfqk24 .framer-bzkg26 { width: 100%; }
+}
+/* Products and Solutions chevrons flip to point up while the link is hovered or its menu is open. */
+.framer-yixjca a.framer-4meJI .framer-121283f { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+.framer-yixjca [data-open] a.framer-4meJI .framer-121283f { transform: rotate(180deg); }
+@media (hover: hover) { .framer-yixjca a.framer-4meJI:hover .framer-121283f { transform: rotate(180deg); } }
 .framer-yixjca a.framer-4meJI:hover,
 .framer-yixjca [data-open] a.framer-4meJI { background-color: rgba(239, 238, 237, 0.8) !important; }
 .framer-yixjca a.framer-4meJI:hover .framer-qshkh p,
@@ -80,6 +95,20 @@ html.cy-dark .framer-uP6Bz { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2
 [dir="rtl"] .framer-0jzu6.framer-v-15fivnl .framer-1yixnu4 { left: auto; right: -568px; }
 [dir="rtl"] .framer-0jzu6.framer-v-1flw88k .framer-1yixnu4 { left: auto; right: -851px; }
 [dir="rtl"] .framer-0jzu6.framer-v-ylkaan .framer-1yixnu4 { left: auto; right: -1136px; }
+/* extra last step for the 7th desktop / 6th phone card (Raja & Company), see CarouselController */
+.framer-0jzu6.framer-v-1ko0wd6.cy-cs-last .framer-1yixnu4 { left: -1375px; }
+.framer-0jzu6.framer-v-ylkaan.cy-cs-last .framer-1yixnu4 { left: -1420px; }
+[dir="rtl"] .framer-0jzu6.framer-v-1ko0wd6.cy-cs-last .framer-1yixnu4 { left: auto; right: -1375px; }
+[dir="rtl"] .framer-0jzu6.framer-v-ylkaan.cy-cs-last .framer-1yixnu4 { left: auto; right: -1420px; }
+/* Raja & Company's logo is nearly square, so the 46px-tall logo box made it look tiny next to the
+   wide wordmarks: give it a taller box (desktop, and the phone card whose box is set by aspect ratio) */
+.framer-eXeis .framer-6tfnte.cy-logo-tall { height: 84px; }
+.framer-eXeis.framer-v-178esd3 .framer-6tfnte.cy-logo-tall { aspect-ratio: auto; height: 80px; }
+/* it is a PNG, so the dark-mode rule that lightens the SVG logos does not reach it */
+html.cy-dark .framer-eXeis img[src*="/images/customers/"] { filter: invert(1) hue-rotate(180deg) brightness(1.1); }
+/* the old last steps are no longer last: keep their "next" arrow clickable */
+.framer-0jzu6.framer-v-1ko0wd6:not(.cy-cs-last) .framer-112ky3v-container,
+.framer-0jzu6.framer-v-ylkaan:not(.cy-cs-last) .framer-112ky3v-container { pointer-events: auto; }
 
 /* Navbar wordmark (see Header/CyLogo.tsx). The motion is driven by anime.js; CSS only sets the
    pivots and hides the parts until the script has put them in their start pose. */
@@ -98,6 +127,11 @@ html.cy-dark .framer-uP6Bz { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2
 /* Shared CTA (CtaSection) on phones: longer translations (Urdu, Arabic, French) make the two
    buttons wider than the screen, so let them wrap onto a second row instead of overflowing. */
 .framer-XZ4Hh.framer-v-7n7noj .framer-jx06ld { flex-wrap: wrap; }
+/* Shared CTA: its "Meet our customers" logo strip is held at opacity 0 by an appear animation
+   that never runs here, so it only added 80px of empty space (plus a 64px gap) above the
+   footer. Drop it, and give the desktop CTA a little bottom padding instead. */
+.framer-XZ4Hh .framer-18wbkxp-container { display: none; }
+.framer-XZ4Hh.framer-4wwe91 { padding-bottom: 32px; }
 
 /* RTL (Arabic, Urdu): mirror direction-bearing icons (arrows, chevrons) so they point the
    way the page reads. Uses the `scale` property, which stacks with any existing transform
@@ -112,9 +146,24 @@ html.cy-dark .framer-uP6Bz { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2
   svg[data-icon="arrow"], svg[data-icon="chev"], /* Enterprise icon set */
   .bl-arrow, .co-arrow, .pp-arrow, .ph-arrow
 ) { scale: -1 1; }
+/* home customer-stories header in Arabic and Urdu: the heading column is held at 66%,
+   which pushed the last word onto a second line, and the header clips overflow, which
+   cut the tall Arabic-script glyphs of that line. Let the heading use the room up to
+   the "View all" button and stop clipping it. */
+[dir="rtl"] .framer-hcdIf .framer-x2p6ur { overflow: visible; }
+@media (min-width: 810px) {
+  [dir="rtl"] .framer-hcdIf .framer-x2p6ur { gap: 32px; }
+  [dir="rtl"] .framer-hcdIf .framer-qgvc7h { flex: 1 1 auto; width: auto; min-width: 0; }
+}
 /* home customer-stories carousel buttons: the icon is centred with an inline
    translate(-50%, -50%), which `scale` would push off-centre, so flip inside transform */
 [dir="rtl"] .framer-uP6Bz .framer-bwjq07 { left: 50%; transform: translate(-50%, -50%) scaleX(-1) !important; }
+
+/* Footer office lines: links to Google Maps (new tab), styled as the surrounding text
+   with a small pin and an underline on hover. */
+.cy-office-link { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.cy-office-link:hover, .cy-office-link:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.cy-office-pin { flex: none; opacity: .7; }
 
 /* Footer: group headings wrap inside their column. Long translations
    (e.g. Urdu "Get started with Cystence") otherwise spill into the next column. */

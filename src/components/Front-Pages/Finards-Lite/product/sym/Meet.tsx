@@ -6,12 +6,13 @@ import "./meet.css";
 
 type T = Dictionary["finardsLite"]["product"]["meet"];
 
-/* Chip leaves: each stroke of the mark slides in from its own corner (Cystence colours: navy mark, yellow small arc). */
+/* Chip leaves: each stroke of the mark slides in from its own corner. The mark is one colour,
+   the same ink as the "Finards Lite" word beside it (set on .sy-meet-leaf). */
 const LEAVES = [
-  { part: 0, dx: -1, dy: -1, color: "#002233" },
-  { part: 2, dx: -1, dy: 1, color: "#002233" },
-  { part: 3, dx: 1, dy: -1, color: "#004d77" },
-  { part: 1, dx: 1, dy: 1, color: "#f5b800" },
+  { part: 0, dx: -1, dy: -1 },
+  { part: 2, dx: -1, dy: 1 },
+  { part: 3, dx: 1, dy: -1 },
+  { part: 1, dx: 1, dy: 1 },
 ];
 
 /* 1. "Meet [mark] Finards Lite" card (Symmetry: Meet Sym). */
@@ -28,7 +29,7 @@ export default function Meet({ t }: { t: T }) {
               <span className="sy-meet-chip">
                 {LEAVES.map((l, i) => (
                   <span key={l.part} className="sy-meet-leaf" aria-hidden="true" style={{ "--dx": l.dx, "--dy": l.dy, "--i": i } as CSSProperties}>
-                    <svg viewBox="250 250 700 700" width="40" height="40" fill="none" stroke={l.color} strokeWidth={MARK_STROKE}>
+                    <svg viewBox="250 250 700 700" width="40" height="40" fill="none" stroke="currentColor" strokeWidth={MARK_STROKE}>
                       <path d={MARK_PARTS[l.part].d} />
                     </svg>
                   </span>

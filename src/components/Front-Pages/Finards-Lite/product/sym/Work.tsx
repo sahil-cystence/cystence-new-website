@@ -255,16 +255,16 @@ function SceneFbr({ c }: { c: C }) {
 function SceneBranches({ c }: { c: C }) {
   const W = {
     a: "M 60 -88 L 60 4",
-    b: "M 215 -128 L 215 4",
-    y: "M 330 42 L 276 42",
+    b: "M 215 -88 L 215 4",
+    y: "M 370 42 L 316 42",
     c: "M 215 146 L 215 84",
     d: "M 40 140 L 40 84",
     e: "M -69 20 L 4 20",
   };
   const pos: [number, number, number][] = [
     [10, -124, 150],
-    [170, -164, 150],
-    [326, 22, 0],
+    [170, -124, 150], // level with the first node, so both top wires are the same length
+    [366, 22, 0],
     [170, 142, 150],
     [-50, 136, 150],
     [-205, 0, 140],
@@ -327,7 +327,9 @@ function SceneBranches({ c }: { c: C }) {
           </Note>
         );
       })}
-      <Slot x={0} y={0} w={280} h={88} dx={12.572} at={0}>
+      {/* 320 wide so the source chip and the longest status chip fit side by side;
+          the Lahore note and its yellow wire sit 40 further right to keep their gap */}
+      <Slot x={0} y={0} w={320} h={88} dx={12.572} at={0}>
         <div className="sy-work-panel sy-work-task">
           <span className="sy-work-tasktitle">{c.center}</span>
           <div className="sy-work-chips">

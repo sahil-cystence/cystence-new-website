@@ -169,7 +169,7 @@ export default function Tools({ t }: { t: T }) {
           <span className="sy-tools-first">
             <span className="sy-tools-chip">
               <span className="sy-tools-leaf" aria-hidden="true">
-                <Mark color="#004d77" size={34} />
+                <Mark size={34} />
               </span>
               <span className="sy-tools-clip sy-tools-sym">
                 <span>{t.name}</span>

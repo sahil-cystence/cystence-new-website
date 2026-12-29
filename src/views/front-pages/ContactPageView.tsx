@@ -11,7 +11,7 @@ export default function ContactPageView({ dictionary, lang }: Props) {
   const h = c.contact.hero;
   const hero = (
     <PageHero field eyebrow={h.eyebrow} title1={h.title1} title2={h.title2} sub={h.sub}
-      ctas={[{ label: c.contact.options.sales.cta, href: `/${lang}/demo` }, { label: c.contact.form.eyebrow, href: "#message" }]} />
+      ctas={[{ label: c.contact.form.eyebrow, href: "#message" }]} />
   );
   return (
     <FramerShell dict={dictionary} lang={lang} hero={hero}>

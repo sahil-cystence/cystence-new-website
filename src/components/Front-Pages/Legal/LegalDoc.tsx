@@ -5,17 +5,20 @@ import LegalToc from "./LegalToc";
 import "../Company/company.css";
 import "./legal.css";
 
-type Props = { dict: Dictionary; lang: string; kind: "terms" | "privacy" };
+type Props = { dict: Dictionary; lang: string; kind: "terms" | "privacy" | "cookies" };
 
-/* Terms of service / Privacy statement body: sticky table of contents beside numbered sections,
+/* Terms of service / Privacy statement / Cookie policy body: sticky table of contents beside numbered sections,
    then a questions card with links to the other legal pages. Section anchors come from `id`. */
 export default function LegalDoc({ dict, lang, kind }: Props) {
   const c = dict.legalPages.common;
   const t = dict.legalPages[kind];
   const href = (h: string) => `/${lang}${h}`;
+  // a page may carry its own "last updated" date; otherwise the shared one applies
+  const updatedDate = "updatedDate" in t && t.updatedDate ? t.updatedDate : c.updatedDate;
   const related = [
     { key: "terms", label: c.terms, href: href("/legal/terms") },
     { key: "privacy", label: c.privacy, href: href("/legal/privacy") },
+    { key: "cookies", label: c.cookies, href: href("/legal/cookies") },
     { key: "security", label: c.security, href: href("/security") },
     { key: "status", label: c.status, href: href("/status") },
   ].filter((r) => r.key !== kind);
@@ -28,7 +31,7 @@ export default function LegalDoc({ dict, lang, kind }: Props) {
         <aside className="lg-side" data-rv="">
           <span className="co-status lg-updated">
             <i />
-            {c.updated}: {c.updatedDate}
+            {c.updated}: {updatedDate}
           </span>
           <LegalToc label={c.onThisPage} items={t.sections.map((s) => ({ id: s.id, title: s.title }))} />
         </aside>

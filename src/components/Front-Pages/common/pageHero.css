@@ -3,7 +3,7 @@
   --ink: #2e2926; --mute: rgba(46, 41, 38, 0.66); --faint: rgba(46, 41, 38, 0.44); --card: #fff; --line: rgba(46, 41, 38, 0.1);
   --navy: #002233; --blue: #004d77; --sky: #6aa9cf; --sun: #f5b800; --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --display: "General Sans", "General Sans Placeholder", "Helvetica Neue", Arial, sans-serif;
-  position: relative; z-index: 1; width: min(1300px, calc(100% - 140px)); margin: 0 auto; padding: 184px 0 24px;
+  position: relative; z-index: 1; width: min(1300px, calc(100% - 140px)); margin: 0 auto; padding: 128px 0 24px; /* content starts as close under the nav as on Home, Blog and Finards */
   text-align: center; color: var(--ink); font: 16px/1.5 Inter, "Inter Placeholder", sans-serif; -webkit-font-smoothing: antialiased;
 }
 .ph *, .ph *::before, .ph *::after { box-sizing: border-box; }

@@ -11,6 +11,8 @@
   --btn: linear-gradient(90deg, #004d77, #1279b0 50%, #f5b800); --grad: linear-gradient(90deg, #004d77, #1279b0 55%, #a87600);
   --display: "General Sans", "General Sans Placeholder", "Helvetica Neue", Arial, sans-serif;
   position: relative; width: 100%; background: var(--bg); color: var(--ink); font-family: var(--display); -webkit-font-smoothing: antialiased; }
+/* room between the last card and the shared CTA below */
+.ao { padding-bottom: 120px; }
 .ao :is(h1, h2, h3, p, ul, li) { margin: 0; padding: 0; list-style: none; font-family: inherit; }
 .ao .ao-h { font-weight: 500; font-size: 46px; line-height: 50.6px; letter-spacing: -1.63px; text-align: center; text-wrap: balance; }
 .ao .ao-sub { font-weight: 400; font-size: 16px; line-height: 22.4px; letter-spacing: -0.3px; color: var(--mute); text-align: center; text-wrap: balance; }
@@ -153,6 +155,7 @@ html:not(.cy-dark) #main:has(.ao) [data-framer-name="CTA + Footer"] ~ div .frame
   .ao .ao-id p { padding-inline: 22px; }
 }
 @media (max-width: 809.98px) {
+  .ao { padding-bottom: 72px; }
   .ao .ao-h { font-size: 26px; line-height: 29px; letter-spacing: -0.8px; }
   .ao .ao-kicker { font-size: 15px; line-height: 20px; }
   .ao-title-1 { gap: 16px; }

@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { formatDate, getHeadings, getRelated, readingTime, slugify, type BlogBlock, type BlogPost as Post, type BlogUI } from "@/data/blog/posts";
+import { formatDate, getHeadings, getRelated, slugify, type BlogBlock, type BlogPost as Post, type BlogUI } from "@/data/blog/posts";
 import BlogReveal from "./BlogReveal";
 import Cover from "./Cover";
 import Toc from "./Toc";
@@ -98,10 +98,6 @@ export default function BlogPost({ post, posts, lang, ui: t }: { post: Post; pos
           <span>{post.author}</span>
           <span aria-hidden="true">·</span>
           <time dateTime={post.date}>{formatDate(post.date, lang)}</time>
-          <span aria-hidden="true">·</span>
-          <span>
-            {readingTime(post)} {t.minRead}
-          </span>
         </p>
       </header>
 

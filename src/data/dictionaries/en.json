@@ -42,6 +42,10 @@
       "title": "Privacy statement · Cystence",
       "description": "What information Cystence collects, why we collect it, who we share it with and the choices you have."
     },
+    "cookies": {
+      "title": "Cookie policy · Cystence",
+      "description": "Which cookies and browser storage cystence.com uses, why we use them and how you can control them."
+    },
     "security": {
       "title": "Security and compliance · Cystence",
       "description": "How Cystence protects your business data: role-based access, encryption, audit logs, automatic backups and tax-ready digital invoicing."
@@ -572,11 +576,13 @@
       "careers": "Careers",
       "contact": "Contact",
       "n2026CystencePvtLtd": "© 2026 Cystence (Pvt) Ltd",
-      "office3148thFloorDawood": "Pakistan",
+      "officeIslamabad": "Islamabad office, Pakistan",
+      "officeHyderabad": "Hyderabad office, Sindh, Pakistan",
+      "openInMaps": "Open in Google Maps (new tab)",
       "termsOfService": "Terms of service",
       "privacyStatement": "Privacy statement",
       "securityAndCompliance": "Security and compliance",
-      "status": "Status",
+      "cookiePolicy": "Cookie policy",
       "askCystenceAi": "Ask Cystence AI",
       "aiSummaryLinks": "AI summary links",
       "openChatgpt": "Open ChatGPT",
@@ -648,11 +654,9 @@
         "bySize": "By size",
         "smes": "SMEs",
         "enterprise": "Enterprise",
-        "verifoneThumbnail": "Verifone thumbnail",
-        "verifoneLogoWhite": "Verifone logo - white",
-        "verifone": "Verifone",
-        "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and tax invoicing on Cystence",
-        "exploreFinards": "Explore Finards"
+        "blogTitle": "Cystence blog",
+        "blogBody": "Product news, guides and stories from Cystence customers",
+        "blogCta": "Read the blog"
       },
       "resources": {
         "discover": "Discover",
@@ -727,11 +731,9 @@
       "retail": "Retail",
       "bySize": "By size",
       "smes": "SMEs",
-      "verifoneThumbnail": "Verifone thumbnail",
-      "verifoneLogoWhite": "Verifone logo - white",
-      "verifone": "Verifone",
-      "howGrowingBusinessesRunSales": "How growing businesses run sales, stock and tax invoicing on Cystence",
-      "exploreFinards": "Explore Finards",
+      "blogTitle": "Cystence blog",
+      "blogBody": "Product news, guides and stories from Cystence customers",
+      "blogCta": "Read the blog",
       "discover": "Discover",
       "customerStories": "Customer stories",
       "blog": "Blog",
@@ -935,7 +937,7 @@
           },
           {
             "title": "Sees every branch at once.",
-            "body": "Sales, stock and cash from every branch roll into one live view, so the numbers you act on are the numbers your managers see.",
+            "body": "Sales, stock and cash from Islamabad to Hyderabad roll into one live view. Every department reports there too, from software development in Hyderabad to marketing in Islamabad and sales in Karachi.",
             "center": "Today's sales",
             "centerMeta": "All branches · live",
             "branches": [
@@ -943,7 +945,7 @@
               "Karachi",
               "Lahore",
               "Multan",
-              "Sukkur",
+              "Hyderabad",
               "Warehouse"
             ],
             "alert": "Lahore · 3 items low",
@@ -2533,6 +2535,7 @@
       "related": "Related",
       "terms": "Terms of service",
       "privacy": "Privacy statement",
+      "cookies": "Cookie policy",
       "security": "Security and compliance",
       "status": "Status",
       "questions": {
@@ -2713,7 +2716,7 @@
           "id": "cookies",
           "title": "Cookies and local storage",
           "body": [
-            "Our website uses a cookie to remember your language and your browser's storage to remember whether you chose the light or dark theme. These are needed for the site to work the way you set it."
+            "Our website uses a cookie to remember your language and your browser's storage to remember whether you chose the light or dark theme. These are needed for the site to work the way you set it. Our Cookie policy explains these in more detail."
           ]
         },
         {
@@ -2756,6 +2759,64 @@
           "title": "Changes and contact",
           "body": [
             "We may update this statement as our products change. The date at the top of this page shows when it last changed. To ask a question or make a request, contact us through our contact page."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "updatedDate": "29 December 2026",
+      "hero": {
+        "eyebrow": "Legal",
+        "title1": "Cookie",
+        "title2": "policy.",
+        "sub": "Which cookies and browser storage our website uses, why we use them and how you can control them. In plain language."
+      },
+      "sections": [
+        {
+          "id": "what",
+          "title": "What cookies are",
+          "body": [
+            "Cookies are small text files a website saves in your browser. Browser storage (local storage) works in a similar way, but it stays in your browser and is not sent to our servers.",
+            "This policy covers cystence.com. It explains what we save in your browser and why."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "Cookies and storage we use",
+          "body": [
+            "We only save what the site needs to work the way you set it:"
+          ],
+          "list": [
+            "locale (cookie): remembers the language you chose, so the site opens in that language next time. It is kept for 1 year.",
+            "cy-theme (local storage): remembers whether you chose the light or dark theme. It stays until you clear your browser storage."
+          ]
+        },
+        {
+          "id": "not",
+          "title": "What we do not use",
+          "body": [
+            "We do not use advertising cookies, analytics cookies or cookies that track you across other websites. We do not sell or share the information in these cookies."
+          ]
+        },
+        {
+          "id": "third",
+          "title": "Other services",
+          "body": [
+            "Our contact page shows a Google map, and the office addresses in our footer open Google Maps in a new tab. When you load or open these, Google may set its own cookies. Google's privacy policy explains how it uses them."
+          ]
+        },
+        {
+          "id": "control",
+          "title": "How to control cookies",
+          "body": [
+            "You can block or delete cookies and local storage in your browser settings. The site still works without them, but it will open in the default language and the light theme until you choose again."
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "Changes and contact",
+          "body": [
+            "We may update this policy if our website changes. The date at the top of this page shows when it last changed. To ask a question, contact us through our contact page."
           ]
         }
       ]
@@ -2938,7 +2999,6 @@
     "filterLabel": "Filter posts by category",
     "search": "Search posts",
     "noResults": "No posts match that search.",
-    "minRead": "min read",
     "blog": "Blog",
     "breadcrumb": "Breadcrumb",
     "contents": "Contents",

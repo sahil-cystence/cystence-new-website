@@ -42,6 +42,10 @@
       "title": "Déclaration de confidentialité · Cystence",
       "description": "Les informations que Cystence collecte, pourquoi nous les collectons, avec qui nous les partageons et les choix dont vous disposez."
     },
+    "cookies": {
+      "title": "Politique de cookies · Cystence",
+      "description": "Les cookies et le stockage du navigateur utilisés par cystence.com, pourquoi nous les utilisons et comment les contrôler."
+    },
     "security": {
       "title": "Sécurité et conformité · Cystence",
       "description": "Comment Cystence protège les données de votre entreprise : accès basé sur les rôles, chiffrement, journaux d'audit, sauvegardes automatiques et facturation électronique FBR, PRA et SRB."
@@ -572,11 +576,13 @@
       "careers": "Carrières",
       "contact": "Contact",
       "n2026CystencePvtLtd": "© 2026 Cystence (Pvt) Ltd",
-      "office3148thFloorDawood": "Pakistan",
+      "officeIslamabad": "Bureau d'Islamabad, Pakistan",
+      "officeHyderabad": "Bureau de Hyderabad, Sindh, Pakistan",
+      "openInMaps": "Ouvrir dans Google Maps (nouvel onglet)",
       "termsOfService": "Conditions d’utilisation",
       "privacyStatement": "Déclaration de confidentialité",
       "securityAndCompliance": "Sécurité et conformité",
-      "status": "Statut",
+      "cookiePolicy": "Politique de cookies",
       "askCystenceAi": "Demander à Cystence AI",
       "aiSummaryLinks": "Liens de résumé IA",
       "openChatgpt": "Ouvrir ChatGPT",
@@ -648,11 +654,9 @@
         "bySize": "Par taille",
         "smes": "PME",
         "enterprise": "Grandes entreprises",
-        "verifoneThumbnail": "Vignette Verifone",
-        "verifoneLogoWhite": "Logo Verifone - blanc",
-        "verifone": "Verifone",
-        "howGrowingBusinessesRunSales": "Comment les entreprises en croissance gèrent ventes, stocks et facturation FBR avec Finards Lite",
-        "exploreFinards": "Découvrir Finards"
+        "blogTitle": "Blog Cystence",
+        "blogBody": "Actualités, guides et témoignages clients de Cystence",
+        "blogCta": "Lire le blog"
       },
       "resources": {
         "discover": "Découvrir",
@@ -727,11 +731,9 @@
       "retail": "Commerce de détail",
       "bySize": "Par taille",
       "smes": "PME",
-      "verifoneThumbnail": "Vignette Verifone",
-      "verifoneLogoWhite": "Logo Verifone - blanc",
-      "verifone": "Verifone",
-      "howGrowingBusinessesRunSales": "Comment les entreprises en croissance gèrent ventes, stocks et facturation FBR avec Finards Lite",
-      "exploreFinards": "Découvrir Finards",
+      "blogTitle": "Blog Cystence",
+      "blogBody": "Actualités, guides et témoignages clients de Cystence",
+      "blogCta": "Lire le blog",
       "discover": "Découvrir",
       "customerStories": "Témoignages clients",
       "blog": "Blog",
@@ -935,21 +937,21 @@
           },
           {
             "title": "Voit toutes les succursales à la fois.",
-            "body": "Les ventes, le stock et la trésorerie de chaque succursale sont réunis dans une vue en direct, pour que vous agissiez sur les mêmes chiffres que vos responsables.",
+            "body": "Ventes, stock et trésorerie d'Islamabad à Hyderabad, dans une vue en direct. Chaque service y remonte aussi, du développement logiciel à Hyderabad au marketing à Islamabad et aux ventes à Karachi.",
             "center": "Ventes du jour",
-            "centerMeta": "Toutes les succursales · en direct",
+            "centerMeta": "Réseau · en direct",
             "branches": [
               "Islamabad",
               "Karachi",
               "Lahore",
               "Multan",
-              "Sukkur",
+              "Hyderabad",
               "Entrepôt"
             ],
             "alert": "Lahore · 3 articles en stock faible",
-            "gathering": "Synchronisation des succursales",
-            "rolling": "Consolidation de 6 succursales",
-            "updated": "Mise à jour : Lahore en stock faible"
+            "gathering": "Synchronisation",
+            "rolling": "6 succursales réunies",
+            "updated": "À jour : Lahore faible"
           },
           {
             "title": "Garde un œil sur votre trésorerie.",
@@ -2533,6 +2535,7 @@
       "related": "Voir aussi",
       "terms": "Conditions d'utilisation",
       "privacy": "Déclaration de confidentialité",
+      "cookies": "Politique de cookies",
       "security": "Sécurité et conformité",
       "status": "État des services",
       "questions": {
@@ -2713,7 +2716,7 @@
           "id": "cookies",
           "title": "Cookies et stockage local",
           "body": [
-            "Notre site web utilise un cookie pour mémoriser votre langue, et le stockage de votre navigateur pour mémoriser si vous avez choisi le thème clair ou sombre. Ils sont nécessaires pour que le site fonctionne selon vos réglages."
+            "Notre site web utilise un cookie pour mémoriser votre langue, et le stockage de votre navigateur pour mémoriser si vous avez choisi le thème clair ou sombre. Ils sont nécessaires pour que le site fonctionne selon vos réglages. Notre politique de cookies les explique plus en détail."
           ]
         },
         {
@@ -2756,6 +2759,64 @@
           "title": "Modifications et contact",
           "body": [
             "Nous pouvons mettre à jour cette déclaration à mesure que nos produits évoluent. La date en haut de cette page indique sa dernière modification. Pour poser une question ou faire une demande, contactez-nous via notre page de contact."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "updatedDate": "29 décembre 2026",
+      "hero": {
+        "eyebrow": "Mentions légales",
+        "title1": "Politique de",
+        "title2": "cookies.",
+        "sub": "Les cookies et le stockage du navigateur utilisés par notre site, pourquoi nous les utilisons et comment les contrôler. En termes simples."
+      },
+      "sections": [
+        {
+          "id": "what",
+          "title": "Qu'est-ce qu'un cookie",
+          "body": [
+            "Un cookie est un petit fichier texte qu'un site web enregistre dans votre navigateur. Le stockage du navigateur (stockage local) fonctionne de façon similaire, mais il reste dans votre navigateur et n'est pas envoyé à nos serveurs.",
+            "Cette politique concerne cystence.com. Elle explique ce que nous enregistrons dans votre navigateur et pourquoi."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "Les cookies et le stockage que nous utilisons",
+          "body": [
+            "Nous enregistrons uniquement ce dont le site a besoin pour fonctionner selon vos réglages :"
+          ],
+          "list": [
+            "locale (cookie) : mémorise la langue choisie, pour que le site s'ouvre dans cette langue la prochaine fois. Il est conservé 1 an.",
+            "cy-theme (stockage local) : mémorise si vous avez choisi le thème clair ou sombre. Il reste jusqu'à ce que vous vidiez le stockage de votre navigateur."
+          ]
+        },
+        {
+          "id": "not",
+          "title": "Ce que nous n'utilisons pas",
+          "body": [
+            "Nous n'utilisons pas de cookies publicitaires, de cookies de mesure d'audience ni de cookies qui vous suivent sur d'autres sites. Nous ne vendons ni ne partageons les informations contenues dans ces cookies."
+          ]
+        },
+        {
+          "id": "third",
+          "title": "Autres services",
+          "body": [
+            "Notre page de contact affiche une carte Google, et les adresses des bureaux dans notre pied de page ouvrent Google Maps dans un nouvel onglet. Lorsque vous les chargez ou les ouvrez, Google peut déposer ses propres cookies. La politique de confidentialité de Google explique comment il les utilise."
+          ]
+        },
+        {
+          "id": "control",
+          "title": "Comment contrôler les cookies",
+          "body": [
+            "Vous pouvez bloquer ou supprimer les cookies et le stockage local dans les réglages de votre navigateur. Le site fonctionne toujours sans eux, mais il s'ouvrira dans la langue par défaut et avec le thème clair jusqu'à ce que vous fassiez un nouveau choix."
+          ]
+        },
+        {
+          "id": "changes",
+          "title": "Modifications et contact",
+          "body": [
+            "Nous pouvons mettre à jour cette politique si notre site évolue. La date en haut de cette page indique sa dernière modification. Pour poser une question, contactez-nous via notre page de contact."
           ]
         }
       ]
@@ -2938,7 +2999,6 @@
     "filterLabel": "Filtrer les articles par catégorie",
     "search": "Rechercher des articles",
     "noResults": "Aucun article ne correspond à cette recherche.",
-    "minRead": "min de lecture",
     "blog": "Blog",
     "breadcrumb": "Fil d’Ariane",
     "contents": "Sommaire",

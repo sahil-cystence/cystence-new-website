@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { FEATURED_SLUGS, readingTime, type BlogPost, type BlogUI } from "@/data/blog/posts";
+import { FEATURED_SLUGS, type BlogPost, type BlogUI } from "@/data/blog/posts";
 import BlogList from "./BlogList";
 import BlogReveal from "./BlogReveal";
 import { BlogCta, PostCard } from "./parts";
@@ -13,7 +13,7 @@ export default function BlogIndex({ posts, lang, ui }: { posts: BlogPost[]; lang
   const [lead, second, third] = featured;
 
   // only what a row shows goes to the browser, not the article bodies
-  const rows = posts.map((p) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt, category: p.category, date: p.date, minutes: readingTime(p) }));
+  const rows = posts.map((p) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt, category: p.category, date: p.date }));
 
   return (
     <div className="bl bl-index cy-keep">

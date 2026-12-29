@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { BLOG_CATEGORIES, type BlogCategory, type BlogPost, type BlogUI } from "@/data/blog/posts";
 import { Arrow, Cat, DatePill } from "./parts";
 
-export type BlogRow = Pick<BlogPost, "slug" | "title" | "excerpt" | "category" | "date"> & { minutes: number };
+export type BlogRow = Pick<BlogPost, "slug" | "title" | "excerpt" | "category" | "date">;
 type Filter = "All" | BlogCategory;
 
 /* Category tabs + search over the post rows. Filtering is client-side only. */
@@ -50,7 +50,6 @@ export default function BlogList({ posts, lang, ui }: { posts: BlogRow[]; lang: 
                 {p.title}
               </span>
               <span className="bl-row-time">
-                {p.minutes} {ui.minRead}
                 <Arrow />
               </span>
             </a>

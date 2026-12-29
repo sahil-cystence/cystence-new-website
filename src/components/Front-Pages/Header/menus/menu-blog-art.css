@@ -1,0 +1,148 @@
+/* Solutions menu featured card: sliding row of blog post cards (see MenuBlogArt.tsx). */
+.mba {
+  --mba-w: 64px; /* card width */
+  --mba-gap: 10px;
+  --mba-step: calc(var(--mba-w) + var(--mba-gap));
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  background: #002233;
+  direction: ltr; /* the row always slides the same way, also in Arabic and Urdu */
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+}
+
+/* drifting sky and sun glow behind the cards */
+.mba-glow {
+  position: absolute;
+  inset: -40%;
+  z-index: -1;
+  background:
+    radial-gradient(closest-side, rgba(106, 169, 207, 0.55), transparent 70%) 20% 40% / 55% 90% no-repeat,
+    radial-gradient(closest-side, rgba(245, 184, 0, 0.35), transparent 70%) 80% 60% / 45% 80% no-repeat;
+  animation: mba-drift 7.2s ease-in-out infinite alternate;
+}
+
+/* a light band sweeps across after every move */
+.mba::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.45) 50%, transparent 65%) no-repeat;
+  background-size: 60% 100%;
+  background-position: -80% 0;
+  animation: mba-sweep 2.4s ease-in-out infinite;
+}
+
+.mba-row {
+  display: flex;
+  gap: var(--mba-gap);
+  padding-left: 14px;
+  animation: mba-slide 14.4s cubic-bezier(0.34, 1.45, 0.64, 1) infinite;
+  will-change: transform;
+}
+.mba-post {
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: var(--mba-w);
+  padding: 5px 5px 6px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  animation: mba-bob 2.4s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -0.4s);
+}
+.mba-thumb {
+  position: relative;
+  display: block;
+  height: 18px;
+  border-radius: 3px;
+  margin-bottom: 1px;
+  overflow: hidden;
+}
+/* shimmer across each thumbnail */
+.mba-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.6) 50%, transparent 70%) no-repeat;
+  background-size: 200% 100%;
+  animation: mba-shimmer 2.4s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 0.12s);
+}
+.mba-post b {
+  display: block;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(0, 34, 51, 0.72);
+}
+.mba-post b + b { background: rgba(0, 34, 51, 0.28); }
+
+/* "new post" dot with a ping ring */
+.mba-new {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  z-index: 1;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #f5b800;
+  box-shadow: 0 0 0 2px #002233;
+}
+.mba-new::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #f5b800;
+  animation: mba-ping 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* six springy moves of one card each, with a pause between moves; the last frame equals the first */
+@keyframes mba-slide {
+  0%, 13% { transform: translateX(0); }
+  16.67%, 29.67% { transform: translateX(calc(var(--mba-step) * -1)); }
+  33.33%, 46.33% { transform: translateX(calc(var(--mba-step) * -2)); }
+  50%, 63% { transform: translateX(calc(var(--mba-step) * -3)); }
+  66.67%, 79.67% { transform: translateX(calc(var(--mba-step) * -4)); }
+  83.33%, 96.33% { transform: translateX(calc(var(--mba-step) * -5)); }
+  100% { transform: translateX(calc(var(--mba-step) * -6)); }
+}
+@keyframes mba-sweep {
+  0%, 20% { background-position: -80% 0; }
+  60%, 100% { background-position: 220% 0; }
+}
+@keyframes mba-bob {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -3px; }
+}
+@keyframes mba-shimmer {
+  0%, 30% { background-position: 150% 0; }
+  70%, 100% { background-position: -50% 0; }
+}
+@keyframes mba-ping {
+  0% { transform: scale(1); opacity: 0.8; }
+  80%, 100% { transform: scale(2.6); opacity: 0; }
+}
+@keyframes mba-drift {
+  0% { transform: translate(-6%, -4%) rotate(0deg); }
+  100% { transform: translate(6%, 4%) rotate(8deg); }
+}
+
+html.cy-dark .mba { background: #0b1b26; }
+html.cy-dark .mba-post { background: #e9eef1; }
+html.cy-dark .mba-new { box-shadow: 0 0 0 2px #0b1b26; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mba-row, .mba-post, .mba-glow, .mba::after, .mba-thumb::after, .mba-new::after { animation: none; }
+}

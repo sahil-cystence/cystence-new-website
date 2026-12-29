@@ -82,6 +82,7 @@
 .sy-meet-leaf {
   position: absolute;
   inset: 0;
+  color: var(--sy-ink);
   opacity: 0;
   transform: translate(calc(var(--dx) * 7px), calc(var(--dy) * 7px));
   transition: opacity 0.9s var(--sy-ease), transform 0.9s var(--sy-ease);

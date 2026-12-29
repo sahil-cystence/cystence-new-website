@@ -18,6 +18,7 @@ const PATHS = [
   "/status",
   "/legal/terms",
   "/legal/privacy",
+  "/legal/cookies",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

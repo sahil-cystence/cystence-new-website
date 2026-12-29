@@ -10,18 +10,22 @@ import { uiLabels } from "@/config/uiLabels";
  */
 type VariantSet = { root: string[]; rootNames: string[]; ind: string[]; indNames: string[] };
 
+/* The Framer markup had 6 cards on desktop/tablet and 5 on phones. A 7th / 6th card (Raja & Company)
+   needs one more step than Framer made, so the last step reuses the previous variant plus
+   `cy-cs-last`, which site.css moves one card further (an entry may hold several classes). */
+
 const SETS: VariantSet[] = [
   { // desktop / tablet
-    root: ["framer-v-f944rz", "framer-v-ycn66x", "framer-v-zx7mei", "framer-v-1ko0wd6"],
-    rootNames: ["Step 1", "Step 2", "Step 3", "Step 4"],
-    ind: ["framer-v-18o7jz5", "framer-v-1t7klmf", "framer-v-md93lm", "framer-v-136jee"],
-    indNames: ["1", "2", "3", "4"],
+    root: ["framer-v-f944rz", "framer-v-ycn66x", "framer-v-zx7mei", "framer-v-1ko0wd6", "framer-v-1ko0wd6 cy-cs-last"],
+    rootNames: ["Step 1", "Step 2", "Step 3", "Step 4", "Step 5"],
+    ind: ["framer-v-18o7jz5", "framer-v-1t7klmf", "framer-v-md93lm", "framer-v-136jee", "framer-v-136jee"],
+    indNames: ["1", "2", "3", "4", "5"],
   },
   { // phone
-    root: ["framer-v-tocwq", "framer-v-1qujosg", "framer-v-15fivnl", "framer-v-1flw88k", "framer-v-ylkaan"],
-    rootNames: ["Mobile - Step 1", "Mobile - Step 2", "Mobile - Step 3", "Mobile - Step 4", "Mobile - Step 5"],
-    ind: ["framer-v-1ulekk8", "framer-v-1y2vojx", "framer-v-1ybudas", "framer-v-1vaytx3", "framer-v-1hvc2rt"],
-    indNames: ["Mobile 1", "Mobile 2", "Mobile 3", "Mobile 4", "Mobile 5"],
+    root: ["framer-v-tocwq", "framer-v-1qujosg", "framer-v-15fivnl", "framer-v-1flw88k", "framer-v-ylkaan", "framer-v-ylkaan cy-cs-last"],
+    rootNames: ["Mobile - Step 1", "Mobile - Step 2", "Mobile - Step 3", "Mobile - Step 4", "Mobile - Step 5", "Mobile - Step 6"],
+    ind: ["framer-v-1ulekk8", "framer-v-1y2vojx", "framer-v-1ybudas", "framer-v-1vaytx3", "framer-v-1hvc2rt", "framer-v-1hvc2rt"],
+    indNames: ["Mobile 1", "Mobile 2", "Mobile 3", "Mobile 4", "Mobile 5", "Mobile 6"],
   },
 ];
 const LEFT = { off: ["framer-v-nll7np", "Left - Inactive"], on: ["framer-v-19de0in", "Left - Active"] };
@@ -29,8 +33,8 @@ const RIGHT = { on: ["framer-v-1pe2pnl", "Right - Active"], off: ["framer-v-1na9
 const EASE = "transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)";
 
 function swap(el: Element, from: string[], to: string) {
-  from.forEach((c) => el.classList.remove(c));
-  el.classList.add(to);
+  from.forEach((c) => el.classList.remove(...c.split(" ")));
+  el.classList.add(...to.split(" "));
 }
 
 function wire(root: HTMLElement) {
