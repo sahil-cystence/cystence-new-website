@@ -13,7 +13,6 @@
     "@langchain/core": "^1.5.7",
     "@langchain/google-genai": "^2.3.12",
     "animejs": "^5.1.0",
-    "motion": "^15.0.2",
     "negotiator": "^1.1.0",
     "next": "16.5.1",
     "react": "19.3.1",

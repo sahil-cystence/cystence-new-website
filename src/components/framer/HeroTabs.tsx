@@ -1,9 +1,11 @@
 "use client";
 import ClientOnly from "./ClientOnly";
+import dynamic from "next/dynamic";
 import { useSyncExternalStore } from "react";
-import { n as init, t as Comp } from "./vendor/HeroTabs.js";
 
-init();
+// HeroTabs.js pulls in six animation bundles (~200 KB) that only render in the browser, so they load in
+// their own chunk instead of delaying the page's hydration.
+const Comp = dynamic(() => import("./vendor/HeroTabs.js").then((m) => { m.n(); return m.t; }), { ssr: false });
 
 const MQ = "(max-width: 809.98px)";
 const subscribe = (cb: () => void) => {

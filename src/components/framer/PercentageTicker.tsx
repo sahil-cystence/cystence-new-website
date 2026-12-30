@@ -1,15 +1,10 @@
 "use client";
 // Rebuild of Framer's PercentageRangeOverride: a percentage that drifts slightly,
 // rolling each digit, followed by a 3x3 shimmering dot grid.
+// The digit roll is CSS (.cy-roll-in / .cy-roll-out in site.css): a changed digit slides in while the old one slides out.
 import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useInView } from "motion/react";
 
 const PHASES = [0.12, 0.48, 0.83, 1.19, 1.56, 1.91, 2.34, 2.71, 3.04];
-const variants = {
-  enter: (d: number) => ({ y: d >= 0 ? "60%" : "-60%", opacity: 0 }),
-  center: { y: "0%", opacity: 1 },
-  exit: (d: number) => ({ y: d >= 0 ? "-60%" : "60%", opacity: 0 }),
-};
 const P_STYLE = {
   "--framer-text-alignment": "start",
   "--framer-text-color": "var(--token-9a8a3063-6d3f-4c84-bb7a-ce6785df7b69, rgb(0, 76, 118))",
@@ -25,10 +20,16 @@ function Char({ c }: { c: string }) {
 
 export default function PercentageTicker({ value = 56.002 }: { value?: number }) {
   const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref);
-  const [{ val, dir }, setV] = useState({ val: value, dir: 1 });
+  const [inView, setInView] = useState(false);
+  const [{ val, prev, dir }, setV] = useState({ val: value, prev: value, dir: 1 });
   const [phase, setPhase] = useState(0);
   const last = useRef(value);
+
+  useEffect(() => {
+    const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting));
+    io.observe(ref.current!);
+    return () => io.disconnect();
+  }, []);
 
   useEffect(() => {
     if (!inView) return;
@@ -40,7 +41,7 @@ export default function PercentageTicker({ value = 56.002 }: { value?: number })
       t += dt;
       p += dt * 1.05;
       const v = Math.round((value + Math.sin(t * Math.PI * 2 * 0.08) * 0.006) * 1000) / 1000;
-      if (v !== last.current) { setV({ val: v, dir: v > last.current ? 1 : -1 }); last.current = v; }
+      if (v !== last.current) { setV({ val: v, prev: last.current, dir: v > last.current ? 1 : -1 }); last.current = v; }
       setPhase(p);
       raf = requestAnimationFrame(step);
     };
@@ -49,18 +50,18 @@ export default function PercentageTicker({ value = 56.002 }: { value?: number })
   }, [inView, value]);
 
   const text = `${val.toFixed(3)}%`;
+  const old = `${prev.toFixed(3)}%`;
   // numbers always read left to right, also on RTL pages
   return (
     <div ref={ref} dir="ltr" style={{ display: "inline-flex", alignItems: "center", verticalAlign: "middle" }}>
       <span style={{ display: "inline-block", verticalAlign: "middle" }}>
         <span style={{ display: "inline-flex", alignItems: "baseline", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", lineHeight: 1.15, minWidth: "8.5ch" }}>
           {text.split("").map((c, i) => (
-            <span key={i} style={{ position: "relative", display: "inline-block" }}>
-              <AnimatePresence mode="popLayout" initial={false} custom={dir}>
-                <motion.span key={c} custom={dir} variants={variants} initial="enter" animate="center" exit="exit" transition={{ duration: 0.24, ease: "easeInOut" }} style={{ display: "inline-block" }}>
-                  <Char c={c} />
-                </motion.span>
-              </AnimatePresence>
+            <span key={i} style={{ position: "relative", display: "inline-block", "--d": dir } as React.CSSProperties}>
+              {old[i] !== c && old[i] ? <span key={old[i] + c} className="cy-roll-out"><Char c={old[i]} /></span> : null}
+              <span key={c} className={old[i] !== c ? "cy-roll-in" : undefined} style={{ display: "inline-block" }}>
+                <Char c={c} />
+              </span>
             </span>
           ))}
         </span>

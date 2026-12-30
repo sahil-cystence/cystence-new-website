@@ -4,24 +4,19 @@ import type { MobileMenuDict } from "../MobileNav";
 import AccordionPhoneClosed from "./AccordionPhoneClosed";
 import AccordionPhoneProducts from "./AccordionPhoneProducts";
 import AccordionPhoneSolutions from "./AccordionPhoneSolutions";
-import AccordionTabletClosed from "./AccordionTabletClosed";
-import AccordionTabletProducts from "./AccordionTabletProducts";
-import AccordionTabletSolutions from "./AccordionTabletSolutions";
 
 /*
  * Products / Solutions accordion inside the phone and tablet menu (Enterprise, Products and Contact are plain links).
  * Each Framer variant (Closed, Product open, ...) is its own generated markup;
  * tapping a section header opens it, tapping it again closes it.
+ * Framer's tablet variants were identical to the phone ones, so both menus share this markup.
  */
-const STATES = {
-  Phone: [AccordionPhoneClosed, AccordionPhoneProducts, AccordionPhoneSolutions],
-  Tablet: [AccordionTabletClosed, AccordionTabletProducts, AccordionTabletSolutions],
-};
+const STATES = [AccordionPhoneClosed, AccordionPhoneProducts, AccordionPhoneSolutions];
 const HEADERS: Record<string, number> = { "Product header": 1, "Solutions header": 2 };
 
-type Props = { dict: MobileMenuDict; lang: string; size: "Phone" | "Tablet" };
+type Props = { dict: MobileMenuDict; lang: string };
 
-export default function NavAccordion({ dict, lang, size }: Props) {
+export default function NavAccordion({ dict, lang }: Props) {
   const [open, setOpen] = useState(0);
   const section = (e: MouseEvent | KeyboardEvent) => {
     let el = e.target as HTMLElement | null;
@@ -33,7 +28,7 @@ export default function NavAccordion({ dict, lang, size }: Props) {
     return 0;
   };
   const toggle = (i: number) => i && setOpen((o) => (o === i ? 0 : i));
-  const State = STATES[size][open];
+  const State = STATES[open];
   return (
     <div
       style={{ display: "contents" }}

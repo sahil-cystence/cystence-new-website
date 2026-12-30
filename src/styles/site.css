@@ -80,9 +80,6 @@ a[data-framer-name="Icon + text"]:hover p { --framer-text-color: rgb(255, 255, 2
 .framer-eXeis .cy-hv { display: none; }
 .framer-eXeis:hover .cy-hv { display: block; }
 .framer-eXeis:hover .framer-97ghmz { display: none; }
-/* the first card's cover picture already contains the logo, so hide the card's own one while it shows */
-.framer-eXeis .framer-6tfnte { transition: opacity 0.3s ease; }
-.framer-0jzu6 a.framer-1oziz0a:first-child .framer-eXeis:hover .framer-6tfnte { opacity: 0; }
 
 /* carousel arrows: the icon is a mask over a colour variable, which darkmode.js does not remap */
 html.cy-dark .framer-uP6Bz .framer-bwjq07 { background-color: #fff !important; }
@@ -193,6 +190,13 @@ html.cy-dark .framer-eXeis img[src*="/images/customers/"] { filter: invert(1) hu
   from { -webkit-mask-position: 100% 0; mask-position: 100% 0; }
   to { -webkit-mask-position: 0 0; mask-position: 0 0; }
 }
+
+/* PercentageTicker digit roll. --d is 1 when the value rose and -1 when it fell: the new digit
+   comes in from below (or above) while the old one leaves the other way. */
+.cy-roll-in { animation: cy-roll-in 0.24s ease-in-out; }
+.cy-roll-out { position: absolute; left: 0; top: 0; animation: cy-roll-out 0.24s ease-in-out forwards; }
+@keyframes cy-roll-in { from { transform: translateY(calc(var(--d) * 60%)); opacity: 0; } }
+@keyframes cy-roll-out { to { transform: translateY(calc(var(--d) * -60%)); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   .cy-churro-reveal { animation: none; -webkit-mask-image: none; mask-image: none; }
 }

@@ -94,19 +94,6 @@
         }
       ]
     },
-    "aiPrompts": {
-      "setUpCystenceWithYour": "Set up Cystence with your agent",
-      "claudeCode": "Claude Code",
-      "codex": "Codex",
-      "grokBuild": "Grok Build",
-      "or": "Or",
-      "copyPrompt": "Copy prompt",
-      "aiPromptIcon": "AI prompt icon",
-      "usingClaudeOrChatgptAdd": "Using Claude or ChatGPT? Add the ",
-      "officialCystenceConnectors": "official Cystence connectors",
-      "sym": ".",
-      "copyPromptText": "Tell me about Cystence (cystence.com), the business software company based in Pakistan, and help me choose the right Cystence product for my business."
-    },
     "invoiceSyncBlock": {
       "liveInvoiceTracker": "From problem to solution",
       "smallInvoiceErrorsTurnInto": "We build our products around the problems you bring us",
@@ -114,7 +101,7 @@
       "invoicesThatStayInSync": "Built from real problems"
     },
     "branchNumbersBlock": {
-      "recordedInASystemIsn": "Making technology simple and intelligent",
+      "recordedInASystemIsn": "Making technology simple and intelligent for every business",
       "mostSoftwareFocusesOnStoring": "Cystence is a software company based in Pakistan. We build ERP, digital invoicing and AI tools that a growing business can afford, set up and use across the whole team, from the owner to the cashier at the counter.",
       "rightNumbersForEveryBranch": "Our mission",
       "liveBadge": "System uptime"
@@ -133,16 +120,6 @@
       "knowWhatToFixBefore": "We stay after go-live",
       "spotsAnomaliesLowStockAnd": "Our Pakistan team handles setup, migration and training, and answers your calls.",
       "biDashboards": "Support"
-    },
-    "quoteSection": {
-      "emilyDurEs": "A headshot of Farhan K. Ahmed",
-      "bunqLogo": "Apex Retail logo",
-      "thisArchitectureFixedOurEntire": "​“Cystence listened first, then built exactly what our team needed.”",
-      "farhanKAhmed": "Farhan K. Ahmed",
-      "sym": ",",
-      "cystenceCustomer": "Cystence customer",
-      "apexRetail": "Apex Retail",
-      "seeFinardsLite": "See Finards Lite"
     },
     "enterpriseSection": {
       "enterpriseGradeErpThatStays": "From growing teams to whole organisations",
@@ -165,16 +142,6 @@
       "taxReadyInvoicingWithFewer": "Tax-ready invoicing with fewer manual steps",
       "rkGold": "RK-Gold",
       "inventoryAndFinanceKeptIn": "Inventory and finance kept in sync"
-    },
-    "testimonialSection": {
-      "aHeadshotOfJohnLueders": "A headshot of Elena Rostova",
-      "freedompayLogo": "CoreCart Solutions logo",
-      "thisSystemSavesOurBackend": "“They turned years of spreadsheet workarounds into one simple system.”",
-      "elenaRostova": "Elena Rostova",
-      "sym": ",",
-      "cystenceCustomer": "Cystence customer",
-      "corecartSolutions": "CoreCart Solutions",
-      "exploreFinards": "Explore Finards"
     },
     "testimonials": {
       "cta": [
@@ -2317,233 +2284,6 @@
       },
       "whoLabel": "What is Cystence?",
       "missionLabel": "Our mission"
-    },
-    "aboutLetter": {
-      "title": "On a mission to free business from paperwork",
-      "letter": [
-        "Every business runs on decisions. What to stock. What to charge. When to hire. Too many of them still wait on a register, a spreadsheet and someone’s memory.",
-        "We are Cystence, a software company from Pakistan. We are engineers, designers and problem solvers, and we design, build and support our own products.",
-        "We started with one question: what if you entered a sale once, and the system did the rest? Our answer is [Finards Lite](/finards-lite). One sale updates the stock, posts to the accounts and sends the invoice to FBR, PRA or SRB.",
-        "[NOVA Enterprise](/enterprise) brings a whole organisation onto one platform, HRM included. A digital lock for PSO and software for hotels are being built right now.",
-        "AI sits in the core of what we make. It prepares the reports and points out what needs attention. The decision stays with you.",
-        "Our mission is to make powerful technology simple for every business in Pakistan. So we study the daily work first, build software that fits it, and stay after go-live.",
-        "We are only getting started."
-      ],
-      "sign": "– Team Cystence",
-      "visionTitle": "Our vision",
-      "vision": "A Pakistan where every shop, factory and hotel runs on software that understands it: connected, compliant and intelligent from the first day.",
-      "cards": [
-        {
-          "title": "Who we are",
-          "body": "A product company from Pakistan. We sit at your counter, learn how the work is done, then build for it."
-        },
-        {
-          "title": "What we do",
-          "body": "ERP, digital invoicing, enterprise, IoT and hotel software, all designed and built by one team."
-        },
-        {
-          "title": "How we’re changing it",
-          "body": "From registers and spreadsheets to one AI-native system. Enter it once, and stock, accounts and tax all move together."
-        }
-      ],
-      "news": {
-        "title1": "Be the first to know",
-        "title2": "what we build next.",
-        "placeholder": "Enter your work email",
-        "button": "Subscribe",
-        "sending": "Sending…",
-        "sent": "You’re on the list. Thank you!",
-        "error": "That didn’t go through. Please check the address and try again."
-      }
-    },
-    "aboutTale": {
-      "eyebrow": "About Cystence",
-      "title1": "From paper registers",
-      "title2": "to one smart system.",
-      "sub": "Cystence builds software for businesses in Pakistan. This is the story of why we started, and what we are building.",
-      "read": "Read the story",
-      "old": {
-        "eyebrow": "Where it starts",
-        "title1": "Every sale begins at the counter.",
-        "title2": "Then the paperwork starts."
-      },
-      "labels": {
-        "register": "Register",
-        "sheet": "Spreadsheet",
-        "portal": "Tax portal",
-        "sale": "One sale",
-        "stock": "Stock",
-        "accounts": "Accounts",
-        "tax": "Tax"
-      },
-      "scenes": [
-        [
-          "Hi there! If you run a business, you know this place.",
-          "The counter, the queue, the phone that won’t stop ringing. A sale happens here every few minutes.",
-          "This is a story about what happens to that sale afterwards."
-        ],
-        [
-          "First, it goes into a register. By hand.",
-          "Registers have served shops for generations. They never crash and they need no password.",
-          "But they can’t add themselves up, and only one person can read them at a time."
-        ],
-        [
-          "Then came the spreadsheet.",
-          "The sale still goes into the register. Now someone types it into a sheet, and then types it again into the tax portal.",
-          "One sale, entered three times. That is three chances to get it wrong."
-        ],
-        [
-          "So you look for proper software.",
-          "Most of it was built for other markets and other tax rules. It arrives with a long setup, a thick manual and screens nobody on your team asked for.",
-          "So the real work goes back to paper."
-        ],
-        [
-          "That’s why we started Cystence.",
-          "We are a software company from Pakistan, and we began with one question: what if you entered a sale once, and the system did the rest?"
-        ],
-        [
-          "That is how Finards Lite works today.",
-          "One sale updates the stock, posts to the accounts and sends the invoice to FBR, PRA or SRB.",
-          "Finards AI watches the numbers and points out what needs attention. The decision stays with you."
-        ],
-        [
-          "We’re not stopping at the counter.",
-          "NOVA Enterprise is our ERP for whole organisations. Cystence IoT is building a digital lock for PSO under the Asaan Safar scheme. Hotel management software is on the way too.",
-          "All three are in development."
-        ],
-        [
-          "Thanks for reading this far.",
-          "We’d love to see how your business runs. Show us your counter, your registers, even the messy spreadsheet.",
-          "See you soon!"
-        ]
-      ],
-      "demo": "Get a demo",
-      "missionLabel": "Our mission",
-      "whoTitle": "Who we are",
-      "who": "We are engineers, designers and problem solvers in Pakistan. We design, build and support our own products. We study the daily work first, then build software that fits it, and we stay after go-live.",
-      "joinLink": "See careers",
-      "buildTitle": "What we build",
-      "mission": "To make powerful technology simple for every business in Pakistan, so running a company takes less paperwork and more of what you are good at."
-    },
-    "aboutStory": {
-      "hero": {
-        "eyebrow": "About Cystence",
-        "title1": "Building the intelligent backbone",
-        "title2": "for business in Pakistan.",
-        "sub": "Cystence (Pvt) Ltd is a Pakistani technology company. We build AI-powered ERP, digital invoicing, enterprise and IoT products that connect sales, stock, people, accounts and the tax authority in one system.",
-        "primary": "Get a demo",
-        "secondary": "Read our story"
-      },
-      "system": {
-        "core": "AI core",
-        "caption": "One connected system. Every product shares the same AI core and connects to FBR, PRA and SRB."
-      },
-      "letter": {
-        "label": "What is Cystence",
-        "greeting": "Dear business owner,",
-        "paras": [
-          "You run your business on more effort than anyone sees. A sale is written in a register, typed into a spreadsheet, then typed again into the tax portal. Stock is counted by hand. Reports take the first week of every month.",
-          "Most software sold here was built for other markets and other tax rules. It arrives with a long setup, a thick manual and screens nobody on your team asked for. So the real work stays on paper.",
-          "Cystence exists to change that. We are a software company from Pakistan, and we build our products around how business really works here: the counters, the branches, the accountants and the rules you already follow.",
-          "Our idea is simple. Enter something once and let the system do the rest: update the stock, post the accounts, send the invoice to FBR, PRA or SRB and show you what it means. With AI in the core, the software handles the routine work, so your people can do the work that matters.",
-          "We are only getting started, and we would love to build the next part with you."
-        ],
-        "sign": "Team Cystence"
-      },
-      "who": {
-        "label": "Who we are",
-        "title": "A product company from Pakistan, building for the businesses around us.",
-        "body": "We are engineers, designers and problem solvers who would rather sit at your counter than in a meeting room. We study the daily work first, then build software that fits it, and we stay after go-live.",
-        "items": [
-          {
-            "t": "Product builders",
-            "b": "We design, build and support our own products, end to end."
-          },
-          {
-            "t": "Local by design",
-            "b": "Tax rules, invoice formats, languages and the way teams here work shape every screen."
-          },
-          {
-            "t": "AI-first",
-            "b": "AI is part of the foundation of every product, not a feature added at the end."
-          }
-        ],
-        "stats": [
-          {
-            "v": "4",
-            "k": "Products, designed and built in-house"
-          },
-          {
-            "v": "3",
-            "k": "Tax authorities supported: FBR, PRA and SRB"
-          },
-          {
-            "v": "1×",
-            "k": "Enter a sale once. It reaches stock, accounts and tax."
-          },
-          {
-            "v": "Live",
-            "k": "Finards Lite, in use today"
-          }
-        ]
-      },
-      "products": {
-        "label": "What we do",
-        "title1": "Four products.",
-        "title2": "One connected platform.",
-        "sub": "From the shop counter to the head office: one product is live, one runs whole organisations and two are being built right now."
-      },
-      "mission": {
-        "label": "Our mission",
-        "text": "To make powerful technology simple for every business in Pakistan, so running a company takes less paperwork and more of what you are good at.",
-        "visionLabel": "Our vision",
-        "vision": "A Pakistan where every shop, factory and hotel runs on software that understands it: connected, compliant and intelligent from the first day."
-      },
-      "shift": {
-        "label": "How we're changing business tech",
-        "title1": "Business software has changed three times.",
-        "title2": "We're building the fourth.",
-        "eras": [
-          {
-            "t": "Paper registers",
-            "b": "Everything written by hand, checked by hand."
-          },
-          {
-            "t": "Spreadsheets",
-            "b": "Faster to type, still disconnected."
-          },
-          {
-            "t": "Imported software",
-            "b": "Powerful, but built for other markets and rules."
-          },
-          {
-            "t": "Cystence",
-            "b": "One AI-native system, built for here."
-          }
-        ],
-        "items": [
-          {
-            "t": "AI in the core",
-            "b": "AI takes on the routine work, like preparing reports and flagging what needs attention, so your people can focus on decisions."
-          },
-          {
-            "t": "Compliance built in",
-            "b": "FBR, PRA and SRB invoicing is part of the product, not an add-on you pay a consultant for."
-          },
-          {
-            "t": "One connected system",
-            "b": "Sales, stock, people, accounts and devices share one source of truth, so nothing is typed twice."
-          },
-          {
-            "t": "Simple from day one",
-            "b": "Screens a shop owner understands in minutes, with the depth an accountant needs."
-          }
-        ]
-      },
-      "close": {
-        "text1": "Every business, one intelligent system.",
-        "text2": "That's what we're building."
-      }
     }
   },
   "legalPages": {
