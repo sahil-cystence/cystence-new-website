@@ -694,6 +694,25 @@
       "ask": "Ask",
       "language": "Language"
     },
+    "askAi": {
+      "title": "Cystence AI",
+      "subtitle": "Ask about Cystence, our team and products",
+      "intro": "Hi! I'm the Cystence assistant. Ask me about our company, our team, Finards Lite, NOVA Enterprise or how to get a demo.",
+      "suggestions": [
+        "What is Finards Lite?",
+        "Who runs Cystence?",
+        "How do I get a demo?"
+      ],
+      "placeholder": "Ask about Cystence…",
+      "send": "Send",
+      "close": "Close chat",
+      "newChat": "New chat",
+      "thinking": "Thinking…",
+      "error": "Sorry, something went wrong. Please try again.",
+      "busy": "You're sending messages quickly. Please wait a moment and try again.",
+      "offTopic": "I can only answer questions about Cystence: our company, team, products and services. Is there something about Cystence I can help you with?",
+      "note": "AI answers can contain mistakes. For anything important, contact the team."
+    },
     "mobileMenu": {
       "login": "Login",
       "products": "Products",

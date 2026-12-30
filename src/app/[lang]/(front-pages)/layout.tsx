@@ -5,5 +5,5 @@ import LayoutView from "@/views/front-pages/layoutView";
 export default async function FrontPagesLayout({ children, params }: LayoutProps<"/[lang]">) {
   const { lang } = await params;
   const dictionary = await getDictionary(lang as Locale);
-  return <LayoutView dictionary={dictionary}>{children}</LayoutView>;
+  return <LayoutView dictionary={dictionary} lang={lang}>{children}</LayoutView>;
 }

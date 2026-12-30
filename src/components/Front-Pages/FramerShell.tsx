@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
 import type { Dictionary } from "@/utils/getDictionary";
 import CtaSection from "./Footer/CtaSection";
 import Footer from "./Footer/Footer";
@@ -15,13 +15,18 @@ type Props = { dict: Dictionary; lang: string; hero?: ReactNode; children?: Reac
  * original page so its stylesheet applies unchanged. `cta={false}` drops the shared CTA for
  * pages that end with their own. Direction follows the locale:
  * Arabic and Urdu mirror the whole layout (flex/grid flip; rtl.css handles the rest).
+ *
+ * The hero, the page sections and the CTA + footer each sit in their own <Suspense>. Nothing in them waits for
+ * data, so the server HTML is the same; the boundaries only let React wire up the nav (and the phone menu button in
+ * MobileNav) first and the heavy page body afterwards. Without them the menu button did nothing until the whole page
+ * had hydrated, which on a phone running the dev server took 30 seconds or more.
  */
 export default function FramerShell({ dict, lang, hero, children, cta = true }: Props) {
   const t = dict.layout.shell;
   return (
     <div id="main" dir={i18n.langDirection[lang as Locale] ?? "ltr"}>
       <div data-framer-root="" className="framer-hcdIf framer-JYFGF framer-c11ZN framer-Fb1NI framer-DXqga framer-y2NgP framer-kHYfD framer-tdIz9 framer-1wqgfjb" style={{ minHeight: "100vh", width: "auto" }}>
-        {hero}
+        <Suspense>{hero}</Suspense>
         <div className="framer-b5o0kd" data-framer-name="Agent hint (visually hidden)">
           <div className="framer-12bbnex" data-framer-component-type="RichTextContainer" data-framer-name="Agent hint text" style={{ transform: "none" }}>
             <p className="framer-text" dir="auto" style={{ "--framer-font-size": "1px", "--framer-text-color": "rgba(0, 0, 0, 0)" } as React.CSSProperties}>
@@ -29,11 +34,13 @@ export default function FramerShell({ dict, lang, hero, children, cta = true }: 
             </p>
           </div>
         </div>
-        {children}
-        <div className="framer-1aazzgu" data-framer-name="CTA + Footer">
-          {cta ? <CtaSection dict={dict} lang={lang} /> : null}
-          <Footer dict={dict} lang={lang} />
-        </div>
+        <Suspense>{children}</Suspense>
+        <Suspense>
+          <div className="framer-1aazzgu" data-framer-name="CTA + Footer">
+            {cta ? <CtaSection dict={dict} lang={lang} /> : null}
+            <Footer dict={dict} lang={lang} />
+          </div>
+        </Suspense>
         <Navbar dict={dict} lang={lang} />
       </div>
       <div id="overlay" />
