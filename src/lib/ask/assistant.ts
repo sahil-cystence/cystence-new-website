@@ -79,16 +79,25 @@ KNOWLEDGE
   ["human", "{question}"],
 ]);
 
-const topicCheck = guardPrompt.pipe(
-  gemini(GUARD_MODEL, 0, 64).withStructuredOutput(
-    z.object({ allowed: z.boolean().describe("true if the latest message may be answered") }),
-    { name: "topic_check" },
-  ),
-);
-
 const answerChain = (model: string) => answerPrompt.pipe(gemini(model, 0.3, 600)).pipe(new StringOutputParser());
-const answerMain = answerChain(MODEL);
-const answerBackup = answerChain(FALLBACK_MODEL);
+
+/* The models are made on the first question, not when this file loads: the Gemini client throws without
+   GOOGLE_API_KEY, and `next build` loads the /api/ask route on machines that have no key (Vercel without the
+   variable set), which failed the whole build. Without a key the route answers 503 instead (route.ts). */
+let chains: ReturnType<typeof makeChains> | undefined;
+function makeChains() {
+  return {
+    topicCheck: guardPrompt.pipe(
+      gemini(GUARD_MODEL, 0, 64).withStructuredOutput(
+        z.object({ allowed: z.boolean().describe("true if the latest message may be answered") }),
+        { name: "topic_check" },
+      ),
+    ),
+    answerMain: answerChain(MODEL),
+    answerBackup: answerChain(FALLBACK_MODEL),
+  };
+}
+const models = () => (chains ??= makeChains());
 const message = (err: unknown) => (err instanceof Error ? err.message : String(err)).slice(0, 300);
 
 /* The answer as text chunks. LangChain's withFallbacks would hold the whole answer back until it is complete, so the
@@ -96,7 +105,7 @@ const message = (err: unknown) => (err instanceof Error ? err.message : String(e
 async function* answerStream(input: Input, signal: AbortSignal): AsyncGenerator<string> {
   let sent = false;
   try {
-    for await (const chunk of await answerMain.stream(input, { signal })) {
+    for await (const chunk of await models().answerMain.stream(input, { signal })) {
       if (!chunk) continue;
       sent = true;
       yield chunk;
@@ -104,7 +113,7 @@ async function* answerStream(input: Input, signal: AbortSignal): AsyncGenerator<
   } catch (err) {
     if (sent || signal.aborted) throw err;
     console.warn(`[ask] ${MODEL} failed, using ${FALLBACK_MODEL}:`, message(err));
-    yield* await answerBackup.stream(input, { signal });
+    yield* await models().answerBackup.stream(input, { signal });
   }
 }
 
@@ -112,7 +121,7 @@ async function* answerStream(input: Input, signal: AbortSignal): AsyncGenerator<
    question goes on to the answer model, whose rules still decline anything outside Cystence. */
 async function allowedTopic(input: Input, signal: AbortSignal) {
   try {
-    return (await topicCheck.invoke(input, { signal: AbortSignal.any([signal, AbortSignal.timeout(GUARD_TIME)]) })).allowed;
+    return (await models().topicCheck.invoke(input, { signal: AbortSignal.any([signal, AbortSignal.timeout(GUARD_TIME)]) })).allowed;
   } catch (err) {
     if (signal.aborted) throw err;
     console.warn("[ask] topic check failed, leaving it to the answer rules:", message(err));
