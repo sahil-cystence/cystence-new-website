@@ -81,6 +81,7 @@ export default function AskButton({ label, t, lang }: Props) {
   const button = useRef<HTMLButtonElement>(null);
   const field = useRef<HTMLTextAreaElement>(null);
   const log = useRef<HTMLDivElement>(null);
+  const panel = useRef<HTMLElement>(null);
   const request = useRef<AbortController | null>(null);
   const loaded = useRef(false);
 
@@ -107,6 +108,29 @@ export default function AskButton({ label, t, lang }: Props) {
 
   useEffect(() => {
     if (open) field.current?.focus();
+  }, [open]);
+
+  // Phones: the panel covers the screen. Lock the page behind it, and size it to the part of the screen the keyboard
+  // leaves visible (visualViewport), so the message field stays above the iPhone keyboard.
+  useEffect(() => {
+    const el = panel.current, vv = window.visualViewport;
+    if (!open || !el || !window.matchMedia("(max-width: 600px)").matches) return;
+    const root = document.documentElement, overflow = root.style.overflow;
+    root.style.overflow = "hidden";
+    const fit = () => {
+      if (!vv) return;
+      el.style.setProperty("--cy-chat-top", `${vv.offsetTop}px`);
+      el.style.setProperty("--cy-chat-h", `${vv.height}px`);
+      if (log.current) log.current.scrollTop = log.current.scrollHeight;
+    };
+    fit();
+    vv?.addEventListener("resize", fit);
+    vv?.addEventListener("scroll", fit);
+    return () => {
+      root.style.overflow = overflow;
+      vv?.removeEventListener("resize", fit);
+      vv?.removeEventListener("scroll", fit);
+    };
   }, [open]);
 
   const close = () => { setOpen(false); button.current?.focus(); };
@@ -183,6 +207,7 @@ export default function AskButton({ label, t, lang }: Props) {
       </button>
 
       <section
+        ref={panel}
         id="cy-chat"
         className="cy-chat cy-ui"
         role="dialog"

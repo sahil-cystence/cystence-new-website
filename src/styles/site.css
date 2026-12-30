@@ -238,7 +238,8 @@ html.cy-dark .framer-eXeis img[src*="/images/customers/"] { filter: invert(1) hu
 [dir="rtl"] .framer-BXop4 h5[dir="auto"] { direction: rtl; text-align: right; }
 
 /* Phone/tablet menu as a drawer sliding in from the left (from the right on RTL pages).
-   MobileNav renders .cy-drawer-bg + .cy-drawer inside the open nav; both are fixed to the viewport. */
+   MobileNav renders .cy-drawer-bg + .cy-drawer at the end of <body>, inside display: contents copies of the nav's
+   wrappers (so the nav styles below still match); both are fixed to the viewport. */
 .cy-drawer-bg {
   position: fixed;
   inset: 0;

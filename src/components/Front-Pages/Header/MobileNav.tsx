@@ -20,8 +20,33 @@ const VARIANTS = {
 type Size = keyof typeof VARIANTS;
 type Host = { size: Size; el: HTMLElement };
 
+/*
+ * The drawer is not rendered inside the nav. iPhone Safari cut it to the height of the bar: the nav is itself fixed,
+ * and its wrappers clip their content (overflow hidden / clip) and blur what is behind them, and Safari lets such
+ * ancestors trap or clip a fixed child. Each earlier fix removed one of those styles and the bug came back with the
+ * next. Instead the drawer goes at the end of <body>, inside copies of the nav's ancestors: the same classes and
+ * attributes (so every nav and Framer style, and dir="rtl", still applies), but each copy is display: contents and
+ * draws no box, so nothing can clip it. A copy of a host hidden at this screen size stays hidden like the original.
+ */
+function mirror(host: HTMLElement) {
+  const chain: HTMLElement[] = [];
+  for (let e: HTMLElement | null = host; e && e !== document.body; e = e.parentElement) chain.unshift(e);
+  const root = document.createElement("div");
+  let leaf = root;
+  chain.forEach((src, i) => {
+    const el = i === 0 ? root : document.createElement("div");
+    for (const a of Array.from(src.attributes)) if (a.name !== "id" && a.name !== "style") el.setAttribute(a.name, a.value);
+    el.style.display = "contents";
+    if (i > 0) leaf.appendChild(el);
+    leaf = el;
+  });
+  document.body.appendChild(root);
+  return { root, leaf };
+}
+
 export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: string }) {
   const [hosts, setHosts] = useState<Host[]>([]);
+  const [targets, setTargets] = useState<{ size: Size; leaf: HTMLElement }[]>([]);
   const [open, setOpen] = useState(false);
   // close the menu when the route changes (e.g. switching language from inside it); otherwise it stays
   // open on the new page and keeps the floating dark-mode toggle hidden
@@ -61,6 +86,15 @@ export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: 
       el.style.setProperty("backdrop-filter", blur);
       el.style.setProperty("-webkit-backdrop-filter", blur);
     });
+    if (!open) return;
+    // copied after the variant swap above, so the copies carry the "menu open" classes
+    const copies = hosts.map(({ size, el }) => ({ size, ...mirror(el) }));
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the copies only exist once the nav is in the DOM
+    setTargets(copies.map(({ size, leaf }) => ({ size, leaf })));
+    return () => {
+      copies.forEach((c) => c.root.remove());
+      setTargets([]);
+    };
   }, [open, hosts]);
 
   // drawer: lock page scroll while open, close on Escape
@@ -78,7 +112,7 @@ export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: 
   const close = () => setOpen(false);
   return (
     <>
-      {hosts.map(({ size, el }) =>
+      {targets.map(({ size, leaf }) =>
         createPortal(
           /* the menu panel is shown as a drawer that slides in from the side (see .cy-drawer in site.css) */
           <>
@@ -90,7 +124,7 @@ export default function MobileNav({ dict, lang }: { dict: MobileMenuDict; lang: 
               {size === "Phone" ? <PhoneMenu dict={dict} lang={lang} /> : <TabletMenu dict={dict} lang={lang} />}
             </div>
           </>,
-          el,
+          leaf,
           size,
         ),
       )}
