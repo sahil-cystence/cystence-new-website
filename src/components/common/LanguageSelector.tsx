@@ -10,6 +10,8 @@ const languages: Record<Locale, { name: string; flag: string }> = {
   ar: { name: "Arabic", flag: "/flags/sa.svg" },
   ur: { name: "Urdu", flag: "/flags/pk.svg" },
 };
+/* Languages offered in the menu. French is left out: the /fr pages still exist and work, they are just not listed. */
+const MENU: Locale[] = i18n.locales.filter((l) => l !== "fr");
 
 /**
  * Language switcher (navbar and phone menu): sets the locale cookie, swaps the first path segment.
@@ -33,7 +35,7 @@ export default function LanguageSelector({ label, className = "" }: { label: str
     if (className.includes("cy-lang-full")) {
       // phone menu: the list is exactly as wide as the switcher pill; it opens upward when there is no room below
       const p = btnRef.current!.parentElement!.getBoundingClientRect();
-      const h = i18n.locales.length * 40 + 12;
+      const h = MENU.length * 40 + 12;
       const below = window.innerHeight - r.bottom - 8 >= h;
       return setPos(below
         ? { top: p.bottom + 8, left: p.left, width: p.width }
@@ -88,7 +90,7 @@ export default function LanguageSelector({ label, className = "" }: { label: str
       </button>
       {open && createPortal(
         <ul ref={menuRef} dir="ltr" className="cy-lang-menu cy-keep" role="listbox" aria-label={label} style={pos}>
-          {i18n.locales.map((l) => (
+          {MENU.map((l) => (
             <li key={l} role="option" aria-selected={l === currentLang}>
               <button type="button" onClick={() => handleLanguageChange(l)}>
                 <span className="cy-lang-name">{languages[l].name}</span>

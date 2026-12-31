@@ -224,6 +224,11 @@ export function setArtLang(lang) {
   column = COLUMN[lang] ?? -1;
 }
 
+/** True on Arabic and Urdu pages, where the text inside the animations runs right to left. */
+export function artRtl() {
+  return column === 1 || column === 2;
+}
+
 export function tr(s) {
   if (column < 0 || typeof s !== "string") return s;
   return Object.hasOwn(T, s) ? T[s][column] : s;

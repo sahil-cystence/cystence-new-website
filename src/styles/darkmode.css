@@ -4,7 +4,11 @@ html.cy-dark, html.cy-dark body { background: #0b1217 !important; color-scheme: 
 html.cy-dark:not(.cy-ready) body { opacity: 0; animation: cy-show 0s 3s forwards; }
 @keyframes cy-show { to { opacity: 1; } }
 /* footer logo is a navy SVG drawn as a background image */
-html.cy-dark .framer-r10ou5, html.cy-dark .framer-1c9876t { filter: invert(1) hue-rotate(180deg) brightness(1.15); }
+html.cy-dark .framer-1c9876t { filter: invert(1) hue-rotate(180deg) brightness(1.15); }
+/* navbar logo (the animated CyLogo wordmark, navy): pure white */
+html.cy-dark .framer-r10ou5 { filter: brightness(0) invert(1); }
+/* phone and tablet hamburger: its lines are near-black divs, which darkmode.js keeps dark as "dark surfaces"; pure white */
+html.cy-dark .framer-42p6a .framer-1148kf3 { filter: brightness(0) invert(1); }
 /* dark monochrome logos and icons drawn as images: flip to light */
 html.cy-dark img[src*=".svg"]:not([src*="scale-down"]),
 html.cy-dark .framer-lz92bp, html.cy-dark .framer-ibhlgg, html.cy-dark .framer-b8kq0g, html.cy-dark .framer-o04aso {
