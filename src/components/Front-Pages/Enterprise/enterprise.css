@@ -512,20 +512,23 @@
 .nv-hub-copy .nv-eyebrow { display: none; }
 .nv-hub-copy .nv-body { margin-top: 26px; }
 .nv-hub-copy .nv-btn { margin-top: 36px; }
-.nv-hub-art { display: flex; align-items: center; align-self: start; margin-top: -72px; }
+.nv-hub-art { display: flex; align-items: center; align-self: center; } /* vertically centred beside the copy */
 .nv-hub-col { display: grid; gap: 8px; }
 .nv-hub-grid { display: grid; grid-template-columns: repeat(2, 56px); gap: 8px; }
-.nv-hub-tile { position: relative; display: grid; place-items: center; width: 56px; height: 56px; border: 1px solid var(--line); border-radius: 3px; background: var(--card); color: var(--blue); transition: transform 0.3s var(--e), border-color 0.3s; }
-.nv-hub-tile:nth-child(3n + 2) { color: #c79400; }
-.nv-hub-tile:nth-child(3n) { color: var(--navy); }
-.nv-hub-tile:hover { transform: translateY(-3px); border-color: var(--sky); }
+/* Hub tiles: rounded with a soft shadow; controls (left) navy, modules (right) blue; on hover the tile lifts,
+   turns sun and shows its name above it. */
+.nv-hub-tile { position: relative; display: grid; place-items: center; width: 56px; height: 56px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--blue); box-shadow: 0 1px 2px rgba(0, 34, 51, 0.05), 0 6px 14px -8px rgba(0, 34, 51, 0.16); transition: transform 0.3s var(--e), border-color 0.3s, color 0.3s, box-shadow 0.3s; }
+.nv-hub-col .nv-hub-tile { color: var(--navy); }
+.nv-hub-tile:hover { transform: translateY(-3px); border-color: var(--sun); color: #c79400; box-shadow: 0 1px 2px rgba(0, 34, 51, 0.05), 0 12px 22px -10px rgba(0, 34, 51, 0.28); }
+.nv-hub-tile::after { content: attr(data-label); position: absolute; bottom: calc(100% + 8px); left: 50%; z-index: 2; padding: 6px 10px; border-radius: 6px; background: var(--navy); color: #fff; font-size: 12px; line-height: 1; white-space: nowrap; opacity: 0; transform: translate(-50%, 4px); pointer-events: none; transition: opacity 0.2s, transform 0.2s var(--e); }
+.nv-hub-tile:hover::after { opacity: 1; transform: translate(-50%, 0); }
 .nv-hub-line { position: relative; width: 82px; height: 1px; background: var(--line); }
 .nv-hub-line > i { position: absolute; top: -2px; left: 0; width: 5px; height: 5px; border-radius: 50%; background: var(--sun); animation: nv-run 2.4s linear infinite; }
 .nv-hub-line:nth-of-type(2) > i { animation-delay: 0.8s; }
 .nv-hub-line:nth-of-type(3) > i { animation-delay: 1.6s; }
 @keyframes nv-run { from { left: 0; opacity: 0; } 15%, 85% { opacity: 1; } to { left: calc(100% - 5px); opacity: 0; } }
-.nv-hub-glyph { color: var(--ink); transform: rotate(-35deg); }
-.nv-hub-core { display: grid; place-items: center; width: 80px; height: 80px; border: 1px solid var(--line); border-radius: 4px; background: var(--card); }
+.nv-hub-glyph { color: var(--ink); transform: rotate(45deg); } /* Lucide link lies on the diagonal: turn it along the line */
+.nv-hub-core { display: grid; place-items: center; width: 80px; height: 80px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); box-shadow: 0 0 0 8px rgba(245, 184, 0, 0.08), 0 10px 26px -12px rgba(0, 34, 51, 0.3); }
 
 /* ===================== CONNECT ===================== */
 .nv-sec-conn { padding-top: 128px; }
@@ -749,7 +752,7 @@ html.cy-dark .nv {
   --ink: #e9eef1;
   --ink2: rgba(233, 238, 241, 0.8);
   --mute: rgba(233, 238, 241, 0.56);
-  --line: rgba(233, 238, 241, 0.12);
+  --line: rgba(233, 238, 241, 0.3); /* section frames and dividers: light enough to read on the dark page */
   --surface: #15212a;
   --tint: #101b23;
   --card: #1b2932;
@@ -777,10 +780,12 @@ html.cy-dark .nv-src-ic,
 html.cy-dark .nv-cmp-step-ic,
 html.cy-dark .nv-cmp-lrow,
 html.cy-dark .nv-strip-item svg { color: var(--sky); }
-html.cy-dark .nv-hub-tile:nth-child(3n + 2),
 html.cy-dark .nv-conn-cell:nth-child(3n) .nv-conn-tile { color: var(--sun); }
-html.cy-dark .nv-hub-tile:nth-child(3n),
+html.cy-dark .nv-hub-col .nv-hub-tile,
 html.cy-dark .nv-conn-cell:nth-child(2n) .nv-conn-tile { color: #cfe3ef; }
+html.cy-dark .nv-hub-tile:hover { color: var(--sun); }
+html.cy-dark .nv-hub-tile::after { background: #cfe3ef; color: #002233; }
+html.cy-dark .nv-hub-tile, html.cy-dark .nv-hub-core { box-shadow: none; }
 html.cy-dark .nv-src-ic { background: #0e3a54; }
 html.cy-dark .nv-hub-glyph { color: var(--ink); }
 html.cy-dark .nv-review-f b { color: var(--sky); }

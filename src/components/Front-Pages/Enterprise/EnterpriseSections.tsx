@@ -8,8 +8,9 @@ import PlatformTabs from "./PlatformTabs";
 import Processes from "./Processes";
 import "./enterprise.css";
 
-const HUB_LEFT: IconName[] = ["lock", "flow", "eye", "building"];
-const HUB_RIGHT: IconName[] = ["ledger", "cart", "receipt", "box", "gear", "badge", "wrench", "people"];
+/* Lucide icons, in the order of t.hub.left (controls) and t.hub.right (modules) */
+const HUB_LEFT: IconName[] = ["lu-shield-user", "lu-workflow", "lu-history", "lu-building-2"];
+const HUB_RIGHT: IconName[] = ["lu-wallet", "lu-handshake", "lu-shopping-cart", "lu-package", "lu-factory", "lu-badge-check", "lu-wrench", "lu-users"];
 
 /* Body of /[lang]/enterprise: platform tabs, before/after, platform hub, integrations, processes,
    closing CTA and a small cross-link block. */
@@ -49,7 +50,7 @@ export default function EnterpriseSections({ dict, lang }: { dict: Dictionary; l
           <div className="nv-hub-art" data-nv-rv="">
             <ul className="nv-hub-col">
               {HUB_LEFT.map((ic, i) => (
-                <li key={ic} className="nv-hub-tile" title={t.hub.left[i]}>
+                <li key={ic} className="nv-hub-tile" data-label={t.hub.left[i]}>
                   <Icon name={ic} size={26} />
                   <span className="nv-sr">{t.hub.left[i]}</span>
                 </li>
@@ -59,7 +60,7 @@ export default function EnterpriseSections({ dict, lang }: { dict: Dictionary; l
               <i />
             </div>
             <span className="nv-hub-glyph" aria-hidden="true">
-              <Icon name="link" size={34} />
+              <Icon name="lu-link" size={30} />
             </span>
             <div className="nv-hub-line" aria-hidden="true">
               <i />
@@ -73,7 +74,7 @@ export default function EnterpriseSections({ dict, lang }: { dict: Dictionary; l
             </div>
             <ul className="nv-hub-grid">
               {HUB_RIGHT.map((ic, i) => (
-                <li key={ic} className="nv-hub-tile" title={t.hub.right[i]}>
+                <li key={ic} className="nv-hub-tile" data-label={t.hub.right[i]}>
                   <Icon name={ic} size={26} />
                   <span className="nv-sr">{t.hub.right[i]}</span>
                 </li>

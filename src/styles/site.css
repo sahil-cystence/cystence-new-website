@@ -2,17 +2,59 @@
 
 /* nav links: hover / open state of the Framer "Default -> hover" variant */
 .framer-yixjca a.framer-4meJI { transition: background-color 0.2s ease; }
-/* Desktop and laptop: the navbar runs the full width of the screen instead of the fixed 1176px box. */
+/* Desktop and laptop: the navbar content sits in a centred 1280px column, a little wider than the 1160px footer and
+   CTA content (40px clear of the screen edges on narrower desktops, like the footer). */
 @media (min-width: 1200px) {
   .framer-hcdIf .framer-13766uc { width: 100%; }
-  .framer-hcdIf .framer-7oqhzf-container { width: 100%; }
-  .framer-m2sj7.framer-g2a58m:is(.framer-v-g2a58m, .framer-v-16z950k) { width: 100%; padding: 8px 40px; border-radius: 0 !important; }
+  .framer-hcdIf .framer-7oqhzf-container { width: 1280px; max-width: calc(100% - 80px); }
+  .framer-m2sj7.framer-g2a58m:is(.framer-v-g2a58m, .framer-v-16z950k) { width: 100%; padding: 8px 0; border-radius: 0 !important; }
 }
-/* The footer content follows the navbar out to the full screen width (40px side padding comes from the footer frame). */
+/* Footer: the frame (background) spans the screen; its content keeps Framer's centred 1160px column.
+   On desktop the content is laid out shorter: a brand column (logo, offices, sales contacts and social icons,
+   "Ask Cystence AI", compliance logos) beside the five link columns, then one bottom row with the copyright on one
+   side and the legal links on the other. The Framer wrappers in between are flattened (display: contents) so their
+   children land in the grid. The bottom-row line is drawn with border-image, which darkmode.js does not recolour,
+   so dark mode sets it through --cy-ft-line. */
 @media (min-width: 1200px) {
   .framer-BXop4.framer-1jfqk24 { width: 100%; }
-  .framer-BXop4.framer-1jfqk24 .framer-bzkg26 { width: 100%; }
+  html .framer-BXop4.framer-1jfqk24 { --cy-ft-line: var(--token-d607828b-30c2-47ee-bff0-9d4c397515ff, #efeeed); }
+  html .framer-BXop4 .framer-bzkg26 {
+    display: grid; gap: 0; align-items: start;
+    grid-template-columns: 250px minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto 1fr auto;
+    grid-template-areas: "logo links" "offices links" "ai links" "trust links" ". links" "copy legal";
+  }
+  html .framer-BXop4 :is(.framer-rl59r5, .framer-1ov0hhs, .framer-lkpv1y, .framer-18yv54b) { display: contents; }
+  /* Framer's own lines above the bottom band and the legal row, and the divider beside the compliance logos */
+  html .framer-BXop4 :is(.framer-rl59r5, .framer-lkpv1y)::after { content: none; }
+  html .framer-BXop4 .framer-8gba92 { display: none; }
+  /* Empty 1px absolute tracking nodes inside each link; in the narrower columns they land far outside the page
+     on Arabic and Urdu pages and make it scroll sideways (hidden below desktop too). */
+  html .framer-BXop4 [data-framer-name="Amplitude tracking"] { display: none; }
+  html .framer-BXop4 .framer-15r5jpt { grid-area: logo; }
+  html .framer-BXop4 .framer-1tvrr7z { grid-area: offices; }
+  html .framer-BXop4 .framer-ub6nmu { grid-area: ai; }
+  html .framer-BXop4 .framer-1u6rcib { grid-area: trust; }
+  html .framer-BXop4 .framer-1ciw9hv { grid-area: links; gap: 24px; }
+  html .framer-BXop4 .framer-11d39m5 { grid-area: copy; }
+  html .framer-BXop4 .framer-1bcwf0f { grid-area: legal; }
+  /* brand column */
+  html .framer-BXop4 :is(.framer-15r5jpt, .framer-1tvrr7z, .framer-ub6nmu, .framer-1u6rcib) { flex: none; width: auto; padding-inline-end: 40px; margin-bottom: 20px; }
+  html .framer-BXop4 :is(.framer-ub6nmu, .framer-1u6rcib) { justify-content: flex-start; }
+  /* link columns: smaller group headings and tighter links */
+  html .framer-BXop4 :is(.framer-1krqffe, .framer-1d0mg6z, .framer-1xfiktb, .framer-1547nr1, .framer-1k2mowy) { min-width: 0; gap: 28px; }
+  html .framer-BXop4 .framer-1ciw9hv :is(.framer-1elaqe1, .framer-an4v7z, .framer-6skkqg, .framer-1a64v3z, .framer-1xkf9ga, .framer-1i7kse7, .framer-a0ejta) { gap: 10px; }
+  html .framer-BXop4 .framer-1ciw9hv h5.framer-text { --framer-font-size: 16px; }
+  html .framer-BXop4 .framer-Ncic5.framer-19ogbrz { padding-block: 5px; }
+  /* bottom row: copyright, then the legal links at the far end, under one line */
+  html .framer-BXop4 :is(.framer-11d39m5, .framer-1bcwf0f) {
+    align-self: stretch; width: auto; height: auto; margin-top: 40px; padding-top: 20px;
+    border: 0 solid; border-top-width: 1px; border-image: linear-gradient(var(--cy-ft-line) 0 0) 1;
+  }
+  html .framer-BXop4 .framer-11d39m5 { justify-content: flex-start; }
+  html .framer-BXop4 .framer-1bcwf0f { justify-content: flex-end; }
 }
+html.cy-dark .framer-BXop4.framer-1jfqk24 { --cy-ft-line: rgba(233, 238, 241, 0.18); }
 /* Products and Solutions chevrons flip to point up while the link is hovered or its menu is open. */
 .framer-yixjca a.framer-4meJI .framer-121283f { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
 .framer-yixjca [data-open] a.framer-4meJI .framer-121283f { transform: rotate(180deg); }
@@ -161,6 +203,26 @@ html.cy-dark .framer-eXeis img[src*="/images/customers/"] { filter: invert(1) hu
 .cy-office-link { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
 .cy-office-link:hover, .cy-office-link:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .cy-office-pin { flex: none; opacity: .7; }
+/* Footer sales contacts (phones, email), after the office lines. Each number or address stays on one line
+   (the Framer text style would otherwise break it at every space). */
+html .framer-BXop4 .cy-footer-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; margin-top: 6px; }
+html .framer-BXop4 .cy-footer-contact a, html .framer-BXop4 .cy-footer-contact span { flex: none; white-space: nowrap !important; }
+/* Desktop footer: the social icons follow the contacts in the brand column (moved under the offices in Footer.tsx). */
+html .framer-BXop4 .framer-1tvrr7z > .framer-1yf3gfe { margin-top: 12px; margin-inline-start: -5px; }
+/* Footer social icons, 1.3x Framer's size (inside the same 36px link boxes) */
+html .framer-BXop4 :is(.framer-1ystmm7, .framer-1t1ypz6) { width: 26px; height: 26px; }
+html .framer-BXop4 :is(.framer-1axqwyo, .framer-uwd0nx) { width: 25px; height: 25px; }
+html .framer-BXop4 :is(.framer-uprw3o, .framer-1kqfphd) { width: 26px; height: 19.5px; }
+/* Footer social icons take their brand colours on hover (the grey icon is an inline background image).
+   The row is .cy-keep, so darkmode.js leaves it alone: its inline !important tint would hide the hover image.
+   Dark mode lightens the grey icons with a filter instead, dropped on hover. */
+html.cy-dark .framer-BXop4 [data-framer-name="Social logos"] a:not(:hover, :focus-visible) > div { filter: brightness(1.9); }
+.framer-BXop4 a[data-framer-name] > [data-framer-name="Facebook"],
+.framer-BXop4 a[data-framer-name] > [data-framer-name="LinkedIn"],
+.framer-BXop4 a[data-framer-name] > [data-framer-name="Instagram"] { transition: background-image 0.2s ease; }
+.framer-BXop4 a:is(:hover, :focus-visible) > [data-framer-name="Facebook"] { background-image: url("/framer/sprites/social-facebook.svg") !important; }
+.framer-BXop4 a:is(:hover, :focus-visible) > [data-framer-name="LinkedIn"] { background-image: url("/framer/sprites/social-linkedin.svg") !important; }
+.framer-BXop4 a:is(:hover, :focus-visible) > [data-framer-name="Instagram"] { background-image: url("/framer/sprites/social-instagram.svg") !important; }
 
 /* Footer: group headings wrap inside their column. Long translations
    (e.g. Urdu "Get started with Cystence") otherwise spill into the next column. */

@@ -20,7 +20,8 @@ export const KEY_FACTS = `
   - Syed Anas Shah: Director and CEO.
   - Syed Bahawal Shah: Director.
   - Ali Barzam: Director.
-- Offices: Islamabad, Pakistan, and Hyderabad, Sindh, Pakistan. The website does not publish street addresses, phone numbers or email addresses; for those, send people to the contact page.
+- Offices: Islamabad, Pakistan, and Hyderabad, Sindh, Pakistan. Hyderabad office address: Apartment/Suite# 620, 11th Floor, Building All blocks, Dawood Mall & Offices, Street 01, Autobhan road, Latifabad, Hyderabad.
+- Sales contact (in the footer): phone +92 304 1991234 or +92 305 1991234, email sales@cystence.com. The contact page also takes messages.
 - Products:
   - Finards Lite: AI-powered ERP for shops and growing businesses. Sales, stock, accounts, POS and tax-ready digital invoices in one app. Live today.
   - NOVA Enterprise: ERP for large organisations. HRM and every department (finance, controlling, sales, procurement, warehouse, production, quality, maintenance, projects, HR) on the same data and one ledger.

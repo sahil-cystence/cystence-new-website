@@ -6,7 +6,9 @@ export type CP = Dictionary["companyPages"];
 /* Stagger delay for [data-rv] blocks. */
 export const d = (n: number) => ({ "--d": `${n * 0.08}s` }) as CSSProperties;
 
-export const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Pakistan";
+/* Hyderabad office pin: Dawood Super Market, Auto Bahn Rd (the Google Maps place link Cystence supplied). */
+const OFFICE_PIN = "25.3762402,68.338794";
+export const MAPS_URL = "https://maps.app.goo.gl/GGA6vVWz19vCFkLN6";
 
 export const SOCIAL = [
   { key: "linkedin", href: "https://www.linkedin.com/company/cystence/" },
@@ -89,8 +91,8 @@ export function SocialLinks({ t }: { t: CP["common"]["social"] }) {
   );
 }
 
-/* Google Map of the country the office is in (keyless embed), lazy-loaded. */
-export const MAP_EMBED = "https://www.google.com/maps?q=Pakistan&z=5&output=embed";
+/* Google Map of the office (keyless embed), lazy-loaded. */
+export const MAP_EMBED = `https://www.google.com/maps?q=${OFFICE_PIN}&z=17&output=embed`;
 export function OfficeMap({ t }: { t: CP["common"]["office"] }) {
   return (
     <div className="co-map co-map-live">

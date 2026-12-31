@@ -10,6 +10,8 @@ html.cy-dark img[src*=".svg"]:not([src*="scale-down"]),
 html.cy-dark .framer-lz92bp, html.cy-dark .framer-ibhlgg, html.cy-dark .framer-b8kq0g, html.cy-dark .framer-o04aso {
   filter: invert(1) hue-rotate(180deg) brightness(1.1);
 }
+/* customer logo fade row (Finards Lite hero, vendor System.js): grey logos on transparent PNGs, shown pure white */
+html.cy-dark .lfr-svg { filter: brightness(0) invert(1); }
 
 .cy-theme-toggle {
   position: fixed; z-index: 2147483646; top: 8px; left: -100px; width: 34px; height: 34px;

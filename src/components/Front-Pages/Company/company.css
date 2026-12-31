@@ -237,7 +237,8 @@ a.co-prod-in:hover { transform: translateY(-6px); background: var(--card); box-s
   color: #fff;
 }
 .co-office-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
-.co-addr { display: flex; flex-direction: column; gap: 4px; padding: 20px 22px; border-radius: 18px; background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1); max-width: 440px; }
+/* address.co-addr: matches the specificity of the `.co address` reset above, so this padding wins */
+address.co-addr { display: flex; flex-direction: column; gap: 4px; padding: 20px 22px; border-radius: 18px; background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1); max-width: 440px; }
 .co-addr-label { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255, 255, 255, 0.5); }
 .co-addr b { margin-top: 4px; font-family: var(--display); font-weight: 500; font-size: 19px; letter-spacing: -0.01em; }
 .co-addr span:last-child { color: rgba(255, 255, 255, 0.76); font-size: 15.5px; }
